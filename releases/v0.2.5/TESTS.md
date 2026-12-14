@@ -1,0 +1,1 @@
+Mock tests passed numeric combat, teaching, free evolution upgrade, powder inventory, donor fusion, armor replacement, preset save/load, offline catchup. Syntax passed. Full browser/mobile, all eight effect paths, drop distribution, save import/export and balance simulation pending.
