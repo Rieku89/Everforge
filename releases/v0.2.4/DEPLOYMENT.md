@@ -1,0 +1,1 @@
+v0.2.4: spectrum rebalance, merchant tabs, floor ETA, enemy labels. Playtest release; baseline reconstructed, mobile testing pending.
