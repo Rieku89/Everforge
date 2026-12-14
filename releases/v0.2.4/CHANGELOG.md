@@ -1,0 +1,2 @@
+# v0.2.4 candidate
+Retention 35/40/45%, natural half; pooled 8 points per SP, credit 0–7 per recipient. Merchant buy/sell tabs. Floor ETA from recent kills plus estimated boss duration; farming kills/hour. Larger names, regular risk colors, blue minibosses at 10/30, purple bosses at 20/40. No new enemy mechanics. Abilities deferred to v0.2.5.
