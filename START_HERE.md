@@ -1,0 +1,2 @@
+# Everforge release gates
+Retrieve source from GitHub and verify exact production parity before deployment. Preserve previous source and assets, test saves, combat, offline, synthesis, evolution, inventory and mobile. Never reset saves. Permanent URL https://everforge-rpg-hernajt89-6947.vercel.app/. Current production v0.2.3; reconstructed source in releases/v0.2.3, not independently byte verified. v0.2.4 candidate in releases/v0.2.4. Do not deploy until gates pass.
