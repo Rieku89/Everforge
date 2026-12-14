@@ -1,0 +1,1 @@
+v0.2.5: eight abilities, donor fusion, optional evolution upgrade, Superior branches, five gear presets, temporary 25g coins and powder, spare armor. Experimental balance.
