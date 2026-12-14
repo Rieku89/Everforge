@@ -1,0 +1,2 @@
+# Approved backlog
+v0.2.4 refinement candidate. v0.2.5 abilities: eight basic abilities, rare drops including offline, archive and grade slots, rank I–III, trained donor +5 fusion, one selected eligible evolution upgrade. Later active dungeon gameplay sharing idle progression. No release date commitment.
