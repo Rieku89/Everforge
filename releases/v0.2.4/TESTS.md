@@ -1,0 +1,1 @@
+Syntax and mock tests passed: pooled transfer, retention, ring purchase/equip, farming ETA, enemy label. GitHub round trip exact. Full browser, save migration/import/export, offline, combat and evolution regression not yet verified. Production parity of reconstructed v0.2.3 not independently verified. No deployment.
