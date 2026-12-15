@@ -1,0 +1,1 @@
+Syntax, spawn every new floor, boss spawn, floor40 continuation, Unique upgrade and stat preservation, floor100 stop passed. Ten-hour simulated Superior build: {"cleared":41,"floor":39,"kills":5231,"mode":"farm"}. Save migration passed. Actual mobile layout, offline long duration, full natural progression and all builds pending.
