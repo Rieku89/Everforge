@@ -1,0 +1,1 @@
+v0.2.6: separate equipment views and detail tabs, ability cards, spectrum grouping, bulk powder, merchant quantity selector. No balance changes.
