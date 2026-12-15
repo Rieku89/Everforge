@@ -1,0 +1,1 @@
+v0.3.0: synthesis rows, floors 41–100, three biomes, nine regular enemies, six bosses, Unique grade and lineage-preserving upgrade. Existing floors unchanged.
