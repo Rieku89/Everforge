@@ -1,0 +1,1 @@
+Syntax and mock tests passed bulk purchase, powder, teaching, tab selection, merchant quantity, combat and save migration. Actual mobile browser layout and touch interaction not verified. Existing spectrum extraction remains weapon-only; fusion crystals may be other categories.
