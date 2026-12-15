@@ -1,0 +1,1 @@
+Unchanged from v0.2.5. Quantity applies to stackables; equipment purchases and sales remain individual. Powder bulk use stops at level cap.
