@@ -1,0 +1,1 @@
+Passed syntax, Superior ring exact yield, lock protection, armor extraction, cross-category rejection, SP cost, ability rank retention and UI text. Actual mobile browser not tested.
