@@ -1,0 +1,1 @@
+Enemy profile is shared by combat and UI. Bestiary records encounters and kills from this release onward, last observed stats and observed floor range. Pets, research and extended lineage changes deferred.
