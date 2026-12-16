@@ -1,0 +1,1 @@
+Passed syntax, full weapon path, sequential legacy selection, mitigation, combat ticks, template rendering, ring and armor effects, save roundtrip. Mobile browser, individual signature timing, extended balance and all combinations not exhaustively tested.
