@@ -1,0 +1,1 @@
+Two equipped weapons evaluated at spawn; active locked for encounter unless paused loadout changed. Manual uses primary. Adaptive uses defensive ranking below 60% HP. Both automatic strategies prioritize estimated survivability. Per-item combat counters, shield expiry on simulation time. Presets store strategy separately. Offline uses same tick.
