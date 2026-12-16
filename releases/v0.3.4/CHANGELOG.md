@@ -1,0 +1,1 @@
+v0.3.4: three permanent modular traits per category at Rare, Superior and Unique; free sequential legacy selections; combat, healing, shielding, XP and economic effects.
