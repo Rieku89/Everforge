@@ -1,0 +1,1 @@
+Passed syntax, extraction, zero-SP transfer, inactive archive, deterministic fusion, caps, rank effects, legacy crystals, independent retention, direct fusion, migration and combat mock tests. Mobile browser and extended balance pending.
