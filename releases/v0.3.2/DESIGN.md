@@ -1,0 +1,1 @@
+All learned donor abilities preserved; new ability autoactivates if slot available, otherwise archived. Higher donor rank learned directly if grade permits. Direct fusion preserves other donor contents. Existing extraction weapon-only. Pause to transfer abilities. Old crystals cannot recover missing abilities.
