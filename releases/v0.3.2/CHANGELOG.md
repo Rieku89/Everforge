@@ -1,0 +1,1 @@
+v0.3.2: ability essence preservation, independent transfers, free deterministic fusion, ranks IV/V, clearer crystal UI.
