@@ -1,0 +1,1 @@
+Unchanged retention 35/40/45/50/55%, natural stat adjustment, 8 attribute points per SP, recipient caps, zero-SP ability transfers and rank caps.
