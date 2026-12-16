@@ -1,0 +1,1 @@
+v0.3.5 Adaptive Combat: encounter selection, four strategies, active 80/20 XP, per-weapon combat state, preset strategies, offline usage and floor sustainability.
