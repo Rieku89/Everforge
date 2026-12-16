@@ -1,0 +1,1 @@
+v0.3.6: armor and accessory spectrum extraction; explicit extraction blockers; correct incompatible attribute preview.
