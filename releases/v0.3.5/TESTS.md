@@ -1,0 +1,1 @@
+Passed syntax, stronger secondary selection, 80% XP, manual selection, combat ticks, UI template, preset strategy, floor53 simulation and save roundtrip. Mobile and long-run balance, all signature interactions and offline duration not exhaustively tested.
