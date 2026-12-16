@@ -1,0 +1,1 @@
+v0.3.3: permanent weapon lineages, armor classes, ring identities, grade advancement, legacy selection, evolution previews and combat integration.
