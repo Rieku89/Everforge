@@ -1,0 +1,1 @@
+v0.3.1: 31 enemy profiles, elemental affinities, overlapping class weaknesses, live enemy details, owned weapon DPS comparison, persistent bestiary. No new floors or economy changes.
