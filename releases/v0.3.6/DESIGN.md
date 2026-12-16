@@ -1,0 +1,1 @@
+All three equipment categories may be extracted at +5, unlocked and unequipped, with nonempty yield. Same-category transfers. Identity and traits excluded. Existing destructive confirmation retained.
