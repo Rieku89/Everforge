@@ -1,0 +1,1 @@
+Traits stored by grade, independent of identity, nontransferable. Three shared choices per category per milestone, weapon matching uses lineage. Legacy free sequential selection; pause combat. Existing names retained. No bespoke lineage-specific names, merchant discounts, rare drops or refinement effects yet.
