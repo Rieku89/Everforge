@@ -1,0 +1,1 @@
+Syntax and mock tests passed all 31 enemy profiles, finite DPS for all three families, Cinder Golem Chill vs Flame and Hammer modifier, bestiary recording and combat. Browser/mobile and long-run balance pending. No historical bestiary backfill.
