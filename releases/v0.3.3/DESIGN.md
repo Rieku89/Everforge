@@ -1,0 +1,1 @@
+Permanent identity field separate from legacy special and grade. Initial choice only; subsequent grades retain identity. Legacy known names inferred; ambiguous items receive free one-time selection. Legacy weapon/armor specialization retained; ring bonus replaced. Modular traits deferred to v0.3.4.
