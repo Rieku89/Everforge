@@ -1,0 +1,2 @@
+# Checkpoint — 0.4.4b reference review
+Base: v0.4.4a atlas and production v0.4.3. User approved initial specialization visual direction. Reference sheet and mapping archived in this directory; awaiting approval before production art and UI. No gameplay changes or release deployment. Production URL and player save unchanged. Resume by reading START_HERE.md, atlas, DESIGN.md and asset-reference-manifest.json.

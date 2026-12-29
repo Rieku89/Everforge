@@ -1,0 +1,2 @@
+Reference review only.
+8/8 board positions mapped to existing unique catalog asset IDs; 3 Common roots and 5 Unique nodes. PNG 1774 x 887 RGB. Local Git blob hash verified matches uploaded object. Visual inspection: all eight visible and non-overlapping; Common roots clearly lower ornament; all three Sword specializations clearly distinct. Review caveats recorded in DESIGN.md. Individual transparent sprites, mobile icon-size legibility and runtime regression not tested; no runtime files changed.

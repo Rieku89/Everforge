@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "phase": "0.4.4b",
+  "status": "reference_review_pending",
+  "production": "0.4.3",
+  "catalog_blob": "3a231add1d054df2b36ddad4f454de3b44135967",
+  "asset": "weapon-reference-board.png",
+  "image_git_blob": "0a42e911d3d63ccbeca117b680f41f75831fac2e",
+  "sha256": "5359993cd4bda45f772248e3f00f1db33c014caec07712d1d4a42463a88ea18f",
+  "dimensions": [
+    1774,
+    887
+  ],
+  "grid": {
+    "columns": 4,
+    "rows": 2
+  },
+  "nodes": [
+    {
+      "asset_id": "weapon.sword.base.g00",
+      "proposed_display_name": "Rusty Sword",
+      "row": 1,
+      "column": 1,
+      "identity": null
+    },
+    {
+      "asset_id": "weapon.hammer.base.g00",
+      "proposed_display_name": "Wooden Mallet",
+      "row": 1,
+      "column": 2,
+      "identity": null
+    },
+    {
+      "asset_id": "weapon.bracelet.base.g00",
+      "proposed_display_name": "Copper Bracelet",
+      "row": 1,
+      "column": 3,
+      "identity": null
+    },
+    {
+      "asset_id": "weapon.sword.smash.g04",
+      "proposed_display_name": "Worldsplitter",
+      "row": 1,
+      "column": 4,
+      "identity": "Smash"
+    },
+    {
+      "asset_id": "weapon.sword.beast.g04",
+      "proposed_display_name": "Apex Reaver",
+      "row": 2,
+      "column": 1,
+      "identity": "Beast"
+    },
+    {
+      "asset_id": "weapon.sword.exorcism.g04",
+      "proposed_display_name": "Eclipse Blade",
+      "row": 2,
+      "column": 2,
+      "identity": "Exorcism"
+    },
+    {
+      "asset_id": "weapon.hammer.smash.g04",
+      "proposed_display_name": "Citadel Crusher",
+      "row": 2,
+      "column": 3,
+      "identity": "Smash"
+    },
+    {
+      "asset_id": "weapon.bracelet.exorcism.g04",
+      "proposed_display_name": "Eclipse Covenant",
+      "row": 2,
+      "column": 4,
+      "identity": "Exorcism"
+    }
+  ],
+  "rules": {
+    "visual_identity": "permanent evolution specialization; not live highest stat",
+    "common": "family-only, neutral",
+    "runtime_changes": false,
+    "final_sprites": false
+  }
+}
