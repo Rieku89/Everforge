@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "phase": "0.4.4b sword art",
+  "status": "concept_board_review_pending",
+  "catalog_blob": "3a231add1d054df2b36ddad4f454de3b44135967",
+  "source": "0.4.3",
+  "counts": {
+    "total": 25,
+    "implemented_grade": 13,
+    "future": 12
+  },
+  "boards": [
+    {
+      "branch": "smash",
+      "file": "sword-smash-concepts.png",
+      "dimensions": [
+        1292,
+        1218
+      ],
+      "sha256": "b10ac9e45d7495e045b8c9eeea2aab3c089add965a70afc50cc1d60ce09ca83a",
+      "git_blob": "4b93838b4fbe296dac7718b9c3922d3efdaeb524",
+      "columns": 3,
+      "rows": 3,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.sword.base.g00",
+          "parent_id": null,
+          "name": "Rusty Sword",
+          "grade": 0,
+          "rarity": "Common",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.sword.smash.g01",
+          "parent_id": "weapon.sword.base.g00",
+          "name": "Ironblade",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.sword.smash.g02",
+          "parent_id": "weapon.sword.smash.g01",
+          "name": "Siegebreaker",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.sword.smash.g03",
+          "parent_id": "weapon.sword.smash.g02",
+          "name": "Titan Cleaver",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.sword.smash.g04",
+          "parent_id": "weapon.sword.smash.g03",
+          "name": "Worldsplitter",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.sword.smash.g05",
+          "parent_id": "weapon.sword.smash.g04",
+          "name": "Faultline",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "asset_id": "weapon.sword.smash.g06",
+          "parent_id": "weapon.sword.smash.g05",
+          "name": "Mountain's Bane",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "asset_id": "weapon.sword.smash.g07",
+          "parent_id": "weapon.sword.smash.g06",
+          "name": "Continental Scar",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "asset_id": "weapon.sword.smash.g08",
+          "parent_id": "weapon.sword.smash.g07",
+          "name": "The Last Divide",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "beast",
+      "file": "sword-beast-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "b5e0d21cd075d26746d83338098306209caccc6ad0e4d8d1be999fc4edcd73b3",
+      "git_blob": "8b09f39c4121ffab9b1080e3729f4011e33dcbeb",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.sword.beast.g01",
+          "parent_id": "weapon.sword.base.g00",
+          "name": "Fangblade",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.sword.beast.g02",
+          "parent_id": "weapon.sword.beast.g01",
+          "name": "Predator",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.sword.beast.g03",
+          "parent_id": "weapon.sword.beast.g02",
+          "name": "Dreadfang",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.sword.beast.g04",
+          "parent_id": "weapon.sword.beast.g03",
+          "name": "Apex Reaver",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.sword.beast.g05",
+          "parent_id": "weapon.sword.beast.g04",
+          "name": "Wildroot Fang",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.sword.beast.g06",
+          "parent_id": "weapon.sword.beast.g05",
+          "name": "The Pale Hunt",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.sword.beast.g07",
+          "parent_id": "weapon.sword.beast.g06",
+          "name": "Sovereign Talon",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.sword.beast.g08",
+          "parent_id": "weapon.sword.beast.g07",
+          "name": "First Predator",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "exorcism",
+      "file": "sword-exorcism-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "f7a2682b05e5e3b8d6cea1d9f6778d1506ef4e72721cf9795fc9c1f348f5614b",
+      "git_blob": "a1905f66affd1cf794adbf28e21045d0366ff583",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.sword.exorcism.g01",
+          "parent_id": "weapon.sword.base.g00",
+          "name": "Spiritblade",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.sword.exorcism.g02",
+          "parent_id": "weapon.sword.exorcism.g01",
+          "name": "Soulrender",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.sword.exorcism.g03",
+          "parent_id": "weapon.sword.exorcism.g02",
+          "name": "Phantom Edge",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.sword.exorcism.g04",
+          "parent_id": "weapon.sword.exorcism.g03",
+          "name": "Eclipse Blade",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.sword.exorcism.g05",
+          "parent_id": "weapon.sword.exorcism.g04",
+          "name": "Veilpiercer",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.sword.exorcism.g06",
+          "parent_id": "weapon.sword.exorcism.g05",
+          "name": "Liminal Oath",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.sword.exorcism.g07",
+          "parent_id": "weapon.sword.exorcism.g06",
+          "name": "Starless Vigil",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.sword.exorcism.g08",
+          "parent_id": "weapon.sword.exorcism.g07",
+          "name": "Soul Meridian",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    }
+  ]
+}
