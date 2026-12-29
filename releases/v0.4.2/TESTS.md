@@ -1,4 +1,8 @@
-# v0.4.2 candidate testing
+# v0.4.2 release testing
 Node syntax clean. 138/138 automated checks passed (106 prior tests plus 32 mastery checks for exact previous production save migration, neutral bonuses, cost/overflow, no powder/SP/cap exploitation, category effects, actual weapon shares, evolution, spectrum/fusion, prestige, import/reload, malformed cap, live and offline combat).
-Seeded actual tick farming samples 100/120/160/200 for 60 minutes; mastery XP and DPS/HP scale without generating extra SP. See mastery_sim.cjs/results. Long-term balancing provisional.
-Hosted responsive browser and production verification pending. Physical iPhone Safari and real player data untested.
+Seeded actual tick farming samples 100/120/160/200 for 60 minutes; mastery XP and DPS/HP scale without generating extra SP. See mastery_sim.cjs and mastery_sim_results.txt. Long-term balancing provisional.
+## Hosted preview
+Deployment dpl_6CKN12YpAmM9S1G4bkpDsMkbp1cK: isolated synthetic save harness, not player data. Chrome rendered Gear > Mastery at rank 10, 50,624/50,625 XP. Clicked Fight > Start combat; actual kill advanced selected weapon to rank 11 with 5/56,407 XP, later 19/56,407 upon pausing. Rank display and bonus descriptions rendered. In portrait 390x844, landscape 844x390, small 320x640, desktop 1310x790 frames, document content widths 375, 829, 305, 1295 (scrollbar excluded) matched scrollWidth. Navigation bounds stayed within viewport; no horizontal overflow. No observed console errors. Save panel displayed export pre-4.2, pre-4.1 and pre-prestige backups; update-check button exercised. Automated tests cover backup/roundtrip; actual browser export/import file roundtrip not performed.
+## Production verification
+Deployment dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC READY, both everforge-rpg-hernajt89-6947.vercel.app and everforge-rpg.vercel.app resolved to this deployment. All seven source file UIDs exactly matched the verified preview's production files (test harness excluded); index.html raw SHA-1 122ae800faf13922e8dc6350b56fd2cc5bfbd1c6. Permanent version.json returned HTTP 200, version 0.4.2 revision 0. No live player save inspected or modified.
+Physical iPhone Safari, actual player save behavior, and extended progression tuning remain untested. No known blocking defects.
