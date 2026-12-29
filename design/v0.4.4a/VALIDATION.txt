@@ -1,0 +1,1 @@
+PASS: 75 unique node IDs, names, master paths and game paths; 3 roots, 9 lineages, 72 parent links; 39 implemented-grade forms, 36 future forms; 12 exact source names; no generated art.

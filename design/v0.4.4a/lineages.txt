@@ -1,0 +1,82 @@
+# family|identity|visual signature|palette (hex)
+Sword|Smash|Broad rectangular blade, split stepped shoulders, three rivets at the root; dense forged layers|8b929a,b47d48,e4c69a
+Ironblade|Straight broad iron blade, blunt stepped shoulders, dark leather grip and three copper rivets.
+Siegebreaker|Thick chisel point, reinforced spine and double rectangular guard; scuffed bronze cheek plates.
+Titan Cleaver|Wide asymmetric cleaving edge, squared counterweight pommel, blackened steel ribs and exposed rivets.
+Worldsplitter|Massive wedge of layered dark steel, stepped shoulders open onto a narrow amber fracture line; massive but balanced grip.
+Faultline|Two aligned stone-steel blade plates separated by a hairline molten seam; intact central spine.
+Mountain's Bane|Pale compressed strata in the broad blade, basalt guard and a softly glowing stepped fracture motif.
+Continental Scar|Segmented monolithic slab edge with engraved topographic bands, bronze anchors and a single luminous fault.
+The Last Divide|A perfectly straight monumental black-metal wedge, suspended gold fault at center and three luminous rivets; restrained godlike finish.
+Sword|Beast|Hooked fang profile, curved edge, tooth-shaped guard and wrapped grip; organic growth|85755b,9fbd78,d2b68b
+Fangblade|Slim curved steel blade with a short ivory fang at guard and green bindings.
+Predator|Forward-curving hunting blade with a serrated spine, two polished tooth inlays and claw-hook guard.
+Dreadfang|Longer hooked fang blade layered with bronze scale plates; dark rootlike handle and jade accent.
+Apex Reaver|Large sweeping ivory-and-steel blade shaped like a primeval tusk, overlapping scales and deep green central channel.
+Wildroot Fang|Petrified tendon-like seams run through a translucent amber tooth edge; three detached leaflike scale accents held close.
+The Pale Hunt|Pale fossil ivory over emerald steel, elegant predatory hook and branching claw guard like antler tips.
+Sovereign Talon|Long dark horn blade with an ivory cutting margin, overlapping jade scale armor and an elongated tapered pommel.
+First Predator|Pristine ivory crescent with dark living-metal inner arc, green-gold veins and three small ancestral claw forms at the guard.
+Sword|Exorcism|Long narrow blade, hollow rounded guard and central engraved channel; spectral material rather than heavy mass|8f8bc3,cde2e9,7d6aa9
+Spiritblade|Slim silver blade with a violet rune channel and open circular guard.
+Soulrender|Narrow pale steel with two violet inlay bands, ring guard and fine tapering point.
+Phantom Edge|Translucent spectral blade edges around a solid silver spine, split crescent guard and dangling small seal.
+Eclipse Blade|Dark central blade surrounded by thin luminous silver-violet edge; complete circular eclipse guard and three seals.
+Veilpiercer|Long translucent pale blade extending from a floating ring guard, distinct contiguous core with violet linework.
+Liminal Oath|Pearl-white blade with a thin shadow seam and elegant double halo guard, parchment-colored seal tabs.
+Starless Vigil|Midnight spectral spine outlined by icy light, segmented halo guard and faint constellated etching.
+Soul Meridian|A narrow luminous white-violet blade split by a precise dark meridian; nested open halos and a silver anchor at hilt.
+Hammer|Smash|Squared block head, visible counterweight, forged central bands, stout long handle; structure remains physically plausible|727c86,b98b5e,d4bca4
+Ironbreaker|Hammer with dark rectangular iron head, bronze straps and a straight wooden haft.
+Bastion Breaker|Broader stepped head with thick side plates and a square striking face, riveted iron collar.
+Rampart Maul|Oversized ribbed steel head, paired broad faces, angular bronze gussets and reinforced grip.
+Citadel Crusher|Monolithic dark rectangular head with layered brass clamps, pronounced striking blocks and amber fault seam.
+Seismic Anvil|Suspended secondary plates orbit tightly around a dense rectangular core; fractured amber line connects head halves.
+Mountain's Verdict|Titanic basalt-forged head with pale mineral bands and tapered counterweight, amber bronze geometric supports.
+Earthshatter Maul|Squared head built of immense overlapping tectonic plates, compact glowing core and ridged grip.
+Prime Anvil|A flawless black anvil-shaped hammer with two stark golden impact faces, gold-sealed center and a single continuous shaft.
+Hammer|Beast|Rounded asymmetric head, tusk hooks and bone collars; predatory impact silhouette, not a blade or axe|8a785e,a8b883,cfb78a
+Bonecrusher|Rounded iron head bound in heavy bone plates, two small ivory hooks and leather haft.
+Tuskmaul|Pair of arcing tusks frame a central blunt striking surface, with mottled hide wrapping.
+Ravager's Club|Thick fossil bone bulb with iron impact cap, layered horn studs and claw-like counterweight.
+Apex Bonebreaker|Huge jawbone-inspired blunt head with overlapping scales, horn ridges and green mineral core.
+Ghostjaw Maul|Amber fossil jaw shapes surround a dense translucent striking block; pale spectral bone collar.
+Ancient Herdbreaker|Deep jade stone head encased in a broad arc of ancestral tusks, thick sinew-patterned banding.
+Leviathan Knuckle|Massive asymmetrical fossil knuckle with a blunt pearl-colored impact face, dark scale armor and emerald seams.
+The First Fangfall|Pristine monumental ivory knuckle and deep green living-metal impact pad, three suspended ancestral teeth bound to the haft.
+Hammer|Exorcism|Round ritual hammer head, ring cage surrounding visible central core; silver seals and centered striking face|9385bb,bdcedd,6b608e
+Soulbreaker|Small rounded silver hammer with engraved ring collar, dark haft and a pale lavender seal.
+Bell of Ash|Bell-shaped blunt striking head with a surrounding silver arc and three etched rune panels.
+Sanctum Maul|Open circular cage around a heavy violet-white core, broad capped faces and doubled seals.
+Sepulcher's Oath|Ritual hammer with a nested halo cage, dark silver striking core and suspended violet talismans.
+Veilbell|Translucent outer bell around a solid pearl-colored striking core, short floating halo fitted to a solid haft.
+Silent Litany|Three concentric open rings protect a dense silver impact block, shadow-black inlay and luminous seal tabs.
+Eventide Reliquary|Deep violet ritual cage with two polished silver striking faces, thin star-like pinpoints and suspended ring segments.
+Final Toll|A perfect white-silver circular cage containing a dark luminous bell core, three small orbiting seals and grounded haft.
+Bracelet|Smash|Broad articulated wrist cuff, chunky squared plates and amber pressure core; unmistakably wearable|8a8d94,c19058,e6c27f
+Ruin Bracelet|Closed iron wrist cuff with one square amber chip and a broad hinged band.
+Fracture Cuff|Reinforced articulated bronze-steel plates, squared amber gem and a stepped locking clasp.
+Siege Bracer|Wide wearable wrist cuff with three heavy linked plates, thick pressure chamber and engraved square motifs.
+Ruinheart Bracer|Wide wrist-only layered steel bracer, compact glowing amber fracture core and reinforced band; no fingers.
+Faultseal Cuff|Split stone-steel plates held together by a precise molten hairline around a visible wearable aperture.
+Atlas Bind|Basalt strata band, bright bronze square frame and compressed amber power core.
+Continental Clasp|Interlocking angular monolith plates around an open wrist aperture, glowing golden contour bands.
+Axis of Ruin|Pristine black rectangular plates orbit a solid bronze cuff with a single radiant amber cube; wearable aperture maintained.
+Bracelet|Beast|Organic rounded bangle, tusk clasps, scales and green amber center; wearable aperture always recognizable|a18a66,78b28b,d8c08c
+Wild Bangle|Round copper bangle wrapped with hide, short ivory tooth clasp and a moss-green bead.
+Fangwoven Bangle|Interlaced bone and bronze arcs, tiny overlapping scales and curved fang clasp.
+Primal Coil|Spiral horn bracelet with layered jade scales, polished amber seed core and distinct wrist opening.
+Apex Covenant|A broad fossil-ivory bangle with interlocking tusks, deep green stone and carved claw texture.
+Wildseed Loop|Translucent amber loop suspended inside a bone arc, green rootlike channels and tiny scale accents.
+Verdant Ancestry|Pale horn bracelet interwoven with smooth jade, fossil tooth clasp and a gently glowing seed.
+Sovereign Coil|Segmented ivory and obsidian scale ring, centered emerald heart and sleek curved clasp.
+Firstheart Bangle|Ivory living-metal ring with a single emerald seed, two curved ancestral teeth and a delicate green-gold vein.
+Bracelet|Exorcism|Fine nested rings, silver wirework and suspended violet core; wrist-scale ritual jewelry|a79bc9,c0d5e4,6c609d
+Spirit Bangle|Thin silver cuff with lavender gem and one open circular seal.
+Veilthread Cuff|Twin silver arcs joined by etched connectors, suspended violet gem and tiny seal plate.
+Wraithbound Halo|Nested open rings around a pearl-violet sphere, thin silver anchor band and readable wrist aperture.
+Eclipse Covenant|Dark silver bangle with three orbiting crescent segments, bright violet core and solid inner band.
+Liminal Halo|Translucent ring around a fine silver bracelet, pearl core and narrow shadow seam.
+Pale Oracle|Three elegant concentric loops, central lenslike opal and engraved talisman marks on inner band.
+Starless Orbit|Thin dark violet ring circled by silver spectral fragments, star-point core and visible open wrist aperture.
+Crown of the Veil|An exquisitely simple silver-white inner band with a nested luminous halo and tiny dark violet core; no crown or headgear silhouette.
