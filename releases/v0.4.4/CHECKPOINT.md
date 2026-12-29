@@ -1,2 +1,2 @@
-# Candidate checkpoint
-v0.4.4 Weapon Atelier candidate archived. Production still v0.4.3; runtime and save regression passed. Verify hosted preview before promotion. Monster concept work pending. 36 future weapon grade nodes remain proposals.
+# Weapon Atelier candidate checkpoint
+Current production v0.4.3, dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS, permanent URL unchanged. Candidate source archived in releases/v0.4.4/; index Git blob 238daad648ef6997f6ea3a1ddc135109bff3cb25. Ready preview dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m at https://everforge-krstov680-hernajt89-6947.vercel.app/. 226 runtime and render assertions, 39 alpha checks, 45 matching served file hashes. No promotion until real mobile/desktop browser smoke. PNG masters ZIP preserved; extract to release directory for original art/ layout. 36 future weapon nodes are concept only. Bestiary first board and registry archived in design/v0.4.5/bestiary/.

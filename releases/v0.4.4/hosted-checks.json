@@ -1,0 +1,275 @@
+{
+  "deployment": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+  "fileHashParity": 45,
+  "files": [
+    {
+      "path": "src/assets/icon-180.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": "6408"
+    },
+    {
+      "path": "src/assets/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": "6819"
+    },
+    {
+      "path": "src/assets/icon-512.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": "3462"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/base/g00.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "24750"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/beast/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "36356"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/beast/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "40618"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/beast/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "44890"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/beast/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "47086"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/exorcism/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "24058"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/exorcism/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "33062"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/exorcism/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "39648"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/exorcism/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "39974"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/smash/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "36004"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/smash/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "44160"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/smash/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "47124"
+    },
+    {
+      "path": "src/assets/weapons/bracelet/smash/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "47554"
+    },
+    {
+      "path": "src/assets/weapons/hammer/base/g00.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "31570"
+    },
+    {
+      "path": "src/assets/weapons/hammer/beast/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "34578"
+    },
+    {
+      "path": "src/assets/weapons/hammer/beast/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "37780"
+    },
+    {
+      "path": "src/assets/weapons/hammer/beast/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "36546"
+    },
+    {
+      "path": "src/assets/weapons/hammer/beast/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "45534"
+    },
+    {
+      "path": "src/assets/weapons/hammer/exorcism/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "32140"
+    },
+    {
+      "path": "src/assets/weapons/hammer/exorcism/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "36956"
+    },
+    {
+      "path": "src/assets/weapons/hammer/exorcism/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "34214"
+    },
+    {
+      "path": "src/assets/weapons/hammer/exorcism/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "47878"
+    },
+    {
+      "path": "src/assets/weapons/hammer/smash/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "31502"
+    },
+    {
+      "path": "src/assets/weapons/hammer/smash/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "35754"
+    },
+    {
+      "path": "src/assets/weapons/hammer/smash/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "36752"
+    },
+    {
+      "path": "src/assets/weapons/hammer/smash/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "38434"
+    },
+    {
+      "path": "src/assets/weapons/sword/base/g00.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "17614"
+    },
+    {
+      "path": "src/assets/weapons/sword/beast/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "12920"
+    },
+    {
+      "path": "src/assets/weapons/sword/beast/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "18962"
+    },
+    {
+      "path": "src/assets/weapons/sword/beast/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "26768"
+    },
+    {
+      "path": "src/assets/weapons/sword/beast/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "29994"
+    },
+    {
+      "path": "src/assets/weapons/sword/exorcism/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "12694"
+    },
+    {
+      "path": "src/assets/weapons/sword/exorcism/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "13566"
+    },
+    {
+      "path": "src/assets/weapons/sword/exorcism/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "19340"
+    },
+    {
+      "path": "src/assets/weapons/sword/exorcism/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "20512"
+    },
+    {
+      "path": "src/assets/weapons/sword/smash/g01.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "17088"
+    },
+    {
+      "path": "src/assets/weapons/sword/smash/g02.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "22152"
+    },
+    {
+      "path": "src/assets/weapons/sword/smash/g03.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "20484"
+    },
+    {
+      "path": "src/assets/weapons/sword/smash/g04.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": "25848"
+    },
+    {
+      "path": "src/index.html",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "src/manifest.json",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": "314"
+    },
+    {
+      "path": "src/version.json",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": "33"
+    }
+  ]
+}

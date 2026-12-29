@@ -1,0 +1,1 @@
+Source registry: 56 unique IDs (36 normal, 10 mini-boss, 10 major-boss); each of ten biomes mapped; first board visually reviewed for 10/10 expected subjects in correct row order. Concept only; standalone art and in-game layout not tested.

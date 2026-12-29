@@ -1,0 +1,59 @@
+PASS 39 unique weapon IDs
+PASS weapon.sword.base.g00 exact art and asset
+PASS weapon.hammer.base.g00 exact art and asset
+PASS weapon.bracelet.base.g00 exact art and asset
+PASS weapon.sword.smash.g01 exact art and asset
+PASS weapon.sword.smash.g02 exact art and asset
+PASS weapon.sword.smash.g03 exact art and asset
+PASS weapon.sword.smash.g04 exact art and asset
+PASS weapon.sword.beast.g01 exact art and asset
+PASS weapon.sword.beast.g02 exact art and asset
+PASS weapon.sword.beast.g03 exact art and asset
+PASS weapon.sword.beast.g04 exact art and asset
+PASS weapon.sword.exorcism.g01 exact art and asset
+PASS weapon.sword.exorcism.g02 exact art and asset
+PASS weapon.sword.exorcism.g03 exact art and asset
+PASS weapon.sword.exorcism.g04 exact art and asset
+PASS weapon.hammer.smash.g01 exact art and asset
+PASS weapon.hammer.smash.g02 exact art and asset
+PASS weapon.hammer.smash.g03 exact art and asset
+PASS weapon.hammer.smash.g04 exact art and asset
+PASS weapon.hammer.beast.g01 exact art and asset
+PASS weapon.hammer.beast.g02 exact art and asset
+PASS weapon.hammer.beast.g03 exact art and asset
+PASS weapon.hammer.beast.g04 exact art and asset
+PASS weapon.hammer.exorcism.g01 exact art and asset
+PASS weapon.hammer.exorcism.g02 exact art and asset
+PASS weapon.hammer.exorcism.g03 exact art and asset
+PASS weapon.hammer.exorcism.g04 exact art and asset
+PASS weapon.bracelet.smash.g01 exact art and asset
+PASS weapon.bracelet.smash.g02 exact art and asset
+PASS weapon.bracelet.smash.g03 exact art and asset
+PASS weapon.bracelet.smash.g04 exact art and asset
+PASS weapon.bracelet.beast.g01 exact art and asset
+PASS weapon.bracelet.beast.g02 exact art and asset
+PASS weapon.bracelet.beast.g03 exact art and asset
+PASS weapon.bracelet.beast.g04 exact art and asset
+PASS weapon.bracelet.exorcism.g01 exact art and asset
+PASS weapon.bracelet.exorcism.g02 exact art and asset
+PASS weapon.bracelet.exorcism.g03 exact art and asset
+PASS weapon.bracelet.exorcism.g04 exact art and asset
+PASS legacy unresolved fallback
+PASS future grade fallback
+PASS nonweapon fallback
+PASS Sword common sprite in rendered equipment
+PASS Sword smash preview HTML
+PASS Sword beast preview HTML
+PASS Sword exorcism preview HTML
+PASS Sword preserved custom name and next-grade preview
+PASS Hammer common sprite in rendered equipment
+PASS Hammer smash preview HTML
+PASS Hammer beast preview HTML
+PASS Hammer exorcism preview HTML
+PASS Hammer preserved custom name and next-grade preview
+PASS Bracelet common sprite in rendered equipment
+PASS Bracelet smash preview HTML
+PASS Bracelet beast preview HTML
+PASS Bracelet exorcism preview HTML
+PASS Bracelet preserved custom name and next-grade preview
+TOTAL 58 weapon art assertions passed

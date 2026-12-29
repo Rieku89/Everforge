@@ -1,0 +1,1072 @@
+{
+  "biomes": [
+    "Verdant Hollow",
+    "Ironroot Mines",
+    "Ashen Barrens",
+    "Frostveil Ruins",
+    "Hollow Citadel",
+    "Glasswaste",
+    "Stormvault",
+    "Umbral Fens",
+    "Astral Foundry",
+    "Shattered Expanse"
+  ],
+  "entries": [
+    {
+      "id": "enemy.slime",
+      "name": "Slime",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 1,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.rat",
+      "name": "Rat",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 2,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.spider",
+      "name": "Spider",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 4,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.wolf",
+      "name": "Wolf",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 6,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.goblin",
+      "name": "Goblin",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 8,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.crawler",
+      "name": "Crawler",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 11,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Stone",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.spirit",
+      "name": "Spirit",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 12,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.treant",
+      "name": "Treant",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 16,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ember",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.mine-rat",
+      "name": "Mine Rat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.iron-golem",
+      "name": "Iron Golem",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 26,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.crystal-wisp",
+      "name": "Crystal Wisp",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 31,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.cave-bat",
+      "name": "Cave Bat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.ash-hound",
+      "name": "Ash Hound",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.cinder-golem",
+      "name": "Cinder Golem",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.ember-shade",
+      "name": "Ember Shade",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.frost-wolf",
+      "name": "Frost Wolf",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.glacier-sentinel",
+      "name": "Glacier Sentinel",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.rime-wraith",
+      "name": "Rime Wraith",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.citadel-stalker",
+      "name": "Citadel Stalker",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.obsidian-knight",
+      "name": "Obsidian Knight",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.void-herald",
+      "name": "Void Herald",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.glass-jackal",
+      "name": "Glass Jackal",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.prism-colossus",
+      "name": "Prism Colossus",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.mirage-specter",
+      "name": "Mirage Specter",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.tempest-drake",
+      "name": "Tempest Drake",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Wind",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.thunder-construct",
+      "name": "Thunder Construct",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.storm-oracle",
+      "name": "Storm Oracle",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.mire-chimera",
+      "name": "Mire Chimera",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.bog-behemoth",
+      "name": "Bog Behemoth",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.dusk-revenant",
+      "name": "Dusk Revenant",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.astral-hound",
+      "name": "Astral Hound",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ember",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.starforged-juggernaut",
+      "name": "Starforged Juggernaut",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.nebula-seraph",
+      "name": "Nebula Seraph",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.rift-ravager",
+      "name": "Rift Ravager",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.null-titan",
+      "name": "Null Titan",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.void-cantor",
+      "name": "Void Cantor",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-010",
+      "name": "Thornback Behemoth",
+      "kind": "mini-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 10,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "boss.floor-020",
+      "name": "Heartwood Guardian",
+      "kind": "major-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 20,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "boss.floor-030",
+      "name": "Ironroot Sentinel",
+      "kind": "mini-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 30,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-040",
+      "name": "Crystal Colossus",
+      "kind": "major-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 40,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-050",
+      "name": "Ashen Ravager",
+      "kind": "mini-boss",
+      "biome": "Ashen Barrens",
+      "firstFloor": 50,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-060",
+      "name": "Cinder Tyrant",
+      "kind": "major-boss",
+      "biome": "Ashen Barrens",
+      "firstFloor": 60,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-070",
+      "name": "Glacier Sentinel Prime",
+      "kind": "mini-boss",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 70,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-080",
+      "name": "Frostveil Sovereign",
+      "kind": "major-boss",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 80,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Frost",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-090",
+      "name": "Obsidian Warden",
+      "kind": "mini-boss",
+      "biome": "Hollow Citadel",
+      "firstFloor": 90,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-100",
+      "name": "Hollow Monarch",
+      "kind": "major-boss",
+      "biome": "Hollow Citadel",
+      "firstFloor": 100,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-110",
+      "name": "Prism Maw",
+      "kind": "mini-boss",
+      "biome": "Glasswaste",
+      "firstFloor": 110,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-120",
+      "name": "Mirror Sovereign",
+      "kind": "major-boss",
+      "biome": "Glasswaste",
+      "firstFloor": 120,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-130",
+      "name": "Thunder Crown",
+      "kind": "mini-boss",
+      "biome": "Stormvault",
+      "firstFloor": 130,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-140",
+      "name": "Eye of the Tempest",
+      "kind": "major-boss",
+      "biome": "Stormvault",
+      "firstFloor": 140,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-150",
+      "name": "Mireheart",
+      "kind": "mini-boss",
+      "biome": "Umbral Fens",
+      "firstFloor": 150,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-160",
+      "name": "Dusk Regent",
+      "kind": "major-boss",
+      "biome": "Umbral Fens",
+      "firstFloor": 160,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-170",
+      "name": "Starforged Tyrant",
+      "kind": "mini-boss",
+      "biome": "Astral Foundry",
+      "firstFloor": 170,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-180",
+      "name": "Celestial Warden",
+      "kind": "major-boss",
+      "biome": "Astral Foundry",
+      "firstFloor": 180,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-190",
+      "name": "Rift Leviathan",
+      "kind": "mini-boss",
+      "biome": "Shattered Expanse",
+      "firstFloor": 190,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-200",
+      "name": "The Fractured Crown",
+      "kind": "major-boss",
+      "biome": "Shattered Expanse",
+      "firstFloor": 200,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending"
+    }
+  ]
+}
