@@ -10,3 +10,4 @@ User approves implementation and production deployment of agreed changes without
  v0.3.4 deployed: modular traits Rare/Superior/Unique, free legacy choices, combat and economy effects. Shared trait names across lineages; bespoke trees and economic secondary effects deferred. See release docs. Next: playtest trait balance and signature timing.
  v0.3.5 deployed: adaptive encounter weapon selection, four strategies, dynamic XP, per-item combat state, preset strategy, offline usage, approximate sustainability. Next: player floor53 and offline testing; refine forecast and balance.
  v0.3.6 deployed: spectrum extraction all equipment categories, explicit blockers, corrected incompatible attribute preview. Existing retention and transfer rules unchanged. See release docs.
+ v0.4.0 candidate locally tested; pending isolated deployment verification. Production remains v0.3.6 until separately verified. See releases/v0.4.0/CHECKPOINT.md.
