@@ -1,0 +1,2 @@
+# v0.4.3 candidate tests
+Node JS syntax pass, 168/168 automated tests (138 prior, 30 new). Exact 4.2 save migration/backup, same-seed six minutes exact prior gameplay parity, actual combat income/EXP/time, sample thresholds, paused/shop exclusion, floor reset/isolation, persistence, partial/full prestige rates and transactional failure, recommendations, planner math, cap split, malformed counters, offline and defeat/first-boss attribution. 15-minute seeded seven-floor audit in efficiency_sim_results.txt. Hosted UI and production checks pending.
