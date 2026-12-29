@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "phase": "0.4.4b bracelet art",
+  "status": "concept_board_review_pending",
+  "catalog_blob": "3a231add1d054df2b36ddad4f454de3b44135967",
+  "source": "0.4.3",
+  "counts": {
+    "total": 25,
+    "implemented_grade": 13,
+    "future": 12
+  },
+  "boards": [
+    {
+      "branch": "smash",
+      "file": "bracelet-smash-concepts.png",
+      "dimensions": [
+        1293,
+        1216
+      ],
+      "sha256": "fd12610ec04c3d6209397a80b267c10ebe4233cafe518dd843f26a499cf92fc1",
+      "git_blob": "fcc8f0dffb2b107280174623acb61a32c3d94023",
+      "columns": 3,
+      "rows": 3,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.bracelet.base.g00",
+          "parent_id": null,
+          "name": "Copper Bracelet",
+          "grade": 0,
+          "rarity": "Common",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.bracelet.smash.g01",
+          "parent_id": "weapon.bracelet.base.g00",
+          "name": "Ruin Bracelet",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.bracelet.smash.g02",
+          "parent_id": "weapon.bracelet.smash.g01",
+          "name": "Fracture Cuff",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.bracelet.smash.g03",
+          "parent_id": "weapon.bracelet.smash.g02",
+          "name": "Siege Bracer",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.bracelet.smash.g04",
+          "parent_id": "weapon.bracelet.smash.g03",
+          "name": "Ruinheart Bracer",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.bracelet.smash.g05",
+          "parent_id": "weapon.bracelet.smash.g04",
+          "name": "Faultseal Cuff",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "asset_id": "weapon.bracelet.smash.g06",
+          "parent_id": "weapon.bracelet.smash.g05",
+          "name": "Atlas Bind",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "asset_id": "weapon.bracelet.smash.g07",
+          "parent_id": "weapon.bracelet.smash.g06",
+          "name": "Continental Clasp",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "asset_id": "weapon.bracelet.smash.g08",
+          "parent_id": "weapon.bracelet.smash.g07",
+          "name": "Axis of Ruin",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "beast",
+      "file": "bracelet-beast-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "29b61cc483fef7b6f806025902ea4c4b29801678d374560ce325d4f43643942d",
+      "git_blob": "3725a8a6ef7d12aee034dbff7356f23b56086347",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.bracelet.beast.g01",
+          "parent_id": "weapon.bracelet.base.g00",
+          "name": "Wild Bangle",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.bracelet.beast.g02",
+          "parent_id": "weapon.bracelet.beast.g01",
+          "name": "Fangwoven Bangle",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.bracelet.beast.g03",
+          "parent_id": "weapon.bracelet.beast.g02",
+          "name": "Primal Coil",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.bracelet.beast.g04",
+          "parent_id": "weapon.bracelet.beast.g03",
+          "name": "Apex Covenant",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.bracelet.beast.g05",
+          "parent_id": "weapon.bracelet.beast.g04",
+          "name": "Wildseed Loop",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.bracelet.beast.g06",
+          "parent_id": "weapon.bracelet.beast.g05",
+          "name": "Verdant Ancestry",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.bracelet.beast.g07",
+          "parent_id": "weapon.bracelet.beast.g06",
+          "name": "Sovereign Coil",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.bracelet.beast.g08",
+          "parent_id": "weapon.bracelet.beast.g07",
+          "name": "Firstheart Bangle",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "exorcism",
+      "file": "bracelet-exorcism-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "98748e83713abaf49796262664a8421d5106d0dfe0ac3313830995a57b40dc9b",
+      "git_blob": "ecb5faae3e8e6e921ed520c3da2c95400f1f5dc6",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.bracelet.exorcism.g01",
+          "parent_id": "weapon.bracelet.base.g00",
+          "name": "Spirit Bangle",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.bracelet.exorcism.g02",
+          "parent_id": "weapon.bracelet.exorcism.g01",
+          "name": "Veilthread Cuff",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.bracelet.exorcism.g03",
+          "parent_id": "weapon.bracelet.exorcism.g02",
+          "name": "Wraithbound Halo",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.bracelet.exorcism.g04",
+          "parent_id": "weapon.bracelet.exorcism.g03",
+          "name": "Eclipse Covenant",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.bracelet.exorcism.g05",
+          "parent_id": "weapon.bracelet.exorcism.g04",
+          "name": "Liminal Halo",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.bracelet.exorcism.g06",
+          "parent_id": "weapon.bracelet.exorcism.g05",
+          "name": "Pale Oracle",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.bracelet.exorcism.g07",
+          "parent_id": "weapon.bracelet.exorcism.g06",
+          "name": "Starless Orbit",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.bracelet.exorcism.g08",
+          "parent_id": "weapon.bracelet.exorcism.g07",
+          "name": "Crown of the Veil",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    }
+  ]
+}
