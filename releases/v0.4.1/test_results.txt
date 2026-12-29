@@ -1,0 +1,107 @@
+PASS migration preserves gold
+PASS migration preserves cores
+PASS migration preserves materials
+PASS migration preserves powders
+PASS migration preserves items
+PASS migration preserves equipped
+PASS migration preserves presets
+PASS migration preserves crystals
+PASS migration preserves bestiary
+PASS migration preserves strategy
+PASS migration preserves kills
+PASS migration preserves hp
+PASS migration preserves floor
+PASS migration preserves cleared
+PASS migration preserves count
+PASS legacy backup exact
+PASS first prestige exact reward and advance start
+PASS neutral damage, defense, recovery & offline cap unchanged with no artifacts
+PASS actual relic UI renders exact reward and start
+PASS running restriction
+PASS storage failure aborts prestige
+PASS perform prestige success
+PASS exact restart, pause and restored health
+PASS award, lifetime and run bookkeeping
+PASS prestige preserves gold
+PASS prestige preserves cores
+PASS prestige preserves materials
+PASS prestige preserves powders
+PASS prestige preserves items
+PASS prestige preserves equipped
+PASS prestige preserves presets
+PASS prestige preserves crystals
+PASS prestige preserves bestiary
+PASS prestige preserves strategy
+PASS prestige preserves kills
+PASS preprestige backup intact
+PASS immediate repeat blocked
+PASS Chronicle guaranteed first
+PASS bulk costs exactly correct
+PASS bulk purchase exact
+PASS max only buys affordable ranks
+PASS ten unique artifacts, all discovery disabled
+PASS no spend on exhausted pool
+PASS near-cap bulk plans
+PASS caps enforced
+PASS artifact damage effects match combat and forecast
+PASS lantern and hourglass effects
+PASS heart heals per kill
+PASS bulk UI complete
+PASS Unique evolution uses lifetime after restart
+PASS ring shop uses lifetime
+PASS run farming rejects uncleared frontier
+PASS secondary combat receives 80% XP, primary 20%
+PASS repeat boss no core duplicate
+PASS new boss grants core and lifetime milestone
+PASS four earned floors blocked
+PASS five cleared eligible, bounded restart
+PASS Superior donor yield remains 50%
+PASS same donor transfer SP and credit
+PASS direct synthesis remains unchanged
+PASS reload persists full prestige state
+PASS export both backups
+PASS export state retains relics
+PASS backup export exact
+PASS old save imports with migrated lifetime
+PASS new save imports with relics
+PASS offline lifecycle simulates combat, gold, kills, opens report
+PASS new account locked until floor20
+PASS new account live tick kills and progresses
+PASS floor 100 automatically advances to 101 and can prestige
+PASS first floor20 boss unlocks ring
+PASS repeat floor20 never creates extra ring
+PASS v4.0 cap migration preserves every gameplay field and all old artifacts
+PASS pre-v4.1 backup exact
+PASS legacy cap account advances immediately to floor 101
+PASS floor101 encounter finite and correct region
+PASS all 200 pools, counts, bosses and scale valid
+PASS regular floor100 unchanged
+PASS all fifteen new enemies and ten bosses have explicit affinity profiles
+PASS agreed marginal cost examples exact
+PASS refinement UI actual price and stat
+PASS refine bulk 5 exact cost equals sum
+PASS refinement pays exact amounts and grants +15 beyond cap, no SP
+PASS effective damage increases and DPS forecast consistent
+PASS unfilled base stat blocks refinement
+PASS combat blocks refinement
+PASS Max respects material balance and next rank
+PASS evolution retains all refinement while requiring new base cap
+PASS last synthesis material fills partial cap without overflow
+PASS armor refinement feeds effective HP
+PASS ring refinement feeds combat gold bonus
+PASS donor yields ordinary stats only and material refund exact
+PASS spectrum refund exactly once, gold untouched, no refined transfer
+PASS ability fusion refunds refinement material only
+PASS reload refinement ranks for weapon armor ring
+PASS prestige preserves refined equipment
+PASS economic artifacts apply exact gold and 80/20 EXP rewards
+PASS harvest artifact increases material yield with fractional carry
+PASS final boss spawns with finite stats and affinity
+PASS floor 200 stops safely and first clear gives core
+PASS 200 prestige reward uses specified curve
+PASS floor 200 and lifetime survive reload; late advance start
+PASS prestige at floor 200 restarts at 180 and retains high lifetime
+PASS late realm farming works
+PASS repeat final boss does not duplicate core
+PASS floor 200 import allowed
+TOTAL 106 checks passed

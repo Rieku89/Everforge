@@ -1,0 +1,2 @@
+# v0.4.1 candidate
+Prior production dpl_GeSrZXec8eAfR18jci3JVCDUWUJs, verified source releases/v0.4.0-ui1/index.html, Git blob dd147870a0b6e40f037d8438d012206ed26702aa; production alias retained on promotion. Candidate built from exact prior source. Save compatibility described in SAVE_SCHEMA.md. Tests and production confirmation pending. Do not deploy until verified; rollback may require restoring pre-4.1 save.
