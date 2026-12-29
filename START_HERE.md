@@ -27,3 +27,5 @@ User approves implementation and production deployment of agreed changes without
  v0.4.4b art direction revision: user requested a hybrid of modern rendering and nostalgic adventure-JRPG fantasy. Revised eight-item concept board archived alongside original, same asset IDs, review pending. See design/v0.4.4b/STYLE_REVISION.md. No runtime changes or deployment.
 
  v0.4.4b Sword art: Modern Adventure Fantasy direction approved. Three complete concept sheets (25 unique Sword nodes, 13 implemented-grade and 12 future-grade forms) archived with position/asset-ID manifest in design/v0.4.4b/swords/. Review concepts before standalone sprite production, UI integration or deployment. No gameplay, balance or save changes; production remains 0.4.3.
+
+ v0.4.4b Hammer art: user requested same approved art style with more unique later arcs. Three concept boards (25 unique Hammer nodes, 13 implemented-grade and 12 future-grade) archived with stable ID mappings at design/v0.4.4b/hammers/. Total Sword + Hammer concepts: 50 of 75. Review prior to standalone sprite creation, UI integration or deployment. No runtime, balance or save changes. Production remains 0.4.3.

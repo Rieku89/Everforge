@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "phase": "0.4.4b hammer art",
+  "status": "concept_board_review_pending",
+  "catalog_blob": "3a231add1d054df2b36ddad4f454de3b44135967",
+  "source": "0.4.3",
+  "counts": {
+    "total": 25,
+    "implemented_grade": 13,
+    "future": 12
+  },
+  "boards": [
+    {
+      "branch": "smash",
+      "file": "hammer-smash-concepts.png",
+      "dimensions": [
+        1263,
+        1245
+      ],
+      "sha256": "8f22989b7c3ba1438b3c3dcb1108d6dc97885225b39d9f47d9c753cb4a15457f",
+      "git_blob": "471bd598136fd69d1b810644558104452def5f99",
+      "columns": 3,
+      "rows": 3,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.hammer.base.g00",
+          "parent_id": null,
+          "name": "Wooden Mallet",
+          "grade": 0,
+          "rarity": "Common",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.hammer.smash.g01",
+          "parent_id": "weapon.hammer.base.g00",
+          "name": "Ironbreaker",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.hammer.smash.g02",
+          "parent_id": "weapon.hammer.smash.g01",
+          "name": "Bastion Breaker",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.hammer.smash.g03",
+          "parent_id": "weapon.hammer.smash.g02",
+          "name": "Rampart Maul",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.hammer.smash.g04",
+          "parent_id": "weapon.hammer.smash.g03",
+          "name": "Citadel Crusher",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.hammer.smash.g05",
+          "parent_id": "weapon.hammer.smash.g04",
+          "name": "Seismic Anvil",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "asset_id": "weapon.hammer.smash.g06",
+          "parent_id": "weapon.hammer.smash.g05",
+          "name": "Mountain's Verdict",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "asset_id": "weapon.hammer.smash.g07",
+          "parent_id": "weapon.hammer.smash.g06",
+          "name": "Earthshatter Maul",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "asset_id": "weapon.hammer.smash.g08",
+          "parent_id": "weapon.hammer.smash.g07",
+          "name": "Prime Anvil",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "beast",
+      "file": "hammer-beast-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "66e063e70df8f5491ed14cce4869e7730b675cae7ff2652da02645633a331c6f",
+      "git_blob": "0541ae4fa545c8f38323fea3b4612117c537a34c",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.hammer.beast.g01",
+          "parent_id": "weapon.hammer.base.g00",
+          "name": "Bonecrusher",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.hammer.beast.g02",
+          "parent_id": "weapon.hammer.beast.g01",
+          "name": "Tuskmaul",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.hammer.beast.g03",
+          "parent_id": "weapon.hammer.beast.g02",
+          "name": "Ravager's Club",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.hammer.beast.g04",
+          "parent_id": "weapon.hammer.beast.g03",
+          "name": "Apex Bonebreaker",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.hammer.beast.g05",
+          "parent_id": "weapon.hammer.beast.g04",
+          "name": "Ghostjaw Maul",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.hammer.beast.g06",
+          "parent_id": "weapon.hammer.beast.g05",
+          "name": "Ancient Herdbreaker",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.hammer.beast.g07",
+          "parent_id": "weapon.hammer.beast.g06",
+          "name": "Leviathan Knuckle",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.hammer.beast.g08",
+          "parent_id": "weapon.hammer.beast.g07",
+          "name": "The First Fangfall",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    },
+    {
+      "branch": "exorcism",
+      "file": "hammer-exorcism-concepts.png",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "sha256": "b1d14871dbe78be7ee9a0490739acdb60454e78d25896e9efd3d3b84b4cd988a",
+      "git_blob": "2084565c5e400ea07247083f40170ff76609b401",
+      "columns": 4,
+      "rows": 2,
+      "cells": [
+        {
+          "row": 1,
+          "column": 1,
+          "asset_id": "weapon.hammer.exorcism.g01",
+          "parent_id": "weapon.hammer.base.g00",
+          "name": "Soulbreaker",
+          "grade": 1,
+          "rarity": "Uncommon",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "asset_id": "weapon.hammer.exorcism.g02",
+          "parent_id": "weapon.hammer.exorcism.g01",
+          "name": "Bell of Ash",
+          "grade": 2,
+          "rarity": "Rare",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "asset_id": "weapon.hammer.exorcism.g03",
+          "parent_id": "weapon.hammer.exorcism.g02",
+          "name": "Sanctum Maul",
+          "grade": 3,
+          "rarity": "Superior",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "asset_id": "weapon.hammer.exorcism.g04",
+          "parent_id": "weapon.hammer.exorcism.g03",
+          "name": "Sepulcher's Oath",
+          "grade": 4,
+          "rarity": "Unique",
+          "mechanics_status": "implemented_grade",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "asset_id": "weapon.hammer.exorcism.g05",
+          "parent_id": "weapon.hammer.exorcism.g04",
+          "name": "Veilbell",
+          "grade": 5,
+          "rarity": "Ethereal",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "asset_id": "weapon.hammer.exorcism.g06",
+          "parent_id": "weapon.hammer.exorcism.g05",
+          "name": "Silent Litany",
+          "grade": 6,
+          "rarity": "Mythical",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "asset_id": "weapon.hammer.exorcism.g07",
+          "parent_id": "weapon.hammer.exorcism.g06",
+          "name": "Eventide Reliquary",
+          "grade": 7,
+          "rarity": "Legendary",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "asset_id": "weapon.hammer.exorcism.g08",
+          "parent_id": "weapon.hammer.exorcism.g07",
+          "name": "Final Toll",
+          "grade": 8,
+          "rarity": "Deity",
+          "mechanics_status": "future_unimplemented",
+          "art_status": "concept_board_review"
+        }
+      ]
+    }
+  ]
+}
