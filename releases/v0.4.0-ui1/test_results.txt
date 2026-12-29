@@ -1,0 +1,73 @@
+PASS migration preserves gold
+PASS migration preserves cores
+PASS migration preserves materials
+PASS migration preserves powders
+PASS migration preserves items
+PASS migration preserves equipped
+PASS migration preserves presets
+PASS migration preserves crystals
+PASS migration preserves bestiary
+PASS migration preserves strategy
+PASS migration preserves kills
+PASS migration preserves hp
+PASS migration preserves floor
+PASS migration preserves cleared
+PASS migration preserves count
+PASS legacy backup exact
+PASS first prestige exact reward and advance start
+PASS neutral damage, defense, recovery & offline cap unchanged with no artifacts
+PASS actual relic UI renders exact reward and start
+PASS running restriction
+PASS storage failure aborts prestige
+PASS perform prestige success
+PASS exact restart, pause and restored health
+PASS award, lifetime and run bookkeeping
+PASS prestige preserves gold
+PASS prestige preserves cores
+PASS prestige preserves materials
+PASS prestige preserves powders
+PASS prestige preserves items
+PASS prestige preserves equipped
+PASS prestige preserves presets
+PASS prestige preserves crystals
+PASS prestige preserves bestiary
+PASS prestige preserves strategy
+PASS prestige preserves kills
+PASS preprestige backup intact
+PASS immediate repeat blocked
+PASS Chronicle guaranteed first
+PASS bulk costs exactly correct
+PASS bulk purchase exact
+PASS max only buys affordable ranks
+PASS seven unique artifacts, all discovery disabled
+PASS no spend on exhausted pool
+PASS near-cap bulk plans
+PASS caps enforced
+PASS artifact damage effects match combat and forecast
+PASS lantern and hourglass effects
+PASS heart heals per kill
+PASS bulk UI complete
+PASS Unique evolution uses lifetime after restart
+PASS ring shop uses lifetime
+PASS run farming rejects uncleared frontier
+PASS secondary combat receives 80% XP, primary 20%
+PASS repeat boss no core duplicate
+PASS new boss grants core and lifetime milestone
+PASS four earned floors blocked
+PASS five cleared eligible, bounded restart
+PASS Superior donor yield remains 50%
+PASS same donor transfer SP and credit
+PASS direct synthesis remains unchanged
+PASS reload persists full prestige state
+PASS export both backups
+PASS export state retains relics
+PASS backup export exact
+PASS old save imports with migrated lifetime
+PASS new save imports with relics
+PASS offline lifecycle simulates combat, gold, kills, opens report
+PASS new account locked until floor20
+PASS new account live tick kills and progresses
+PASS floor 100 stops safely and can prestige
+PASS first floor20 boss unlocks ring
+PASS repeat floor20 never creates extra ring
+TOTAL 72 checks passed

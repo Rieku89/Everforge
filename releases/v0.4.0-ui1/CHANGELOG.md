@@ -1,0 +1,5 @@
+# v0.4.0 UI revision 1 — visual and usability polish
+- Restyled all game screens with a unified dark slate/teal palette, warm accents and visible rarity colors. Compact resources, floor/HP/encounter progress, combat action hierarchy and active/standby weapon forecasts.
+- Responsive two-column desktop workspace, dedicated fixed phone navigation with Fight shortcut and compact labels; panel scroll on phone tab selection. Equipment cards and colored attribute bars, responsive synthesis/merchant grids, relic discovery/upgrade cards, bestiary/journal cards, grouped save/backup/update/reset UI and original installation icons.
+- Gameplay, combat math, artifact costs, unlocks, resource balance, save schema, donor rules and progression unchanged. Paused game avoids redundant 200 ms rerenders, and version metadata supports UI revision checks.
+- Version remains 0.4.0, revision 1; v0.4.1 reserved for refinement/additional artifacts. Original 0.4.0 clients must save and refresh once because their update checker did not support UI revisions.
