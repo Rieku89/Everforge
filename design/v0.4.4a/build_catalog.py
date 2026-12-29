@@ -1,8 +1,8 @@
-import json, pathlib
+import json, pathlib, hashlib, sys
 p=pathlib.Path(__file__).parent
 grades=['Common','Uncommon','Rare','Superior','Unique','Ethereal','Mythical','Legendary','Deity']
 common={'Sword':('Rusty Sword','Simple straight short steel blade with small notch, wood grip wrapped in dull brown cloth; minimal decoration.'),'Hammer':('Wooden Mallet','Plain barrel-shaped wooden mallet with iron hoops, a short stout handle and worn wood grain.'),'Bracelet':('Copper Bracelet','Plain narrow copper cuff, worn patina, small uncut dull stone, visibly wrist-sized open ring.')}
-families={'Sword':(12,1.2,'Versatile; no innate advantage against armored/spirit classes.'),'Hammer':(20,2,'Smash innate family matchup advantage.'),'Bracelet':(10,1.5,'Exorcism innate family matchup advantage; magic weapon form.')}
+families={'Sword':(12,1.2,'Versatile; no innate advantage against armored/spirit classes.'),'Hammer':(20,2,'Smash innate family matchup advantage.'),'Bracelet':(10,1.5,'Exorcism innate family matchup advantage; arcane visual form.')}
 branches=[]
 rows=[]
 def node(f, identity,g,name,visual,legacy=None):
@@ -45,7 +45,10 @@ for r in rows:
 assert sum(r['grade']<=4 for r in rows)==39 and sum(r['grade']>4 for r in rows)==36
 assert all(sum(r['family']==f for r in rows)==25 for f in common)
 assert all(sum(r['family']==f and r['identity']==i for r in rows)==8 for f in common for i in ['Smash','Beast','Exorcism'])
-src=(p.parent/'v0.4.3'/'game.js').read_text()
+source=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else p.parents[1]/'releases/v0.4.3/index.html'
+if not source.exists():source=p.parent/'v0.4.3/index.html'
+raw=source.read_bytes();assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()=='91e3e25909c2760597fab563370988ea9dc6015b'
+src=raw.decode('utf-8')
 for r in rows:
  if r['grade']<=1:assert ('"'+r['display_name_proposed']+'"' in src or "'"+r['display_name_proposed']+"'" in src)
 print('PASS: 75 unique node IDs, names, master paths and game paths; 3 roots, 9 lineages, 72 parent links; 39 implemented-grade forms, 36 future forms; 12 exact source names; no generated art.')
