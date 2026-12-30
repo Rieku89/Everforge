@@ -1,0 +1,3 @@
+PASS source registry immutable verified Git blob
+PASS 27 armor sets, 135 exact piece/slot/restoration mappings, 54 accessories, 54 signature links, 38 cosmetics, 12 historical Tier II components; 9 scoped display aliases; 13-slot plan; unique IDs and equipment display labels
+PASS all unreleased records explicitly excluded from runtime and collection denominator

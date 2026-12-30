@@ -1,0 +1,2 @@
+# Balance scope
+No new runtime formulas in 05C. Follow Phase05B BALANCE.md for temporary weapon values. Future armor role/shared effect budget, 2/3/5 synergy thresholds, accessory recipes, first/repeat rates, collection thresholds and rewards, event and economy schedules remain user-approved scope but numerically provisional. Historical alternatives are retained, not reactivated. No unreleased collection requirement and no permanent missable rewards.
