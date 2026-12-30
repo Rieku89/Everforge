@@ -88,3 +88,18 @@ Independent accessory generations; higher development potential proposed, not au
 | EF-ACC-A-T3-03 | The Broken Covenant | Defense-for-offense tradeoff | Forbidden Bargain | Fractured seals, dark metal threads |
 ## Amulet review
 Wardstone Pendant preserves earlier reserved name. Needlepoint critical frequency complements Widow's Thorn critical damage; Lionheart capacity differs from Hearthstone recovery; Sanguine supports existing Absorb damage-linked healing, not generic healing. Sentinel opening protection differs from Last Ember emergency protection; avoid encounter reset exploits. Glassfang exploits existing elemental weaknesses, no new weaknesses. Hollow Sun bounded encounter ramp must reset consistently online/offline; Stillwater large-hit mitigation needs clear threshold; Broken Covenant tradeoff must be meaningful. Hourglass motif repeats Hourglass of the Exile; Covenant repeats armor/weapon motifs; flag for naming/visual review. All effects and conditions provisional, no numerical rules or runtime changes. Nine amulets, 18 rings, 135 armor pieces = 162 equipment concepts. Next cloaks.
+
+## Cloaks — 9 draft concepts
+| ID | Name | Signature purpose | Draft effect | Visual direction | Possible acquisition |
+|---|---|---|---|---|---|
+| EF-ACC-C-T1-01 | Wayfarer's Mantle | Offline duration | Road Without End | Weathered cloth, bronze | Early expedition or merchant |
+| EF-ACC-C-T1-02 | Trailkeeper's Drape | Cleared-floor farming consistency | Familiar Ground | Woodland panels, leather | Cleared-floor farming |
+| EF-ACC-C-T1-03 | Banner of the First Forge | Armor EXP | Forged Through Practice | Crimson forge banner | Armor development milestone |
+| EF-ACC-C-T2-01 | Cartographer's Shroud | Uncleared frontier combat | Beyond the Known | Parchment cloth, embroidered maps | Exploration milestone |
+| EF-ACC-C-T2-02 | Mothsilk Veil | Between-encounter recovery | Gentle Passage | Pale moth-wing textile | Creature materials or workshop |
+| EF-ACC-C-T2-03 | Standard of the Fallen | Post-prestige rebuilding | Rise Again | Torn military standard | Prestige milestone |
+| EF-ACC-C-T3-01 | Mantle of the Unending Sky | Extended expedition sustain | Distant Horizon | Midnight cloth, constellations | Advanced expedition milestone |
+| EF-ACC-C-T3-02 | The Thousandfold Tapestry | Accessory EXP | Interwoven Knowledge | Multicolor craft panels | Accessory collection development |
+| EF-ACC-C-T3-03 | Witness of Ages | Bounded achievement utility | Living Chronicle | Ivory, milestone embroidery | Broad late-game achievements |
+## Cloak review
+Wayfarer's Mantle preserves prior reservation, shares theme with light Wayfarer armor without set requirement; Pilgrim's Mantle remains torso draft, flag similar names. Nightwatch Loop also extends offline capacity and Hearthstone Band also supports recovery: distinguish or bound cross-slot stacking during balance. Trailkeeper cleared floors vs Cartographer uncleared frontier. First Forge armor EXP vs Thousandfold accessory EXP. Standard prestige benefit must end at a defined rebuilding boundary; avoid reset farming exploits. Unending Sky sustain must not reward leaving app open or break online/offline parity. Witness achievement utility must be bounded and not universally best; no specific effect approved. Acquisition suggestions not commitments. All nine names unique within batch and no exact collisions with registered armor/rings/amulets. No runtime, numerical balancing, art or deployment. Next talismans.
