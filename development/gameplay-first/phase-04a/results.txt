@@ -1,0 +1,307 @@
+PASS Exact Phase 03C baseline
+PASS Cross-family adjacent inheritance yields 747 Attack / 650 Smash / 130 Flame; ignores refinement/mastery
+PASS Reject same donor
+PASS Reject skip donor
+PASS Reject higher donor
+PASS Reject locked donor
+PASS Reject equipped donor
+PASS Reject preset donor
+PASS Reject level donor
+PASS Reject badLevel donor
+PASS Reject zero donor
+PASS Reject negative donor
+PASS Reject fraction donor
+PASS Reject overcap donor
+PASS Reject unknown donor
+PASS Reject inheritedTier1 donor
+PASS Reject self donor
+PASS Reject running, used receiver, hidden reserve
+PASS 40% includes dormant reserve in future mathematical example
+PASS No immediate donor required for first root: empty reserve is zero
+PASS Awakening monotonic & bounded g0 L0
+PASS Awakening monotonic & bounded g0 L1
+PASS Awakening monotonic & bounded g0 L2
+PASS Awakening monotonic & bounded g0 L3
+PASS Awakening monotonic & bounded g0 L4
+PASS Awakening monotonic & bounded g0 L5
+PASS Awakening monotonic & bounded g0 L6
+PASS Awakening monotonic & bounded g0 L7
+PASS Awakening monotonic & bounded g0 L8
+PASS Awakening monotonic & bounded g0 L9
+PASS Awakening monotonic & bounded g0 L10
+PASS Awakening monotonic & bounded g0 L11
+PASS Awakening monotonic & bounded g0 L12
+PASS Awakening monotonic & bounded g0 L13
+PASS Awakening monotonic & bounded g0 L14
+PASS Awakening monotonic & bounded g0 L15
+PASS Awakening monotonic & bounded g0 L16
+PASS Awakening monotonic & bounded g0 L17
+PASS Awakening monotonic & bounded g0 L18
+PASS Awakening monotonic & bounded g0 L19
+PASS Awakening monotonic & bounded g0 L20
+PASS At cap g0 awakened ≤ reserve; total conservation
+PASS Awakening monotonic & bounded g1 L0
+PASS Awakening monotonic & bounded g1 L1
+PASS Awakening monotonic & bounded g1 L2
+PASS Awakening monotonic & bounded g1 L3
+PASS Awakening monotonic & bounded g1 L4
+PASS Awakening monotonic & bounded g1 L5
+PASS Awakening monotonic & bounded g1 L6
+PASS Awakening monotonic & bounded g1 L7
+PASS Awakening monotonic & bounded g1 L8
+PASS Awakening monotonic & bounded g1 L9
+PASS Awakening monotonic & bounded g1 L10
+PASS Awakening monotonic & bounded g1 L11
+PASS Awakening monotonic & bounded g1 L12
+PASS Awakening monotonic & bounded g1 L13
+PASS Awakening monotonic & bounded g1 L14
+PASS Awakening monotonic & bounded g1 L15
+PASS Awakening monotonic & bounded g1 L16
+PASS Awakening monotonic & bounded g1 L17
+PASS Awakening monotonic & bounded g1 L18
+PASS Awakening monotonic & bounded g1 L19
+PASS Awakening monotonic & bounded g1 L20
+PASS Awakening monotonic & bounded g1 L21
+PASS Awakening monotonic & bounded g1 L22
+PASS Awakening monotonic & bounded g1 L23
+PASS Awakening monotonic & bounded g1 L24
+PASS Awakening monotonic & bounded g1 L25
+PASS At cap g1 awakened ≤ reserve; total conservation
+PASS Awakening monotonic & bounded g2 L0
+PASS Awakening monotonic & bounded g2 L1
+PASS Awakening monotonic & bounded g2 L2
+PASS Awakening monotonic & bounded g2 L3
+PASS Awakening monotonic & bounded g2 L4
+PASS Awakening monotonic & bounded g2 L5
+PASS Awakening monotonic & bounded g2 L6
+PASS Awakening monotonic & bounded g2 L7
+PASS Awakening monotonic & bounded g2 L8
+PASS Awakening monotonic & bounded g2 L9
+PASS Awakening monotonic & bounded g2 L10
+PASS Awakening monotonic & bounded g2 L11
+PASS Awakening monotonic & bounded g2 L12
+PASS Awakening monotonic & bounded g2 L13
+PASS Awakening monotonic & bounded g2 L14
+PASS Awakening monotonic & bounded g2 L15
+PASS Awakening monotonic & bounded g2 L16
+PASS Awakening monotonic & bounded g2 L17
+PASS Awakening monotonic & bounded g2 L18
+PASS Awakening monotonic & bounded g2 L19
+PASS Awakening monotonic & bounded g2 L20
+PASS Awakening monotonic & bounded g2 L21
+PASS Awakening monotonic & bounded g2 L22
+PASS Awakening monotonic & bounded g2 L23
+PASS Awakening monotonic & bounded g2 L24
+PASS Awakening monotonic & bounded g2 L25
+PASS Awakening monotonic & bounded g2 L26
+PASS Awakening monotonic & bounded g2 L27
+PASS Awakening monotonic & bounded g2 L28
+PASS Awakening monotonic & bounded g2 L29
+PASS Awakening monotonic & bounded g2 L30
+PASS At cap g2 awakened ≤ reserve; total conservation
+PASS Awakening monotonic & bounded g3 L0
+PASS Awakening monotonic & bounded g3 L1
+PASS Awakening monotonic & bounded g3 L2
+PASS Awakening monotonic & bounded g3 L3
+PASS Awakening monotonic & bounded g3 L4
+PASS Awakening monotonic & bounded g3 L5
+PASS Awakening monotonic & bounded g3 L6
+PASS Awakening monotonic & bounded g3 L7
+PASS Awakening monotonic & bounded g3 L8
+PASS Awakening monotonic & bounded g3 L9
+PASS Awakening monotonic & bounded g3 L10
+PASS Awakening monotonic & bounded g3 L11
+PASS Awakening monotonic & bounded g3 L12
+PASS Awakening monotonic & bounded g3 L13
+PASS Awakening monotonic & bounded g3 L14
+PASS Awakening monotonic & bounded g3 L15
+PASS Awakening monotonic & bounded g3 L16
+PASS Awakening monotonic & bounded g3 L17
+PASS Awakening monotonic & bounded g3 L18
+PASS Awakening monotonic & bounded g3 L19
+PASS Awakening monotonic & bounded g3 L20
+PASS Awakening monotonic & bounded g3 L21
+PASS Awakening monotonic & bounded g3 L22
+PASS Awakening monotonic & bounded g3 L23
+PASS Awakening monotonic & bounded g3 L24
+PASS Awakening monotonic & bounded g3 L25
+PASS Awakening monotonic & bounded g3 L26
+PASS Awakening monotonic & bounded g3 L27
+PASS Awakening monotonic & bounded g3 L28
+PASS Awakening monotonic & bounded g3 L29
+PASS Awakening monotonic & bounded g3 L30
+PASS Awakening monotonic & bounded g3 L31
+PASS Awakening monotonic & bounded g3 L32
+PASS Awakening monotonic & bounded g3 L33
+PASS Awakening monotonic & bounded g3 L34
+PASS Awakening monotonic & bounded g3 L35
+PASS At cap g3 awakened ≤ reserve; total conservation
+PASS Awakening monotonic & bounded g4 L0
+PASS Awakening monotonic & bounded g4 L1
+PASS Awakening monotonic & bounded g4 L2
+PASS Awakening monotonic & bounded g4 L3
+PASS Awakening monotonic & bounded g4 L4
+PASS Awakening monotonic & bounded g4 L5
+PASS Awakening monotonic & bounded g4 L6
+PASS Awakening monotonic & bounded g4 L7
+PASS Awakening monotonic & bounded g4 L8
+PASS Awakening monotonic & bounded g4 L9
+PASS Awakening monotonic & bounded g4 L10
+PASS Awakening monotonic & bounded g4 L11
+PASS Awakening monotonic & bounded g4 L12
+PASS Awakening monotonic & bounded g4 L13
+PASS Awakening monotonic & bounded g4 L14
+PASS Awakening monotonic & bounded g4 L15
+PASS Awakening monotonic & bounded g4 L16
+PASS Awakening monotonic & bounded g4 L17
+PASS Awakening monotonic & bounded g4 L18
+PASS Awakening monotonic & bounded g4 L19
+PASS Awakening monotonic & bounded g4 L20
+PASS Awakening monotonic & bounded g4 L21
+PASS Awakening monotonic & bounded g4 L22
+PASS Awakening monotonic & bounded g4 L23
+PASS Awakening monotonic & bounded g4 L24
+PASS Awakening monotonic & bounded g4 L25
+PASS Awakening monotonic & bounded g4 L26
+PASS Awakening monotonic & bounded g4 L27
+PASS Awakening monotonic & bounded g4 L28
+PASS Awakening monotonic & bounded g4 L29
+PASS Awakening monotonic & bounded g4 L30
+PASS Awakening monotonic & bounded g4 L31
+PASS Awakening monotonic & bounded g4 L32
+PASS Awakening monotonic & bounded g4 L33
+PASS Awakening monotonic & bounded g4 L34
+PASS Awakening monotonic & bounded g4 L35
+PASS Awakening monotonic & bounded g4 L36
+PASS Awakening monotonic & bounded g4 L37
+PASS Awakening monotonic & bounded g4 L38
+PASS Awakening monotonic & bounded g4 L39
+PASS Awakening monotonic & bounded g4 L40
+PASS At cap g4 awakened ≤ reserve; total conservation
+PASS New Common +0 / +20 awakening caps 24 / 60
+PASS Unique +40 awakening cap 450; strong donor Attack dormant 297
+PASS Gate 1 regular limits attainable, no inherited stats
+PASS Gate 2 regular limits attainable, no inherited stats
+PASS Gate 3 regular limits attainable, no inherited stats
+PASS Gate 4 regular limits attainable, no inherited stats
+PASS Natural levels and own SP fund regular gate 1
+LEDGER {"to":1,"xp":85322,"ore":43,"mat":20,"sp":12,"attack":101,"spec":60,"gold":10000,"cores":4}
+PASS Natural levels and own SP fund regular gate 2
+LEDGER {"to":2,"xp":236671,"ore":40,"mat":20,"sp":72,"attack":201,"spec":120,"gold":30000,"cores":6}
+PASS Natural levels and own SP fund regular gate 3
+LEDGER {"to":3,"xp":558612,"ore":62,"mat":34,"sp":151,"attack":350,"spec":222,"gold":90000,"cores":10}
+PASS Natural levels and own SP fund regular gate 4
+LEDGER {"to":4,"xp":1178158,"ore":85,"mat":43,"sp":263,"attack":550,"spec":351,"gold":250000,"cores":16}
+LEDGER TOTAL {"xpTotal":2058763,"oreTotal":230,"matTotal":117,"sp":263,"goldTotal":380000,"coresTotal":36}
+PASS Raw crystal debit never creates points or gains by splitting 1→1
+PASS Raw crystal debit never creates points or gains by splitting 1→2
+PASS Raw crystal debit never creates points or gains by splitting 1→3
+PASS Raw crystal debit never creates points or gains by splitting 1→4
+PASS Raw crystal debit never creates points or gains by splitting 2→1
+PASS Raw crystal debit never creates points or gains by splitting 2→2
+PASS Raw crystal debit never creates points or gains by splitting 2→3
+PASS 100 raw tier1→tier2 produces 60, 30 to tier3, 15 to tier4
+PASS Existing 55% extraction on recycled imported stat cannot multiply it
+PASS 8 effective points/SP carry is split invariant
+PASS No unlock before guardian
+PASS First entitlement idempotent + retroactive
+PASS Invalid family not spent; chosen family once
+PASS Reload and prestige cannot regrant first
+PASS Challenge unique result 1
+PASS Challenge unique result 2
+PASS Challenge unique result 3
+PASS Challenge unique result 4
+PASS Challenge unique result 5
+PASS Five wins yield exactly one chosen root, no random reward
+PASS Finite, inherited prototype does not weaken raw DPS Sword Smash g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Sword","identity":"Smash","oldDPS":3471.263434352664,"newDPS":1283.2182376017993,"unabsorbed":776.0461278083499,"oldBoss":8.14251118773359,"newBoss":25.2,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Beast g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Sword","identity":"Beast","oldDPS":3497.6638100542427,"newDPS":1283.2182376017993,"unabsorbed":776.0461278083499,"oldBoss":11.632158839619413,"newBoss":26.4,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Exorcism g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Sword","identity":"Exorcism","oldDPS":3471.263434352664,"newDPS":1283.2182376017995,"unabsorbed":776.0461278083499,"oldBoss":8.14251118773359,"newBoss":25.2,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Smash g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Hammer","identity":"Smash","oldDPS":2234.652853792877,"newDPS":821.1820189191545,"unabsorbed":506.6867776309677,"oldBoss":11.632158839619413,"newBoss":36,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Beast g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Hammer","identity":"Beast","oldDPS":2227.5316998207404,"newDPS":821.1820189191545,"unabsorbed":506.6867776309676,"oldBoss":15.50954511949255,"newBoss":38,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Exorcism g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Hammer","identity":"Exorcism","oldDPS":2211.5525250539954,"newDPS":821.1820189191544,"unabsorbed":506.6867776309677,"oldBoss":11.632158839619413,"newBoss":36,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Smash g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Bracelet","identity":"Smash","oldDPS":2936.2312589501926,"newDPS":1084.8791605342494,"unabsorbed":665.5521721500003,"oldBoss":8.724119129714559,"newBoss":27,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Beast g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Bracelet","identity":"Beast","oldDPS":2957.3052430628563,"newDPS":1084.8791605342494,"unabsorbed":665.5521721500003,"oldBoss":11.632158839619413,"newBoss":28.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Exorcism g0
+FORECAST {"floor":100,"g":0,"oldGrade":5,"family":"Bracelet","identity":"Exorcism","oldDPS":2966.49133870171,"newDPS":1084.8791605342494,"unabsorbed":665.5521721500004,"oldBoss":8.724119129714559,"newBoss":27,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Smash g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Sword","identity":"Smash","oldDPS":4918.941930883335,"newDPS":2517.1752607116996,"unabsorbed":1522.244327624071,"oldBoss":36.05969240282018,"newBoss":62.4,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Beast g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Sword","identity":"Beast","oldDPS":4942.158050743715,"newDPS":2517.175260711699,"unabsorbed":1522.244327624071,"oldBoss":36.05969240282018,"newBoss":62.4,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Exorcism g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Sword","identity":"Exorcism","oldDPS":4918.941930883335,"newDPS":2517.1752607116996,"unabsorbed":1522.244327624071,"oldBoss":24.427533563200768,"newBoss":58.8,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Smash g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Hammer","identity":"Smash","oldDPS":3161.6186769463498,"newDPS":1599.7761405805334,"unabsorbed":982.4336299037226,"oldBoss":60.09948733803363,"newBoss":104,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Beast g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Hammer","identity":"Beast","oldDPS":3142.8605152636487,"newDPS":1599.7761405805334,"unabsorbed":982.4336299037226,"oldBoss":60.09948733803363,"newBoss":104,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Exorcism g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Hammer","identity":"Exorcism","oldDPS":3128.791894001623,"newDPS":1599.7761405805338,"unabsorbed":982.4336299037226,"oldBoss":40.71255593866795,"newBoss":96,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Smash g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Bracelet","identity":"Smash","oldDPS":4159.217084213697,"newDPS":2123.004656082755,"unabsorbed":1299.8813085136735,"oldBoss":37.80451622876309,"newBoss":67.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Beast g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Bracelet","identity":"Beast","oldDPS":4177.743663653401,"newDPS":2123.004656082755,"unabsorbed":1299.8813085136735,"oldBoss":37.80451622876309,"newBoss":67.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Exorcism g1
+FORECAST {"floor":120,"g":1,"oldGrade":6,"family":"Bracelet","identity":"Exorcism","oldDPS":4202.445769573008,"newDPS":2123.004656082755,"unabsorbed":1299.8813085136733,"oldBoss":27.626377244096105,"newBoss":63,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Smash g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Sword","identity":"Smash","oldDPS":4918.941930883335,"newDPS":4434.172591559692,"unabsorbed":2713.3060764399575,"oldBoss":82.58832776129783,"newBoss":82.8,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Beast g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Sword","identity":"Beast","oldDPS":4942.158050743715,"newDPS":4443.53950229559,"unabsorbed":2720.124993322826,"oldBoss":56.997578314135126,"newBoss":69.6,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Exorcism g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Sword","identity":"Exorcism","oldDPS":4918.941930883335,"newDPS":4434.172591559693,"unabsorbed":2713.306076439957,"oldBoss":56.997578314135126,"newBoss":69.6,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Smash g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Hammer","identity":"Smash","oldDPS":3161.6186769463498,"newDPS":2817.0620039091846,"unabsorbed":1745.3029895006923,"oldBoss":135.70851979555982,"newBoss":138,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Beast g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Hammer","identity":"Beast","oldDPS":3142.8605152636487,"newDPS":2809.4908221744686,"unabsorbed":1739.7702028484002,"oldBoss":94.99596385689188,"newBoss":114,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Exorcism g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Hammer","identity":"Exorcism","oldDPS":3128.791894001623,"newDPS":2803.8124358734326,"unabsorbed":1735.6206128591812,"oldBoss":94.99596385689188,"newBoss":114,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Smash g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Bracelet","identity":"Smash","oldDPS":4159.217084213697,"newDPS":3728.1598947974617,"unabsorbed":2303.9041307784605,"oldBoss":87.24119129714559,"newBoss":90,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Beast g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Bracelet","identity":"Beast","oldDPS":4177.743663653401,"newDPS":3735.634010099681,"unabsorbed":2309.3398509982558,"oldBoss":62.52285376295434,"newBoss":76.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Exorcism g2
+FORECAST {"floor":140,"g":2,"oldGrade":6,"family":"Bracelet","identity":"Exorcism","oldDPS":4202.445769573008,"newDPS":3745.5994971693067,"unabsorbed":2316.587477957984,"oldBoss":62.52285376295434,"newBoss":76.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Smash g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Sword","identity":"Smash","oldDPS":7006.173388488813,"newDPS":6715.597754345872,"unabsorbed":4188.068740834561,"oldBoss":134.9330425395852,"newBoss":157.2,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Beast g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Sword","identity":"Beast","oldDPS":7038.942275872789,"newDPS":6729.878653226898,"unabsorbed":4198.406315895423,"oldBoss":203.56277969333973,"newBoss":195.6,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Exorcism g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Sword","identity":"Exorcism","oldDPS":7006.173388488812,"newDPS":6715.597754345872,"unabsorbed":4188.068740834561,"oldBoss":203.56277969333973,"newBoss":195.6,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Smash g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Hammer","identity":"Smash","oldDPS":4494.200798707857,"newDPS":4261.592519015862,"unabsorbed":2684.347924078545,"oldBoss":193.86931399365687,"newBoss":228,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Beast g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Hammer","identity":"Beast","oldDPS":4467.800423006277,"newDPS":4250.090146765045,"unabsorbed":2676.000210883858,"oldBoss":283.04919843073907,"newBoss":280,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Exorcism g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Hammer","identity":"Exorcism","oldDPS":4448.000141230093,"newDPS":4241.463367576931,"unabsorbed":2669.7394259878433,"oldBoss":283.04919843073907,"newBoss":280,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Smash g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Bracelet","identity":"Smash","oldDPS":5918.161413851657,"newDPS":5645.027803735459,"unabsorbed":3549.3958816166764,"oldBoss":168.66630317448147,"newBoss":196.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Beast g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Bracelet","identity":"Beast","oldDPS":5944.3302073102395,"newDPS":5656.433109553781,"unabsorbed":3557.646528378866,"oldBoss":252.99945476172223,"newBoss":244.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Exorcism g3
+FORECAST {"floor":170,"g":3,"oldGrade":7,"family":"Bracelet","identity":"Exorcism","oldDPS":5979.221931921683,"newDPS":5671.640183978211,"unabsorbed":3568.647390728454,"oldBoss":252.99945476172223,"newBoss":244.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Smash g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Sword","identity":"Smash","oldDPS":9560.670267639965,"newDPS":9632.258006865692,"unabsorbed":6049.131539956531,"oldBoss":432.71630883384216,"newBoss":440.4,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Beast g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Sword","identity":"Beast","oldDPS":9605.16300607563,"newDPS":9671.861111324204,"unabsorbed":6077.814670759203,"oldBoss":640.9319520630297,"newBoss":597.6,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Sword Exorcism g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Sword","identity":"Exorcism","oldDPS":9560.670267639965,"newDPS":9632.258006865692,"unabsorbed":6049.131539956531,"oldBoss":432.71630883384216,"newBoss":440.4,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Smash g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Hammer","identity":"Smash","oldDPS":6125.379275032729,"newDPS":6124.794824087439,"unabsorbed":3883.1911652328886,"oldBoss":632.0139636193214,"newBoss":652,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Beast g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Hammer","identity":"Beast","oldDPS":6089.599818489798,"newDPS":6092.957034228635,"unabsorbed":3860.0893542987565,"oldBoss":911.1857757701873,"newBoss":872,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Hammer Exorcism g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Hammer","identity":"Exorcism","oldDPS":6062.765226082601,"newDPS":6069.078691834532,"unabsorbed":3842.7629960981576,"oldBoss":632.0139636193214,"newBoss":652,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Smash g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Bracelet","identity":"Smash","oldDPS":8071.181526988335,"newDPS":8081.621747736436,"unabsorbed":5113.200820087937,"oldBoss":475.4644925694435,"newBoss":489,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Beast g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Bracelet","identity":"Beast","oldDPS":8106.729401288268,"newDPS":8113.265404730246,"unabsorbed":5136.108498157077,"oldBoss":684.8433516825929,"newBoss":655.5,"oldSurvive":true,"newSurvive":true}
+PASS Finite, inherited prototype does not weaken raw DPS Bracelet Exorcism g4
+FORECAST {"floor":200,"g":4,"oldGrade":8,"family":"Bracelet","identity":"Exorcism","oldDPS":8154.126567021512,"newDPS":8155.456947388663,"unabsorbed":5166.652068915929,"oldBoss":475.4644925694435,"newBoss":489,"oldSurvive":true,"newSurvive":true}
+FORECAST SUMMARY [{"grade":0,"floor":100,"priorGrade":5,"absorbedRatio":[0.3657112179565805,0.37131472556777967],"unabsorbedRatio":[0.2218755632195293,0.22910908598863003],"bossForecastSurvive":9},{"grade":1,"floor":120,"priorGrade":6,"absorbedRatio":[0.5051831177582249,0.5117310381136517],"unabsorbedRatio":[0.3080120692204487,0.31399775478426656],"bossForecastSurvive":9},{"grade":2,"floor":140,"priorGrade":6,"absorbedRatio":[0.8910189025800052,0.9014484525056005],"unabsorbedRatio":[0.5503921496224693,0.554725488833768],"bossForecastSurvive":9},{"grade":3,"floor":170,"priorGrade":7,"absorbedRatio":[0.9482425707905903,0.9585257717686009],"unabsorbedRatio":[0.5964541477042934,0.6002111828282289],"bossForecastSurvive":9},{"grade":4,"floor":200,"priorGrade":8,"absorbedRatio":[0.9999045853458133,1.0074877322637126],"unabsorbedRatio":[0.6327099848251276,0.6339511385133192],"bossForecastSurvive":9}]
+Summary: 255 passed, 0 failed.
