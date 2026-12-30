@@ -1,0 +1,162 @@
+{
+  "source_blob": "238daad648ef6997f6ea3a1ddc135109bff3cb25",
+  "source_path": "releases/v0.4.4/index.html",
+  "mapping": {
+    "weapon.sword.base.g00": {
+      "src": "assets/weapons/sword/base/g00.webp",
+      "name": "Rusty Sword"
+    },
+    "weapon.hammer.base.g00": {
+      "src": "assets/weapons/hammer/base/g00.webp",
+      "name": "Wooden Mallet"
+    },
+    "weapon.bracelet.base.g00": {
+      "src": "assets/weapons/bracelet/base/g00.webp",
+      "name": "Copper Bracelet"
+    },
+    "weapon.sword.smash.g01": {
+      "src": "assets/weapons/sword/smash/g01.webp",
+      "name": "Ironblade"
+    },
+    "weapon.sword.smash.g02": {
+      "src": "assets/weapons/sword/smash/g02.webp",
+      "name": "Siegebreaker"
+    },
+    "weapon.sword.smash.g03": {
+      "src": "assets/weapons/sword/smash/g03.webp",
+      "name": "Titan Cleaver"
+    },
+    "weapon.sword.smash.g04": {
+      "src": "assets/weapons/sword/smash/g04.webp",
+      "name": "Worldsplitter"
+    },
+    "weapon.sword.beast.g01": {
+      "src": "assets/weapons/sword/beast/g01.webp",
+      "name": "Fangblade"
+    },
+    "weapon.sword.beast.g02": {
+      "src": "assets/weapons/sword/beast/g02.webp",
+      "name": "Predator"
+    },
+    "weapon.sword.beast.g03": {
+      "src": "assets/weapons/sword/beast/g03.webp",
+      "name": "Dreadfang"
+    },
+    "weapon.sword.beast.g04": {
+      "src": "assets/weapons/sword/beast/g04.webp",
+      "name": "Apex Reaver"
+    },
+    "weapon.sword.exorcism.g01": {
+      "src": "assets/weapons/sword/exorcism/g01.webp",
+      "name": "Spiritblade"
+    },
+    "weapon.sword.exorcism.g02": {
+      "src": "assets/weapons/sword/exorcism/g02.webp",
+      "name": "Soulrender"
+    },
+    "weapon.sword.exorcism.g03": {
+      "src": "assets/weapons/sword/exorcism/g03.webp",
+      "name": "Phantom Edge"
+    },
+    "weapon.sword.exorcism.g04": {
+      "src": "assets/weapons/sword/exorcism/g04.webp",
+      "name": "Eclipse Blade"
+    },
+    "weapon.hammer.smash.g01": {
+      "src": "assets/weapons/hammer/smash/g01.webp",
+      "name": "Ironbreaker"
+    },
+    "weapon.hammer.smash.g02": {
+      "src": "assets/weapons/hammer/smash/g02.webp",
+      "name": "Bastion Breaker"
+    },
+    "weapon.hammer.smash.g03": {
+      "src": "assets/weapons/hammer/smash/g03.webp",
+      "name": "Rampart Maul"
+    },
+    "weapon.hammer.smash.g04": {
+      "src": "assets/weapons/hammer/smash/g04.webp",
+      "name": "Citadel Crusher"
+    },
+    "weapon.hammer.beast.g01": {
+      "src": "assets/weapons/hammer/beast/g01.webp",
+      "name": "Bonecrusher"
+    },
+    "weapon.hammer.beast.g02": {
+      "src": "assets/weapons/hammer/beast/g02.webp",
+      "name": "Tuskmaul"
+    },
+    "weapon.hammer.beast.g03": {
+      "src": "assets/weapons/hammer/beast/g03.webp",
+      "name": "Ravager's Club"
+    },
+    "weapon.hammer.beast.g04": {
+      "src": "assets/weapons/hammer/beast/g04.webp",
+      "name": "Apex Bonebreaker"
+    },
+    "weapon.hammer.exorcism.g01": {
+      "src": "assets/weapons/hammer/exorcism/g01.webp",
+      "name": "Soulbreaker"
+    },
+    "weapon.hammer.exorcism.g02": {
+      "src": "assets/weapons/hammer/exorcism/g02.webp",
+      "name": "Bell of Ash"
+    },
+    "weapon.hammer.exorcism.g03": {
+      "src": "assets/weapons/hammer/exorcism/g03.webp",
+      "name": "Sanctum Maul"
+    },
+    "weapon.hammer.exorcism.g04": {
+      "src": "assets/weapons/hammer/exorcism/g04.webp",
+      "name": "Sepulcher's Oath"
+    },
+    "weapon.bracelet.smash.g01": {
+      "src": "assets/weapons/bracelet/smash/g01.webp",
+      "name": "Ruin Bracelet"
+    },
+    "weapon.bracelet.smash.g02": {
+      "src": "assets/weapons/bracelet/smash/g02.webp",
+      "name": "Fracture Cuff"
+    },
+    "weapon.bracelet.smash.g03": {
+      "src": "assets/weapons/bracelet/smash/g03.webp",
+      "name": "Siege Bracer"
+    },
+    "weapon.bracelet.smash.g04": {
+      "src": "assets/weapons/bracelet/smash/g04.webp",
+      "name": "Ruinheart Bracer"
+    },
+    "weapon.bracelet.beast.g01": {
+      "src": "assets/weapons/bracelet/beast/g01.webp",
+      "name": "Wild Bangle"
+    },
+    "weapon.bracelet.beast.g02": {
+      "src": "assets/weapons/bracelet/beast/g02.webp",
+      "name": "Fangwoven Bangle"
+    },
+    "weapon.bracelet.beast.g03": {
+      "src": "assets/weapons/bracelet/beast/g03.webp",
+      "name": "Primal Coil"
+    },
+    "weapon.bracelet.beast.g04": {
+      "src": "assets/weapons/bracelet/beast/g04.webp",
+      "name": "Apex Covenant"
+    },
+    "weapon.bracelet.exorcism.g01": {
+      "src": "assets/weapons/bracelet/exorcism/g01.webp",
+      "name": "Spirit Bangle"
+    },
+    "weapon.bracelet.exorcism.g02": {
+      "src": "assets/weapons/bracelet/exorcism/g02.webp",
+      "name": "Veilthread Cuff"
+    },
+    "weapon.bracelet.exorcism.g03": {
+      "src": "assets/weapons/bracelet/exorcism/g03.webp",
+      "name": "Wraithbound Halo"
+    },
+    "weapon.bracelet.exorcism.g04": {
+      "src": "assets/weapons/bracelet/exorcism/g04.webp",
+      "name": "Eclipse Covenant"
+    }
+  }
+}
