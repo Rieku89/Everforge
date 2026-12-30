@@ -193,3 +193,31 @@ Separate Collection Log from Bestiary, Equipment and Appearance. Include achieve
 
 ## Regional provenance — initial draft
 Use existing biome names as provisional provenance anchors, not confirmed drop locations. Verdant Hollow: Ironwood Regalia, Verdigris Dominion, Hearthside Attire; Ironroot Mines: Bastion Plate, Deepdelver Armor, Gilded Artisan; Ashen Barrens: Emberthread Raiment, Bloodstone Warplate, Saffron Caravan; Frostveil Ruins: Veilweaver Attire, Pale Archive Regalia, Ivory Requiem; Hollow Citadel: Gravebound Plate, Vespercourt Vestments, Velvet Mourning; Glasswaste: Sirocco Regalia, Mirrorbound Panoply, Mirage Court; Stormvault: Siegeborn Harness, Freeguard Harness, Crimson Heron; Umbral Fens: Saltmarsh Scales, Chitin Covenant, Mothsilk Veil; Astral Foundry: Celestial Weave, Eclipse Crucible, Astral Reverie; Shattered Expanse: Everlasting Pilgrim, Worldroot Colossus, Beyond the Firmament. Origins are thematic associations only; no new civilization canon, loot tables, floor gates or rates. Remaining equipment provenance and acquisition review pending.
+
+## Equipment acquisition design — draft source classes
+Weapons: Tier I roots merchant, advanced forms evolution; Tier II roots preserve Phase 04A boss choice design, advanced forms evolution. Future hybrid unlock challenges and donor enemy drops are proposals only. No random fully developed endgame weapons proposed. 
+### Armor I
+Wayfarer Vestments: merchant; Veilweaver Attire: magical enemies; Emberthread Raiment: artisan crafting; Ironwood Regalia: woodland enemies; Freeguard Harness: merchant/crafting; Saltmarsh Scales: creature crafting; Bastion Plate: blacksmith crafting; Bloodstone Warplate: regional elites; Deepdelver Armor: mining enemies
+
+### Armor II
+Vespercourt Vestments: ancient guardians; Sirocco Regalia: desert elites; Pale Archive Regalia: exploration/relic crafting; Gilded Pursuer: hunting bosses; Chitin Covenant: creature crafting; Mirrorbound Panoply: crystalline guardians; Gravebound Plate: undead bosses; Siegeborn Harness: siege guardians; Cathedral Bulwark: sacred relic crafting
+
+### Armor III
+Celestial Weave: celestial guardians; Silken Sovereignty: royal guardians; Everlasting Pilgrim: exploration crafting; Sunforged Mantle: solar guardians; Leviathan's Oath: leviathan bosses; Verdigris Dominion: resource crafting; Imperial Obsidian: sovereign guardians; Worldroot Colossus: construct bosses; Eclipse Crucible: forge crafting
+
+### Rings
+Merchant's Seal: merchant; Gatherer's Band: regional gathering enemies; Apprentice's Loop: training milestone; Vanguard Ring: merchant; Hearthstone Band: crafting; Nightwatch Loop: expedition milestone; Prospector's Signet: mining elites; Echo of Apprenticeship: donor training; Widow's Thorn: rare creature drop; Oathkeeper's Knot: guardian; Factor's Ledger: merchant progression; Twin Meridian: dual weapon challenge; Crown of Abundance: resource crafting; The Unfinished Circle: mastery milestone; Monarch's Ruin: boss; Last Ember: guardian; Prismatic Concord: ability crafting; Hourglass of the Exile: expedition milestone
+
+### Amulets
+Wardstone Pendant: crafting; Lionheart Medallion: merchant; Needlepoint Charm: ordinary enemy; Sanguine Reliquary: rare enemy; Sentinel's Hourglass: guardian; Glassfang Torque: crystalline enemy; The Hollow Sun: boss; Pearl of the Stillwater: aquatic guardian; The Broken Covenant: relic crafting
+
+### Cloaks
+Wayfarer's Mantle: merchant; Trailkeeper's Drape: regional farming; Banner of the First Forge: armor milestone; Cartographer's Shroud: exploration; Mothsilk Veil: creature crafting; Standard of the Fallen: prestige milestone; Mantle of the Unending Sky: expedition milestone; The Thousandfold Tapestry: accessory development; Witness of Ages: achievement milestone
+
+### Talismans
+Runeknot Fetish: crafting; Flintheart Totem: ordinary enemy; Threefold Token: introductory challenge; Chalice of Ash: guardian; Janus Fragment: exploration relic; Obsidian Rosette: rare enemy; The Ninth Verse: ability challenge; The Pendulum of Accord: dual weapon challenge; Heart of the Labyrinth: guardian
+
+### Brooches
+Artisan's Token: merchant; Seedling Clasp: donor milestone; Silversmith's Pin: crafting; Prismwright's Emblem: synthesis milestone; Mender's Rosette: armor crafting; Scriptkeeper's Fibula: ability fusion milestone; The Ancestral Key: inheritance preparation challenge; The Crucible's Eye: advanced forge challenge; The Endless Loom: cross-category development milestone
+
+Cosmetics: civilian merchant/crafting; gothic regional exploration/crafting; eastern festival-inspired permanent regional collections; desert regional merchant/crafting; cosmic advanced exploration/crafting. Achievement cosmetics earned only via designated achievements. No limited-time exclusivity assumed. Armor pieces may be separately acquired; duplicates retain useful existing sell/donor routes where eligible, no new exchange rates. Boss-source descriptions are archetypes, not confirmed roster assignments. Existing first-lifetime boss rewards and Phase 04A repeat guardian rules unchanged; repeatable equipment loot requires later approval. Collection log tracks legitimate first acquisition, distinct pieces and sources, no duplicate completion inflation. Avoid circular unlocks, mandatory irreversible crafting accessories, or inaccessible completion. No rates, prices, recipes, gates, runtime, art or deployment. Next naming and specialization audit.
