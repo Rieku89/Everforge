@@ -1,0 +1,51 @@
+{
+  "status":"PROPOSED_FOR_APPROVAL_NOT_RUNTIME",
+  "baseline_blob":"f9be825f01ffec9c489a9131375940428f080a25",
+  "foundation_reference_blob":"de5ac9f62388c197b80deef021f0d0fe0674908d",
+  "generation_2":{
+    "families":["Sword","Hammer","Bracelet"],
+    "first_guardian_floor":100,
+    "first_guardian":"Hollow Monarch",
+    "first_reward":"one free chosen-family Common entitlement; earned on first lifetime clear or retroactive already-cleared milestone; no donor required",
+    "repeat_guardian":{"wins_per_choice":5,"random_extra_drop_rate":0,"manual_online_only":true,"no_ordinary_rewards":true,"status":"proposed_followup_not_first_claim"},
+    "grade_rules":[
+      {"grade":0,"rarity":"Common","statCap":120,"levelCap":20,"xpMultiplier":3.2,"spPerLevel":5,"weaponHitBonus":40,"identityContribution":0,"donorRetention":0.35,"abilityRankCap":1,"abilitySlots":1},
+      {"grade":1,"rarity":"Uncommon","statCap":240,"levelCap":25,"xpMultiplier":4.6,"spPerLevel":6,"weaponHitBonus":85,"identityContribution":0.1,"donorRetention":0.4,"abilityRankCap":2,"abilitySlots":2},
+      {"grade":2,"rarity":"Rare","statCap":420,"levelCap":30,"xpMultiplier":6.5,"spPerLevel":7,"weaponHitBonus":130,"identityContribution":0.2,"donorRetention":0.45,"abilityRankCap":3,"abilitySlots":2},
+      {"grade":3,"rarity":"Superior","statCap":650,"levelCap":35,"xpMultiplier":9,"spPerLevel":8,"weaponHitBonus":190,"identityContribution":0.3,"donorRetention":0.5,"abilityRankCap":4,"abilitySlots":2},
+      {"grade":4,"rarity":"Unique","statCap":900,"levelCap":40,"xpMultiplier":12.5,"spPerLevel":9,"weaponHitBonus":270,"identityContribution":0.4,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2}
+    ],
+    "evolution_gates":[
+      {"from":0,"to":1,"minLevel":15,"lifetimeFloor":120,"weaponAttack":100,"spec":60,"gold":10000,"cores":4},
+      {"from":1,"to":2,"minLevel":20,"lifetimeFloor":140,"weaponAttack":200,"spec":120,"gold":30000,"cores":6},
+      {"from":2,"to":3,"minLevel":25,"lifetimeFloor":170,"weaponAttack":350,"spec":220,"gold":90000,"cores":10},
+      {"from":3,"to":4,"minLevel":30,"lifetimeFloor":200,"weaponAttack":550,"spec":350,"gold":250000,"cores":16}
+    ],
+    "later_grades":"Ethereal through Deity remain planned, unactivated until further content/curve approval; generation 3 unavailable",
+    "natural_growth":"existing +1 Attack per normal level for pilot; specialized growth separate"
+  },
+  "inheritance":{
+    "ordinary_percent":65,"ancestral_percent":40,"round_terms_separately":true,
+    "donor_minimum_level":5,"adjacent_lower_only":true,"cross_family_and_discipline":true,"once_per_recipient_instance":true,
+    "ordinary_stat_source":"regular base stat including legitimate natural points, excludes refined and mastery-derived points; inherited reserve separately accounted",
+    "awakening":"floor(statCap * (2*levelCap + 3*level)/(10*levelCap)); high-water maximum across legitimate levels/rarity, combat-only per attribute",
+    "consume_actual_donor":true,"ordinary_attribute_crystal":false,"ability_only_crystal":true,"existing_refinement_material_refund":true,
+    "preserve_recipient_identity":true,"no_automatic_ability_rank_or_mastery_transfer":true,"all_zero_donor_rejected":true
+  },
+  "ordinary_crystals":{
+    "retention_current_tier_1_unchanged":[0.35,0.4,0.45,0.5,0.55,0.55,0.55,0.55,0.55],
+    "adjacent_up_ratio":[3,5],"additional_tier_halving":true,"same_tier_or_down_ratio":[1,1],
+    "raw_debit":"ceil(effective*denominator/numerator); max effective=floor(raw*numerator/denominator). No fractional credit across different recipient tiers. Preview raw debited; unspent raw persists. Split may cost extra raw but never grant extra effective points.",
+    "sp":"existing 8 effective points/SP with recipient carry 0–7",
+    "unknown_provenance":"do not infer; legacy Tier 1 same-category compatibility only, no higher-tier stat transfer until proven",
+    "ability_essence":"existing rank and category rules; no tier penalty; no ancestry in ordinary crystals"
+  },
+  "save_contract":{
+    "prerequisite":"reconcile stable item/crystal IDs, revision and exclusive-writer bridge from Stage B with exact Phase 03C (not replace Phase 03C)",
+    "new_incompatible_state":"new version 3 proposed only when Tier 2 entitlement or item/state first created; before that compatible v2 bridge; preserve existing key and URL",
+    "legacy_default":"validated pre-tier equipment Tier 1; preserve actual item progression; never synthesize unknown history",
+    "rollback":"export current + verified pre-tier snapshot before incompatible commit; fail closed on unsupported/new malformed roots; no downgrade/merge",
+    "not_security":"local-only; cannot prevent edited/cloned saves or uncooperative prior clients"
+  },
+  "deferred":["legacy signature ability mechanics","specialized natural growth","ABS allocation","donor training queue","T2 future grades and further tiers","random repeat guardian loot","Deity capstone","family normalization/economy work","sprites/audio"]
+}
