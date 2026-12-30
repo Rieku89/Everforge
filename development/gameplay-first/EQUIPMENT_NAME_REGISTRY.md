@@ -118,3 +118,18 @@ Wayfarer's Mantle preserves prior reservation, shares theme with light Wayfarer 
 | EF-ACC-T-T3-03 | Heart of the Labyrinth | Repeated damage adaptation | Learned Resistance | Interlocking metal passages, luminous mineral | Capped; resets per encounter; no immunity |
 ## Talisman review
 Proposed shared slot with brooches, not implemented. Chance-based ability triggers are not assumed to exist for every current ability; Runeknot requires eligible mechanics. Threefold/Obsidian must preserve discipline and matchup identity. Janus/Pendulum must reward useful transitions, not switch spam, and remain distinct from Twin Meridian. Ninth Verse must not reward unequipping slots artificially or create a universal optimum. Chalice requires bounded overheal conversion and no feedback. All encounter state must preserve save/offline parity. Obsidian and Ash motifs recur elsewhere; Janus is a historical mythological reference, review lore fit. All effects experimental; no numerical rules, runtime, art or deployment. 45 accessories and 135 armor pieces = 180 equipment concepts. Next brooches.
+
+## Brooches — 9 draft concepts
+| ID | Name | Signature purpose | Draft effect | Visual direction | Guardrail |
+|---|---|---|---|---|---|
+| EF-ACC-B-T1-01 | Artisan's Token | Ordinary refinement material conservation | Careful Craft | Bronze hammer/anvil | No evolution discount or increased refunds |
+| EF-ACC-B-T1-02 | Seedling Clasp | Early donor development | First Growth | Copper leaves, green stone | No +5 bypass or free SP |
+| EF-ACC-B-T1-03 | Silversmith's Pin | Accessory refinement | Delicate Work | Silver wirework | Accessory only |
+| EF-ACC-B-T2-01 | Prismwright's Emblem | Spectrumization rounding conservation | Refined Spectrum | Triangular crystal, geometric frame | No retention/cap/tier bypass |
+| EF-ACC-B-T2-02 | Mender's Rosette | Armor refinement | Patient Restoration | Bronze miniature plates | No armor EXP or cap increase |
+| EF-ACC-B-T2-03 | Scriptkeeper's Fibula | Ability fusion overflow conservation | Preserved Lessons | Inscribed fastening | No duplication, free ranks or cap bypass |
+| EF-ACC-B-T3-01 | The Ancestral Key | Inheritance preparation costs | Honored Lineage | Gold key, inscriptions | No inheritance rate or eligibility change |
+| EF-ACC-B-T3-02 | The Crucible's Eye | Late refinement/tempering | Final Temper | Dark metal, amber mineral | No cap or requirement bypass |
+| EF-ACC-B-T3-03 | The Endless Loom | Cross-category development | Interlaced Craft | Silver, jade, gold threads | No equip spam or disposable-item reward loops |
+## Brooch and collection review
+Artisan's Token preserves prior reservation. Distinguish ordinary refinement from armor/accessory-specific discounts; prevent discount/refund arbitrage and temporary equip-before-transaction becoming mandatory. Prismwright rounding conservation is experimental, not approved retention change; may be redundant with existing carry rules. Scriptkeeper overflow conservation would change current discard behavior and needs explicit approval. Ancestral Key and Crucible's Eye depend on unapproved future systems; no assumption of existing preparation costs or tempering. Shared talisman/brooch slot remains proposed. Rosette, Crucible, Loom motifs flagged for review. No numeric effects, implementation, artwork or deployment. Collection checkpoint: 27 armor sets, 135 pieces, 54 accessories (18 rings and 9 each amulets, cloaks, talismans, brooches), 189 individual equipment concepts. Next appearance/fashionscape design and global naming review.
