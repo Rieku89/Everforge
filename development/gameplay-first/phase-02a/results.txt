@@ -1,0 +1,105 @@
+PURE POLICY PROTOTYPE
+PASS Exact qualification boundary
+PASS Reject short time
+PASS Reject few kills
+PASS Reject defeat
+PASS Reject old epoch
+PASS Reject zero rate
+PASS Reject unknown forecast
+PASS Reject above ceiling
+PASS Reject invalid floor
+PASS Reject NaN rate
+PASS Uncleared account cannot auto-farm
+PASS No samples: use valid selected floor
+PASS No samples: fallback respects ceiling
+PASS No samples: does not invent rate
+PASS 15% hysteresis prevents 14% switch
+PASS Switch with sufficient improvement
+PASS Dwell blocks premature switch
+PASS Kill dwell blocks premature switch
+PASS Stable tie prefers current floor
+PASS Never choose inaccessible high rate
+PASS Stable route can replace unqualified current
+PASS Sustainable farm eligible
+PASS Negative mean not stable but allows bounded trial
+PASS Lethal enemy blocks trial
+PASS Unknown forecast blocks auto
+PASS Unsafe boss blocks
+PASS No boss forecast if boss excluded
+PASS Boss-only check reserves HP
+PASS Legacy Off unchanged
+PASS No transition mid encounter
+PASS No acceleration of wait
+PASS Safe frontier continues
+PASS Unsafe untouched frontier farms
+PASS Unsafe partial progress preserved by pause
+PASS No cleared floor means pause not invented floor
+PASS Boss disallowed pauses at boss boundary
+PASS Regular enemies allowed prior to boss boundary
+PASS Respect maximum floor
+PASS Retry exact threshold allowed
+PASS No automatic progression in farm-only mode
+PASS Retry blocks low HP
+PASS Retry blocks short cooldown
+PASS Retry blocks few kills
+PASS Retry blocks unsafe forecast
+PASS Retry blocks no power improvement
+PASS Retry blocks boss disabled
+PASS Retry blocks floor ceiling
+PASS Failed retry budget requires manual decision
+PASS Trial runs
+PASS Trial cannot interrupt encounter
+PASS Trial at low HP pauses without lower floor
+PASS Trial at low HP retreats when lower route eligible
+PASS Trial defeat stops unqualified route
+PASS Qualified trial promotes
+PASS Fast trial can accumulate enough time
+PASS Slow trial can accumulate enough kills
+PASS Trial capped by ten-minute elapsed time
+PASS Historical sample nominates safe trial only
+PASS No trial while another is active
+PASS No trial before current route qualified
+PASS Do not repeat rejected trial in same epoch
+PASS Do not nominate inaccessible target
+Summary: 62 passed, 0 failed.
+
+READ-ONLY ENGINE FORECAST PROBE
+Fresh sword {"floor":1,"hp":125,"meanNet":-2,"worstNet":-2,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh sword {"floor":2,"hp":125,"meanNet":-3,"worstNet":-4,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh sword {"floor":3,"hp":125,"meanNet":-4,"worstNet":-5,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh sword {"floor":5,"hp":125,"meanNet":-5,"worstNet":-6,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh sword {"floor":10,"hp":135,"meanNet":-33,"worstNet":-35,"bossNet":-252,"farmSafe":false,"pushSafe":false}
+Fresh hammer {"floor":1,"hp":125,"meanNet":1,"worstNet":1,"bossNet":null,"farmSafe":true,"pushSafe":true}
+Fresh hammer {"floor":2,"hp":125,"meanNet":-1,"worstNet":-2,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh hammer {"floor":3,"hp":125,"meanNet":-1,"worstNet":-3,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh hammer {"floor":5,"hp":125,"meanNet":-5,"worstNet":-6,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh hammer {"floor":10,"hp":135,"meanNet":-33,"worstNet":-35,"bossNet":-177,"farmSafe":false,"pushSafe":false}
+Fresh bracelet {"floor":1,"hp":125,"meanNet":-2,"worstNet":-2,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh bracelet {"floor":2,"hp":125,"meanNet":-3,"worstNet":-4,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh bracelet {"floor":3,"hp":125,"meanNet":-4,"worstNet":-5,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh bracelet {"floor":5,"hp":125,"meanNet":-5,"worstNet":-6,"bossNet":null,"farmSafe":false,"pushSafe":true}
+Fresh bracelet {"floor":10,"hp":135,"meanNet":-38,"worstNet":-41,"bossNet":-241,"farmSafe":false,"pushSafe":false}
+Uncommon +10 mixed {"floor":5,"hp":196,"meanNet":19,"worstNet":19,"bossNet":null,"farmSafe":true,"pushSafe":true}
+Uncommon +10 mixed {"floor":10,"hp":206,"meanNet":14,"worstNet":13,"bossNet":7,"farmSafe":true,"pushSafe":true}
+Uncommon +10 mixed {"floor":15,"hp":206,"meanNet":14,"worstNet":11,"bossNet":null,"farmSafe":true,"pushSafe":true}
+Uncommon +10 mixed {"floor":20,"hp":221,"meanNet":6,"worstNet":1,"bossNet":-57,"farmSafe":true,"pushSafe":true}
+Uncommon +10 mixed {"floor":21,"hp":221,"meanNet":9,"worstNet":9,"bossNet":null,"farmSafe":true,"pushSafe":true}
+Uncommon +10 mixed {"floor":25,"hp":221,"meanNet":-5,"worstNet":-7,"bossNet":null,"farmSafe":false,"pushSafe":false}
+Rare +15 mixed {"floor":15,"hp":288,"meanNet":30,"worstNet":29,"bossNet":null,"farmSafe":true,"pushSafe":true}
+Rare +15 mixed {"floor":20,"hp":303,"meanNet":27,"worstNet":25,"bossNet":4,"farmSafe":true,"pushSafe":true}
+Rare +15 mixed {"floor":30,"hp":303,"meanNet":8,"worstNet":6,"bossNet":-39,"farmSafe":true,"pushSafe":true}
+Rare +15 mixed {"floor":40,"hp":303,"meanNet":-63,"worstNet":-79,"bossNet":-137,"farmSafe":false,"pushSafe":false}
+Rare +15 mixed {"floor":41,"hp":303,"meanNet":-132,"worstNet":-147,"bossNet":null,"farmSafe":false,"pushSafe":false}
+Rare +15 mixed {"floor":60,"hp":303,"meanNet":-487,"worstNet":-534,"bossNet":-1712,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":60,"hp":654,"meanNet":7,"worstNet":2,"bossNet":-132,"farmSafe":true,"pushSafe":true}
+Unique +30 mixed {"floor":80,"hp":654,"meanNet":-74,"worstNet":-92,"bossNet":-982,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":100,"hp":654,"meanNet":-266,"worstNet":-290,"bossNet":-2100,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":120,"hp":654,"meanNet":-2243,"worstNet":-2593,"bossNet":-25176,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":140,"hp":654,"meanNet":-10572,"worstNet":-12089,"bossNet":-89553,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":160,"hp":654,"meanNet":-47143,"worstNet":-53838,"bossNet":-442184,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":180,"hp":654,"meanNet":-210393,"worstNet":-238343,"bossNet":-1233501,"farmSafe":false,"pushSafe":false}
+Unique +30 mixed {"floor":200,"hp":654,"meanNet":-968677,"worstNet":-1097525,"bossNet":-5165165,"farmSafe":false,"pushSafe":false}
+Starter bounded-sample observations: five simulated minutes each, seed 71; floor 1 marked cleared for fixture.
+STARTER {"family":"Sword","kills":44,"defeats":0,"level":1,"finalHP":56,"maxHP":125,"gold":176}
+STARTER {"family":"Hammer","kills":47,"defeats":0,"level":2,"finalHP":125,"maxHP":125,"gold":188}
+STARTER {"family":"Bracelet","kills":45,"defeats":0,"level":2,"finalHP":39,"maxHP":125,"gold":180}
