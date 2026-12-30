@@ -164,3 +164,26 @@ Separate Equipment and Appearance tabs. Cosmetic overrides never affect stats, w
 | EF-COS-05-03 | Porcelain Nebula | Cosmic/surreal | Pearlescent clothing, ceramic ornaments |
 | EF-COS-05-04 | Beyond the Firmament | Cosmic/surreal | Geometric embroidery, flowing panels, metal |
 Cosmetic-only, no stats, weight or generation gates. Original fantasy interpretations rather than replicas of cultural ceremonial garments. Independent piece unlocks and outfit presets proposed; piece names/counts, regional lore, acquisition and artwork deferred. No forced gender locks proposed. Achievement cosmetics separate from these 20 outfits. Repeated Eclipse, Astral, Reverie, Ivory, Jade and other motifs flagged for global audit. No runtime, art or deployment. Next achievement cosmetics and regional acquisition design.
+
+## Achievement-exclusive cosmetics — 18 draft concepts
+| ID | Name | Domain | Classification | Proposed unlock | Visual direction |
+|---|---|---|---|---|---|
+| EF-ACH-01 | Mantle of the Severed Mountain | Weapon | Mastery | Smash lineage mastery | Fractured mountain cloak |
+| EF-ACH-02 | Vestments of the First Hunt | Weapon | Mastery | Beast lineage mastery | Forest textiles, bone ornaments |
+| EF-ACH-03 | Raiment of the Silent Choir | Weapon | Mastery | Exorcism lineage mastery | Pale spectral garments |
+| EF-ACH-04 | The Ninefold Regalia | Weapon | Legacy | Nine original lineages mastery | Nine engraved symbols |
+| EF-ACH-05 | Ashmarked Apron | Forge | Milestone | Introductory spectrumization | Copper-stitched apron |
+| EF-ACH-06 | Prismkeeper's Coat | Forge | Mastery | Advanced synthesis | Crystal buttons, geometric embroidery |
+| EF-ACH-07 | Vestments of the Eternal Anvil | Forge | Legacy | Cross-category equipment development | Molten metal motifs |
+| EF-ACH-08 | Naturalist's Fieldcoat | Bestiary | Milestone | Regional bestiary completion | Research coat, creature illustrations |
+| EF-ACH-09 | The Trophyless Hunter | Bestiary | Mastery | Advanced enemy discovery | Abstract creature silhouettes |
+| EF-ACH-10 | Shroud of the Hollow Throne | Boss | Mastery | Hollow Monarch defeat | Broken-crown cloak |
+| EF-ACH-11 | The Unconquered Standard | Boss | Legacy | Designated major bosses | Guardian symbols |
+| EF-ACH-12 | Hem of the Horizon | Exploration | Milestone | Early realm exploration | Landscape embroidery |
+| EF-ACH-13 | The Atlas Procession | Exploration | Mastery | Designated realm regions | Map garments |
+| EF-ACH-14 | Phoenixwake Raiment | Prestige | Mastery | Significant prestige milestone | Crimson gold layers |
+| EF-ACH-15 | Vestige of Eternity | Prestige | Legacy | Advanced prestige and exploration | Circular motifs, silver fabric |
+| EF-ACH-16 | The Curator's Ensemble | Collection | Mastery | Designated functional collection | Formal antique jewelry |
+| EF-ACH-17 | The Silken Gallery | Collection | Mastery | Designated wardrobe collection | Textile patchwork |
+| EF-ACH-18 | The Living Archive | Collection | Legacy | Cross-system collections | Combined collection motifs |
+Achievement classifications Milestone/Mastery/Legacy are cosmetic prestige only, not equipment grades. All unlocks provisional; define mastery and designated collection scopes before implementation. Avoid moving completion goalposts, reward duplicate farming, or require held/unimplemented enemies. Permanent validated unlocks, no stats, no retroactive claims without evidence. Motifs Atlas, Hollow, Eternal, Archive flagged for naming review. 18 reward concepts (mixed garments/cloaks/outfits), separate from 20 cosmetic outfits and 189 functional pieces. No art/runtime/deployment. Next equipment histories and regional associations.
