@@ -73,3 +73,18 @@ Bastion Cuirass/Legguards preserve earlier reserved labels. Eclipse, Crucible, W
 | EF-ACC-R-T3-06 | Hourglass of the Exile | Offline productivity | Silver enclosed mineral dust |
 ## Ring design review
 Independent accessory generations; higher development potential proposed, not automatic replacement of signature effects. Six per generation is exploratory. Existing Gold/Materials/ABS identities correspond to Merchant's Seal/Gatherer's Band/Apprentice's Loop; labels draft, not runtime renames. Vanguard previously reserved. Prospector and Crown recover earlier concepts with distinct roles. Two ring slots future only; propose distinct signatures and no duplicate signature stacking, no mandatory matching sets. Offline productivity must preserve online/offline parity; no extra simulated time or unapproved multiplier. Rare material, diverse farming, emergency response, merchant discounts, secondary training and ability synergy need explicit mechanics and balance review; avoid reward loops, artificial switching, mandatory diversity or double dipping. No numbers, runtime, sprites or deployment. Next amulets. Shared motifs Meridian, Monarch, Ember, Crown, Prismatic, Hearthstone flagged for global naming review; exact names unique within ring batch.
+
+## Amulets — 9 draft concepts
+| ID | Name | Signature purpose | Draft effect | Visual direction |
+|---|---|---|---|---|
+| EF-ACC-A-T1-01 | Wardstone Pendant | Magical resistance | Quiet Ward | Blue-green stone, iron frame, braided cord |
+| EF-ACC-A-T1-02 | Lionheart Medallion | Maximum health | Steadfast Heart | Hammered bronze lion medallion |
+| EF-ACC-A-T1-03 | Needlepoint Charm | Critical frequency | Keen Instinct | Silver arrowhead pendant |
+| EF-ACC-A-T2-01 | Sanguine Reliquary | Damage-linked healing | Crimson Renewal | Silver lattice, crimson mineral |
+| EF-ACC-A-T2-02 | Sentinel's Hourglass | Opening encounter protection | First Vigil | Miniature hourglass, bronze cage |
+| EF-ACC-A-T2-03 | Glassfang Torque | Existing elemental weakness exploitation | Fractured Resistance | Open collar, translucent crystal fangs |
+| EF-ACC-A-T3-01 | The Hollow Sun | Bounded sustained encounter offense | Rising Radiance | Golden disk, empty center |
+| EF-ACC-A-T3-02 | Pearl of the Stillwater | Large-hit mitigation | Stillwater Barrier | Iridescent pearl, wave framework |
+| EF-ACC-A-T3-03 | The Broken Covenant | Defense-for-offense tradeoff | Forbidden Bargain | Fractured seals, dark metal threads |
+## Amulet review
+Wardstone Pendant preserves earlier reserved name. Needlepoint critical frequency complements Widow's Thorn critical damage; Lionheart capacity differs from Hearthstone recovery; Sanguine supports existing Absorb damage-linked healing, not generic healing. Sentinel opening protection differs from Last Ember emergency protection; avoid encounter reset exploits. Glassfang exploits existing elemental weaknesses, no new weaknesses. Hollow Sun bounded encounter ramp must reset consistently online/offline; Stillwater large-hit mitigation needs clear threshold; Broken Covenant tradeoff must be meaningful. Hourglass motif repeats Hourglass of the Exile; Covenant repeats armor/weapon motifs; flag for naming/visual review. All effects and conditions provisional, no numerical rules or runtime changes. Nine amulets, 18 rings, 135 armor pieces = 162 equipment concepts. Next cloaks.
