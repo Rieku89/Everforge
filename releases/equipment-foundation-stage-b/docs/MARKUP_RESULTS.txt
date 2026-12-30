@@ -1,0 +1,2 @@
+164 unique handlers parsed
+1345 rendered handler occurrences, 10 captured views; immutable ID routing verified in sampled markup. Static parse only, not browser interaction.
