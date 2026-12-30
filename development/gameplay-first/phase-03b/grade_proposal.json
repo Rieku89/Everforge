@@ -1,0 +1,31 @@
+{
+  "status": "PROPOSED_FOR_REVIEW_NOT_ACTIVATED",
+  "scope": "Sword, Hammer, Bracelet only; original rarity progression, not new Tier 2 weapon trees",
+  "active_max_grade": 4,
+  "armor_accessory_max_grade": 4,
+  "future_grade_rules": [
+    {"grade":5,"rarity":"Ethereal","levelCap":35,"statCap":420,"xpMultiplier":6.5,"spPerLevel":8,"weaponHitBonus":130,"identityContribution":0.5,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2},
+    {"grade":6,"rarity":"Mythical","levelCap":40,"statCap":600,"xpMultiplier":9.0,"spPerLevel":9,"weaponHitBonus":190,"identityContribution":0.6,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2},
+    {"grade":7,"rarity":"Legendary","levelCap":45,"statCap":850,"xpMultiplier":12.5,"spPerLevel":10,"weaponHitBonus":270,"identityContribution":0.7,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2},
+    {"grade":8,"rarity":"Deity","levelCap":50,"statCap":1150,"xpMultiplier":17.0,"spPerLevel":11,"weaponHitBonus":375,"identityContribution":0.8,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2}
+  ],
+  "future_evolution_gates": [
+    {"from":4,"to":5,"minLevel":25,"lifetimeFloor":90,"gold":15000,"cores":6,"weaponAttack":200,"spec":180},
+    {"from":5,"to":6,"minLevel":30,"lifetimeFloor":120,"gold":50000,"cores":10,"weaponAttack":320,"spec":280},
+    {"from":6,"to":7,"minLevel":35,"lifetimeFloor":150,"gold":150000,"cores":15,"weaponAttack":460,"spec":400},
+    {"from":7,"to":8,"minLevel":40,"lifetimeFloor":180,"gold":450000,"cores":20,"weaponAttack":650,"spec":600}
+  ],
+  "proposed_rules": {
+    "requires_pause": true,
+    "permanent_identity_required": true,
+    "valid_prior_traits_required": [2,3,4],
+    "new_traits": "none initially; reuse existing traits without granting additional effects or rerolls",
+    "natural_attack_per_level": 1,
+    "natural_ledger": "preserve existing ledger; no invented legacy allowance for newly introduced grades; require valid natural ledger before introducing grade5+ save support",
+    "retention": "hold donor retention at existing Unique 55 percent, never reduce current grades; future donor system reviewed separately",
+    "evolution": "single next grade, keep existing saved name and permanent identity, reset normal level/XP, preserve prior traits, SP, mastery, refinement, ability/fusion and original identity",
+    "floor_gate": "lifetime clear as existing Unique gate; no auto-clear or new core/reward source",
+    "loot_and_merchant": "unchanged, new rarities earned by evolution not direct purchases",
+    "rollback": "older client rejects grade5+; export current and create versioned pre-expansion backup before activation"
+  }
+}
