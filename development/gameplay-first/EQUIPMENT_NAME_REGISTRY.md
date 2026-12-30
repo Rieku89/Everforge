@@ -391,3 +391,62 @@ Three structural components and one signature per root, 12 distinct draft compon
 | EF-ARM-H-T3-03 | Crucible Gauntlets | Hands | Crafted |
 | EF-ARM-H-T3-03 | Crucible Greaves | Feet | Crafted |
 Intact: merchant or eligible drop ready to equip. Damaged: one-time repair with materials and gold, no recurring durability. Fragmented: limited structural components plus optional signature component, exact recipes pending. Crafted: ordinary/specialized materials, selected rare ingredients. Conditions refine earlier source associations, not exact drop assignments. Tier I no fragmentation; Tier II mostly one centerpiece per set; Tier III variable complexity. No mandatory full-set reconstruction or duplicate conversion assumed. First-acquisition protection and collection tracking proposed, exact policy pending. Damaged/fragmented stock cannot equip until completed; permanent finished-item discovery only after valid acquisition. Gold fees, component names, rates, source floors, inventory and transactions deferred. No runtime or art changes. Counts: {"T1":{"Intact":17,"Crafted":25,"Damaged":3},"T2":{"Damaged":15,"Fragmented":8,"Crafted":15,"Intact":7},"T3":{"Fragmented":17,"Damaged":7,"Crafted":18,"Intact":3}}
+
+## Accessory signature ingredient catalog — draft
+| Ingredient ID | Accessory | Signature ingredient | Source concept |
+|---|---|---|---|
+| EF-ING-R-T1-01 | Merchant's Seal | Guild Bronze | Merchant |
+| EF-ING-R-T1-02 | Gatherer's Band | Harvest Amber | Regional creatures |
+| EF-ING-R-T1-03 | Apprentice's Loop | Apprentice's Insignia | Training milestone |
+| EF-ING-R-T1-04 | Vanguard Ring | Crimson Jasper | Merchant |
+| EF-ING-R-T1-05 | Hearthstone Band | Warmstone | Mineral gathering |
+| EF-ING-R-T1-06 | Nightwatch Loop | Dusk Quartz | Expedition milestone |
+| EF-ING-R-T2-01 | Prospector's Signet | Auric Geode | Mining elites |
+| EF-ING-R-T2-02 | Echo of Apprenticeship | Mnemonic Shard | Donor training |
+| EF-ING-R-T2-03 | Widow's Thorn | Widowfang | Venomous creature |
+| EF-ING-R-T2-04 | Oathkeeper's Knot | Sentinel Filament | Ancient guardian |
+| EF-ING-R-T2-05 | Factor's Ledger | Chartered Bullion | Merchant progression |
+| EF-ING-R-T2-06 | Twin Meridian | Paired Lodestones | Dual-weapon challenge |
+| EF-ING-R-T3-01 | Crown of Abundance | Cornucopian Crystal | Advanced resource crafting |
+| EF-ING-R-T3-02 | The Unfinished Circle | Unspent Rune | Mastery milestone |
+| EF-ING-R-T3-03 | Monarch's Ruin | Fallen Regalia Fragment | Major boss |
+| EF-ING-R-T3-04 | Last Ember | Undying Coal | Ancient guardian |
+| EF-ING-R-T3-05 | Prismatic Concord | Polyphonic Prism | Advanced ability crafting |
+| EF-ING-R-T3-06 | Hourglass of the Exile | Timeless Sand | Expedition milestone |
+| EF-ING-A-T1-01 | Wardstone Pendant | Warding Pebble | Mineral crafting |
+| EF-ING-A-T1-02 | Lionheart Medallion | Heraldic Bronze | Merchant |
+| EF-ING-A-T1-03 | Needlepoint Charm | Needle Crystal | Ordinary enemy |
+| EF-ING-A-T2-01 | Sanguine Reliquary | Bloodglass Droplet | Rare creature |
+| EF-ING-A-T2-02 | Sentinel's Hourglass | Vigil Mechanism | Ancient guardian |
+| EF-ING-A-T2-03 | Glassfang Torque | Faceted Fang | Crystalline creature |
+| EF-ING-A-T3-01 | The Hollow Sun | Eclipsed Sunstone | Major boss |
+| EF-ING-A-T3-02 | Pearl of the Stillwater | Abyssal Pearl | Aquatic guardian |
+| EF-ING-A-T3-03 | The Broken Covenant | Severed Pact Seal | Ancient relic crafting |
+| EF-ING-C-T1-01 | Wayfarer's Mantle | Trailcloth | Merchant |
+| EF-ING-C-T1-02 | Trailkeeper's Drape | Bramblefiber | Regional farming |
+| EF-ING-C-T1-03 | Banner of the First Forge | Anvilwoven Cloth | Armor milestone |
+| EF-ING-C-T2-01 | Cartographer's Shroud | Living Parchment | Exploration milestone |
+| EF-ING-C-T2-02 | Mothsilk Veil | Moonmoth Silk | Rare creature |
+| EF-ING-C-T2-03 | Standard of the Fallen | Remnant Standard | Prestige milestone |
+| EF-ING-C-T3-01 | Mantle of the Unending Sky | Firmament Thread | Advanced expedition |
+| EF-ING-C-T3-02 | The Thousandfold Tapestry | Polychrome Skein | Accessory development |
+| EF-ING-C-T3-03 | Witness of Ages | Chronicle Fabric | Achievement milestone |
+| EF-ING-T-T1-01 | Runeknot Fetish | Knotted Runewood | Crafting |
+| EF-ING-T-T1-02 | Flintheart Totem | Spark Flint | Ordinary enemy |
+| EF-ING-T-T1-03 | Threefold Token | Trifold Mineral | Introductory challenge |
+| EF-ING-T-T2-01 | Chalice of Ash | Ashen Chalice Shard | Guardian |
+| EF-ING-T-T2-02 | Janus Fragment | Bifacial Relic | Exploration |
+| EF-ING-T-T2-03 | Obsidian Rosette | Volcanic Bloom | Rare enemy |
+| EF-ING-T-T3-01 | The Ninth Verse | Ivory Canticle | Ability challenge |
+| EF-ING-T-T3-02 | The Pendulum of Accord | Accord Crystal | Dual-weapon challenge |
+| EF-ING-T-T3-03 | Heart of the Labyrinth | Labyrinth Nucleus | Guardian |
+| EF-ING-B-T1-01 | Artisan's Token | Stamped Copper | Merchant |
+| EF-ING-B-T1-02 | Seedling Clasp | Germinal Seed | Donor milestone |
+| EF-ING-B-T1-03 | Silversmith's Pin | Filigree Wire | Crafting |
+| EF-ING-B-T2-01 | Prismwright's Emblem | Spectrum Sliver | Synthesis milestone |
+| EF-ING-B-T2-02 | Mender's Rosette | Restorer's Alloy | Armor crafting |
+| EF-ING-B-T2-03 | Scriptkeeper's Fibula | Palimpsest Leaf | Ability fusion milestone |
+| EF-ING-B-T3-01 | The Ancestral Key | Lineage Cipher | Inheritance challenge |
+| EF-ING-B-T3-02 | The Crucible's Eye | Tempering Pearl | Advanced forge challenge |
+| EF-ING-B-T3-03 | The Endless Loom | Interlaced Spindle | Cross-category milestone |
+54 distinct proposed signature ingredients, one per accessory recipe plus ordinary supporting materials and gold. Tier I accessible, Tier II specialized, Tier III advanced; not every ingredient rare. Milestone ingredients require repeatable replacement source or entitlement-based crafting, not permanently missable or finite consumable bottlenecks. Source classes only; no exact enemies/floors/rates/fees/quantities. Preserve existing merchant rings until migration approved; merchant ingredients may supplement rather than replace intact starter acquisition. First acquisition protection, duplicate utility and Collection Log eligibility pending High. No runtime/art changes.
