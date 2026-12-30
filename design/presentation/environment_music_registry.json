@@ -1,0 +1,578 @@
+{
+  "status": "design only; recovered named records, not full artwork or composition briefs",
+  "environmentStandard": {
+    "master": "2560x1440 proposed",
+    "layers": [
+      "sky/distant",
+      "background terrain",
+      "midground",
+      "combat ground",
+      "character",
+      "foreground",
+      "atmosphere"
+    ],
+    "pilot": "Verdant Hollow",
+    "gameplayChanges": false
+  },
+  "environments": [
+    {
+      "id": "ENV-001",
+      "biome": "Verdant Hollow",
+      "name": "Sunlit Threshold",
+      "floorStart": 1,
+      "floorEnd": 5,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-002",
+      "biome": "Verdant Hollow",
+      "name": "Tangled Canopy",
+      "floorStart": 6,
+      "floorEnd": 9,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-003",
+      "biome": "Verdant Hollow",
+      "name": "Briar Circle",
+      "floorStart": 10,
+      "floorEnd": 10,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-004",
+      "biome": "Verdant Hollow",
+      "name": "Forgotten Grove",
+      "floorStart": 11,
+      "floorEnd": 19,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-005",
+      "biome": "Verdant Hollow",
+      "name": "Sanctuary of the Amber Heart",
+      "floorStart": 20,
+      "floorEnd": 20,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-006",
+      "biome": "Ironroot Mines",
+      "name": "Abandoned Railhead",
+      "floorStart": 21,
+      "floorEnd": 25,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-007",
+      "biome": "Ironroot Mines",
+      "name": "Coppervein Tunnels",
+      "floorStart": 26,
+      "floorEnd": 29,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-008",
+      "biome": "Ironroot Mines",
+      "name": "Sentinel's Gate",
+      "floorStart": 30,
+      "floorEnd": 30,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-009",
+      "biome": "Ironroot Mines",
+      "name": "The Mineral Depths",
+      "floorStart": 31,
+      "floorEnd": 39,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-010",
+      "biome": "Ironroot Mines",
+      "name": "The Overgrown Excavation",
+      "floorStart": 40,
+      "floorEnd": 40,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-011",
+      "biome": "Ashen Barrens",
+      "name": "Ashfall Crossing",
+      "floorStart": 41,
+      "floorEnd": 45,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-012",
+      "biome": "Ashen Barrens",
+      "name": "Emberstone Ravine",
+      "floorStart": 46,
+      "floorEnd": 49,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-013",
+      "biome": "Ashen Barrens",
+      "name": "The Scorched Bastion",
+      "floorStart": 50,
+      "floorEnd": 50,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-014",
+      "biome": "Ashen Barrens",
+      "name": "City of Cinders",
+      "floorStart": 51,
+      "floorEnd": 59,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-015",
+      "biome": "Ashen Barrens",
+      "name": "The Eternal Furnace",
+      "floorStart": 60,
+      "floorEnd": 60,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-016",
+      "biome": "Frostveil Ruins",
+      "name": "Snowbound Passage",
+      "floorStart": 61,
+      "floorEnd": 65,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-017",
+      "biome": "Frostveil Ruins",
+      "name": "The Silent District",
+      "floorStart": 66,
+      "floorEnd": 69,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-018",
+      "biome": "Frostveil Ruins",
+      "name": "Bastion of Winter",
+      "floorStart": 70,
+      "floorEnd": 70,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-019",
+      "biome": "Frostveil Ruins",
+      "name": "Halls of Stillness",
+      "floorStart": 71,
+      "floorEnd": 79,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-020",
+      "biome": "Frostveil Ruins",
+      "name": "The Frozen Court",
+      "floorStart": 80,
+      "floorEnd": 80,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-021",
+      "biome": "Hollow Citadel",
+      "name": "The Forsaken Gates",
+      "floorStart": 81,
+      "floorEnd": 85,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-022",
+      "biome": "Hollow Citadel",
+      "name": "Gallery of the Departed",
+      "floorStart": 86,
+      "floorEnd": 89,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-023",
+      "biome": "Hollow Citadel",
+      "name": "The Warden's Chamber",
+      "floorStart": 90,
+      "floorEnd": 90,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-024",
+      "biome": "Hollow Citadel",
+      "name": "Crypts of the Silent Court",
+      "floorStart": 91,
+      "floorEnd": 99,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-025",
+      "biome": "Hollow Citadel",
+      "name": "The Court Without a King",
+      "floorStart": 100,
+      "floorEnd": 100,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-026",
+      "biome": "Glasswaste",
+      "name": "The Silica Frontier",
+      "floorStart": 101,
+      "floorEnd": 105,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-027",
+      "biome": "Glasswaste",
+      "name": "Shardwind Canyon",
+      "floorStart": 106,
+      "floorEnd": 109,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-028",
+      "biome": "Glasswaste",
+      "name": "The Fractured Basin",
+      "floorStart": 110,
+      "floorEnd": 110,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-029",
+      "biome": "Glasswaste",
+      "name": "City of False Horizons",
+      "floorStart": 111,
+      "floorEnd": 119,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-030",
+      "biome": "Glasswaste",
+      "name": "The Palace of Reflections",
+      "floorStart": 120,
+      "floorEnd": 120,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-031",
+      "biome": "Stormvault",
+      "name": "The Skyward Crossing",
+      "floorStart": 121,
+      "floorEnd": 125,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-032",
+      "biome": "Stormvault",
+      "name": "The Windworks",
+      "floorStart": 126,
+      "floorEnd": 129,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-033",
+      "biome": "Stormvault",
+      "name": "The Conductor's Ring",
+      "floorStart": 130,
+      "floorEnd": 130,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-034",
+      "biome": "Stormvault",
+      "name": "The Broken Observatory",
+      "floorStart": 131,
+      "floorEnd": 139,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-035",
+      "biome": "Stormvault",
+      "name": "The Eye Above the World",
+      "floorStart": 140,
+      "floorEnd": 140,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-036",
+      "biome": "Umbral Fens",
+      "name": "The Sinking Causeway",
+      "floorStart": 141,
+      "floorEnd": 145,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-037",
+      "biome": "Umbral Fens",
+      "name": "The Sporewood",
+      "floorStart": 146,
+      "floorEnd": 149,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-038",
+      "biome": "Umbral Fens",
+      "name": "The Devouring Garden",
+      "floorStart": 150,
+      "floorEnd": 150,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-039",
+      "biome": "Umbral Fens",
+      "name": "The Drowned Necropolis",
+      "floorStart": 151,
+      "floorEnd": 159,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-040",
+      "biome": "Umbral Fens",
+      "name": "Cathedral of the Mycelium",
+      "floorStart": 160,
+      "floorEnd": 160,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-041",
+      "biome": "Astral Foundry",
+      "name": "The Celestial Threshold",
+      "floorStart": 161,
+      "floorEnd": 165,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-042",
+      "biome": "Astral Foundry",
+      "name": "The Starweaving Workshops",
+      "floorStart": 166,
+      "floorEnd": 169,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-043",
+      "biome": "Astral Foundry",
+      "name": "The Stellar Crucible",
+      "floorStart": 170,
+      "floorEnd": 170,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-044",
+      "biome": "Astral Foundry",
+      "name": "The Orrery Archives",
+      "floorStart": 171,
+      "floorEnd": 179,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-045",
+      "biome": "Astral Foundry",
+      "name": "The Axis of Heaven",
+      "floorStart": 180,
+      "floorEnd": 180,
+      "type": "major boss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-046",
+      "biome": "Shattered Expanse",
+      "name": "The Last Horizon",
+      "floorStart": 181,
+      "floorEnd": 185,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-047",
+      "biome": "Shattered Expanse",
+      "name": "The Impossible Labyrinth",
+      "floorStart": 186,
+      "floorEnd": 189,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-048",
+      "biome": "Shattered Expanse",
+      "name": "The Rift Below",
+      "floorStart": 190,
+      "floorEnd": 190,
+      "type": "miniboss",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-049",
+      "biome": "Shattered Expanse",
+      "name": "The Unwritten World",
+      "floorStart": 191,
+      "floorEnd": 199,
+      "type": "exploration",
+      "status": "proposed"
+    },
+    {
+      "id": "ENV-050",
+      "biome": "Shattered Expanse",
+      "name": "The Throne Beyond Reality",
+      "floorStart": 200,
+      "floorEnd": 200,
+      "type": "major boss",
+      "status": "proposed"
+    }
+  ],
+  "explorationMusic": [
+    {
+      "id": "MUS-001",
+      "biome": "Verdant Hollow",
+      "name": "Woodland Reverie",
+      "bpm": 88,
+      "meter": "6/8",
+      "key": "D major",
+      "duration": "4:00",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-002",
+      "biome": "Ironroot Mines",
+      "name": "Beneath the Iron Roots",
+      "bpm": 96,
+      "meter": "4/4",
+      "key": "E Dorian",
+      "duration": "4:00",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-003",
+      "biome": "Ashen Barrens",
+      "name": "Embers of a Forgotten City",
+      "bpm": 84,
+      "meter": "4/4",
+      "key": "D minor",
+      "duration": "4:15",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-004",
+      "biome": "Frostveil Ruins",
+      "name": "Where Winter Sleeps",
+      "bpm": 72,
+      "meter": "3/4",
+      "key": "B minor",
+      "duration": "4:30",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-005",
+      "biome": "Hollow Citadel",
+      "name": "Waltz of the Departed",
+      "bpm": 81,
+      "meter": "3/4",
+      "key": "C minor",
+      "duration": "4:15",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-006",
+      "biome": "Glasswaste",
+      "name": "Mirages in Minor Seventh",
+      "bpm": 92,
+      "meter": "4/4",
+      "key": "A minor modal interchange",
+      "duration": "4:30",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-007",
+      "biome": "Stormvault",
+      "name": "Above the Broken Sky",
+      "bpm": 112,
+      "meter": "7/8 (3+2+2)",
+      "key": "E Dorian",
+      "duration": "4:00",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-008",
+      "biome": "Umbral Fens",
+      "name": "The Garden Beneath",
+      "bpm": 76,
+      "meter": "5/4",
+      "key": "G Dorian",
+      "duration": "4:30",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-009",
+      "biome": "Astral Foundry",
+      "name": "The Architecture of Stars",
+      "bpm": 96,
+      "meter": "6/8",
+      "key": "C Lydian",
+      "duration": "5:00",
+      "status": "proposed"
+    },
+    {
+      "id": "MUS-010",
+      "biome": "Shattered Expanse",
+      "name": "Beyond the Final Horizon",
+      "bpm": 66,
+      "meter": "4/4 occasional 5/4",
+      "key": "D minor chromatic",
+      "duration": "5:00",
+      "status": "proposed"
+    }
+  ],
+  "musicMotif": [
+    "D4",
+    "G4",
+    "C5",
+    "B4"
+  ],
+  "limitations": "IDs for exploration music assigned sequentially for archive; verify against original briefs. No audio or art assets. No runtime tests."
+}
