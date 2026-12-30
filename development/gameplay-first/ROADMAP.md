@@ -28,3 +28,6 @@ Media can be archived or planned lightly, but is not an alpha dependency. Use si
 
 ## 04A-R design-only reconciliation
 Proposed structural contract in phase-04a-r/RECONCILED_DESIGN.md (32 reference checks). User approval required. 04C1 catalog, v3 opt-in, collection state, one-time entitlement and atomic reconstruction prototype; 04C2 scoped approved acquisition/stat/grade/source config and normal online/offline reward integration; 04D inheritance/ordinary transfer; 04E repeat signature challenge + optional resonance contributions; 04F real progression/integration. No full alpha/deployment claim until all device/save/progression gates. Balance and drop rates not finalized.
+
+## 04F batch update (2026-12-30)
+04C1, 04C2, 04D, 04E and 04F development implementation and VM verification complete (temporary balance only). Read phase-04f/CHECKPOINT.md and BALANCE.md; no production promotion. Next Phase05 hybrid disciplines and families: design the partial-bonus identity and progression contract before runtime expansion. Then Phase06 armor/accessory and equipment-slot architecture, preserving fragmented/restoration/craft-forward paths; Phase10 collection log bonuses and horizontal recurring content architecture. Do not move final art before playable alpha.

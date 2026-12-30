@@ -1,0 +1,80 @@
+PASS fresh v2, no Tier II state
+PASS cannot activate before floor 80
+PASS verified backup required before opt-in
+PASS primary failure leaves v2 untouched
+PASS paused opt-in preserves exact backup and gear IDs
+PASS opting in again cannot overwrite backup
+PASS 39 Tier II unique nodes, 75 Tier I nodes unchanged
+PASS no pre-F100 reconstruction
+PASS first entitlement only once
+PASS forge primary failure rolls back all fee/components and entitlement
+PASS reconstruct consumes exactly matching data, unique ID and no auto-equip
+PASS cannot replay entitlement
+PASS v3 reload preserves discovered forms and entitlement
+PASS v2 with incompatible state fails closed
+PASS unknown component fails closed
+PASS negative stock fails closed
+PASS invalid tier grade fails closed
+PASS invalid T2 identity fails closed
+PASS missing discovery fails closed
+PASS retroactive validated F100 lifetime opts in with only entitlement
+PASS forge interface can render
+PASS normal reward engine awards only eligible source band
+PASS repeat protection persists when stock is depleted
+PASS repeat threshold awards exactly one
+PASS no component credit on boss or out-of-band normal
+PASS normal F100 clear grants one entitlement and normal first core
+PASS Sword Smash root and all four actual evolution commits
+PASS Sword Beast root and all four actual evolution commits
+PASS Sword Exorcism root and all four actual evolution commits
+PASS Hammer Smash root and all four actual evolution commits
+PASS Hammer Beast root and all four actual evolution commits
+PASS Hammer Exorcism root and all four actual evolution commits
+PASS Bracelet Smash root and all four actual evolution commits
+PASS Bracelet Beast root and all four actual evolution commits
+PASS Bracelet Exorcism root and all four actual evolution commits
+PASS tier comparison: T1 up 60%, T2 same/down 100%, unknown no upward
+PASS actual transfer consumes raw ceiling and 8 usable points per SP with carry
+PASS preset-protected donor cannot be inherited
+PASS inheritance write failure preserves actual donor and recipient
+PASS actual adjacent-tier inheritance consumes donor and yields ability-only crystal
+PASS reserve separate from ordinary stats and combat only
+PASS ancestry persists and high-water rises with training
+PASS ancestry cannot be installed twice
+PASS legacy known crystal can be classified but arbitrary name cannot
+PASS reload preserves reserve and one-use flag
+PASS manual challenge pins family and keeps ordinary dungeon state untouched
+PASS challenge disallows mutation and cannot retarget
+PASS cancellation awards nothing
+PASS real shared combat step resolves three victorious challenges and targeted first guarantee
+PASS ordinary dungeon gold/cores/HP/floor/XP/items/time unchanged after challenge
+PASS failed challenge reward write leaves protection and win count unchanged
+PASS background lifecycle cancels challenge, including without resolved win
+PASS training powder cannot generate combat charge
+PASS actual normal fighter rewards generate charge, not installed resonance
+PASS rare material is separate and only normal floors 101–200
+PASS matched discipline only increases actual calculated hit
+PASS same-generation spectrum creates combat charge separately; installed resonance excluded
+PASS apply separate charge to matching generation in one commit; consumed charge not replayable
+PASS actual normal combat farms band 81 for structural component
+PASS actual normal combat farms band 86 for structural component
+PASS actual normal combat farms band 91 for structural component
+PASS actual push from late-game fixture clears F100 and earns one entitlement
+PASS real earned components reconstruct without sacrificing T1 main
+PASS actual standby combat trains Tier II to +15 with normal XP and SP
+PASS synthesis via merchant and actual SP works; lifetime gate enforced
+LATE FIXTURE SAMPLE {"kills":1324,"time":4601.399999998006,"gold":310829,"level":15,"sp":20}
+PASS seeded 120s actual online/offline state parity including protection
+PASS offline catchup cannot replay components
+PASS offline failed commit preserves v3 checkpoint exact bytes
+PASS Tier II tab renders actual markup and separate controls
+PASS v3 save cannot be silently opened as v2
+PASS v3 malformed lifetime and resonance fail closed
+SYNTHETIC FULL-CAP FORECAST Sword [{"grade":0,"t2OverSame":"8.97","t2OverDeity":"0.22"},{"grade":1,"t2OverSame":"7.65","t2OverDeity":"0.40"},{"grade":2,"t2OverSame":"6.37","t2OverDeity":"0.62"},{"grade":3,"t2OverSame":"5.75","t2OverDeity":"0.85"},{"grade":4,"t2OverSame":"4.94","t2OverDeity":"1.16"}]
+SYNTHETIC FULL-CAP FORECAST Hammer [{"grade":0,"t2OverSame":"8.57","t2OverDeity":"0.22"},{"grade":1,"t2OverSame":"7.45","t2OverDeity":"0.40"},{"grade":2,"t2OverSame":"6.29","t2OverDeity":"0.62"},{"grade":3,"t2OverSame":"5.73","t2OverDeity":"0.86"},{"grade":4,"t2OverSame":"4.95","t2OverDeity":"1.17"}]
+SYNTHETIC FULL-CAP FORECAST Bracelet [{"grade":0,"t2OverSame":"8.92","t2OverDeity":"0.22"},{"grade":1,"t2OverSame":"7.65","t2OverDeity":"0.41"},{"grade":2,"t2OverSame":"6.39","t2OverDeity":"0.62"},{"grade":3,"t2OverSame":"5.73","t2OverDeity":"0.85"},{"grade":4,"t2OverSame":"4.97","t2OverDeity":"1.17"}]
+PASS actual F100 offline victory and one-time entitlement exactly match online state
+PASS prestige preserves component discovery, redeemed entitlement and physical T2 identity
+PASS actual defeat in weak build never advances signature protection
+PASS legacy exact-name weapon crystal without category can opt in safely
+TIER F 75 passed, 0 failed

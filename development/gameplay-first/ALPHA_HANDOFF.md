@@ -35,3 +35,6 @@ Continue Everforge gameplay-first Phase 04B from this branch. Read START_HERE, R
 
 ## 04A-R resume
 Read [phase-04a-r/RECONCILED_DESIGN.md](phase-04a-r/RECONCILED_DESIGN.md) before starting 04C. First signature entitlement + distributed structural parts preferred over direct first root; first-copy protection and targeted repeat challenge; same-generation resonance optional and Tier I ordinary donors useful. No numeric tuning inferred; approval of structural contract required, then 04C1 controlled prototype / 04C2 explicitly approved playable source+balance configuration. 32 design-only checks passed, no changes to latest Phase04B runtime. Preserve all release blockers.
+
+## 04F superseding development handoff
+Verified candidate phase-04f/index.html. Phase04C1/C2/D/E/F snapshots, design, formulas, schema, tests and logs preserved. Tier II acquisition and optional three power lanes integrated in development; existing main/production unchanged. Proceed Phase05 hybrid family design, then 06 armor/accessories, 07 abilities, 08 enemies, 09 companions, 10 collection/economy/endgame, 11 playable alpha verification. Physical iPhone/PWA, actual quota/concurrent locks, full real progression/economy and source/rollback gates must still be closed.
