@@ -1,0 +1,48 @@
+/* Isolated engine tests; usage: node foundation_engine.cjs path/to/index.html
+ * Real JS engine with fake localStorage and no DOM/layout claims. */
+const fs=require('node:fs'),vm=require('node:vm');
+const html=fs.readFileSync(process.argv[2],'utf8'),src=html.split('<script>')[1].split('</script>')[0];
+const end=src.lastIndexOf('render();catchup(away);save();');
+if(end<0)throw Error('Unknown runtime bootstrap');
+new vm.Script(src);
+let store=new Map(),failure=false, report=false;
+const cx=vm.createContext({console,localStorage:{getItem:k=>store.get(k)||null,setItem(k,v){if(failure&&k==='everforge01')throw Error('injected quota failure');store.set(k,v)}},Date,Blob,URL,confirm:()=>true,alert(){},setInterval(){},setTimeout(){},window:{addEventListener(){}},document:{hidden:false,addEventListener(){},getElementById:id=>id==='offlineReport'?{}:id==='offlineDialog'?{showModal(){report=true}}:null},location:{protocol:'http:'},fetch:async()=>({ok:true,json:async()=>({version:'0.4.3',revision:0})})});
+const ev=x=>vm.runInContext(x,cx);
+ev(src.slice(0,end));ev('render=()=>{}');
+let pass=0,fail=0,findings=0;const check=(name,expr)=>{try{if(!ev(expr))throw Error('false');pass++;console.log('PASS '+name)}catch(e){fail++;console.log('FAIL '+name+': '+e.message)}};
+const finding=(name,expr)=>{if(ev(expr)){findings++;console.log('REPRODUCED '+name)}else console.log('NOT REPRODUCED '+name)};
+(async()=>{
+check('JavaScript syntax and initialization','s.version===2 && !s.chosen');
+ev('choose("Sword")');check('Choose starter preserves save key','s.chosen && JSON.parse(localStorage.getItem("everforge01")).items[0].family==="Sword"');
+ev('s.running=true; let seed=71;Math.random=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};for(let n=0;n<1500;n++)tick(.2);s.running=false');
+check('Seeded combat grants kills, gold and XP','s.kills>0 && s.gold>50 && (s.items[0].xp>0||s.items[0].level>0)');
+check('Combat analytics records time','s.efficiency.runMs>0');
+ev('s.cleared=5;s.floor=6;s.running=false;farm(3);s.running=false');check('Cleared floor farming','s.floor===3 && s.mode==="farm"');
+ev('farm(6)');check('Uncleared floor blocked','s.floor===3 && !s.running');
+ev('push();s.running=false');check('Push resumes next frontier','s.floor===6 && s.mode==="push"');
+ev('s=fresh("Sword");s.chosen=true;s.items[0].sp=4;s.materials.Ore=4;synth("Ore",2)');
+check('Synthesis exact resources and stats','s.items[0].sp===2 && s.materials.Ore===2 && stat(s.items[0],"Attack")===4');
+ev('s.items[0].level=5;s.items[0].stats.Smash=12;s.gold=500;s.cores=1;evolve(0)');check('Evolution charges original cost and locks discipline','s.items[0].grade===1 && s.items[0].identity==="Smash" && s.items[0].level===0 && s.gold===250 && s.cores===0');
+ev('s.items.push(Object.assign(item("Donor","weapon","Sword"),{level:5,stats:{Attack:20}}));s.selected=3');
+check('Eligible donor permitted','canDonor(3)');check('Equipped donor blocked','!canDonor(0)');
+ev('spectrum(3)');check('Donor consumed, crystal retained','s.items.length===3 && s.crystals.length===1');
+ev('s.selected=0;s.items[0].sp=5;transfer(0,"Attack")');check('Crystal transferred and exact capacity charged','s.crystals.length===0 && s.items[0].sp===4 && stat(s.items[0],"Attack")>4');
+ev('s.gold=321;s.running=false;save();s=JSON.parse(localStorage.getItem("everforge01"))');check('Saved JSON round trip retains progression','s.gold===321 && s.items[0].grade===1');
+ev('s=fresh("Hammer");s.chosen=true;s.cleared=3;s.floor=1;s.mode="farm";s.running=true;s.items[0].stats.Attack=30;catchup(Date.now()-120000)');
+check('Offline simulates same combat engine','s.kills>0 && s.efficiency.runMs>=119000 && s.efficiency.runMs<=121000');
+check('Offline report invoked',String(report));
+ev('s.running=false;let t=s.time;catchup(Date.now()-120000)');check('Paused offline no progress','s.time===t');
+ev('s=fresh("Bracelet");s.chosen=true;s.gold=777;delete s.efficiency;s=migrate(s)');check('Synthetic pre-analytics migration preserves gold and gear','s.gold===777 && s.items[0].family==="Bracelet" && s.efficiency.schema===1 && !s.efficiency.complete');
+ev('s=fresh("Sword");s.chosen=true;s.cleared=20;s.floor=21;s.gold=1000;s.items[0].sp=10;s.materials.Ore=10;save()');check('Prestige succeeds','performPrestige()');
+check('Prestige retains resources and gear','s.gold===1000 && s.items[0].sp===10 && s.prestige.count===1 && !s.running && s.prestige.relics>0');
+check('Prestige backup preserves frontier','JSON.parse(localStorage.getItem("everforge01-preprestige")).cleared===20');
+ev('s=fresh("Sword");s.chosen=true;s.items[0].sp=5;s.materials.Ore=5;save()');failure=true;ev('synth("Ore",1)');
+finding('Synthesis mutates memory despite failed save','s.items[0].sp===4 && JSON.parse(localStorage.getItem("everforge01")).items[0].sp===5');
+failure=false;ev('s=fresh("Sword");s.chosen=true;s.items.push(Object.assign(item("Donor","weapon","Sword"),{level:5,stats:{Attack:20}}));save()');failure=true;ev('spectrum(3)');
+finding('Spectrumization consumes donor despite failed save','s.items.length===3 && JSON.parse(localStorage.getItem("everforge01")).items.length===4');
+failure=false;ev('s=fresh("Sword");s.chosen=true;s.items[0].sp=5;s.crystals=[{name:"Donor",cat:"weapon",stats:{Attack:7},abilities:{}}];save()');failure=true;ev('transfer(0,"Attack")');
+finding('Crystal transfer mutates despite failed save','s.crystals.length===0 && JSON.parse(localStorage.getItem("everforge01")).crystals.length===1');
+failure=false;ev('s=fresh("Sword");s.chosen=true;s.cleared=20;s.floor=21;save()');failure=true;check('Prestige cancels on storage failure','performPrestige()===false && s.cleared===20 && s.prestige.count===0');
+failure=false;await ev('checkUpdate()');check('Current version not offered as update','!updateReady');
+console.log('Summary: '+pass+' passed, '+fail+' failed, '+findings+' reproduced defects.');process.exitCode=fail?1:0;
+})().catch(e=>{console.error(e);process.exitCode=1});
