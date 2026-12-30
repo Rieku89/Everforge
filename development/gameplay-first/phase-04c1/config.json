@@ -1,0 +1,220 @@
+{
+  "live": false,
+  "activationFloor": 80,
+  "fee": 12000,
+  "firstChance": 0.03,
+  "firstThreshold": 40,
+  "repeatChance": 0.008,
+  "repeatThreshold": 150,
+  "bands": [
+    [
+      81,
+      85
+    ],
+    [
+      86,
+      89
+    ],
+    [
+      91,
+      99
+    ]
+  ],
+  "roots": {
+    "Sword": [
+      {
+        "id": "EF-CMP-T2-S-01",
+        "name": "Aethersteel Point",
+        "slot": "structuralA",
+        "sourceClass": "regional-normal"
+      },
+      {
+        "id": "EF-CMP-T2-S-02",
+        "name": "Aethersteel Spine",
+        "slot": "structuralB",
+        "sourceClass": "separate-floor"
+      },
+      {
+        "id": "EF-CMP-T2-S-03",
+        "name": "Aethersteel Heel",
+        "slot": "structuralC",
+        "sourceClass": "upper-regional-or-elite"
+      },
+      {
+        "id": "EF-CMP-T2-S-04",
+        "name": "Harmonic Hilt",
+        "slot": "signature",
+        "sourceClass": "Hollow Monarch"
+      }
+    ],
+    "Hammer": [
+      {
+        "id": "EF-CMP-T2-H-01",
+        "name": "Gravimetal Striking Face",
+        "slot": "structuralA",
+        "sourceClass": "regional-normal"
+      },
+      {
+        "id": "EF-CMP-T2-H-02",
+        "name": "Gravimetal Counterweight",
+        "slot": "structuralB",
+        "sourceClass": "separate-floor"
+      },
+      {
+        "id": "EF-CMP-T2-H-03",
+        "name": "Shockbound Haft",
+        "slot": "structuralC",
+        "sourceClass": "upper-regional-or-elite"
+      },
+      {
+        "id": "EF-CMP-T2-H-04",
+        "name": "Harmonic Keystone",
+        "slot": "signature",
+        "sourceClass": "Hollow Monarch"
+      }
+    ],
+    "Bracelet": [
+      {
+        "id": "EF-CMP-T2-B-01",
+        "name": "Auralith Outer Arc",
+        "slot": "structuralA",
+        "sourceClass": "regional-normal"
+      },
+      {
+        "id": "EF-CMP-T2-B-02",
+        "name": "Auralith Inner Arc",
+        "slot": "structuralB",
+        "sourceClass": "separate-floor"
+      },
+      {
+        "id": "EF-CMP-T2-B-03",
+        "name": "Inscribed Conduit",
+        "slot": "structuralC",
+        "sourceClass": "upper-regional-or-elite"
+      },
+      {
+        "id": "EF-CMP-T2-B-04",
+        "name": "Harmonic Core",
+        "slot": "signature",
+        "sourceClass": "Hollow Monarch"
+      }
+    ]
+  },
+  "names": {
+    "weapon.t2.sword.base.g00": "Resonant Blade",
+    "weapon.t2.sword.smash.g01": "Strata Edge",
+    "weapon.t2.sword.smash.g02": "Keystone Cleaver",
+    "weapon.t2.sword.smash.g03": "Gravestone Edge",
+    "weapon.t2.sword.smash.g04": "Pillar of Sundering",
+    "weapon.t2.sword.beast.g01": "Marrowblade",
+    "weapon.t2.sword.beast.g02": "Chitin Reaver",
+    "weapon.t2.sword.beast.g03": "Thornblood Saber",
+    "weapon.t2.sword.beast.g04": "Heart of the Hunt",
+    "weapon.t2.sword.exorcism.g01": "Echofoil",
+    "weapon.t2.sword.exorcism.g02": "Vesper Needle",
+    "weapon.t2.sword.exorcism.g03": "Dirgeglass",
+    "weapon.t2.sword.exorcism.g04": "Oath of Silence",
+    "weapon.t2.hammer.base.g00": "Resonant Mallet",
+    "weapon.t2.hammer.smash.g01": "Pressure Maul",
+    "weapon.t2.hammer.smash.g02": "Keystone Ram",
+    "weapon.t2.hammer.smash.g03": "Mantle Hammer",
+    "weapon.t2.hammer.smash.g04": "The Deep Foundation",
+    "weapon.t2.hammer.beast.g01": "Marrowknock",
+    "weapon.t2.hammer.beast.g02": "Carapace Maul",
+    "weapon.t2.hammer.beast.g03": "Briarback Crusher",
+    "weapon.t2.hammer.beast.g04": "Heart of the Herd",
+    "weapon.t2.hammer.exorcism.g01": "Echo Bell",
+    "weapon.t2.hammer.exorcism.g02": "Vesper Mace",
+    "weapon.t2.hammer.exorcism.g03": "Dirge Reliquary",
+    "weapon.t2.hammer.exorcism.g04": "The Quiet Chime",
+    "weapon.t2.bracelet.base.g00": "Resonant Cuff",
+    "weapon.t2.bracelet.smash.g01": "Pressure Loop",
+    "weapon.t2.bracelet.smash.g02": "Keystone Bind",
+    "weapon.t2.bracelet.smash.g03": "Mantle Circuit",
+    "weapon.t2.bracelet.smash.g04": "Foundation Seal",
+    "weapon.t2.bracelet.beast.g01": "Marrow Loop",
+    "weapon.t2.bracelet.beast.g02": "Carapace Weave",
+    "weapon.t2.bracelet.beast.g03": "Briarheart Coil",
+    "weapon.t2.bracelet.beast.g04": "Heart of the Wild",
+    "weapon.t2.bracelet.exorcism.g01": "Echo Thread",
+    "weapon.t2.bracelet.exorcism.g02": "Vesper Loop",
+    "weapon.t2.bracelet.exorcism.g03": "Dirge Prism",
+    "weapon.t2.bracelet.exorcism.g04": "Seal of Silence"
+  },
+  "grades": [
+    [
+      20,
+      260,
+      2.8,
+      6,
+      140,
+      0
+    ],
+    [
+      25,
+      440,
+      4,
+      7,
+      230,
+      0.2
+    ],
+    [
+      30,
+      680,
+      5.5,
+      8,
+      350,
+      0.35
+    ],
+    [
+      35,
+      970,
+      7,
+      9,
+      500,
+      0.5
+    ],
+    [
+      40,
+      1300,
+      9,
+      10,
+      700,
+      0.65
+    ]
+  ],
+  "gates": [
+    [
+      120,
+      15,
+      100,
+      60,
+      10000,
+      4
+    ],
+    [
+      140,
+      20,
+      200,
+      120,
+      30000,
+      6
+    ],
+    [
+      170,
+      25,
+      350,
+      220,
+      90000,
+      10
+    ],
+    [
+      200,
+      30,
+      550,
+      350,
+      250000,
+      16
+    ]
+  ]
+}
