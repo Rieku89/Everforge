@@ -1,0 +1,85 @@
+BASELINE
+PASS JavaScript syntax and initialization
+PASS Choose starter preserves save key
+PASS Seeded combat grants kills, gold and XP
+PASS Combat analytics records time
+PASS Cleared floor farming
+PASS Uncleared floor blocked
+PASS Push resumes next frontier
+PASS Synthesis exact resources and stats
+PASS Evolution charges original cost and locks discipline
+PASS Eligible donor permitted
+PASS Equipped donor blocked
+PASS Donor consumed, crystal retained
+PASS Crystal transferred and exact capacity charged
+PASS Saved JSON round trip retains progression
+PASS Offline simulates same combat engine
+PASS Offline report invoked
+PASS Paused offline no progress
+PASS Synthetic pre-analytics migration preserves gold and gear
+PASS Prestige succeeds
+PASS Prestige retains resources and gear
+PASS Prestige backup preserves frontier
+REPRODUCED Synthesis mutates memory despite failed save
+REPRODUCED Spectrumization consumes donor despite failed save
+REPRODUCED Crystal transfer mutates despite failed save
+PASS Prestige cancels on storage failure
+PASS Current version not offered as update
+Summary: 23 passed, 0 failed, 3 reproduced defects.
+
+CANDIDATE
+PASS JavaScript syntax and initialization
+PASS Choose starter preserves save key
+PASS Seeded combat grants kills, gold and XP
+PASS Combat analytics records time
+PASS Cleared floor farming
+PASS Uncleared floor blocked
+PASS Push resumes next frontier
+PASS Synthesis exact resources and stats
+PASS Evolution charges original cost and locks discipline
+PASS Eligible donor permitted
+PASS Equipped donor blocked
+PASS Donor consumed, crystal retained
+PASS Crystal transferred and exact capacity charged
+PASS Saved JSON round trip retains progression
+PASS Offline simulates same combat engine
+PASS Offline report invoked
+PASS Paused offline no progress
+PASS Synthetic pre-analytics migration preserves gold and gear
+PASS Prestige succeeds
+PASS Prestige retains resources and gear
+PASS Prestige backup preserves frontier
+NOT REPRODUCED Synthesis mutates memory despite failed save
+NOT REPRODUCED Spectrumization consumes donor despite failed save
+NOT REPRODUCED Crystal transfer mutates despite failed save
+PASS Prestige cancels on storage failure
+PASS Current version not offered as update
+Summary: 23 passed, 0 failed, 0 reproduced defects.
+
+CANDIDATE TRANSACTION ASSERTIONS
+PASS Synthesis returns failure on storage error
+PASS Synthesis rolls back the complete serialized state
+PASS Synthesis keeps last persisted save intact
+PASS Synthesis displays a cancellation alert
+PASS Synthesis successfully retries
+PASS Synthesis applies original amounts exactly once
+PASS Synthesis saves resulting state
+PASS Spectrumization returns failure on storage error
+PASS Spectrumization rolls back the complete serialized state
+PASS Spectrumization keeps last persisted save intact
+PASS Spectrumization displays a cancellation alert
+PASS Spectrumization successfully retries
+PASS Spectrumization applies original amounts exactly once
+PASS Spectrumization saves resulting state
+PASS Crystal transfer returns failure on storage error
+PASS Crystal transfer rolls back the complete serialized state
+PASS Crystal transfer keeps last persisted save intact
+PASS Crystal transfer displays a cancellation alert
+PASS Crystal transfer successfully retries
+PASS Crystal transfer applies original amounts exactly once
+PASS Crystal transfer saves resulting state
+PASS Consumed crystal cannot be transferred again
+PASS Equipped donor rejected with no state mutation
+Summary: 23 passed, 0 failed.
+
+CHROMIUM SMOKE: BLOCKED BEFORE RUN — /usr/lib/chromium/chromium not found.
