@@ -1,0 +1,175 @@
+PASS Only hypothetical weapon rows extended, armor and accessories remain 0–4
+PASS Ethereal proposed values monotonic and level/XP/SP finite
+PASS Ethereal gate attainable within previous grade caps and floor range
+PASS Ethereal ability and donor percentage ceilings stable
+PASS Ethereal faster grade not activated as evolution in test fixture
+PASS Mythical proposed values monotonic and level/XP/SP finite
+PASS Mythical gate attainable within previous grade caps and floor range
+PASS Mythical ability and donor percentage ceilings stable
+PASS Mythical faster grade not activated as evolution in test fixture
+PASS Legendary proposed values monotonic and level/XP/SP finite
+PASS Legendary gate attainable within previous grade caps and floor range
+PASS Legendary ability and donor percentage ceilings stable
+PASS Legendary faster grade not activated as evolution in test fixture
+PASS Deity proposed values monotonic and level/XP/SP finite
+PASS Deity gate attainable within previous grade caps and floor range
+PASS Deity ability and donor percentage ceilings stable
+PASS Deity faster grade not activated as evolution in test fixture
+PASS Grade 0→1 gate funded by earned SP without donors
+LEDGER {"from":0,"to":1,"levelXP":2324,"earnedSP":15,"ore":0,"specMats":4,"spRemaining":11,"attack":5,"spec":12,"gateGold":250,"cores":1,"lifetimeFloor":0}
+PASS Grade 1→2 gate funded by earned SP without donors
+LEDGER {"from":1,"to":2,"levelXP":9730,"earnedSP":32,"ore":0,"specMats":0,"spRemaining":43,"attack":13,"spec":12,"gateGold":750,"cores":1,"lifetimeFloor":0}
+PASS Grade 2→3 gate funded by earned SP without donors
+LEDGER {"from":2,"to":3,"levelXP":58658,"earnedSP":75,"ore":31,"specMats":16,"spRemaining":71,"attack":90,"spec":60,"gateGold":1500,"cores":2,"lifetimeFloor":0}
+PASS Grade 3→4 gate funded by earned SP without donors
+LEDGER {"from":3,"to":4,"levelXP":164640,"earnedSP":120,"ore":0,"specMats":14,"spRemaining":177,"attack":110,"spec":102,"gateGold":5000,"cores":4,"lifetimeFloor":60}
+PASS Grade 4→5 gate funded by earned SP without donors
+LEDGER {"from":4,"to":5,"levelXP":395323,"earnedSP":175,"ore":33,"specMats":26,"spRemaining":293,"attack":201,"spec":180,"gateGold":15000,"cores":6,"lifetimeFloor":90}
+PASS Grade 5→6 gate funded by earned SP without donors
+LEDGER {"from":5,"to":6,"levelXP":850898,"earnedSP":240,"ore":45,"specMats":34,"spRemaining":454,"attack":321,"spec":282,"gateGold":50000,"cores":10,"lifetimeFloor":120}
+PASS Grade 6→7 gate funded by earned SP without donors
+LEDGER {"from":6,"to":7,"levelXP":1683278,"earnedSP":315,"ore":52,"specMats":40,"spRemaining":677,"attack":460,"spec":402,"gateGold":150000,"cores":15,"lifetimeFloor":150}
+PASS Grade 7→8 gate funded by earned SP without donors
+LEDGER {"from":7,"to":8,"levelXP":3186544,"earnedSP":400,"ore":75,"specMats":66,"spRemaining":936,"attack":650,"spec":600,"gateGold":450000,"cores":20,"lifetimeFloor":180}
+LEDGER TOTAL {"totalXP":6351395,"totalGold":672500,"totalCore":59,"totalOre":236,"totalSpecMats":200,"unusedSP":936,"merchantMaterialsGold":5232,"merchantCoreGold":8850}
+PASS Grade 4 moderate at F90 nine finite combat forecasts
+FORECAST {"grade":4,"floor":90,"profile":"moderate","results":[{"family":"Sword","identity":"Smash","dps":2821,"worstNet":314,"normalSurvive":true,"bossSec":8,"bossSurvive":true,"bossNet":1340},{"family":"Sword","identity":"Beast","dps":2842,"worstNet":314,"normalSurvive":true,"bossSec":11,"bossSurvive":true,"bossNet":1288},{"family":"Sword","identity":"Exorcism","dps":2821,"worstNet":325,"normalSurvive":true,"bossSec":11,"bossSurvive":true,"bossNet":1288},{"family":"Hammer","identity":"Smash","dps":1814,"worstNet":314,"normalSurvive":true,"bossSec":11,"bossSurvive":true,"bossNet":1298},{"family":"Hammer","identity":"Beast","dps":1809,"worstNet":314,"normalSurvive":true,"bossSec":16,"bossSurvive":true,"bossNet":1225},{"family":"Hammer","identity":"Exorcism","dps":1796,"worstNet":325,"normalSurvive":true,"bossSec":16,"bossSurvive":true,"bossNet":1225},{"family":"Bracelet","identity":"Smash","dps":2382,"worstNet":314,"normalSurvive":true,"bossSec":10,"bossSurvive":true,"bossNet":1319},{"family":"Bracelet","identity":"Beast","dps":2399,"worstNet":314,"normalSurvive":true,"bossSec":14,"bossSurvive":true,"bossNet":1267},{"family":"Bracelet","identity":"Exorcism","dps":2405,"worstNet":325,"normalSurvive":true,"bossSec":14,"bossSurvive":true,"bossNet":1267}]}
+FARM {"grade":4,"profile":"moderate","family":"Sword","identity":"Smash","floor":90,"endFloor":90,"hp":1019,"maxHP":1003,"kills":128,"defeats":0,"ms":600000,"goldHour":836394,"primaryMasteryHour":1325634,"materialsHour":4224,"qualified":true,"running":true}
+PASS Grade 4 moderate Sword F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"moderate","family":"Sword","identity":"Smash","floor":90,"outcome":"cleared","seconds":8.8,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+PASS Grade 4 moderate Sword F90 actual isolated boss integrity
+FARM {"grade":4,"profile":"moderate","family":"Hammer","identity":"Beast","floor":90,"endFloor":90,"hp":1000,"maxHP":1003,"kills":92,"defeats":0,"ms":600000,"goldHour":603354,"primaryMasteryHour":954036,"materialsHour":3048,"qualified":true,"running":true}
+PASS Grade 4 moderate Hammer F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"moderate","family":"Hammer","identity":"Beast","floor":90,"outcome":"cleared","seconds":16.4,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+PASS Grade 4 moderate Hammer F90 actual isolated boss integrity
+FARM {"grade":4,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":90,"endFloor":90,"hp":1019,"maxHP":1003,"kills":111,"defeats":0,"ms":600000,"goldHour":725862,"primaryMasteryHour":1149348,"materialsHour":3636,"qualified":true,"running":true}
+PASS Grade 4 moderate Bracelet F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":90,"outcome":"cleared","seconds":13.8,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+PASS Grade 4 moderate Bracelet F90 actual isolated boss integrity
+PASS Grade 4 developed at F90 nine finite combat forecasts
+FORECAST {"grade":4,"floor":90,"profile":"developed","results":[{"family":"Sword","identity":"Smash","dps":16432,"worstNet":392,"normalSurvive":true,"bossSec":1,"bossSurvive":true,"bossNet":1485},{"family":"Sword","identity":"Beast","dps":16552,"worstNet":392,"normalSurvive":true,"bossSec":2,"bossSurvive":true,"bossNet":1455},{"family":"Sword","identity":"Exorcism","dps":16432,"worstNet":403,"normalSurvive":true,"bossSec":2,"bossSurvive":true,"bossNet":1455},{"family":"Hammer","identity":"Smash","dps":10357,"worstNet":392,"normalSurvive":true,"bossSec":2,"bossSurvive":true,"bossNet":1485},{"family":"Hammer","identity":"Beast","dps":10355,"worstNet":392,"normalSurvive":true,"bossSec":2,"bossSurvive":true,"bossNet":1473},{"family":"Hammer","identity":"Exorcism","dps":10283,"worstNet":403,"normalSurvive":true,"bossSec":2,"bossSurvive":true,"bossNet":1473},{"family":"Bracelet","identity":"Smash","dps":13660,"worstNet":392,"normalSurvive":true,"bossSec":1,"bossSurvive":true,"bossNet":1485},{"family":"Bracelet","identity":"Beast","dps":13755,"worstNet":392,"normalSurvive":true,"bossSec":3,"bossSurvive":true,"bossNet":1455},{"family":"Bracelet","identity":"Exorcism","dps":13756,"worstNet":403,"normalSurvive":true,"bossSec":3,"bossSurvive":true,"bossNet":1455}]}
+FARM {"grade":4,"profile":"developed","family":"Sword","identity":"Smash","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":177,"defeats":0,"ms":600000,"goldHour":1903662,"primaryMasteryHour":2964348,"materialsHour":9216,"qualified":true,"running":true}
+PASS Grade 4 developed Sword F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"developed","family":"Sword","identity":"Smash","floor":90,"outcome":"cleared","seconds":1.2,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 4 developed Sword F90 actual isolated boss integrity
+FARM {"grade":4,"profile":"developed","family":"Hammer","identity":"Beast","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":150,"defeats":0,"ms":600000,"goldHour":1614024,"primaryMasteryHour":2512518,"materialsHour":7464,"qualified":true,"running":true}
+PASS Grade 4 developed Hammer F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"developed","family":"Hammer","identity":"Beast","floor":90,"outcome":"cleared","seconds":1.8,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 4 developed Hammer F90 actual isolated boss integrity
+FARM {"grade":4,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":167,"defeats":0,"ms":600000,"goldHour":1795392,"primaryMasteryHour":2795604,"materialsHour":8184,"qualified":true,"running":true}
+PASS Grade 4 developed Bracelet F90 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":4,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":90,"outcome":"cleared","seconds":2.8,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 4 developed Bracelet F90 actual isolated boss integrity
+PASS Grade 5 moderate at F120 nine finite combat forecasts
+FORECAST {"grade":5,"floor":120,"profile":"moderate","results":[{"family":"Sword","identity":"Smash","dps":4005,"worstNet":1052,"normalSurvive":true,"bossSec":45,"bossSurvive":true,"bossNet":6673},{"family":"Sword","identity":"Beast","dps":4023,"worstNet":1052,"normalSurvive":true,"bossSec":45,"bossSurvive":true,"bossNet":6673},{"family":"Sword","identity":"Exorcism","dps":4005,"worstNet":1102,"normalSurvive":true,"bossSec":31,"bossSurvive":true,"bossNet":7019},{"family":"Hammer","identity":"Smash","dps":2573,"worstNet":934,"normalSurvive":true,"bossSec":73,"bossSurvive":true,"bossNet":6001},{"family":"Hammer","identity":"Beast","dps":2558,"worstNet":934,"normalSurvive":true,"bossSec":73,"bossSurvive":true,"bossNet":6001},{"family":"Hammer","identity":"Exorcism","dps":2547,"worstNet":1023,"normalSurvive":true,"bossSec":51,"bossSurvive":true,"bossNet":6539},{"family":"Bracelet","identity":"Smash","dps":3383,"worstNet":1013,"normalSurvive":true,"bossSec":46,"bossSurvive":true,"bossNet":6625},{"family":"Bracelet","identity":"Beast","dps":3397,"worstNet":1013,"normalSurvive":true,"bossSec":46,"bossSurvive":true,"bossNet":6625},{"family":"Bracelet","identity":"Exorcism","dps":3417,"worstNet":1102,"normalSurvive":true,"bossSec":34,"bossSurvive":true,"bossNet":6923}]}
+FARM {"grade":5,"profile":"moderate","family":"Sword","identity":"Smash","floor":120,"endFloor":120,"hp":1023,"maxHP":1003,"kills":58,"defeats":0,"ms":600000,"goldHour":1241490,"primaryMasteryHour":1857066,"materialsHour":2052,"qualified":true,"running":true}
+PASS Grade 5 moderate Sword F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"moderate","family":"Sword","identity":"Smash","floor":120,"outcome":"cleared","seconds":44.8,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+PASS Grade 5 moderate Sword F120 actual isolated boss integrity
+FARM {"grade":5,"profile":"moderate","family":"Hammer","identity":"Beast","floor":120,"endFloor":120,"hp":1019,"maxHP":1003,"kills":41,"defeats":0,"ms":600000,"goldHour":853836,"primaryMasteryHour":1291230,"materialsHour":1392,"qualified":true,"running":true}
+PASS Grade 5 moderate Hammer F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"moderate","family":"Hammer","identity":"Beast","floor":120,"outcome":"cleared","seconds":72.8,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+PASS Grade 5 moderate Hammer F120 actual isolated boss integrity
+FARM {"grade":5,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":120,"endFloor":120,"hp":1023,"maxHP":1003,"kills":48,"defeats":0,"ms":600000,"goldHour":1008486,"primaryMasteryHour":1520034,"materialsHour":1758,"qualified":true,"running":true}
+PASS Grade 5 moderate Bracelet F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":120,"outcome":"cleared","seconds":35.6,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+PASS Grade 5 moderate Bracelet F120 actual isolated boss integrity
+PASS Grade 5 developed at F120 nine finite combat forecasts
+FORECAST {"grade":5,"floor":120,"profile":"developed","results":[{"family":"Sword","identity":"Smash","dps":22785,"worstNet":1213,"normalSurvive":true,"bossSec":5,"bossSurvive":true,"bossNet":7838},{"family":"Sword","identity":"Beast","dps":22859,"worstNet":1213,"normalSurvive":true,"bossSec":5,"bossSurvive":true,"bossNet":7838},{"family":"Sword","identity":"Exorcism","dps":22785,"worstNet":1258,"normalSurvive":true,"bossSec":4,"bossSurvive":true,"bossNet":7850},{"family":"Hammer","identity":"Smash","dps":14351,"worstNet":1213,"normalSurvive":true,"bossSec":9,"bossSurvive":true,"bossNet":7755},{"family":"Hammer","identity":"Beast","dps":14291,"worstNet":1213,"normalSurvive":true,"bossSec":9,"bossSurvive":true,"bossNet":7755},{"family":"Hammer","identity":"Exorcism","dps":14246,"worstNet":1258,"normalSurvive":true,"bossSec":7,"bossSurvive":true,"bossNet":7808},{"family":"Bracelet","identity":"Smash","dps":18945,"worstNet":1247,"normalSurvive":true,"bossSec":5,"bossSurvive":true,"bossNet":7838},{"family":"Bracelet","identity":"Beast","dps":19003,"worstNet":1247,"normalSurvive":true,"bossSec":5,"bossSurvive":true,"bossNet":7838},{"family":"Bracelet","identity":"Exorcism","dps":19081,"worstNet":1258,"normalSurvive":true,"bossSec":5,"bossSurvive":true,"bossNet":7850}]}
+FARM {"grade":5,"profile":"developed","family":"Sword","identity":"Smash","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":137,"defeats":0,"ms":600000,"goldHour":4799652,"primaryMasteryHour":7085502,"materialsHour":7908,"qualified":true,"running":true}
+PASS Grade 5 developed Sword F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"developed","family":"Sword","identity":"Smash","floor":120,"outcome":"cleared","seconds":5.4,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 5 developed Sword F120 actual isolated boss integrity
+FARM {"grade":5,"profile":"developed","family":"Hammer","identity":"Beast","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":116,"defeats":0,"ms":600000,"goldHour":4058382,"primaryMasteryHour":5990142,"materialsHour":6450,"qualified":true,"running":true}
+PASS Grade 5 developed Hammer F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"developed","family":"Hammer","identity":"Beast","floor":120,"outcome":"cleared","seconds":9,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 5 developed Hammer F120 actual isolated boss integrity
+FARM {"grade":5,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":135,"defeats":0,"ms":600000,"goldHour":4673652,"primaryMasteryHour":6938388,"materialsHour":7896,"qualified":true,"running":true}
+PASS Grade 5 developed Bracelet F120 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":5,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":120,"outcome":"cleared","seconds":5.4,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+PASS Grade 5 developed Bracelet F120 actual isolated boss integrity
+PASS Grade 6 moderate at F150 nine finite combat forecasts
+FORECAST {"grade":6,"floor":150,"profile":"moderate","results":[{"family":"Sword","identity":"Smash","dps":5605,"worstNet":3714,"normalSurvive":true,"bossSec":63,"bossSurvive":true,"bossNet":21361},{"family":"Sword","identity":"Beast","dps":5631,"worstNet":3714,"normalSurvive":true,"bossSec":63,"bossSurvive":true,"bossNet":21361},{"family":"Sword","identity":"Exorcism","dps":5605,"worstNet":3995,"normalSurvive":true,"bossSec":91,"bossSurvive":true,"bossNet":20037},{"family":"Hammer","identity":"Smash","dps":3595,"worstNet":2992,"normalSurvive":true,"bossSec":93,"bossSurvive":true,"bossNet":19953},{"family":"Hammer","identity":"Beast","dps":3575,"worstNet":2992,"normalSurvive":true,"bossSec":93,"bossSurvive":true,"bossNet":19953},{"family":"Hammer","identity":"Exorcism","dps":3559,"worstNet":3543,"normalSurvive":true,"bossSec":129,"bossSurvive":true,"bossNet":18254},{"family":"Bracelet","identity":"Smash","dps":4732,"worstNet":3624,"normalSurvive":true,"bossSec":79,"bossSurvive":true,"bossNet":20610},{"family":"Bracelet","identity":"Beast","dps":4753,"worstNet":3624,"normalSurvive":true,"bossSec":79,"bossSurvive":true,"bossNet":20610},{"family":"Bracelet","identity":"Exorcism","dps":4780,"worstNet":3904,"normalSurvive":true,"bossSec":113,"bossSurvive":true,"bossNet":19004}]}
+FARM {"grade":6,"profile":"moderate","family":"Sword","identity":"Smash","floor":150,"endFloor":150,"hp":939,"maxHP":1003,"kills":23,"defeats":0,"ms":600000,"goldHour":1441698,"primaryMasteryHour":1968516,"materialsHour":954,"qualified":true,"running":true}
+PASS Grade 6 moderate Sword F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"moderate","family":"Sword","identity":"Smash","floor":150,"outcome":"cleared","seconds":67.8,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+PASS Grade 6 moderate Sword F150 actual isolated boss integrity
+FARM {"grade":6,"profile":"moderate","family":"Hammer","identity":"Beast","floor":150,"endFloor":150,"hp":936,"maxHP":1003,"kills":15,"defeats":0,"ms":600000,"goldHour":945882,"primaryMasteryHour":1287048,"materialsHour":462,"qualified":false,"running":true}
+PASS Grade 6 moderate Hammer F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"moderate","family":"Hammer","identity":"Beast","floor":150,"outcome":"cleared","seconds":98.2,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+PASS Grade 6 moderate Hammer F150 actual isolated boss integrity
+FARM {"grade":6,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":150,"endFloor":150,"hp":1019,"maxHP":1003,"kills":16,"defeats":0,"ms":600000,"goldHour":1028106,"primaryMasteryHour":1390818,"materialsHour":522,"qualified":false,"running":true}
+PASS Grade 6 moderate Bracelet F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":150,"outcome":"cleared","seconds":113.2,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+PASS Grade 6 moderate Bracelet F150 actual isolated boss integrity
+PASS Grade 6 developed at F150 nine finite combat forecasts
+FORECAST {"grade":6,"floor":150,"profile":"developed","results":[{"family":"Sword","identity":"Smash","dps":31463,"worstNet":4597,"normalSurvive":true,"bossSec":8,"bossSurvive":true,"bossNet":24515},{"family":"Sword","identity":"Beast","dps":31565,"worstNet":4597,"normalSurvive":true,"bossSec":8,"bossSurvive":true,"bossNet":24515},{"family":"Sword","identity":"Exorcism","dps":31463,"worstNet":4687,"normalSurvive":true,"bossSec":10,"bossSurvive":true,"bossNet":24422},{"family":"Hammer","identity":"Smash","dps":19794,"worstNet":4519,"normalSurvive":true,"bossSec":13,"bossSurvive":true,"bossNet":24271},{"family":"Hammer","identity":"Beast","dps":19712,"worstNet":4519,"normalSurvive":true,"bossSec":13,"bossSurvive":true,"bossNet":24271},{"family":"Hammer","identity":"Exorcism","dps":19650,"worstNet":4609,"normalSurvive":true,"bossSec":14,"bossSurvive":true,"bossNet":24178},{"family":"Bracelet","identity":"Smash","dps":26149,"worstNet":4597,"normalSurvive":true,"bossSec":9,"bossSurvive":true,"bossNet":24434},{"family":"Bracelet","identity":"Beast","dps":26230,"worstNet":4597,"normalSurvive":true,"bossSec":9,"bossSurvive":true,"bossNet":24434},{"family":"Bracelet","identity":"Exorcism","dps":26339,"worstNet":4609,"normalSurvive":true,"bossSec":12,"bossSurvive":true,"bossNet":24259}]}
+FARM {"grade":6,"profile":"developed","family":"Sword","identity":"Smash","floor":150,"endFloor":150,"hp":1178,"maxHP":1147,"kills":88,"defeats":0,"ms":600000,"goldHour":9209220,"primaryMasteryHour":12360822,"materialsHour":5034,"qualified":true,"running":true}
+PASS Grade 6 developed Sword F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"developed","family":"Sword","identity":"Smash","floor":150,"outcome":"cleared","seconds":8.6,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+PASS Grade 6 developed Sword F150 actual isolated boss integrity
+FARM {"grade":6,"profile":"developed","family":"Hammer","identity":"Beast","floor":150,"endFloor":150,"hp":1171,"maxHP":1147,"kills":63,"defeats":0,"ms":600000,"goldHour":6571458,"primaryMasteryHour":8813892,"materialsHour":3210,"qualified":true,"running":true}
+PASS Grade 6 developed Hammer F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"developed","family":"Hammer","identity":"Beast","floor":150,"outcome":"cleared","seconds":12.6,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+PASS Grade 6 developed Hammer F150 actual isolated boss integrity
+FARM {"grade":6,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":150,"endFloor":150,"hp":1111,"maxHP":1147,"kills":76,"defeats":0,"ms":600000,"goldHour":7955382,"primaryMasteryHour":10669482,"materialsHour":4362,"qualified":true,"running":true}
+PASS Grade 6 developed Bracelet F150 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":6,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":150,"outcome":"cleared","seconds":12.2,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+PASS Grade 6 developed Bracelet F150 actual isolated boss integrity
+PASS Grade 7 moderate at F180 nine finite combat forecasts
+FORECAST {"grade":7,"floor":180,"profile":"moderate","results":[{"family":"Sword","identity":"Smash","dps":7833,"worstNet":12588,"normalSurvive":true,"bossSec":221,"bossSurvive":true,"bossNet":95201},{"family":"Sword","identity":"Beast","dps":7869,"worstNet":12588,"normalSurvive":true,"bossSec":324,"bossSurvive":true,"bossNet":83778},{"family":"Sword","identity":"Exorcism","dps":7833,"worstNet":14583,"normalSurvive":true,"bossSec":221,"bossSurvive":true,"bossNet":95201},{"family":"Hammer","identity":"Smash","dps":5018,"worstNet":8221,"normalSurvive":true,"bossSec":322,"bossSurvive":true,"bossNet":84012},{"family":"Hammer","identity":"Beast","dps":4989,"worstNet":8221,"normalSurvive":true,"bossSec":458,"bossSurvive":true,"bossNet":68562},{"family":"Hammer","identity":"Exorcism","dps":4967,"worstNet":11804,"normalSurvive":true,"bossSec":322,"bossSurvive":true,"bossNet":84012},{"family":"Bracelet","identity":"Smash","dps":6610,"worstNet":12191,"normalSurvive":true,"bossSec":241,"bossSurvive":true,"bossNet":92963},{"family":"Bracelet","identity":"Beast","dps":6639,"worstNet":12191,"normalSurvive":true,"bossSec":345,"bossSurvive":true,"bossNet":81317},{"family":"Bracelet","identity":"Exorcism","dps":6677,"worstNet":14259,"normalSurvive":true,"bossSec":241,"bossSurvive":true,"bossNet":92963}]}
+FARM {"grade":7,"profile":"moderate","family":"Sword","identity":"Smash","floor":180,"endFloor":180,"hp":1023,"maxHP":1003,"kills":8,"defeats":0,"ms":600000,"goldHour":1493310,"primaryMasteryHour":1852164,"materialsHour":150,"qualified":false,"running":true}
+PASS Grade 7 moderate Sword F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"moderate","family":"Sword","identity":"Smash","floor":180,"outcome":"cleared","seconds":247.6,"cleared":180,"endFloor":181,"kills":1,"hp":1027,"maxHP":1027,"cores":1}
+PASS Grade 7 moderate Sword F180 actual isolated boss integrity
+FARM {"grade":7,"profile":"moderate","family":"Hammer","identity":"Beast","floor":180,"endFloor":180,"hp":837,"maxHP":1003,"kills":5,"defeats":0,"ms":600000,"goldHour":915546,"primaryMasteryHour":1139514,"materialsHour":120,"qualified":false,"running":true}
+PASS Grade 7 moderate Hammer F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"moderate","family":"Hammer","identity":"Beast","floor":180,"outcome":"cleared","seconds":458.2,"cleared":180,"endFloor":181,"kills":1,"hp":1027,"maxHP":1027,"cores":1}
+PASS Grade 7 moderate Hammer F180 actual isolated boss integrity
+FARM {"grade":7,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":180,"endFloor":180,"hp":842,"maxHP":1003,"kills":7,"defeats":0,"ms":600000,"goldHour":1278888,"primaryMasteryHour":1596000,"materialsHour":240,"qualified":false,"running":true}
+PASS Grade 7 moderate Bracelet F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":180,"outcome":"cleared","seconds":275.4,"cleared":180,"endFloor":181,"kills":1,"hp":1005,"maxHP":1027,"cores":1}
+PASS Grade 7 moderate Bracelet F180 actual isolated boss integrity
+PASS Grade 7 developed at F180 nine finite combat forecasts
+FORECAST {"grade":7,"floor":180,"profile":"developed","results":[{"family":"Sword","identity":"Smash","dps":43535,"worstNet":18471,"normalSurvive":true,"bossSec":27,"bossSurvive":true,"bossNet":119480},{"family":"Sword","identity":"Beast","dps":43675,"worstNet":18471,"normalSurvive":true,"bossSec":34,"bossSurvive":true,"bossNet":118691},{"family":"Sword","identity":"Exorcism","dps":43535,"worstNet":18655,"normalSurvive":true,"bossSec":27,"bossSurvive":true,"bossNet":119480},{"family":"Hammer","identity":"Smash","dps":27361,"worstNet":17782,"normalSurvive":true,"bossSec":39,"bossSurvive":true,"bossNet":118314},{"family":"Hammer","identity":"Beast","dps":27248,"worstNet":17782,"normalSurvive":true,"bossSec":52,"bossSurvive":true,"bossNet":117137},{"family":"Hammer","identity":"Exorcism","dps":27164,"worstNet":18138,"normalSurvive":true,"bossSec":39,"bossSurvive":true,"bossNet":118314},{"family":"Bracelet","identity":"Smash","dps":36168,"worstNet":18299,"normalSurvive":true,"bossSec":29,"bossSurvive":true,"bossNet":119286},{"family":"Bracelet","identity":"Beast","dps":36280,"worstNet":18299,"normalSurvive":true,"bossSec":39,"bossSurvive":true,"bossNet":118303},{"family":"Bracelet","identity":"Exorcism","dps":36429,"worstNet":18483,"normalSurvive":true,"bossSec":29,"bossSurvive":true,"bossNet":119286}]}
+FARM {"grade":7,"profile":"developed","family":"Sword","identity":"Smash","floor":180,"endFloor":180,"hp":1187,"maxHP":1147,"kills":40,"defeats":0,"ms":600000,"goldHour":12639996,"primaryMasteryHour":15365070,"materialsHour":1830,"qualified":true,"running":true}
+PASS Grade 7 developed Sword F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"developed","family":"Sword","identity":"Smash","floor":180,"outcome":"cleared","seconds":28,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+PASS Grade 7 developed Sword F180 actual isolated boss integrity
+FARM {"grade":7,"profile":"developed","family":"Hammer","identity":"Beast","floor":180,"endFloor":180,"hp":1171,"maxHP":1147,"kills":26,"defeats":0,"ms":600000,"goldHour":8029254,"primaryMasteryHour":9803970,"materialsHour":1578,"qualified":true,"running":true}
+PASS Grade 7 developed Hammer F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"developed","family":"Hammer","identity":"Beast","floor":180,"outcome":"cleared","seconds":51.8,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+PASS Grade 7 developed Hammer F180 actual isolated boss integrity
+FARM {"grade":7,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":180,"endFloor":180,"hp":1010,"maxHP":1147,"kills":34,"defeats":0,"ms":600000,"goldHour":10557060,"primaryMasteryHour":12890184,"materialsHour":2040,"qualified":true,"running":true}
+PASS Grade 7 developed Bracelet F180 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":7,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":180,"outcome":"cleared","seconds":32.2,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+PASS Grade 7 developed Bracelet F180 actual isolated boss integrity
+PASS Grade 8 moderate at F200 nine finite combat forecasts
+FORECAST {"grade":8,"floor":200,"profile":"moderate","results":[{"family":"Sword","identity":"Smash","dps":10560,"worstNet":27759,"normalSurvive":true,"bossSec":391,"bossSurvive":true,"bossNet":227116},{"family":"Sword","identity":"Beast","dps":10609,"worstNet":27759,"normalSurvive":true,"bossSec":578,"bossSurvive":true,"bossNet":192333},{"family":"Sword","identity":"Exorcism","dps":10560,"worstNet":35332,"normalSurvive":true,"bossSec":391,"bossSurvive":true,"bossNet":227116},{"family":"Hammer","identity":"Smash","dps":6759,"worstNet":12978,"normalSurvive":true,"bossSec":574,"bossSurvive":true,"bossNet":192717},{"family":"Hammer","identity":"Beast","dps":6720,"worstNet":12978,"normalSurvive":true,"bossSec":823,"bossSurvive":true,"bossNet":146343},{"family":"Hammer","identity":"Exorcism","dps":6691,"worstNet":23864,"normalSurvive":true,"bossSec":574,"bossSurvive":true,"bossNet":192717},{"family":"Bracelet","identity":"Smash","dps":8908,"worstNet":26728,"normalSurvive":true,"bossSec":431,"bossSurvive":true,"bossNet":219638},{"family":"Bracelet","identity":"Beast","dps":8947,"worstNet":26728,"normalSurvive":true,"bossSec":619,"bossSurvive":true,"bossNet":184481},{"family":"Bracelet","identity":"Exorcism","dps":8998,"worstNet":31992,"normalSurvive":true,"bossSec":431,"bossSurvive":true,"bossNet":219638}]}
+FARM {"grade":8,"profile":"moderate","family":"Sword","identity":"Smash","floor":200,"endFloor":200,"hp":1027,"maxHP":1003,"kills":4,"defeats":0,"ms":600000,"goldHour":1627080,"primaryMasteryHour":1907328,"materialsHour":180,"qualified":false,"running":true}
+PASS Grade 8 moderate Sword F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"moderate","family":"Sword","identity":"Smash","floor":200,"outcome":"cleared","seconds":438.4,"cleared":200,"endFloor":200,"kills":1,"hp":1042,"maxHP":1042,"cores":1}
+PASS Grade 8 moderate Sword F200 actual isolated boss integrity
+FARM {"grade":8,"profile":"moderate","family":"Hammer","identity":"Beast","floor":200,"endFloor":200,"hp":1015,"maxHP":1003,"kills":2,"defeats":0,"ms":600000,"goldHour":772944,"primaryMasteryHour":913824,"materialsHour":30,"qualified":false,"running":true}
+PASS Grade 8 moderate Hammer F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"moderate","family":"Hammer","identity":"Beast","floor":200,"outcome":"cleared","seconds":825.2,"cleared":200,"endFloor":200,"kills":1,"hp":926,"maxHP":1042,"cores":1}
+PASS Grade 8 moderate Hammer F200 actual isolated boss integrity
+FARM {"grade":8,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":200,"endFloor":200,"hp":698,"maxHP":1003,"kills":2,"defeats":0,"ms":600000,"goldHour":800370,"primaryMasteryHour":939246,"materialsHour":60,"qualified":false,"running":true}
+PASS Grade 8 moderate Bracelet F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":200,"outcome":"cleared","seconds":488.2,"cleared":200,"endFloor":200,"kills":1,"hp":1042,"maxHP":1042,"cores":1}
+PASS Grade 8 moderate Bracelet F200 actual isolated boss integrity
+PASS Grade 8 developed at F200 nine finite combat forecasts
+FORECAST {"grade":8,"floor":200,"profile":"developed","results":[{"family":"Sword","identity":"Smash","dps":58220,"worstNet":47417,"normalSurvive":true,"bossSec":46,"bossSurvive":true,"bossNet":297959},{"family":"Sword","identity":"Beast","dps":58408,"worstNet":47417,"normalSurvive":true,"bossSec":61,"bossSurvive":true,"bossNet":295675},{"family":"Sword","identity":"Exorcism","dps":58220,"worstNet":48324,"normalSurvive":true,"bossSec":46,"bossSurvive":true,"bossNet":297959},{"family":"Hammer","identity":"Smash","dps":36571,"worstNet":45328,"normalSurvive":true,"bossSec":70,"bossSurvive":true,"bossNet":294388},{"family":"Hammer","identity":"Beast","dps":36420,"worstNet":45328,"normalSurvive":true,"bossSec":91,"bossSurvive":true,"bossNet":290804},{"family":"Hammer","identity":"Exorcism","dps":36307,"worstNet":46533,"normalSurvive":true,"bossSec":70,"bossSurvive":true,"bossNet":294388},{"family":"Bracelet","identity":"Smash","dps":48358,"worstNet":47119,"normalSurvive":true,"bossSec":54,"bossSurvive":true,"bossNet":296985},{"family":"Bracelet","identity":"Beast","dps":48508,"worstNet":47119,"normalSurvive":true,"bossSec":68,"bossSurvive":true,"bossNet":294376},{"family":"Bracelet","identity":"Exorcism","dps":48708,"worstNet":48026,"normalSurvive":true,"bossSec":54,"bossSurvive":true,"bossNet":296985}]}
+FARM {"grade":8,"profile":"developed","family":"Sword","identity":"Smash","floor":200,"endFloor":200,"hp":1190,"maxHP":1147,"kills":23,"defeats":0,"ms":600000,"goldHour":15220614,"primaryMasteryHour":17706954,"materialsHour":1212,"qualified":true,"running":true}
+PASS Grade 8 developed Sword F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"developed","family":"Sword","identity":"Smash","floor":200,"outcome":"cleared","seconds":51.6,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+PASS Grade 8 developed Sword F200 actual isolated boss integrity
+FARM {"grade":8,"profile":"developed","family":"Hammer","identity":"Beast","floor":200,"endFloor":200,"hp":899,"maxHP":1147,"kills":13,"defeats":0,"ms":600000,"goldHour":8636196,"primaryMasteryHour":9996972,"materialsHour":1044,"qualified":false,"running":true}
+PASS Grade 8 developed Hammer F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"developed","family":"Hammer","identity":"Beast","floor":200,"outcome":"cleared","seconds":91.2,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+PASS Grade 8 developed Hammer F200 actual isolated boss integrity
+FARM {"grade":8,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":200,"endFloor":200,"hp":1187,"maxHP":1147,"kills":20,"defeats":0,"ms":600000,"goldHour":13130082,"primaryMasteryHour":15284076,"materialsHour":1212,"qualified":true,"running":true}
+PASS Grade 8 developed Bracelet F200 simulation finite, no invalid floor/HP/gold
+BOSS {"grade":8,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":200,"outcome":"cleared","seconds":60.4,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+PASS Grade 8 developed Bracelet F200 actual isolated boss integrity
+Summary: 95 passed, 0 failed.
