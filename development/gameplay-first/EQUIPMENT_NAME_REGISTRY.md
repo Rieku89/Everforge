@@ -139,3 +139,28 @@ User approved proceeding with recommended independent talisman and brooch slots:
 
 ### Wardrobe concept
 Separate Equipment and Appearance tabs. Cosmetic overrides never affect stats, weight, abilities, set bonuses, combat, rewards or development. Independent per-slot override, default actual appearance, optional hide for suitable slots, preview locked appearances without equipping. Armor cosmetics may cross weights and generations; weapons must retain compatible family/animation silhouette. Accessories may have small icons or optional visible details rather than mandatory sprite layers. Legitimate acquisition/evolution unlocks permanent appearance identity; sale, consumption or spectrumization does not revoke it. Achievement cosmetics are visual only. Saved fashion presets independent of gameplay presets. No paid unlock or currency cost assumed. Stable appearance IDs separate from item instances, validated unlocks, save migration and backup required before implementation. Old saves must not be granted unverified historical unlocks; existing owned equipment may seed unlocks after validation. Art and animation deferred until playable alpha. All UI, visibility, acquisition and preset details draft; no implementation or deployment.
+
+## Cosmetic-exclusive outfits — 20 draft concepts
+| ID | Outfit | Collection | Visual direction |
+|---|---|---|---|
+| EF-COS-01-01 | Hearthside Attire | Civilian/artisan | Linen, embroidery, leather; village clothing |
+| EF-COS-01-02 | The Gilded Artisan | Civilian/artisan | Workshop coat, apron, brass |
+| EF-COS-01-03 | Midnight Merchant | Civilian/artisan | Travel robes, patterned fabrics, jewelry |
+| EF-COS-01-04 | Inkbound Scholar | Civilian/artisan | Academic robes, asymmetrical panels, script |
+| EF-COS-02-01 | Velvet Mourning | Gothic romantic | Burgundy velvet, black lace, silver |
+| EF-COS-02-02 | Nocturne Masquerade | Gothic romantic | Mask, formal clothing, asymmetrical cloak |
+| EF-COS-02-03 | The Withered Rose | Gothic romantic | Dusty rose, thorns, weathered silk |
+| EF-COS-02-04 | Ivory Requiem | Gothic romantic | Pale ceremonial clothing, veils, silver |
+| EF-COS-03-01 | Crimson Heron | Eastern-inspired | Wrap garments, pleats, heron embroidery |
+| EF-COS-03-02 | Moonlit Pavilion | Eastern-inspired | Translucent layers, silver clouds |
+| EF-COS-03-03 | Jade Chrysanthemum | Eastern-inspired | Formal robes, floral embroidery, jade |
+| EF-COS-03-04 | Autumn Paper Lantern | Eastern-inspired | Festival clothing, geometric textiles, cords |
+| EF-COS-04-01 | Mirage Court | Desert/ancient | Light textiles, turquoise, gold thread |
+| EF-COS-04-02 | The Lapis Dynasty | Desert/ancient | Blue ceremonial clothing, geometric collars |
+| EF-COS-04-03 | Saffron Caravan | Desert/ancient | Travel clothing, scarves, woven patterns |
+| EF-COS-04-04 | Oasis Reverie | Desert/ancient | Green ivory fabric, botanical motifs |
+| EF-COS-05-01 | Astral Reverie | Cosmic/surreal | Midnight fabric, constellations, translucent panels |
+| EF-COS-05-02 | The Dreaming Eclipse | Cosmic/surreal | Asymmetry, solar motifs, gold |
+| EF-COS-05-03 | Porcelain Nebula | Cosmic/surreal | Pearlescent clothing, ceramic ornaments |
+| EF-COS-05-04 | Beyond the Firmament | Cosmic/surreal | Geometric embroidery, flowing panels, metal |
+Cosmetic-only, no stats, weight or generation gates. Original fantasy interpretations rather than replicas of cultural ceremonial garments. Independent piece unlocks and outfit presets proposed; piece names/counts, regional lore, acquisition and artwork deferred. No forced gender locks proposed. Achievement cosmetics separate from these 20 outfits. Repeated Eclipse, Astral, Reverie, Ivory, Jade and other motifs flagged for global audit. No runtime, art or deployment. Next achievement cosmetics and regional acquisition design.
