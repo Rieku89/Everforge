@@ -1,0 +1,1011 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d1417"><meta charset="utf-8"><title>Everforge · Phase 04C2 development candidate</title><style>:root{color-scheme:dark;--bg:#0d1417;--surface:#141e23;--panel:#19262b;--card:#1c2b30;--card-hi:#23363a;--line:#2b4145;--line-hi:#426160;--ink:#edf1ec;--muted:#a8bab7;--accent:#e6bf7e;--accent-ink:#241b0e;--teal:#75d2b0;--violet:#c3a6f6;--danger:#ef9a94;--radius:14px;--common:#bac7ca;--uncommon:#83d4ad;--rare:#80bfff;--superior:#c5a1f1;--unique:#e9bd70}
+*{box-sizing:border-box}
+html{min-width:0;scrollbar-color:#435b60 var(--bg);scroll-padding-top:16px}
+body{margin:0 auto;max-width:1380px;padding:18px 24px 40px;background:radial-gradient(ellipse at 15% 0%,#1a3334 0,transparent 44%),var(--bg);color:var(--ink);font:15px/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;overflow-wrap:anywhere}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.24}h2{font-size:1.3rem;font-weight:720;letter-spacing:-.035em;margin-bottom:14px;color:var(--ink)}h3{font-size:1rem;font-weight:680;color:var(--accent);margin:20px 0 8px}h4{font-size:.83rem;color:var(--muted);margin:10px 0 5px}p{margin:7px 0}small,.muted{font-size:.81rem;color:var(--muted)}small.block{display:block;margin:6px 0;line-height:1.43}b,strong{font-weight:670}
+[hidden]{display:none!important}
+.topbar{display:flex;align-items:center;gap:13px;justify-content:space-between;padding:4px 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}.brand-mark{height:36px;width:36px;flex:0 0 36px;border-radius:10px;border:1px solid #8c744c;background:#302d23;display:grid;place-items:center;color:var(--accent);font:700 26px Georgia,serif}
+.topbar h1{font-size:1.45rem;letter-spacing:.085em;color:var(--accent);font-weight:760}.brand-subtitle{font-size:.77rem;letter-spacing:.025em;color:var(--muted);margin:2px 0 0}.build-label{font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:7px;padding:5px 8px;white-space:nowrap;align-self:center}
+#app{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+section{margin:0;min-width:0;background:linear-gradient(145deg,#1b292d,#152126);border:1px solid var(--line);border-radius:var(--radius);padding:17px;box-shadow:0 12px 38px #0002}
+.panel-section{scroll-margin-top:12px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.panel-head h2{margin:0}
+button,select,input::file-selector-button{font:inherit;font-weight:600;color:var(--ink);background:#23343a;border:1px solid #3b5358;border-radius:9px;padding:9px 11px;min-height:44px;cursor:pointer;touch-action:manipulation;transition:background .15s,border-color .15s,color .15s,box-shadow .15s;white-space:normal;max-width:100%;overflow-wrap:anywhere}
+button{margin:3px 3px 3px 0;line-height:1.22}button:disabled{opacity:.43;cursor:default;color:var(--muted)}
+button:not(:disabled):hover,select:not(:disabled):hover,input::file-selector-button:hover{background:#30464b;border-color:#6a8780}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button[aria-pressed=true],button.selected{border-color:#a78d59;background:#3a3930;color:#ffe1a6;box-shadow:inset 0 0 0 1px #a78d5926}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:740}
+button.primary:not(:disabled):hover{background:#f4d59e;border-color:#f4d59e}
+button.danger{border-color:#845351;color:var(--danger);background:#38292c}
+button.danger:not(:disabled):hover{background:#503337;border-color:var(--danger)}
+button.relic-action{border-color:#8e72b8;color:#eadbff;background:#392e50}
+button.relic-action:not(:disabled):hover{background:#493765}
+button.relic-action:disabled{color:#b4a5c7}
+select{margin:0;color:var(--ink);min-width:66px;padding:8px;background:#1d2e33}
+input{max-width:100%;color:var(--muted)}
+progress{appearance:none;-webkit-appearance:none;border:0;display:block;width:100%;height:8px;border-radius:20px;background:#0e191d;overflow:hidden;accent-color:var(--bar,var(--teal))}
+progress::-webkit-progress-bar{background:#0e191d;border-radius:20px}progress::-webkit-progress-value{background:var(--bar,var(--teal));border-radius:20px}progress::-moz-progress-bar{background:var(--bar,var(--teal));border-radius:20px}
+.bar-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:.78rem;color:var(--muted)}.bar-head strong{font-size:.9rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.combat-panel{padding:16px;min-width:0;overflow:hidden}
+.floor-heading{display:flex;align-items:flex-start;gap:12px;justify-content:space-between;margin-bottom:12px}
+.floor-number{font-size:1.65rem;font-weight:780;line-height:1.12;letter-spacing:-.055em;color:var(--ink)}.floor-number small{font-size:.78rem;letter-spacing:0;font-weight:550;color:var(--muted)}
+.floor-biome{color:var(--accent);font-size:.86rem;font-weight:620;margin-top:3px}
+.status-chip{flex-shrink:0;font-size:.7rem;font-weight:700;border:1px solid #43595c;border-radius:20px;padding:5px 8px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;color:var(--muted)}
+.status-chip:before{content:"";width:6px;height:6px;border-radius:50%;background:#b2adaa}
+.status-chip.live{background:#203b34;border-color:#4b7965;color:#b4eecf}.status-chip.live:before{background:var(--teal)}
+.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 13px}
+.resource{padding:9px 8px 8px;border:1px solid var(--line);border-radius:10px;background:#132025;min-width:0}
+.resource span{display:block;font-size:.71rem;color:var(--muted);font-weight:600}
+.resource strong{display:block;margin-top:3px;font-size:clamp(.86rem,1.4vw,1.1rem);font-weight:740;letter-spacing:-.04em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.resource.gold strong{color:var(--accent)}.resource.relic strong{color:var(--violet)}
+.combat-vitals{display:grid;gap:11px;background:#121f24;border:1px solid var(--line);border-radius:12px;padding:11px}
+.health-bar{height:10px;--bar:linear-gradient(90deg,#409a7e,#8de0b6)}.enemy-bar{height:8px;--bar:#d48383}
+.enemy-row{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.enemy-row strong{font-size:1rem!important}.enemy-row small{font-size:.71rem}.enemy-row .enemy-hp{font-size:.8rem;font-variant-numeric:tabular-nums;color:var(--ink);font-weight:650;white-space:nowrap}
+.enemy-tools{margin:8px 0 0!important}
+.floor-track{background:transparent;padding:11px 0 0}.floor-track progress{--bar:var(--accent)}
+.floor-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:8px}.floor-meta div{padding:6px 2px;border-right:1px solid var(--line)}.floor-meta div:last-child{border:0}.floor-meta span{display:block;font-size:.7rem;color:var(--muted)}.floor-meta b{display:block;font-size:.93rem;font-variant-numeric:tabular-nums}
+.combat-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:12px}.combat-actions button{margin:0;width:100%}.farm-row{display:flex;align-items:center;gap:6px;margin:8px 0}.farm-row label{font-size:.77rem;color:var(--muted);line-height:1.2;flex:1}.farm-row button{margin:0;flex-shrink:0;padding:9px}.farm-row select{flex:0 0 auto}
+.forecast-box{background:#132025;border:1px solid var(--line);border-radius:10px;padding:10px;margin:10px 0}.forecast-box b{display:block;color:var(--accent);font-size:.92rem}.forecast-box small{display:block;margin-top:3px}
+.strategy{padding:11px!important;margin:10px 0 0!important}.strategy-head{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.8rem}.strategy-head strong{color:var(--teal);font-size:.88rem}
+.strategy .strategy-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:7px 0!important}
+.strategy .strategy-tabs button{font-size:.76rem;min-height:44px;padding:7px 3px}
+.weapon-forecast{margin-top:8px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:#132025}.weapon-forecast.fighting{border-color:#537f6c;background:#1b352e}
+.weapon-line{display:flex;align-items:center;justify-content:space-between;gap:5px}.weapon-line b{min-width:0;font-size:.86rem}.weapon-role{flex-shrink:0;color:var(--muted);font-size:.69rem;font-weight:700}.fighting .weapon-role{color:#9de2c1}
+.weapon-metrics{display:flex;justify-content:space-between;gap:5px;font-size:.75rem;font-variant-numeric:tabular-nums;margin-top:4px;color:var(--muted)}.weapon-metrics b{color:var(--ink);font-size:.88rem}
+.positive{color:var(--teal)!important}.negative{color:var(--danger)!important}
+.start-choice{border:1px solid var(--line);border-radius:11px;padding:10px;margin-top:10px}.start-choice h3{margin:0 0 6px}.start-choice .tabs{margin:0}
+nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:6px;background:#132025;border:1px solid var(--line);border-radius:12px;min-width:0;z-index:8}
+nav button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;border-color:transparent;background:transparent;font-size:.77rem;padding:7px 3px;margin:0;min-height:48px;line-height:1.13;white-space:nowrap;color:var(--muted)}
+nav button[aria-pressed=true]{color:#ffdfa1;border-color:#9a8254;background:#35342c}
+.nav-icon{font-size:1.16rem;line-height:1.1;color:currentColor;display:block;font-family:system-ui,sans-serif}.nav-short{display:none}.fight-nav{display:none!important}
+.tabs,.qty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:10px 0}.qty{grid-template-columns:repeat(5,minmax(0,1fr))}.tabs button,.qty button{margin:0;min-width:0;padding:8px 3px;font-size:.83rem}
+.tabs button[aria-pressed=true],.qty button[aria-pressed=true]{background:#3b3930;border-color:#aa925d;color:#ffe1a6}
+.entry{display:flex;align-items:center;gap:8px;background:#142126;border:1px solid var(--line);padding:10px;border-radius:10px;margin:6px 0;min-width:0}
+.entry>div:first-child{flex:1;min-width:0;overflow-wrap:anywhere}.entry small{display:block;margin-top:3px}.entry button{flex-shrink:0;max-width:57%;margin:0;font-size:.78rem;text-align:center}
+.stack{display:grid;gap:6px}.stack button{margin:0;text-align:left}
+.gear-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.gear-card{position:relative;display:flex;gap:9px;text-align:left;align-items:center;min-width:0;padding:10px 8px;margin:0;background:#142126;border:1px solid var(--line);border-left:3px solid var(--grade,var(--common));border-radius:10px;min-height:65px;font-weight:650}
+.gear-card.selected{background:#2d3430;border-color:#b29a68;border-left:3px solid var(--grade,var(--common))}
+.gear-symbol{display:grid;place-items:center;flex:0 0 32px;width:32px;height:36px;font-size:20px;color:var(--grade,var(--common));background:#0f1b20;border:1px solid var(--line);border-radius:7px}
+.gear-main{flex:1;min-width:0}.gear-main b{display:block;font-size:.81rem;line-height:1.28;overflow-wrap:anywhere}.gear-main small{display:block;font-size:.66rem;line-height:1.35;color:var(--muted);margin-top:3px}.gear-card .gear-level{font-size:.88rem;color:var(--accent);font-weight:760;align-self:flex-start;flex-shrink:0}
+.grade-0{--grade:var(--common)}.grade-1{--grade:var(--uncommon)}.grade-2{--grade:var(--rare)}.grade-3{--grade:var(--superior)}.grade-4{--grade:var(--unique)}
+.grade-label{font-size:.72rem;color:var(--grade,var(--common));border:1px solid var(--grade,var(--common));border-radius:6px;padding:3px 6px;font-weight:700;white-space:nowrap}
+.detail{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}.gear-title{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;flex-wrap:wrap;margin-bottom:8px}.gear-title h3{margin:0;color:var(--ink);font-size:1.14rem;letter-spacing:-.03em}.gear-title .level{color:var(--accent)}
+.sp-badge{font-size:.72rem;border-radius:6px;padding:3px 7px;border:1px solid #506963;background:#1e3832;color:#afdfc9;font-weight:700;white-space:nowrap}
+.gear-progress{display:grid;gap:5px;margin:8px 0 12px}.gear-progress progress{--bar:var(--grade,var(--teal));height:7px}.gear-progress small{font-variant-numeric:tabular-nums}
+.detail-tabs{margin-top:12px!important}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0}
+.stats>div{min-width:0;border:1px solid var(--line);background:#142126;border-radius:9px;padding:10px;overflow-wrap:anywhere}
+.stats>div b{font-size:1.08rem;font-weight:730;font-variant-numeric:tabular-nums}.stats>div small.block{margin:3px 0 0;font-size:.73rem}
+.stat-label{display:flex;justify-content:space-between;align-items:baseline;gap:6px;line-height:1.24;margin-bottom:7px}.stat-label b{font-size:.79rem!important;font-weight:620}.stat-label strong{font-size:.85rem;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}.attribute-stat progress{height:5px;--bar:#6ea998}.attribute-stat.max progress{--bar:var(--accent)}.attribute-stat.max strong{color:var(--accent)}
+.ability{border:1px solid var(--line);background:#142126;padding:11px;border-radius:11px;margin:8px 0;min-width:0}
+.ability .ability{background:#192a2e;margin:8px 0 0}.ability p{margin:5px 0}.ability button{margin:5px 3px 0 0}.ability b{color:var(--ink)}.ability h3{margin-top:0}.ability h4{margin:10px 0 5px}
+.action-group{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}.action-group button{flex:1 1 130px;margin:0}.action-group small{width:100%}
+.synth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:8px}.synth-grid .ability{margin:0}.synth-grid .tabs{margin:7px 0}.synth-grid small{font-size:.72rem}
+.shop-group{display:grid;grid-template-columns:1fr;gap:0 8px}.shop-group .entry{margin:4px 0}
+.shop-balance{font-size:.85rem;color:var(--accent);font-weight:680;font-variant-numeric:tabular-nums}
+.relic-stats{margin:0 0 10px}.relic-stats>div:first-child b{color:var(--violet)}.relic-stats>div:last-child b{color:var(--teal)}
+.prestige-card{border-color:#625079;background:linear-gradient(140deg,#28263c,#17262c)}
+.prestige-card h3,.artifact-discovery h3{color:#d7bfff;margin-top:0}
+.prestige-reward{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #4a405f;border-bottom:1px solid #4a405f;padding:11px 0;margin:10px 0}
+.prestige-reward strong{font-size:1.55rem;letter-spacing:-.05em;color:#e6d3ff;font-weight:750;font-variant-numeric:tabular-nums;display:block}.prestige-reward small{display:block;margin-top:2px}
+.prestige-card button,.artifact-discovery button,.artifact-card button{width:100%;margin:8px 0 2px}
+.artifact-discovery{border-color:#4f4763}.artifact-discovery progress{--bar:var(--violet);margin:6px 0}
+.artifact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}.artifact-card{margin:0;display:flex;flex-direction:column;border-color:#45425b;min-width:0}.artifact-card .artifact-head{display:flex;align-items:flex-start;gap:8px;justify-content:space-between}.artifact-card .artifact-head b{font-size:.92rem;color:#e9d9ff;line-height:1.25}
+.artifact-level{font-size:.76rem;white-space:nowrap;color:var(--violet);font-variant-numeric:tabular-nums;border-radius:6px;background:#2b263b;padding:4px 6px;font-weight:700}
+.artifact-effect{color:var(--teal);font-size:.83rem;font-weight:680;margin-top:8px}.artifact-damage{font-size:.72rem;color:var(--muted)}.artifact-desc{flex:1}
+.artifact-card .next-preview{background:#1c2f2d;border:1px solid #355249;padding:6px 7px;border-radius:6px;color:#a9dbc4;line-height:1.3}
+.empty-state{background:#132025;border:1px dashed var(--line-hi);border-radius:11px;padding:18px 12px;text-align:center;color:var(--muted);font-size:.86rem}
+.bestiary-grid{display:grid;grid-template-columns:1fr;gap:8px}.bestiary-record{margin:0}.enemy-info p{font-size:.86rem}.bestiary-record .enemy-info{background:transparent;border:0;padding:0;margin:0}.bestiary-record>small{display:block;border-top:1px solid var(--line);padding-top:6px;margin-top:7px}
+.journal-list{display:grid;gap:6px}.journal-list p{padding:11px;margin:0;background:#132025;border:1px solid var(--line);border-left:3px solid #6c956f;border-radius:9px;font-size:.88rem}
+.save-group{border:1px solid var(--line);border-radius:11px;padding:11px;margin:9px 0;background:#142126}.save-group h3{margin:0 0 7px}.save-group label{display:block;font-size:.82rem;color:var(--muted);margin:8px 0}.save-group input{display:block;margin-top:8px;width:100%}.save-group button{min-width:0}
+.notice{color:#c4e7ce;font-size:.85rem}.notice:empty{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.panel{display:grid;grid-template-columns:1fr;gap:10px}.requirements{display:block;font-size:.8rem;color:var(--muted)}
+dialog{background:#17282d;color:var(--ink);border:1px solid var(--line-hi);border-radius:15px;width:min(90vw,560px);max-height:85dvh;padding:18px;overflow:auto;box-shadow:0 18px 60px #0008}dialog::backdrop{background:#000a}dialog pre{font:inherit;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}dialog button{width:100%}
+@media(min-width:1024px){#app{grid-template-columns:minmax(320px,.86fr) minmax(0,1.34fr);grid-template-rows:auto 1fr;gap:12px 16px}.combat-panel{grid-column:1;grid-row:1/span 2}.panel-section{grid-column:2;grid-row:2;align-self:start}nav{grid-column:2;grid-row:1;position:sticky;top:8px}.artifact-grid,.bestiary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shop-group{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1024px) and (min-height:720px){.combat-panel{position:sticky;top:8px;max-height:calc(100dvh - 16px);overflow:auto;scrollbar-width:thin}}
+@media(max-width:1023px){body{padding:12px 14px calc(80px + env(safe-area-inset-bottom))}.topbar{padding:0 0 12px;margin-bottom:12px}.topbar h1{font-size:1.21rem}.brand-subtitle{font-size:.69rem}.brand-mark{height:32px;width:32px;flex-basis:32px}.build-label{font-size:.65rem}#app{gap:10px}section{padding:14px}.combat-panel{padding:12px}nav{position:fixed;left:0;right:0;bottom:0;border-radius:14px 14px 0 0;border-bottom:0;border-left:0;border-right:0;padding:6px 4px calc(6px + env(safe-area-inset-bottom));gap:2px;grid-template-columns:repeat(7,minmax(0,1fr));box-shadow:0 -8px 30px #0005}nav button{font-size:.68rem;min-height:49px;padding:6px 2px;gap:2px}.fight-nav{display:flex!important}.nav-long{display:none}.nav-short{display:inline}.nav-icon{font-size:1.05rem}.panel-section{scroll-margin-top:9px}.resource strong{font-size:1.03rem}.strategy .strategy-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}.strategy .strategy-tabs button{font-size:.71rem}}
+@media(min-width:660px) and (max-width:1023px){.artifact-grid,.bestiary-grid,.shop-group{grid-template-columns:repeat(2,minmax(0,1fr))}.gear-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:420px){body{padding-left:9px;padding-right:9px}.topbar{gap:6px}.brand{gap:7px}.brand-subtitle{font-size:.63rem}.topbar h1{font-size:1.1rem}.build-label{font-size:.62rem;padding:4px 5px}.resource strong{font-size:1rem}.floor-heading{gap:5px}.floor-number{font-size:1.5rem}.floor-biome{font-size:.77rem}.gear-card{padding:8px 6px;gap:6px;min-height:68px}.gear-symbol{width:25px;height:30px;flex-basis:25px;font-size:17px}.gear-main b{font-size:.76rem}.gear-main small{font-size:.62rem}.gear-card .gear-level{font-size:.73rem}.entry{gap:5px;padding:8px}.entry button{font-size:.75rem;padding:7px 6px}.synth-grid{grid-template-columns:1fr}.tabs button,.qty button{font-size:.77rem}.farm-row label{font-size:.72rem}.farm-row button{font-size:.76rem}.resource{padding:8px 6px}.strategy .strategy-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.status-chip{font-size:.65rem;padding:5px 7px}}
+@media(max-width:340px){.gear-grid{grid-template-columns:1fr}.brand-subtitle{display:none}.build-label{font-size:.59rem}nav{gap:0;padding-left:0;padding-right:0}nav button{font-size:.62rem}.resource strong{font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.detail-tabs{grid-template-columns:repeat(auto-fit,minmax(85px,1fr))}.refinement-card button{width:100%;white-space:normal;margin-top:8px}.refinement-card .stat-label strong{color:var(--teal,#90dac4)}
+
+.mastery-card{border-color:#4d817a;background:linear-gradient(145deg,rgba(64,119,109,.18),rgba(21,35,42,.9))}.mastery-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.mastery-head strong{font-size:1.6rem;display:block;color:#a7e1cf}.mastery-card progress,.mastery-bar{accent-color:#79d0bb!important}.mastery-card progress::-webkit-progress-value,.mastery-bar::-webkit-progress-value{background:#79d0bb!important}.mastery-effects .entry{margin-bottom:5px;gap:8px}.mastery-effects .entry strong{white-space:nowrap}.mastery-card .bar-head{flex-wrap:wrap}
+
+.efficiency-card{margin:10px 0}.efficiency-card h3{margin:0 0 9px}.efficiency-card label{display:block;color:var(--muted);font-size:.8rem;margin:8px 0 4px}.efficiency-card select{width:100%;min-width:0;margin-bottom:6px}.eff-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:10px 0}.eff-grid>div{padding:9px;background:#142328;border:1px solid var(--line);border-radius:9px;min-width:0;overflow-wrap:anywhere}.eff-grid small{display:block;font-size:.73rem;line-height:1.2}.eff-grid strong{display:block;color:var(--teal);font-size:1.08rem;line-height:1.3;font-variant-numeric:tabular-nums}.eff-line{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line)}.eff-line>div{min-width:0;overflow-wrap:anywhere}.eff-line small{display:block}.eff-line button{flex-shrink:0}.eff-highlight{background:#1b3431;border:1px solid #466b5e;padding:9px;border-radius:8px;color:#a7e1cf;font-weight:600}.eff-quick{margin-top:8px;width:100%}.efficiency-card .bar-head{flex-wrap:wrap}.efficiency-card button{margin-top:5px}
+/* Responsive automation controls: one readable field per row, including narrow screens. */
+.dungeon-automation{min-width:0}
+.dungeon-automation>label:not([hidden]){display:grid;gap:4px;margin-top:9px;min-width:0;font-size:.82rem;color:var(--muted)}
+.dungeon-automation>label>select,.dungeon-automation>label>input[type=number]{box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:44px}
+.dungeon-automation>label.auto-boss-toggle:not([hidden]){display:flex;align-items:center;gap:9px;min-height:44px}
+.dungeon-automation .auto-boss-toggle input{width:20px;height:20px;flex:0 0 auto;margin:0}
+.dungeon-automation>button{max-width:100%;min-height:44px;white-space:normal}
+.dungeon-automation small{overflow-wrap:anywhere}
+.dungeon-automation label[hidden]{display:none}
+</style><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="icon" type="image/png" href="assets/icon-192.png"><link rel="manifest" href="manifest.json"></head><body><header class="topbar"><div class="brand"><span class="brand-mark" aria-hidden="true">E</span><div><h1>EVERFORGE</h1><p class="brand-subtitle">The Forgotten Frontier</p></div></div><span class="build-label">04B · DEV</span></header><div id="app"></div><dialog id="offlineDialog"><h2>Offline progress</h2><pre id="offlineReport" style="white-space:pre-wrap"></pre><button onclick="this.closest('dialog').close()">Continue</button></dialog><script>
+// Phase 03B: active equipment table. Higher weapon grades are external design data only.
+const T2_CONFIG={"live":true,"activationFloor":80,"fee":12000,"firstChance":0.03,"firstThreshold":40,"repeatChance":0.008,"repeatThreshold":150,"bands":[[81,85],[86,89],[91,99]],"roots":{"Sword":[{"id":"EF-CMP-T2-S-01","name":"Aethersteel Point","slot":"structuralA","sourceClass":"regional-normal"},{"id":"EF-CMP-T2-S-02","name":"Aethersteel Spine","slot":"structuralB","sourceClass":"separate-floor"},{"id":"EF-CMP-T2-S-03","name":"Aethersteel Heel","slot":"structuralC","sourceClass":"upper-regional-or-elite"},{"id":"EF-CMP-T2-S-04","name":"Harmonic Hilt","slot":"signature","sourceClass":"Hollow Monarch"}],"Hammer":[{"id":"EF-CMP-T2-H-01","name":"Gravimetal Striking Face","slot":"structuralA","sourceClass":"regional-normal"},{"id":"EF-CMP-T2-H-02","name":"Gravimetal Counterweight","slot":"structuralB","sourceClass":"separate-floor"},{"id":"EF-CMP-T2-H-03","name":"Shockbound Haft","slot":"structuralC","sourceClass":"upper-regional-or-elite"},{"id":"EF-CMP-T2-H-04","name":"Harmonic Keystone","slot":"signature","sourceClass":"Hollow Monarch"}],"Bracelet":[{"id":"EF-CMP-T2-B-01","name":"Auralith Outer Arc","slot":"structuralA","sourceClass":"regional-normal"},{"id":"EF-CMP-T2-B-02","name":"Auralith Inner Arc","slot":"structuralB","sourceClass":"separate-floor"},{"id":"EF-CMP-T2-B-03","name":"Inscribed Conduit","slot":"structuralC","sourceClass":"upper-regional-or-elite"},{"id":"EF-CMP-T2-B-04","name":"Harmonic Core","slot":"signature","sourceClass":"Hollow Monarch"}]},"names":{"weapon.t2.sword.base.g00":"Resonant Blade","weapon.t2.sword.smash.g01":"Strata Edge","weapon.t2.sword.smash.g02":"Keystone Cleaver","weapon.t2.sword.smash.g03":"Gravestone Edge","weapon.t2.sword.smash.g04":"Pillar of Sundering","weapon.t2.sword.beast.g01":"Marrowblade","weapon.t2.sword.beast.g02":"Chitin Reaver","weapon.t2.sword.beast.g03":"Thornblood Saber","weapon.t2.sword.beast.g04":"Heart of the Hunt","weapon.t2.sword.exorcism.g01":"Echofoil","weapon.t2.sword.exorcism.g02":"Vesper Needle","weapon.t2.sword.exorcism.g03":"Dirgeglass","weapon.t2.sword.exorcism.g04":"Oath of Silence","weapon.t2.hammer.base.g00":"Resonant Mallet","weapon.t2.hammer.smash.g01":"Pressure Maul","weapon.t2.hammer.smash.g02":"Keystone Ram","weapon.t2.hammer.smash.g03":"Mantle Hammer","weapon.t2.hammer.smash.g04":"The Deep Foundation","weapon.t2.hammer.beast.g01":"Marrowknock","weapon.t2.hammer.beast.g02":"Carapace Maul","weapon.t2.hammer.beast.g03":"Briarback Crusher","weapon.t2.hammer.beast.g04":"Heart of the Herd","weapon.t2.hammer.exorcism.g01":"Echo Bell","weapon.t2.hammer.exorcism.g02":"Vesper Mace","weapon.t2.hammer.exorcism.g03":"Dirge Reliquary","weapon.t2.hammer.exorcism.g04":"The Quiet Chime","weapon.t2.bracelet.base.g00":"Resonant Cuff","weapon.t2.bracelet.smash.g01":"Pressure Loop","weapon.t2.bracelet.smash.g02":"Keystone Bind","weapon.t2.bracelet.smash.g03":"Mantle Circuit","weapon.t2.bracelet.smash.g04":"Foundation Seal","weapon.t2.bracelet.beast.g01":"Marrow Loop","weapon.t2.bracelet.beast.g02":"Carapace Weave","weapon.t2.bracelet.beast.g03":"Briarheart Coil","weapon.t2.bracelet.beast.g04":"Heart of the Wild","weapon.t2.bracelet.exorcism.g01":"Echo Thread","weapon.t2.bracelet.exorcism.g02":"Vesper Loop","weapon.t2.bracelet.exorcism.g03":"Dirge Prism","weapon.t2.bracelet.exorcism.g04":"Seal of Silence"},"grades":[[20,260,2.8,6,140,0],[25,440,4,7,230,0.2],[30,680,5.5,8,350,0.35],[35,970,7,9,500,0.5],[40,1300,9,10,700,0.65]],"gates":[[120,15,100,60,10000,4],[140,20,200,120,30000,6],[170,25,350,220,90000,10],[200,30,550,350,250000,16]]};
+const T2_BACKUP="everforge01-pre-tier2";
+const T2_COMPONENTS=Object.fromEntries(Object.entries(T2_CONFIG.roots).flatMap(([family,cs])=>cs.map((c,j)=>[c.id,{...c,family,index:j}])));
+const LEGACY_GRADE_RULES=Object.freeze([
+ ['Common',10,30,1,3,0,0,.35,1,1],
+ ['Uncommon',15,60,1.5,4,10,10,.4,2,2],
+ ['Rare',20,110,2.2,5,30,25,.45,3,2],
+ ['Superior',25,180,3.2,6,50,40,.5,4,2],
+ ['Unique',30,280,4.6,7,85,65,.55,5,2]
+].map((v,g)=>Object.freeze({grade:g,rarity:v[0],levelCap:v[1],statCap:v[2],xpMultiplier:v[3],spPerLevel:v[4],weaponHitBonus:v[5],legacyNaturalAllowance:v[6],donorRetention:v[7],abilityRankCap:v[8],abilitySlots:v[9],identityContribution:g*.1})));
+const WEAPON_GRADE_RULES=Object.freeze([...LEGACY_GRADE_RULES,...[{"grade":5,"rarity":"Ethereal","levelCap":35,"statCap":420,"xpMultiplier":6.5,"spPerLevel":8,"weaponHitBonus":130,"identityContribution":0.5,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2,"legacyNaturalAllowance":null},{"grade":6,"rarity":"Mythical","levelCap":40,"statCap":600,"xpMultiplier":9.0,"spPerLevel":9,"weaponHitBonus":190,"identityContribution":0.6,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2,"legacyNaturalAllowance":null},{"grade":7,"rarity":"Legendary","levelCap":45,"statCap":850,"xpMultiplier":12.5,"spPerLevel":10,"weaponHitBonus":270,"identityContribution":0.7,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2,"legacyNaturalAllowance":null},{"grade":8,"rarity":"Deity","levelCap":50,"statCap":1150,"xpMultiplier":17.0,"spPerLevel":11,"weaponHitBonus":375,"identityContribution":0.8,"donorRetention":0.55,"abilityRankCap":5,"abilitySlots":2,"legacyNaturalAllowance":null}].map(Object.freeze)]);
+const EQUIPMENT_GRADES=Object.freeze({weapon:WEAPON_GRADE_RULES,armor:LEGACY_GRADE_RULES,accessory:LEGACY_GRADE_RULES});
+function gradeRulesFor(cat){return Object.hasOwn(EQUIPMENT_GRADES,cat)?EQUIPMENT_GRADES[cat]:undefined}
+const T2_GRADES=Object.freeze(T2_CONFIG.grades.map((v,g)=>Object.freeze({...LEGACY_GRADE_RULES[g],levelCap:v[0],statCap:v[1],xpMultiplier:v[2],spPerLevel:v[3],weaponHitBonus:v[4],identityContribution:v[5]})));
+function isT2(i){return i?.cat==='weapon'&&i.tier===2}
+function gradeRule(i){return (isT2(i)?T2_GRADES:gradeRulesFor(i?.cat)||LEGACY_GRADE_RULES)[i?.grade]}
+function validEquipmentGrade(i){return !!gradeRulesFor(i?.cat)&&Number.isInteger(i.grade)&&i.grade>=0&&!!gradeRule(i)}
+function levelCap(i){return gradeRule(i)?.levelCap}
+function gradeLabel(i){return (isT2(i)?'II · ':'')+(gradeRule(i)?.rarity??'Unknown grade')}
+function hasNextGrade(i){return validEquipmentGrade(i)&&!!gradeRule({...i,grade:i.grade+1})}
+const LEGACY_EVOLUTION_GATES=Object.freeze([
+ {from:0,minLevel:5,gold:250,cores:1,weaponSpec:12,accessorySpec:5},
+ {from:1,minLevel:8,gold:750,cores:1},
+ {from:2,minLevel:15,gold:1500,cores:2,spec:60,weaponAttack:90},
+ {from:3,minLevel:20,gold:5000,cores:4,spec:100,lifetimeFloor:60}
+].map(Object.freeze));
+const WEAPON_EVOLUTION_GATES=Object.freeze([...LEGACY_EVOLUTION_GATES,...[{"from":4,"to":5,"minLevel":25,"lifetimeFloor":90,"gold":15000,"cores":6,"weaponAttack":200,"spec":180},{"from":5,"to":6,"minLevel":30,"lifetimeFloor":120,"gold":50000,"cores":10,"weaponAttack":320,"spec":280},{"from":6,"to":7,"minLevel":35,"lifetimeFloor":150,"gold":150000,"cores":15,"weaponAttack":460,"spec":400},{"from":7,"to":8,"minLevel":40,"lifetimeFloor":180,"gold":450000,"cores":20,"weaponAttack":650,"spec":600}].map(Object.freeze)]);
+const EQUIPMENT_EVOLUTION_GATES=Object.freeze({weapon:WEAPON_EVOLUTION_GATES,armor:LEGACY_EVOLUTION_GATES,accessory:LEGACY_EVOLUTION_GATES});
+function evolutionGate(i){return hasNextGrade(i)?EQUIPMENT_EVOLUTION_GATES[i.cat][i.grade]:undefined}
+
+const forms={Sword:{base:12,interval:1.2,branches:['Ironblade','Fangblade','Spiritblade'],req:[['Smash',12],['Beast',12],['Exorcism',12]]},Hammer:{base:20,interval:2,branches:['Ironbreaker','Bonecrusher','Soulbreaker'],req:[['Smash',12],['Beast',12],['Exorcism',12]]},Bracelet:{base:10,interval:1.5,branches:['Ruin Bracelet','Wild Bangle','Spirit Bangle'],req:[['Smash',12],['Beast',12],['Exorcism',12]]}};
+// Registry labels are informational. Saved names, inventory indices and permanent identities are authoritative.
+const WEAPON_NODE_LABELS=Object.freeze({"weapon.sword.base.g00":"Rusty Sword","weapon.hammer.base.g00":"Wooden Mallet","weapon.bracelet.base.g00":"Copper Bracelet","weapon.sword.smash.g01":"Ironblade","weapon.sword.smash.g02":"Siegebreaker","weapon.sword.smash.g03":"Titan Cleaver","weapon.sword.smash.g04":"Worldsplitter","weapon.sword.smash.g05":"Faultline","weapon.sword.smash.g06":"Mountain's Bane","weapon.sword.smash.g07":"Continental Scar","weapon.sword.smash.g08":"The Last Divide","weapon.sword.beast.g01":"Fangblade","weapon.sword.beast.g02":"Predator","weapon.sword.beast.g03":"Dreadfang","weapon.sword.beast.g04":"Apex Reaver","weapon.sword.beast.g05":"Wildroot Fang","weapon.sword.beast.g06":"The Pale Hunt","weapon.sword.beast.g07":"Sovereign Talon","weapon.sword.beast.g08":"First Predator","weapon.sword.exorcism.g01":"Spiritblade","weapon.sword.exorcism.g02":"Soulrender","weapon.sword.exorcism.g03":"Phantom Edge","weapon.sword.exorcism.g04":"Eclipse Blade","weapon.sword.exorcism.g05":"Veilpiercer","weapon.sword.exorcism.g06":"Liminal Oath","weapon.sword.exorcism.g07":"Starless Vigil","weapon.sword.exorcism.g08":"Soul Meridian","weapon.hammer.smash.g01":"Ironbreaker","weapon.hammer.smash.g02":"Bastion Breaker","weapon.hammer.smash.g03":"Rampart Maul","weapon.hammer.smash.g04":"Citadel Crusher","weapon.hammer.smash.g05":"Seismic Anvil","weapon.hammer.smash.g06":"Mountain's Verdict","weapon.hammer.smash.g07":"Earthshatter Maul","weapon.hammer.smash.g08":"Prime Anvil","weapon.hammer.beast.g01":"Bonecrusher","weapon.hammer.beast.g02":"Tuskmaul","weapon.hammer.beast.g03":"Ravager's Club","weapon.hammer.beast.g04":"Apex Bonebreaker","weapon.hammer.beast.g05":"Ghostjaw Maul","weapon.hammer.beast.g06":"Ancient Herdbreaker","weapon.hammer.beast.g07":"Leviathan Knuckle","weapon.hammer.beast.g08":"The First Fangfall","weapon.hammer.exorcism.g01":"Soulbreaker","weapon.hammer.exorcism.g02":"Bell of Ash","weapon.hammer.exorcism.g03":"Sanctum Maul","weapon.hammer.exorcism.g04":"Sepulcher's Oath","weapon.hammer.exorcism.g05":"Veilbell","weapon.hammer.exorcism.g06":"Silent Litany","weapon.hammer.exorcism.g07":"Eventide Reliquary","weapon.hammer.exorcism.g08":"Final Toll","weapon.bracelet.smash.g01":"Ruin Bracelet","weapon.bracelet.smash.g02":"Fracture Cuff","weapon.bracelet.smash.g03":"Siege Bracer","weapon.bracelet.smash.g04":"Ruinheart Bracer","weapon.bracelet.smash.g05":"Faultseal Cuff","weapon.bracelet.smash.g06":"Atlas Bind","weapon.bracelet.smash.g07":"Continental Clasp","weapon.bracelet.smash.g08":"Axis of Ruin","weapon.bracelet.beast.g01":"Wild Bangle","weapon.bracelet.beast.g02":"Fangwoven Bangle","weapon.bracelet.beast.g03":"Primal Coil","weapon.bracelet.beast.g04":"Apex Covenant","weapon.bracelet.beast.g05":"Wildseed Loop","weapon.bracelet.beast.g06":"Verdant Ancestry","weapon.bracelet.beast.g07":"Sovereign Coil","weapon.bracelet.beast.g08":"Firstheart Bangle","weapon.bracelet.exorcism.g01":"Spirit Bangle","weapon.bracelet.exorcism.g02":"Veilthread Cuff","weapon.bracelet.exorcism.g03":"Wraithbound Halo","weapon.bracelet.exorcism.g04":"Eclipse Covenant","weapon.bracelet.exorcism.g05":"Liminal Halo","weapon.bracelet.exorcism.g06":"Pale Oracle","weapon.bracelet.exorcism.g07":"Starless Orbit","weapon.bracelet.exorcism.g08":"Crown of the Veil"});
+function weaponNodeId(i,g=i?.grade){
+ if(i?.cat!=='weapon'||!Object.hasOwn(forms,i.family)||!validEquipmentGrade({...i,grade:g})||i.identityPending||g>0&&!identities(i).includes(i.identity))return null;
+ const id=(isT2(i)?'weapon.t2.':'weapon.')+i.family.toLowerCase()+'.'+(g===0?'base':i.identity.toLowerCase())+'.g'+String(g).padStart(2,'0');
+ return Object.hasOwn(isT2(i)?T2_CONFIG.names:WEAPON_NODE_LABELS,id)?id:null
+}
+function weaponConceptLabel(i,g=i?.grade){const id=weaponNodeId(i,g);return id?(isT2(i)?T2_CONFIG.names:WEAPON_NODE_LABELS)[id]:''}
+function advancedWeaponLabel(i){return isT2(i)?'Tier II · '+weaponConceptLabel(i):i?.grade>=5?weaponConceptLabel(i):''}
+const PRE_RARITY_BACKUP_KEY='everforge01-pre-rarity-v1';
+function hasAdvancedRarity(x){return !!(x?.items?.some(i=>Number(i?.grade)>4)||x?.crystals?.some(c=>Number(c?.grade)>4))}
+function validNaturalLedger(i){return importRecord(i.natural)&&Object.entries(i.natural).every(([k,v])=>allowed(i,k)&&Number.isFinite(v)&&v>=0&&v<=stat(i,k))}
+function validPriorWeaponTraits(i){return importRecord(i.traits)&&[2,3,4].every(g=>Number.isInteger(i.traits[g])&&i.traits[g]>=0&&i.traits[g]<traitOptions(i,g).length)}
+function validAdvancedAbilities(i){
+ const learned=i.abilities??{};
+ if(!importRecord(learned)||!Object.entries(learned).every(([k,v])=>Object.hasOwn(abilities,k)&&abilities[k][0]==='weapon'&&Number.isInteger(v)&&v>=0&&v<=5))return false;
+ if(i.active!==undefined&&(!Array.isArray(i.active)||i.active.length>2||new Set(i.active).size!==i.active.length||!i.active.every(k=>Object.hasOwn(learned,k)&&learned[k]>0)))return false;
+ return i.fusionProgress===undefined||importRecord(i.fusionProgress)&&Object.entries(i.fusionProgress).every(([k,v])=>Object.hasOwn(abilities,k)&&abilities[k][0]==='weapon'&&Number.isFinite(v)&&v>=0&&v<100)
+}
+function validAdvancedWeapon(i){return i.cat==='weapon'&&validEquipmentGrade(i)&&i.grade>=5&&!i.identityPending&&identities(i).includes(i.identity)&&weaponNodeId(i)!==null&&validNaturalLedger(i)&&validPriorWeaponTraits(i)&&validAdvancedAbilities(i)}
+function validAdvancedCrystal(c){
+ if(!(Number(c?.grade)>4))return true;
+ return importRecord(c)&&c.cat==='weapon'&&validEquipmentGrade(c)&&c.grade>=5&&importRecord(c.stats)&&Object.entries(c.stats).every(([k,v])=>allowed(c,k)&&Number.isFinite(v)&&v>=0)&&importRecord(c.abilities)&&Object.entries(c.abilities).every(([k,v])=>Object.hasOwn(abilities,k)&&abilities[k][0]==='weapon'&&Number.isInteger(v)&&v>=0&&v<=5)
+}
+function savePreRarityBackup(x){
+ if(hasAdvancedRarity(x)||!validImportStructure(x))throw Error('Cannot create legacy-compatible rarity backup');
+ if(!primaryCurrent())throw Error('Save conflict');
+ const snapshot={...x,running:false,savedAt:Date.now()};
+ efBackup(PRE_RARITY_BACKUP_KEY,JSON.stringify(snapshot))
+}
+function advancedEvolutionBlock(i){
+ const gate=evolutionGate(i);
+ if(!i||i.cat!=='weapon'||i.grade<4||!gate)return 'No further weapon rarity available';
+ if(saveLock)return saveLockMessage();
+ if(s.running)return 'Pause combat first';
+ if(i.identityPending||!identities(i).includes(i.identity)||!weaponNodeId(i,i.grade+1))return 'Choose a valid permanent identity';
+ if(!validPriorWeaponTraits(i))return 'Choose valid Rare, Superior and Unique traits';
+ if(!validNaturalLedger(i))return 'Natural stat ledger needs recovery; export your save';
+ if(!validAdvancedAbilities(i))return 'Ability records need recovery before advancing';
+ if(i.level<gate.minLevel)return 'Requires weapon level +'+gate.minLevel;
+ if(lifetimeCleared()<gate.lifetimeFloor)return 'Requires lifetime floor '+gate.lifetimeFloor;
+ if(stat(i,'Attack')<gate.weaponAttack)return 'Requires base Attack '+gate.weaponAttack;
+ if(stat(i,i.identity)<gate.spec)return 'Requires base '+i.identity+' '+gate.spec;
+ if(s.gold<gate.gold)return 'Not enough gold';
+ if(s.cores<gate.cores)return 'Not enough cores';
+ return ''
+}
+function advanceWeaponRarity(){
+ return commitForgeMutation(()=>{
+  const i=s.items[s.selected],gate=evolutionGate(i);
+  if(advancedEvolutionBlock(i))return false;
+  // The first incompatible mutation needs an older-client-compatible snapshot. Subsequent
+  // advanced items/crystals must never overwrite it. Backup failure rolls back the transaction.
+  if(!hasAdvancedRarity(s))savePreRarityBackup(s);
+  s.gold-=gate.gold;s.cores-=gate.cores;i.grade=gate.to;i.level=0;i.xp=0;evolutionChoice='';
+  if(!validAdvancedWeapon(i))throw Error('Invalid advanced weapon');
+  log(i.name+' reached '+gradeLabel(i)+' · '+weaponConceptLabel(i));
+  return true
+ })
+}
+function advancedEvolutionUI(i){
+ const gate=evolutionGate(i);if(!gate)return '<div class="ability"><b>Deity · maximum weapon rarity</b><small class="block">Continue leveling, refinement and mastery.</small></div>';
+ const block=advancedEvolutionBlock(i),next=weaponConceptLabel(i,gate.to);
+ return `<div class="ability"><b>Advance to ${gradeLabel({...i,grade:gate.to})}</b>${next?'<p>'+safe(next)+'</p>':''}<p>${identityText(i,gate.to)}</p><small class="block">+${gate.minLevel} · lifetime floor ${gate.lifetimeFloor} · ${fmt(gate.gold)}g · ${gate.cores} cores</small><small class="block">Base Attack ${gate.weaponAttack} · ${safe(i.identity||'Specialty')} ${gate.spec} · refined points do not qualify</small><small class="block">Retains prior traits, SP, base stats, refinement, mastery and abilities. Resets normal level and EXP.</small>${block?'<small class="block">'+safe(block)+'</small>':''}<button ${block?'disabled':''} onclick="if(confirm('Advance weapon rarity? Level and EXP reset; a compatible backup is saved before the first advanced rarity.'))${efHandler('advanceWeaponRarity',i.itemId)}">Advance rarity</button></div>`
+}
+
+const mats={Ore:['Attack',2],Ember:['Flame',3],Quartz:['Lightning',3],Frost:['Chill',3],Fang:['Beast',3],Stone:['Smash',3],Wind:['Cyclone',3],Dust:['Exorcism',3],Leather:['Vitality',5],Plating:['Defense',3],Fabric:['Ward',3],Fiber:['Endurance',5],CopperDust:['Gold',1],Amber:['Materials',1],PolishedQuartz:['ABS',1],SpiritPearl:['ArmorXP',1],Gemstone:['AccessoryXP',1]};
+const mobs=[['Slime',40,4,8,4,'Frost'],['Rat',35,5,10,5,'Ore'],['Spider',45,5,12,6,'Wind'],['Wolf',55,7,18,10,'Fang'],['Goblin',60,6,15,8,'Ore'],['Crawler',80,5,22,12,'Stone'],['Spirit',45,8,24,14,'Dust'],['Treant',95,8,28,16,'Ember']];const pools=[[0],[0,1],[1,0],[1,2],[2,0],[2,3],[3,1],[4,2],[4,3],[4,3],[5,4],[6,5],[3,6],[4,5],[6,5],[7,4],[7,6],[7,5],[7,6,5],[7,6,5]];const counts=[8,10,10,12,12,14,14,16,16,16,18,18,20,20,22,22,24,24,26,26];
+mobs.push(["Mine Rat",65,7,30,18,"Ore"],["Iron Golem",110,9,42,24,"Plating"],["Crystal Wisp",70,10,38,22,"Quartz"],["Cave Bat",60,8,32,19,"Dust"]);for(let f=21;f<=40;f++){pools.push(f<26?[8,11]:f<31?[8,9]:f<36?[9,10,11]:[9,10]);counts.push(28+2*Math.floor((f-21)/3))}const bosses={10:["Thornback Behemoth",350,12,100,100,"Fang"],20:["Heartwood Guardian",1100,18,250,300,"Ember"],30:["Ironroot Sentinel",1800,22,400,450,"Stone"],40:["Crystal Colossus",3200,30,650,800,"Quartz"]};const MAX_FLOOR=200;const biomes=['Verdant Hollow','Ironroot Mines','Ashen Barrens','Frostveil Ruins','Hollow Citadel','Glasswaste','Stormvault','Umbral Fens','Astral Foundry','Shattered Expanse'];function biome(f){return biomes[Math.max(0,Math.min(biomes.length-1,Math.floor((f-1)/20)))]}const extra=[['Ash Hound',1350,52,100,55,'Fang'],['Cinder Golem',1900,58,120,65,'Stone'],['Ember Shade',1200,65,115,60,'Ember'],['Frost Wolf',2300,76,180,90,'Frost'],['Glacier Sentinel',3200,85,210,110,'Plating'],['Rime Wraith',2100,92,200,100,'Dust'],['Citadel Stalker',3900,110,280,145,'Wind'],['Obsidian Knight',5200,120,320,170,'Ore'],['Void Herald',3500,135,310,160,'Quartz']];mobs.push(...extra);for(let f=41;f<=100;f++){let b=Math.floor((f-41)/20),j=12+b*3;pools.push([j,j+1,j+2]);counts.push(36+2*Math.floor((f-41)/5));}Object.assign(bosses,{50:['Ashen Ravager',6500,85,1800,1400,'Fang'],60:['Cinder Tyrant',10000,110,2800,2000,'Ember'],70:['Glacier Sentinel Prime',14000,140,3800,2800,'Plating'],80:['Frostveil Sovereign',21000,175,5500,3800,'Frost'],90:['Obsidian Warden',29000,220,7500,5200,'Stone'],100:['Hollow Monarch',42000,270,11000,7500,'Quartz']});const affinities={
+'Slime':['Beast','Lightning','Chill'],'Rat':['Beast','Flame',''],'Spider':['Beast','Flame',''],'Wolf':['Beast','Chill',''],'Goblin':['Beast','Cyclone',''],'Crawler':['Smash','Lightning',''],'Spirit':['Exorcism','Cyclone',''],'Treant':['Smash','Flame','Lightning'],'Mine Rat':['Beast','Flame',''],'Iron Golem':['Smash','Lightning','Flame'],'Crystal Wisp':['Exorcism','Cyclone','Lightning'],'Cave Bat':['Beast','Cyclone',''],'Thornback Behemoth':['Beast Smash','Flame',''],'Heartwood Guardian':['Smash Exorcism','Flame','Lightning'],'Ironroot Sentinel':['Smash','Lightning','Flame'],'Crystal Colossus':['Smash','Lightning','Chill'],'Ash Hound':['Beast','Chill','Flame'],'Cinder Golem':['Smash','Chill','Flame'],'Ember Shade':['Exorcism','Chill','Flame'],'Frost Wolf':['Beast','Flame','Chill'],'Glacier Sentinel':['Smash','Flame','Chill'],'Rime Wraith':['Exorcism','Flame','Chill'],'Citadel Stalker':['Beast','Cyclone',''],'Obsidian Knight':['Smash','Lightning','Flame'],'Void Herald':['Exorcism','Lightning','Chill'],'Ashen Ravager':['Beast','Chill','Flame'],'Cinder Tyrant':['Smash Exorcism','Chill','Flame'],'Glacier Sentinel Prime':['Smash','Flame','Chill'],'Frostveil Sovereign':['Exorcism','Flame','Chill'],'Obsidian Warden':['Smash','Lightning','Flame'],'Hollow Monarch':['Smash Exorcism','Lightning Flame','Cyclone']};const realmTwoMobs=[
+ ['Glass Jackal',11000,215,480,240,'Fang'],['Prism Colossus',15600,235,520,280,'Quartz'],['Mirage Specter',10000,255,500,260,'Dust'],
+ ['Tempest Drake',11800,220,480,250,'Wind'],['Thunder Construct',16200,245,530,285,'Ore'],['Storm Oracle',10500,265,510,265,'Quartz'],
+ ['Mire Chimera',12300,225,490,255,'Frost'],['Bog Behemoth',16800,250,540,290,'Stone'],['Dusk Revenant',10800,270,515,270,'Dust'],
+ ['Astral Hound',12800,230,500,260,'Ember'],['Starforged Juggernaut',17400,255,550,300,'Plating'],['Nebula Seraph',11400,275,520,275,'Wind'],
+ ['Rift Ravager',13600,240,530,275,'Fang'],['Null Titan',18400,265,580,310,'Ore'],['Void Cantor',12000,285,550,290,'Dust']
+];
+const realmTwoProfiles=[
+ ['Beast','Chill','Lightning'],['Smash','Lightning','Flame'],['Exorcism','Cyclone','Chill'],
+ ['Beast','Flame','Cyclone'],['Smash','Chill','Lightning'],['Exorcism','Flame','Lightning'],
+ ['Beast','Lightning','Chill'],['Smash','Flame','Cyclone'],['Exorcism','Cyclone','Flame'],
+ ['Beast','Chill','Flame'],['Smash','Lightning','Chill'],['Exorcism','Cyclone','Lightning'],
+ ['Beast','Flame','Cyclone'],['Smash','Chill','Flame'],['Exorcism','Lightning','Chill']
+];
+const realmTwoBosses=[
+ ['Prism Maw','Beast Smash','Lightning','Chill','Quartz'],['Mirror Sovereign','Exorcism','Cyclone','Lightning','Dust'],
+ ['Thunder Crown','Smash','Chill','Lightning','Ore'],['Eye of the Tempest','Beast Exorcism','Flame','Cyclone','Wind'],
+ ['Mireheart','Beast Smash','Flame','Chill','Stone'],['Dusk Regent','Exorcism','Cyclone','Flame','Dust'],
+ ['Starforged Tyrant','Smash','Lightning','Flame','Plating'],['Celestial Warden','Smash Exorcism','Chill','Lightning','Quartz'],
+ ['Rift Leviathan','Beast Smash','Flame','Cyclone','Fang'],['The Fractured Crown','Smash Exorcism','Lightning Chill','Flame','Dust']
+];
+const realmTwoMagic=new Set();
+const newMobStart=mobs.length;mobs.push(...realmTwoMobs);
+for(let f=101;f<=MAX_FLOOR;f++){let j=newMobStart+Math.floor((f-101)/20)*3;pools.push([j,j+1,j+2]);counts.push(54+2*Math.floor((f-101)/5));}
+realmTwoMobs.forEach((m,j)=>{affinities[m[0]]=realmTwoProfiles[j];if(j%3===2)realmTwoMagic.add(m[0])});
+realmTwoBosses.forEach(([name,cls,weak,resist,mat],j)=>{let f=110+j*10,d=f-101;bosses[f]=[name,Math.round((f%20===0?72500:58000)*1.047**d),Math.round((f%20===0?310:280)*1.026**d),Math.round(5000*1.033**d),Math.round(4500*1.036**d),mat];affinities[name]=[cls,weak,resist];if(cls.includes('Exorcism'))realmTwoMagic.add(name)});
+function regularHP(f,m){return Math.round(m[1]*(f<=40?1.065**(f-1):f<=100?1.035**((f-41)%20):1.047**(f-101)))}
+function regularATK(f,m){return m[2]*(f<=40?1.045**(f-1):f<=100?1.025**((f-41)%20):1.026**(f-101))}
+function regularXP(f,m){return f<=100?m[3]:Math.round(m[3]*1.033**(f-101))}
+function regularGold(f,m){return f<=100?m[4]:Math.round(m[4]*1.036**(f-101))}
+function profile(e){let p=affinities[e.name]||['Beast','',''];return {classes:p[0].split(' '),weak:p[1].split(' ').filter(Boolean),resist:p[2].split(' ').filter(Boolean),magic:realmTwoMagic.has(e.name)||['Spirit','Crystal Wisp','Heartwood Guardian','Ember Shade','Rime Wraith','Void Herald','Frostveil Sovereign','Hollow Monarch','Cinder Tyrant'].includes(e.name)}}function heavyEnemy(e){return profile(e).classes.includes('Smash')}function magicEnemy(e){return profile(e).magic}function affinity(e,k){let p=profile(e);return p.weak.includes(k)?1.5:p.resist.includes(k)?.5:1}function familyMult(w,e){let c=profile(e).classes;if(c.includes('Smash')||c.includes('Exorcism'))return (w.family==='Hammer'&&c.includes('Smash')||w.family==='Bracelet'&&c.includes('Exorcism'))?1.2:.85;return 1} const names={Sword:"Rusty Sword",Hammer:"Wooden Mallet",Bracelet:"Copper Bracelet"};const abilities={Absorb:['weapon',1,2,3,3.75,4.25],Heal:['weapon',3,5,8,10,12],Critical:['weapon',3,5,8,10,12],Wisdom:['weapon',5,8,12,15,18],Fortification:['armor',5,9,14,18,21],Ward:['armor',5,9,14,18,21],Enduring:['armor',30,45,60,70,80],Fortune:['accessory',5,8,12,15,18]};function item(name,cat,family){return {name,cat,family,grade:0,level:0,xp:0,sp:0,stats:{}}}
+// Prestige and artifacts: permanent account progress, independent of run frontier.
+const artifactDefs={
+ chronicle:{name:'Chronicle of Eternity',cap:100000,desc:'More relics on each prestige.',effect:l=>'+'+pct(.1*Math.pow(l,.8))+'% prestige relics'},
+ compass:{name:'Compass of Ages',cap:40,desc:'Begin each new run closer to your lifetime best.',effect:l=>Math.round((.5+.01*l)*100)+'% advance start'},
+ hourglass:{name:'Shattered Hourglass',cap:72,desc:'Extends maximum offline combat time.',effect:l=>'+'+(l*5)+' min offline'},
+ lantern:{name:"Pathfinder’s Lantern",cap:50,desc:'Reduces regular encounters required on each floor.',effect:l=>'-'+pct(.005*l)+'% regular encounters (rounded up)'},
+ gatekeeper:{name:"Gatekeeper’s Seal",cap:100000,desc:'Increases damage against bosses.',effect:l=>'+'+pct(.03*Math.pow(l,.8))+'% boss damage'},
+ blade:{name:'Blade of the Ancients',cap:100000,desc:'Increases damage with every weapon.',effect:l=>'+'+pct(.02*Math.pow(l,.8))+'% weapon damage'},
+ heart:{name:'Heart of the Fallen',cap:100000,desc:'Restores additional HP after each kill.',effect:l=>'+'+pct(heartRate(l))+'% max HP per kill'},
+ treasury:{name:'Gilded Crucible',cap:100000,desc:'Multiplies gold from enemy kills, including offline combat.',effect:l=>'+'+pct(economyRate(l,.025))+'% combat gold'},
+ harvest:{name:'Root of Abundance',cap:100000,desc:'Multiplies material quantity on successful drops.',effect:l=>'+'+pct(economyRate(l,.02))+'% material yield'},
+ insight:{name:'Echo of the Forge',cap:100000,desc:'Multiplies equipment experience from combat; preserves fighting/standby allocation.',effect:l=>'+'+pct(economyRate(l,.02))+'% combat equipment EXP'}
+};
+function economyRate(l,rate){return rate*Math.pow(l,.8)}function economyMult(k){return 1+economyRate(artifactLevel(k),k==='treasury'?.025:.02)}function pct(v){return (100*v).toFixed(1)}
+function safeWhole(v,max=Number.MAX_SAFE_INTEGER){return typeof v==='number'&&Number.isFinite(v)?Math.max(0,Math.min(max,Math.floor(v))):0}
+function initPrestige(x){
+ const old=x.prestige&&typeof x.prestige==='object'?x.prestige:{};
+ const cleared=safeWhole(x.cleared,MAX_FLOOR);
+ const levels={};for(const [k,a] of Object.entries(artifactDefs)){const level=safeWhole(old.artifacts?.[k],a.cap);if(level)levels[k]=level}
+ const count=safeWhole(old.count),start=count?Math.max(1,Math.min(cleared+1,safeWhole(old.startFloor,MAX_FLOOR)||1)):1;
+ x.prestige={schema:1,relics:safeWhole(old.relics),earned:safeWhole(old.earned),count,lifetime:Math.max(cleared,safeWhole(old.lifetime,MAX_FLOOR)),startFloor:start,artifacts:levels};
+ return x;
+}
+function lifetimeCleared(){return Math.max(s.cleared,s.prestige.lifetime)}
+function artifactLevel(k){return s.prestige.artifacts[k]||0}
+function artifactCount(){return Object.keys(s.prestige.artifacts).length}
+function artifactPower(){return 1+.005*Object.values(s.prestige.artifacts).reduce((a,b)=>a+b,0)}
+function artifactDamage(e){return artifactPower()*(1+.02*Math.pow(artifactLevel('blade'),.8))*(e.boss?1+.03*Math.pow(artifactLevel('gatekeeper'),.8):1)}
+function heartRate(l){return Math.min(.10,.0015*Math.pow(l,.8))}
+function requiredEncounters(f){return Math.max(1,Math.ceil(counts[f-1]*(1-.005*artifactLevel('lantern'))-1e-9))}
+function runEarned(){return Math.max(0,s.cleared-s.prestige.startFloor+1)}
+function relicMultiplier(){return 1+.1*Math.pow(artifactLevel('chronicle'),.8)}
+function prestigeReward(){return s.cleared>=20&&runEarned()>=5?Math.min(Number.MAX_SAFE_INTEGER-s.prestige.relics,Math.floor(100*Math.pow(1.08,Math.min(s.cleared,100)-20)*Math.pow(1.065,Math.max(0,s.cleared-100))*relicMultiplier())):0}
+function advanceStart(){return Math.max(1,Math.min(MAX_FLOOR,s.cleared-4,Math.floor(lifetimeCleared()*(.5+.01*artifactLevel('compass')))))}
+function prestigeBlock(){
+ if(!s.chosen)return 'Choose a starting weapon first.';
+ if(s.cleared<20)return 'Clear floor 20 in this run.';
+ if(runEarned()<5)return 'Clear '+(5-runEarned())+' more floors beyond your advance start.';
+ if(s.running)return 'Pause combat before prestiging.';
+ if(!prestigeReward())return 'Relic balance limit reached.';
+ return '';
+}
+function performPrestige(){
+ if(prestigeBlock())return false;
+ const award=prestigeReward(),start=advanceStart(),cleared=s.cleared;
+ let before=JSON.stringify(s),next=JSON.parse(before);
+ effPrestige(next,award,cleared);if(next.automation){autoInvalidate(next);autoOff(next);next.automation.frontier=null}next.prestige.lifetime=lifetimeCleared();next.prestige.count=Math.min(Number.MAX_SAFE_INTEGER,next.prestige.count+1);
+ next.prestige.relics+=award;next.prestige.earned=Math.min(Number.MAX_SAFE_INTEGER,next.prestige.earned+award);next.prestige.startFloor=start;
+ next.floor=start;next.cleared=start-1;next.count=0;next.mode='push';next.running=false;next.enemy=null;next.wait=0;next.clock=0;next.enemyClock=0;
+ for(const i of next.items)delete i.combatState;
+ next.hp=vit();next.savedAt=Date.now();next.log=['Prestige: floor '+cleared+' → '+start+' · +'+award+' relics',...next.log].slice(0,8);
+ try{if(!primaryCurrent())throw Error('Save conflict');efBackup('everforge01-preprestige',before);if(!writePrimary(next))throw Error('Save failed')}catch(e){notice=saveLock?saveLockMessage():'Prestige cancelled: could not save backup or progress. Export your save and retry.';render();return false;}
+ s=efAttach(next);efEpoch++;rateSamples=[];rateKey='';rateStart=null;notice='Prestige complete. Your equipment and resources are intact.';render();return true;
+}
+function confirmPrestige(){if(prestigeBlock())return;const award=prestigeReward(),start=advanceStart();if(confirm('Prestige for '+award.toLocaleString()+' relics and restart at floor '+start+'? Your equipment, resources, abilities, records and permanent unlocks stay. Combat will pause.'))performPrestige()}
+function discoverCost(){return Math.ceil(50*Math.pow(1.35,artifactCount()))}
+function discoverArtifact(){return commitForgeMutation(()=>{
+ const left=Object.keys(artifactDefs).filter(k=>!artifactLevel(k)),cost=discoverCost();if(!left.length||s.prestige.relics<cost)return false;
+ const k=!artifactCount()?'chronicle':left[Math.floor(Math.random()*left.length)];s.prestige.relics-=cost;s.prestige.artifacts[k]=1;log('Discovered '+artifactDefs[k].name);;
+})}
+function artifactUpgradeCost(level){return Math.ceil(10*Math.pow(level+1,1.5))}
+let relicQty=1;
+function artifactPlan(k,quantity=relicQty){
+ const a=artifactDefs[k],level=artifactLevel(k);if(!a||!level)return {count:0,cost:0,level:0};
+ let n=0,cost=0,limit=quantity==='max'?a.cap-level:Math.min(a.cap-level,safeWhole(Number(quantity),100));
+ while(n<limit){const c=artifactUpgradeCost(level+n);if(c>s.prestige.relics-cost)break;cost+=c;n++}
+ return {count:n,cost,level:level+n};
+}
+function upgradeArtifact(k){return commitForgeMutation(()=>{const plan=artifactPlan(k);if(!plan.count)return false;s.prestige.relics-=plan.cost;s.prestige.artifacts[k]=plan.level;})}
+function exportMasteryBackup(){try{const data=localStorage.getItem('everforge01-v0.4.1-backup');if(!data){notice='No pre-4.2 migration backup on this device.';render();return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-pre-4.2.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice='Backup export unavailable.';render()}}
+function exportExpansionBackup(){try{const data=localStorage.getItem('everforge01-v0.4.0-backup');if(!data){notice='No 4.0 migration backup on this device.';render();return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-pre-4.1.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice='Backup export unavailable.';render()}}
+function exportPrestigeBackup(){try{const data=localStorage.getItem('everforge01-preprestige');if(!data){notice='No prestige backup yet.';render();return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-preprestige.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice='Backup export unavailable.';render()}}
+function relicUI(){
+ const p=s.prestige,block=prestigeBlock(),reward=prestigeReward(),remaining=Object.keys(artifactDefs).length-artifactCount(),cost=discoverCost();
+ return `<h2>Prestige &amp; Relics</h2><div class="stats relic-stats"><div><b>${p.relics.toLocaleString()}</b><small class="block">Relics available</small></div><div><b>${p.count.toLocaleString()}</b><small class="block">Prestiges</small></div><div><b>Floor ${lifetimeCleared()}</b><small class="block">Lifetime cleared</small></div><div><b>+${pct(artifactPower()-1)}%</b><small class="block">Shared artifact damage</small></div></div>
+ <div class="ability prestige-card"><h3>Start a new run</h3><p>Run frontier: ${s.cleared} · Floors actually cleared this run: ${runEarned()}</p><div class="prestige-reward"><div><small>Prestige reward</small><strong>${reward.toLocaleString()} relics</strong></div><div><small>Next start</small><b>${reward?'Restart at floor '+advanceStart():'Locked'}</b></div></div><small class="block">Resets run position, encounters and combat state. Restores HP. All equipment, gold, materials, abilities, cores, unlocked milestones, bestiary, and presets remain. First-clear boss cores cannot be earned twice.</small><button class="relic-action" ${block?'disabled':''} onclick="confirmPrestige()">Prestige · +${reward.toLocaleString()} relics</button>${block?'<small class="block">'+block+'</small>':''}<small class="block">Lifetime relics earned: ${p.earned.toLocaleString()}</small></div>
+ ${effPrestigeUI()}<div class="ability artifact-discovery"><h3>Discover artifacts</h3><div class="bar-head"><span>Collection</span><strong>${artifactCount()}/${Object.keys(artifactDefs).length} discovered</strong></div><progress aria-label="Artifact collection" value="${artifactCount()}" max="${Object.keys(artifactDefs).length}"></progress><small class="block">All discovered artifacts are active together. First discovery is the Chronicle of Eternity; later discoveries are random without duplicates.</small><button class="relic-action" ${!remaining||p.relics<cost?'disabled':''} onclick="discoverArtifact()">${remaining?'Discover · '+cost.toLocaleString()+' relics':'All artifacts discovered'}</button></div>
+ <h3>Upgrade artifacts</h3><div class="qty">${[1,5,10,100,'max'].map(n=>`<button aria-pressed="${relicQty===n}" onclick="relicQty=${typeof n==='string'?"'max'":n};render()">${n==='max'?'Max':n}</button>`).join('')}</div>
+ <div class="artifact-grid">${Object.entries(artifactDefs).filter(([k])=>artifactLevel(k)).map(([k,a])=>{const l=artifactLevel(k),plan=artifactPlan(k),capped=l>=a.cap;return `<div class="ability artifact-card"><div class="artifact-head"><b>${a.name}</b><span class="artifact-level">Lv ${l.toLocaleString()}${capped?' MAX':''}</span></div><p class="artifact-effect">${a.effect(l)}</p><span class="artifact-damage">+${pct(.005*l)}% shared damage</span><small class="block artifact-desc">${a.desc}${capped?'': ' Next rank: '+artifactUpgradeCost(l).toLocaleString()+' relics.'}</small><button class="relic-action" ${!plan.count?'disabled':''} onclick="upgradeArtifact('${k}')">${plan.count?'Upgrade +'+plan.count.toLocaleString()+' · '+plan.cost.toLocaleString()+' relics':capped?'Max rank':'Not enough relics'}</button>${plan.count?`<small class="block next-preview">After upgrade: Lv ${plan.level.toLocaleString()} · ${a.effect(plan.level)}</small>`:''}</div>`}).join('')||'<div class="empty-state">Prestige and discover your first artifact to get started.</div>'}</div><small class="block">Ten artifacts. Gold, materials and equipment EXP support refinement and donor farming. Costs and effects are provisional.</small><p class="notice">${safe(notice)}</p>`;
+}
+
+const accessoryKeys=['Gold','Materials','ABS','ArmorXP','AccessoryXP'];
+const MASTERY_LIMIT=10000,masteryPrefixes={weapon:[0],armor:[0]};
+function masteryRank(i){return safeWhole(i?.mastery?.rank,MASTERY_LIMIT)}
+function masteryXP(i){return masteryRank(i)>=MASTERY_LIMIT?0:safeWhole(i?.mastery?.xp,masteryCost(i,masteryRank(i)+1)-1)}
+function masteryCost(i,r=masteryRank(i)+1){return Math.ceil((i.cat==='weapon'?10000:4000)*Math.pow((r+7)/8,2))}
+function masteryTotal(i,r){let p=masteryPrefixes[i.cat==='weapon'?'weapon':'armor'];for(let n=p.length;n<=r;n++)p.push(p[n-1]+masteryCost(i,n));return p[r]}
+function masteryAtCap(i){return i.level>=levelCap(i)}
+function masteryRate(i,type,r=masteryRank(i)){
+ if(type==='damage')return i.cat==='weapon'?.035*Math.pow(r,.65):0;
+ if(type==='speed')return i.cat==='weapon'?Math.min(.30,.01*Math.sqrt(r)):0;
+ if(type==='guard')return i.cat==='armor'?.02*Math.pow(r,.65):0;
+ if(type==='economy')return i.cat==='accessory'?.015*Math.pow(r,.55):0;
+ if(type==='ability')return Math.min(.35,.01*Math.sqrt(r));
+ if(type==='xp')return Math.min(.50,.015*Math.sqrt(r));
+ if(type==='refinement')return Math.min(.30,.02*Math.sqrt(r));
+ return 0;
+}
+function normalizeMastery(i){let rank=masteryRank(i),xp=masteryXP(i);if(rank||xp)i.mastery={rank,xp};else delete i.mastery}
+function gainMastery(i,n){
+ if(!masteryAtCap(i)||!Number.isFinite(n)||n<=0)return 0;
+ let r=masteryRank(i),amount=Math.min(Number.MAX_SAFE_INTEGER,masteryXP(i)+Math.floor(n));
+ if(r>=MASTERY_LIMIT)return 0;
+ const start=masteryTotal(i,r);
+ // Exponential bound avoids scanning 10,000 ranks in normal combat, then binary search.
+ let lo=r,hi=Math.min(MASTERY_LIMIT,r+1);
+ while(hi<MASTERY_LIMIT&&masteryTotal(i,hi)-start<=amount){lo=hi;hi=Math.min(MASTERY_LIMIT,r+2*(hi-r))}
+ while(lo<hi){let mid=Math.ceil((lo+hi)/2);if(masteryTotal(i,mid)-start<=amount)lo=mid;else hi=mid-1}
+ i.mastery={rank:lo,xp:lo===MASTERY_LIMIT?0:amount-(masteryTotal(i,lo)-start)};
+ if(lo>r)log(i.name+' · Mastery '+lo+(lo-r>1?' (+'+(lo-r)+' ranks)':''));
+ return lo-r;
+}
+function refinedPoints(i,k,rank=refinementRank(i,k)){return 3*rank+Math.floor(3*rank*masteryRate(i,'refinement')+1e-9)}
+function masteryBonuses(i,r=masteryRank(i)){
+ const rows=i.cat==='weapon'?[['Weapon damage','damage'],['Attack speed','speed']]:i.cat==='armor'?[['Armor HP and defense','guard']]:[['Ring stat bonuses','economy']];
+ return [...rows,['Active ability strength','ability'],['Combat equipment XP','xp'],['Extra refined stat yield','refinement']].map(([name,k])=>({name,rate:masteryRate(i,k,r)}));
+}
+function masteryUI(i){
+ let r=masteryRank(i),exp=masteryXP(i),cap=levelCap(i),atCap=masteryAtCap(i),max=r>=MASTERY_LIMIT,need=max?0:masteryCost(i);
+ return `<h3>Mastery</h3><div class="ability mastery-card"><div class="mastery-head"><div><small>Permanent equipment mastery</small><strong>Rank ${fmt(r)}</strong></div><span class="status-chip ${atCap&&!max?'live':''}">${max?'Technical max':atCap?'Unlocked':'Training'}</span></div><progress aria-label="Mastery experience" value="${max?1:exp}" max="${max?1:need}"></progress><div class="bar-head"><span>${max?'All ranks earned':fmt(exp)+' / '+fmt(need)+' mastery XP'}</span><small>${max?'':atCap?eta(i):'Unlock at +'+cap}</small></div><small class="block">${atCap?'Combat EXP earns mastery automatically. No extra SP.':'Reach +'+cap+' to resume earning mastery XP. Existing bonuses stay active.'}</small></div><h4>Permanent bonuses</h4><div class="mastery-effects">${masteryBonuses(i).map((b,j)=>{let next=max?b.rate:masteryBonuses(i,r+1)[j].rate;return `<div class="entry"><div><b>${b.name}</b><small>${max?'':next>b.rate?'Next rank: +'+pct(next)+'%':'Bonus capped'}</small></div><strong class="positive">+${pct(b.rate)}%</strong></div>`}).join('')}</div><small class="block">Earned ranks and progress survive evolution and prestige. Mastery applies to this item only, never to donor transfers. Level-up powders train normal levels only. Refined stat yield is rounded down; refinement costs and material refunds are unchanged.</small>`;
+}
+const REFINE_LIMIT=100000,refinePrefix={gold:[0],mat:[0]};
+let refineQty=1;
+function refinementRank(i,k){return allowed(i,k)?safeWhole(i.refinement?.[k],REFINE_LIMIT):0}
+function effectiveStat(i,k){return stat(i,k)+refinedPoints(i,k)}
+function refinementCost(rank){let factor=Math.pow(1+(rank-1)/5,1.5);return {gold:Math.ceil(60*factor-1e-9),mat:Math.ceil(6*factor-1e-9)}}
+function refineTotals(rank){for(let r=refinePrefix.gold.length;r<=rank;r++){let c=refinementCost(r);refinePrefix.gold.push(refinePrefix.gold[r-1]+c.gold);refinePrefix.mat.push(refinePrefix.mat[r-1]+c.mat)}return {gold:refinePrefix.gold[rank],mat:refinePrefix.mat[rank]}}
+function refineRange(rank,count){let a=refineTotals(rank),b=refineTotals(rank+count);return {gold:b.gold-a.gold,mat:b.mat-a.mat}}
+function refineBlock(i,k){let m=Object.hasOwn(mats,k)?mats[k]:null;if(!i||!m||!allowed(i,m[0]))return 'Invalid attribute';if(s.running)return 'Pause combat';if(stat(i,m[0])<cap(i))return 'Reach base stat cap first';if(refinementRank(i,m[0])>=REFINE_LIMIT)return 'Technical rank limit';return ''}
+function refinePlan(i,k,n=refineQty){let m=mats[k],blocked=refineBlock(i,k),rank=m&&i?refinementRank(i,m[0]):0;if(blocked)return {count:0,rank,gold:0,mat:0,blocked};let gold=s.gold,stock=s.materials[k]||0,limit=Math.min(quantity(n),REFINE_LIMIT-rank),lo=0,hi=limit;while(lo<hi){let mid=Math.ceil((lo+hi)/2),cost=refineRange(rank,mid);if(cost.gold<=gold&&cost.mat<=stock)lo=mid;else hi=mid-1}let cost=refineRange(rank,lo);return {count:lo,rank:rank+lo,...cost,blocked:lo?'':'Not enough gold or materials'}}
+function refine(k,n=refineQty){return commitForgeMutation(()=>{let i=s.items[s.selected],m=mats[k],p=refinePlan(i,k,n);if(!p.count)return false;s.gold-=p.gold;s.materials[k]-=p.mat;(i.refinement||={})[m[0]]=p.rank;})}
+function refinementRefund(i){return Object.fromEntries(Object.entries(mats).filter(([k,m])=>refinementRank(i,m[0])>0).map(([k,m])=>[k,Math.floor(refineTotals(refinementRank(i,m[0])).mat/2)]).filter(([k,v])=>v>0))}
+function refundRefinement(i){for(let [k,v] of Object.entries(refinementRefund(i)))s.materials[k]=(s.materials[k]||0)+v}
+function refundText(i){let r=refinementRefund(i);return Object.entries(r).map(([k,v])=>fmt(v)+' '+k).join(' · ')||'None'}
+function normalizeRefinement(i){if(i.refinement&&typeof i.refinement==='object'){let r={};for(let k of Object.keys(i.refinement)){let v=refinementRank(i,k);if(v)r[k]=v}if(Object.keys(r).length)i.refinement=r;else delete i.refinement}else delete i.refinement}
+function refinementUI(i){return `<h3>Refinement</h3><p>Reach the displayed base-stat cap. Each rank adds +3 base refined points beyond that cap, with extra refined yield from mastery. Costs gold and matching material, no SP. Ranks survive evolution and prestige. Refill the new base cap after evolution to buy more.</p><div class="qty">${[1,5,10,100,'max'].map(n=>`<button aria-pressed="${String(refineQty)===String(n)}" onclick="refineQty='${n}';render()">${n==='max'?'Max':n}</button>`).join('')}</div><div class="synth-grid">${Object.entries(mats).filter(([k,m])=>allowed(i,m[0])).map(([k,m])=>{let rank=refinementRank(i,m[0]),p=refinePlan(i,k),next=refinementCost(rank+1);return `<div class="ability refinement-card"><div class="stat-label"><b>${m[0]}</b><strong class="positive">${fmt(effectiveStat(i,m[0]))}</strong></div><small class="block">Base ${fmt(stat(i,m[0]))}/${cap(i)} · Rank ${fmt(rank)} · +${fmt(refinedPoints(i,m[0]))} refined</small><progress aria-label="${m[0]} base stat" value="${stat(i,m[0])}" max="${cap(i)}"></progress><small class="block">Next rank: ${fmt(next.mat)} ${k} · ${fmt(next.gold)}g</small><small class="block">Owned: ${fmt(s.materials[k]||0)} ${k} · ${fmt(s.gold)}g</small><button class="primary" ${p.count?'':'disabled'} onclick="${efHandler('refine',i.itemId,'',k)}">${p.count?`Refine +${fmt(p.count)} · ${fmt(p.mat)} mat · ${fmt(p.gold)}g`:p.blocked}</button>${p.count?`<small class="block">After: Rank ${fmt(p.rank)} · ${fmt(stat(i,m[0])+refinedPoints(i,m[0],p.rank))} effective</small>`:''}</div>`}).join('')}</div><small class="block">Refined stats and mastery never transfer to donors; spectrumization and ability fusion refund half the refinement materials spent, not gold.</small>`}
+// Combat-only measurement. Persist bounded counters, never use them to award resources.
+const EFF_KEYS=['ms','kills','defeats','gold','cores','coins','sp','primaryXP','secondaryXP','armorXP','ringXP','primaryMastery','secondaryMastery','armorMastery','ringMastery'];
+function addEff(o,k,n){o[k]=Math.min(Number.MAX_SAFE_INTEGER,(o[k]||0)+safeWhole(n))}
+function emptyEff(){return Object.fromEntries([...EFF_KEYS.map(k=>[k,0]),['materials',{}]])}
+function cleanEff(o){let r=emptyEff();for(let k of EFF_KEYS)r[k]=safeWhole(o?.[k]);for(let k of Object.keys(mats)){let n=safeWhole(o?.materials?.[k]);if(n)r.materials[k]=n}return r}
+function initEfficiency(x,isFresh=false){
+ let old=x.efficiency?.schema===1?x.efficiency:{},floors={};
+ for(let n=1;n<=MAX_FLOOR;n++){let row=old.floors?.[n];if(row&&typeof row==='object')floors[n]=cleanEff(row)}
+ let history=Array.isArray(old.history)?old.history.slice(0,10).filter(r=>r&&typeof r==='object').map(r=>({from:safeWhole(r.from,MAX_FLOOR),to:safeWhole(r.to,MAX_FLOOR),ms:safeWhole(r.ms),relics:safeWhole(r.relics),complete:r.complete===true})): [];
+ x.efficiency={schema:1,runMs:safeWhole(old.runMs),complete:isFresh||old.complete===true,push:cleanEff(old.push),floors,history};return x;
+}
+function effRow(){return s.mode==='farm'?(s.efficiency.floors[s.floor]||=emptyEff()):s.efficiency.push}
+function effTick(dt){let ms=Math.round(dt*1000);addEff(effRow(),'ms',ms);addEff(s.efficiency,'runMs',ms);if(autoEnabled())autoTick(ms)}
+function effGain(i,n,row){
+ let level=i.level,normal=i.xp,sp=i.sp,master=masteryTotal(i,masteryRank(i))+masteryXP(i);
+ gain(i,n,true);
+ let levelXP=i.xp-normal;for(let l=level;l<i.level;l++)levelXP+=xp({...i,level:l});
+ let role=i.cat==='weapon'?(i===weapons()[0]?'primary':'secondary'):i.cat==='armor'?'armor':'ring';
+ addEff(row,role+'XP',Math.max(0,levelXP));
+ addEff(row,role+'Mastery',masteryTotal(i,masteryRank(i))+masteryXP(i)-master);
+ addEff(row,'sp',i.sp-sp);
+}
+function effPrestige(next,award,cleared){
+ const p=next.efficiency;
+ p.history.unshift({from:next.prestige.startFloor,to:cleared,ms:p.runMs,relics:award,complete:p.complete});
+ p.history=p.history.slice(0,10);p.runMs=0;p.complete=true;p.push=emptyEff();
+}
+function effMaterialTotal(r){return Object.values(r.materials).reduce((a,b)=>a+b,0)}
+function effRate(n,ms){return ms>0?n*3600000/ms:0}
+function effStable(r){return r.ms>=300000&&r.kills>=20}
+function effPreview(r){return r.ms>=30000&&r.kills>=3}
+function effDuration(ms){if(!Number.isFinite(ms))return 'Unavailable';let sec=Math.ceil(ms/1000);if(sec>=3600)return Math.floor(sec/3600)+'h '+Math.floor(sec%3600/60)+'m';if(sec>=60)return Math.floor(sec/60)+'m '+sec%60+'s';return sec+'s'}
+function effRateText(n,r){return r&&effPreview(r)?fmt(Math.round(effRate(n,r.ms)))+'/h':'—'}
+const effGoals={gold:'Gold',materials:'All materials',primaryXP:'Primary normal EXP',secondaryXP:'Secondary normal EXP (donor)',primaryMastery:'Primary mastery XP',secondaryMastery:'Secondary mastery XP',armorXP:'Armor normal EXP (total)',armorMastery:'Armor mastery XP (total)',ringXP:'Ring normal EXP',ringMastery:'Ring mastery XP',sp:'Synthesis points (total)',kills:'Kills',coins:'Ability coins',cores:'Cores'};
+let effGoal='gold',effMaterial='Ore',effItem=-1,effRefineQty=1,journalPage='Efficiency';
+function effValue(r,k=effGoal){return k==='materials'?effMaterialTotal(r):k.startsWith('mat:')?(r.materials[k.slice(4)]||0):r[k]||0}
+function effFloorRows(){return Object.entries(s.efficiency.floors).map(([f,r])=>({f:Number(f),r})).filter(({r})=>r.ms>0)}
+function effRanked(goal=effGoal){return effFloorRows().filter(({r})=>effStable(r)).sort((a,b)=>effRate(effValue(b.r,goal),b.r.ms)-effRate(effValue(a.r,goal),a.r.ms)||a.r.defeats-b.r.defeats||a.f-b.f)}
+function effGoalName(k){return k.startsWith('mat:')?k.slice(4):effGoals[k]||'Gold'}
+function effResetFloor(){return commitForgeMutation(()=>{if(s.mode!=='farm'||!confirm('Reset recorded rates for floor '+s.floor+'? Equipment, resources and progress are unchanged.'))return false;delete s.efficiency.floors[s.floor];})}
+function openEfficiency(){journalPage='Efficiency';setTab('journal')}
+function effPrestigeUI(){
+ let p=s.efficiency,award=prestigeReward(),last=p.history.find(r=>r.complete&&r.ms>0),valid=p.complete&&p.runMs>=30000;
+ let rate=valid&&award?fmt(Math.round(effRate(award,p.runMs)))+'/h':'—';
+ return `<div class="ability efficiency-card"><h3>Prestige efficiency</h3><div class="eff-grid"><div><small>Active run time</small><strong>${effDuration(p.runMs)}</strong></div><div><small>Relics if prestige now / active hour</small><strong>${rate}</strong></div><div><small>Last complete cycle / active hour</small><strong>${last?fmt(Math.round(effRate(last.relics,last.ms)))+'/h':'—'}</strong></div><div><small>Current reward</small><strong>${fmt(award)}</strong></div></div><small class="block">${!p.complete?'Existing run began before 4.3; its full duration is unknown. A full cycle starts after your next prestige.':!award?'Complete the prestige requirements to see an estimate.':'Current rate is hypothetical until you prestige. Includes all active farming and pushing; excludes pauses.'}</small>${p.history.length?`<h4>Recent cycles</h4>${p.history.map(r=>`<div class="eff-line"><div><b>Floor ${r.from} → ${r.to}</b><small>${fmt(r.relics)} relics · ${effDuration(r.ms)}${r.complete?' active':' tracked (partial)'}</small></div><strong>${r.complete&&r.ms>0?fmt(Math.round(effRate(r.relics,r.ms)))+'/h':'—'}</strong></div>`).join('')}`:'<small class="block">No recorded cycles yet.</small>'}</div>`
+}
+function effRefinePlan(i,k,ranks){
+ if(!i||!Object.hasOwn(mats,k)||!allowed(i,mats[k][0])||stat(i,mats[k][0])<cap(i))return null;
+ let rank=refinementRank(i,mats[k][0]),count=Math.min(REFINE_LIMIT-rank,ranks);
+ if(count<=0)return null;
+ let cost=refineRange(rank,count),gold=Math.max(0,cost.gold-s.gold),material=Math.max(0,cost.mat-(s.materials[k]||0));
+ function time(r){let g=effRate(r.gold,r.ms),m=effRate(r.materials[k]||0,r.ms);return Math.max(gold?(g>0?gold/g:Infinity):0,material?(m>0?material/m:Infinity):0)*3600000}
+ let eligible=effFloorRows().filter(({r,f})=>effStable(r)&&f<=s.cleared&&r.defeats===0),rows=eligible.map(({r,f})=>({f,ms:time(r)})).filter(a=>Number.isFinite(a.ms)).sort((a,b)=>a.ms-b.ms);
+ let buyCost=12*material,buyGold=Math.max(0,cost.gold+buyCost-s.gold);let buyBest=eligible.filter(({r})=>r.gold>0).map(({r,f})=>({f,ms:buyGold/effRate(r.gold,r.ms)*3600000})).sort((a,b)=>a.ms-b.ms)[0];
+ return {rank,count,cost,gold,material,best:rows[0],buyCost,buyGold,buyBest};
+}
+function effRefineUI(){
+ let j=s.items[effItem]?effItem:s.selected,i=s.items[j]||s.items[0],keys=Object.keys(mats).filter(k=>allowed(i,mats[k][0]));
+ let k=keys.includes(effMaterial)?effMaterial:keys[0],p=effRefinePlan(i,k,effRefineQty);
+ return `<div class="ability efficiency-card"><h3>Refinement funding</h3><label for="effItem">Equipment</label><select id="effItem" onchange="effItem=Number(this.value);render()">${s.items.map((x,n)=>`<option value="${n}" ${n===j?'selected':''}>${safe(x.name)} +${x.level} (${gearRole(n)})</option>`).join('')}</select><label for="effMaterial">Attribute / material</label><select id="effMaterial" onchange="effMaterial=this.value;render()">${keys.map(x=>`<option value="${x}" ${x===k?'selected':''}>${safe(mats[x][0])} · ${safe(x)}</option>`).join('')}</select><div class="tabs" style="grid-template-columns:repeat(3,minmax(0,1fr))">${[1,5,10].map(n=>`<button aria-pressed="${effRefineQty===n}" onclick="effRefineQty=${n};render()">+${n} ranks</button>`).join('')}</div>${p?`<p>Rank ${fmt(p.rank)} → ${fmt(p.rank+p.count)}</p><div class="eff-grid"><div><small>Gold required</small><strong>${fmt(p.cost.gold)}</strong><small>Need ${fmt(p.gold)} more</small></div><div><small>${safe(k)} required</small><strong>${fmt(p.cost.mat)}</strong><small>Need ${fmt(p.material)} more</small></div></div><p class="eff-highlight">${!p.gold&&!p.material?'Already funded. Refine from Gear while paused.':p.best?'Fastest measured single-floor route: Floor '+p.best.f+' · ~'+effDuration(p.best.ms):'No qualifying safe floor sample produces all missing resources yet.'}</p><small>Direct-drop estimate assumes simultaneous gold/material earnings and unchanged rates. No automatic spending.</small>
+ <div class="eff-line"><div><b>Merchant alternative</b><small>Buying missing materials costs ${fmt(p.buyCost)} gold at 12 each. Total additional gold needed: ${fmt(p.buyGold)}.</small></div><strong>${p.buyGold===0?'Funded':p.buyBest?'~'+effDuration(p.buyBest.ms)+' · F'+p.buyBest.f:'—'}</strong></div>`:'<p class="muted">Reach the selected base-stat cap first, or choose an attribute below the refinement rank limit.</p>'}</div>`
+}
+function efficiencyUI(){
+ let r=s.mode==='farm'?s.efficiency.floors[s.floor]:s.efficiency.push,ranked=effRanked(),best=ranked.find(({f,r})=>f<=s.cleared&&r.defeats===0&&effValue(r)>0),rows=effFloorRows().sort((a,b)=>b.f-a.f);
+ const metrics=[['Gold','gold'],['Materials','materials'],['Kills','kills'],['Primary normal EXP','primaryXP'],['Secondary normal EXP','secondaryXP'],['Primary mastery XP','primaryMastery'],['Secondary mastery XP','secondaryMastery'],['Armor normal EXP','armorXP'],['Armor mastery XP','armorMastery'],['Ring normal EXP','ringXP'],['Ring mastery XP','ringMastery'],['SP earned','sp'],['Ability coins','coins'],['Cores','cores']];
+ return `<div class="ability efficiency-card"><h3>${s.mode==='farm'?'Floor '+s.floor+' farming':'Current run · pushing'}</h3><div class="bar-head"><span>${effDuration(r?.ms||0)} active · ${fmt(r?.kills||0)} kills · ${fmt(r?.defeats||0)} defeats</span><b class="${r&&effStable(r)?'positive':'muted'}">${r&&effStable(r)?'Sample ready':r&&effPreview(r)?'Early sample':'Collecting'}</b></div><div class="eff-grid">${metrics.map(([name,k])=>`<div><small>${name}</small><strong>${effRateText(r?effValue(r,k):0,r)}</strong></div>`).join('')}</div><small class="block">Rates use actual combat time, including encounter delays and recovery. Purchases, powder and spending do not count. Normal EXP stops at cap; mastery EXP is separate. Armor totals include both pieces.</small>${s.mode==='farm'?'<button onclick="effResetFloor()">Reset this floor sample</button>':''}</div>
+ <div class="ability efficiency-card"><h3>Compare farming floors</h3><label for="effGoal">Farming goal</label><select id="effGoal" onchange="effGoal=this.value;render()">${Object.entries(effGoals).map(([k,n])=>`<option value="${k}" ${effGoal===k?'selected':''}>${n}</option>`).join('')}${Object.keys(mats).map(k=>`<option value="mat:${k}" ${effGoal==='mat:'+k?'selected':''}>${k} (specific material)</option>`).join('')}</select>
+ <p class="eff-highlight">${best?'Best measured safe, accessible floor for '+safe(effGoalName(effGoal))+': Floor '+best.f+' · '+effRateText(effValue(best.r),best.r):'Need a completed sample with positive yield, no defeats and a currently cleared floor.'}</p>
+ <small class="block">Compare after 5 active minutes and 20 kills on each floor. Samples accumulate across visits and equipment changes; reset the current floor for a fresh benchmark. Rates are historical, not guarantees.</small>
+ ${ranked.map(({f,r})=>`<div class="eff-line"><div><b>Floor ${f} · ${effRateText(effValue(r),r)}</b><small>${effDuration(r.ms)} · ${fmt(r.kills)} kills · ${fmt(r.defeats)} defeats${f>s.cleared?' · not cleared this run':''}</small></div><button ${f>s.cleared?'disabled':''} onclick="farm(${f});focusCombat()">Farm</button></div>`).join('')}
+ ${rows.filter(({r})=>!effStable(r)).map(({f,r})=>`<div class="eff-line"><div><b>Floor ${f} · ${effRateText(effValue(r),r)}</b><small>${effDuration(r.ms)} · ${fmt(r.kills)} kills · collecting</small></div><button ${f>s.cleared?'disabled':''} onclick="farm(${f});focusCombat()">Farm</button></div>`).join('')||(!rows.length?'<small>No farming samples yet. Start farming any cleared floor.</small>':'')}</div>
+ ${effPrestigeUI()}${effRefineUI()}`
+}
+function exportEfficiencyBackup(){try{const data=localStorage.getItem('everforge01-v0.4.2-backup');if(!data){notice='No pre-4.3 migration backup on this device.';render();return}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-pre-4.3.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}catch(e){notice='Backup export unavailable.';render()}}
+
+// Dungeon automation: opt-in routing, independent of existing weapon strategy.
+// Missing automation field means Off; no legacy save expansion until the user selects it.
+const AUTO_SAMPLE_MS=300000,AUTO_SAMPLE_KILLS=20,AUTO_TRIAL_MS=600000,AUTO_RESERVE=.35,AUTO_IMPROVE=1.15,AUTO_ROWS=12;
+const AUTO_GOALS={gold:'Gold',materials:'All materials',primaryXP:'Primary weapon EXP',secondaryXP:'Secondary weapon EXP',primaryMastery:'Primary weapon mastery EXP',secondaryMastery:'Secondary weapon mastery EXP',armorXP:'Armor EXP',ringXP:'Accessory EXP',...Object.fromEntries(Object.keys(mats).map(k=>['mat:'+k,k]))};
+function newAutomation(){return {schema:1,policy:'off',goal:'gold',ceiling:MAX_FLOOR,preferred:0,allowBoss:true,frontier:null,epoch:1,rows:{},tried:[],trial:null,dwellMs:0,dwellKills:0,needsRoute:true,blocked:false,rejected:0,reason:'Manual controls'}}
+function autoPolicy(){return ['farm','adaptive'].includes(s.automation?.policy)?s.automation.policy:'off'}
+function autoEnabled(){return autoPolicy()!=='off'}
+function autoGoalAvailable(goal){if(!Object.hasOwn(AUTO_GOALS,goal))return false;if(goal.startsWith('secondary'))return weapons().length>1;if(goal==='armorXP')return gear().some(i=>i.cat==='armor');if(goal==='ringXP')return gear().some(i=>i.cat==='accessory');return true}
+function autoFloorLimit(a=s.automation){return Math.min(s.cleared,a?.ceiling??MAX_FLOOR,MAX_FLOOR)}
+function autoEligible(f,a=s.automation){return Number.isInteger(f)&&f>=1&&f<=autoFloorLimit(a)}
+function initAutomation(x){
+ const v=x.automation;if(v===undefined)return x;
+ if(!v||v.schema!==1||!['off','farm','adaptive'].includes(v.policy)||!Object.hasOwn(AUTO_GOALS,v.goal)||!Number.isInteger(v.ceiling)||v.ceiling<1||v.ceiling>MAX_FLOOR||!Number.isInteger(v.preferred)||v.preferred<0||v.preferred>MAX_FLOOR||!Number.isSafeInteger(v.epoch)||v.epoch<1){delete x.automation;x.running=false;return x}
+ if((v.allowBoss!==undefined&&typeof v.allowBoss!=='boolean')||(v.frontier!=null&&(!Number.isInteger(v.frontier.floor)||v.frontier.floor<1||v.frontier.floor>MAX_FLOOR||v.frontier.floor>x.cleared+1||v.frontier.epoch>v.epoch||!Number.isSafeInteger(v.frontier.ms)||v.frontier.ms<0||!Number.isSafeInteger(v.frontier.kills)||v.frontier.kills<0||!Number.isSafeInteger(v.frontier.epoch)||v.frontier.epoch<1||!Number.isSafeInteger(v.frontier.power)||v.frontier.power<0||typeof v.frontier.used!=='boolean'))){delete x.automation;x.running=false;return x}const a=newAutomation();a.policy=v.policy;a.allowBoss=v.allowBoss!==false;if(v.frontier&&Number.isInteger(v.frontier.floor)&&v.frontier.floor>=1&&v.frontier.floor<=MAX_FLOOR&&v.frontier.floor>x.cleared)a.frontier={floor:v.frontier.floor,ms:safeWhole(v.frontier.ms),kills:safeWhole(v.frontier.kills),epoch:Math.max(1,safeWhole(v.frontier.epoch)),power:safeWhole(v.frontier.power),used:v.frontier.used===true};a.goal=v.goal;a.ceiling=v.ceiling;a.preferred=v.preferred;a.epoch=Math.max(1,safeWhole(v.epoch));a.dwellMs=safeWhole(v.dwellMs);a.dwellKills=safeWhole(v.dwellKills);a.needsRoute=v.needsRoute!==false;a.blocked=v.blocked===true;a.rejected=safeWhole(v.rejected,MAX_FLOOR);a.reason=typeof v.reason==='string'?v.reason.slice(0,180):a.reason;
+ a.tried=Array.isArray(v.tried)?[...new Set(v.tried.filter(f=>Number.isInteger(f)&&f>=1&&f<=MAX_FLOOR))].slice(0,MAX_FLOOR):[];
+ const keys=Object.keys(v.rows||{}).filter(k=>/^[1-9]\d*$/.test(k)&&Number(k)<=MAX_FLOOR&&v.rows[k]&&typeof v.rows[k]==='object').sort((k,j)=>safeWhole(v.rows[j].last)-safeWhole(v.rows[k].last)||Number(k)-Number(j)).slice(0,AUTO_ROWS);
+ for(const k of keys)a.rows[k]={...cleanEff(v.rows[k]),last:safeWhole(v.rows[k].last)};
+ if(v.trial&&Number.isInteger(v.trial.floor)&&v.trial.floor>=1&&v.trial.floor<=MAX_FLOOR)a.trial={floor:v.trial.floor,ms:safeWhole(v.trial.ms),kills:safeWhole(v.trial.kills),...(Number.isInteger(v.trial.returnFloor)&&v.trial.returnFloor>=1&&v.trial.returnFloor<=MAX_FLOOR?{returnFloor:v.trial.returnFloor}:{})};
+ if(a.policy!=='off'&&x.running&&((x.mode==='farm'&&(x.floor<1||x.floor>Math.min(x.cleared,a.ceiling)||x.enemy?.boss))||(a.policy==='farm'&&x.mode!=='farm')||(a.policy==='adaptive'&&x.mode==='push'&&(x.floor!==x.cleared+1||x.floor>Math.min(a.ceiling,MAX_FLOOR))))){x.running=false;a.needsRoute=true;a.reason='Review automation route before resuming'}
+ x.automation=a;return x
+}
+function autoOff(x=s){if(x.automation){let a=x.automation;a.policy='off';a.trial=null;a.needsRoute=true;a.blocked=false;a.rejected=0;a.dwellMs=a.dwellKills=0;a.reason='Manual controls'}}
+function autoBuildSignature(){return JSON.stringify([strategy(),s.prestige.artifacts,...gear().map(i=>[i.cat,i.family,i.name,i.grade,i.level,i.stats,i.refinement,i.identity,i.special,i.traits,i.active,i.abilities,masteryRank(i)])])}
+function autoInvalidate(x=s){if(!x.automation)return;let a=x.automation;a.epoch=Math.min(Number.MAX_SAFE_INTEGER,a.epoch+1);a.rows={};a.tried=[];a.trial=null;a.dwellMs=a.dwellKills=0;a.needsRoute=true;a.blocked=false;a.rejected=0;a.reason='Equipment changed; measuring current build'}
+function autoSettings(fn){if(saveLock||!s.chosen)return false;return commitForgeMutation(()=>{if(!s.automation)s.automation=newAutomation();if(fn(s.automation)===false)return false;s.running=false})}
+function setAutomationPolicy(v){if(!['off','farm','adaptive'].includes(v))return false;if(v==='off'&&!s.automation)return true;return autoSettings(a=>{if(a.policy===v)return false;a.policy=v;a.trial=null;a.tried=[];a.needsRoute=true;a.blocked=false;a.rejected=0;a.dwellMs=a.dwellKills=0;a.reason=v==='off'?'Manual controls':v==='farm'?'Select a goal and press Start':'Select goal and boss preference; press Start Adaptive'})}
+function setAutomationGoal(v){if(!autoGoalAvailable(v))return false;return autoSettings(a=>{if(a.goal===v)return false;a.goal=v;a.trial=null;a.tried=[];a.needsRoute=true;a.blocked=false;a.rejected=0;a.reason='Goal changed; press Start'})}
+function setAutomationCeiling(v){v=Number(v);if(!Number.isInteger(v)||v<1||v>MAX_FLOOR)return false;return autoSettings(a=>{if(a.ceiling===v)return false;a.ceiling=v;if(a.preferred>v)a.preferred=0;a.trial=null;a.tried=[];a.needsRoute=true;a.blocked=false;a.rejected=0;a.reason='Floor limit changed; press Start'})}
+function setAutomationFloor(v){v=Number(v);if(!Number.isInteger(v)||v<0||v>autoFloorLimit())return false;return autoSettings(a=>{if(a.preferred===v)return false;a.preferred=v;a.needsRoute=true;a.trial=null;a.tried=[];a.blocked=false;a.rejected=0;a.reason='Starting floor changed; press Start'})}
+function autoRisk(f){
+ if(!autoEligible(f)||!pools[f-1]||!Number.isFinite(s.hp)||!Number.isFinite(vit())||vit()<=0||s.hp<vit()*AUTO_RESERVE)return {trial:false,safe:false};
+ const r=pools[f-1].map(j=>{const m=mobs[j],hp=regularHP(f,m);return pick({name:m[0],hp,max:hp,atk:regularATK(f,m),boss:false})});
+ if(!r.length||!r.every(x=>Number.isFinite(x.net)&&Number.isFinite(x.time)&&x.time>0&&x.survive))return {trial:false,safe:false};
+ const worst=Math.min(...r.map(x=>x.net)),mean=r.reduce((n,x)=>n+x.net,0)/r.length,trial=s.hp+Math.min(0,worst)>=vit()*AUTO_RESERVE;
+ return {trial,safe:trial&&mean>=0}
+}
+function autoRate(r,a=s.automation){return r&&a?effRate(effValue(r,a.goal),r.ms):0}
+function autoMeasured(r,a=s.automation){return !!r&&r.ms>=AUTO_SAMPLE_MS&&r.kills>=AUTO_SAMPLE_KILLS&&r.defeats===0&&autoRate(r,a)>0}
+function autoQualified(f,a=s.automation){return autoEligible(f,a)&&autoMeasured(a.rows[f],a)&&autoRisk(f).safe}
+function autoRank(a=s.automation){return Object.keys(a.rows).map(Number).filter(f=>autoQualified(f,a)).sort((f,g)=>autoRate(a.rows[g],a)-autoRate(a.rows[f],a)||f-g)}
+function autoRow(f){
+ const a=s.automation;if(!a||!autoEligible(f,a))return null;
+ if(!a.rows[f]){
+  const keys=Object.keys(a.rows).map(Number);
+  if(keys.length>=AUTO_ROWS){const best=keys.filter(k=>autoEligible(k,a)&&autoMeasured(a.rows[k],a)).sort((k,j)=>autoRate(a.rows[j],a)-autoRate(a.rows[k],a)||k-j)[0];const evict=keys.filter(k=>k!==f&&k!==best).sort((k,j)=>a.rows[k].last-a.rows[j].last||k-j)[0];if(evict!==undefined)delete a.rows[evict]}
+  a.rows[f]={...emptyEff(),last:0};
+ }
+ a.rows[f].last=s.efficiency.runMs;return a.rows[f]
+}
+function autoRecordable(){return autoEnabled()&&s.mode==='farm'&&s.running&&!s.automation.needsRoute&&!s.automation.blocked&&autoEligible(s.floor)}
+function autoTick(ms){autoTrainTick(ms);if(!autoRecordable()){if(autoEnabled()&&s.automation.rejected&&s.automation.needsRoute&&s.wait>0&&s.mode==='farm'&&autoEligible(s.floor)){const r=autoRow(s.floor);if(r)addEff(r,'ms',ms)}return}let a=s.automation,r=autoRow(s.floor);if(!r)return;addEff(r,'ms',ms);addEff(a,'dwellMs',ms);if(a.trial?.floor===s.floor)addEff(a.trial,'ms',ms)}
+function autoRewardBefore(row){return autoRecordable()?{floor:s.floor,before:{...row,materials:{...row.materials}}}:null}
+function autoRewardAfter(mark,row){if(!mark||!s.automation)return;const a=s.automation,r=autoRow(mark.floor);if(!r)return;for(const k of EFF_KEYS)if(k!=='ms')addEff(r,k,Math.max(0,(row[k]||0)-(mark.before[k]||0)));for(const k of Object.keys(mats)){const delta=Math.max(0,(row.materials[k]||0)-(mark.before.materials[k]||0));if(delta)addEff(r.materials,k,delta)}addEff(a,'dwellKills',Math.max(0,row.kills-mark.before.kills));if(a.trial?.floor===mark.floor)addEff(a.trial,'kills',Math.max(0,row.kills-mark.before.kills))}
+function autoDefeat(){if(!autoEnabled())return;if(autoPolicy()==='adaptive'&&s.mode==='push'){blockFrontier(s.floor,'Frontier defeated; training after existing retreat');s.automation.rejected=s.floor;return}let a=s.automation,r=autoRow(s.floor);if(r)addEff(r,'defeats',1);a.rejected=s.floor;if(!a.tried.includes(s.floor))a.tried.push(s.floor);a.trial=null;a.needsRoute=true;a.dwellMs=a.dwellKills=0;a.reason='Defeat; checking safer cleared floor after recovery'}
+function autoPause(reason){let a=s.automation;s.running=false;a.blocked=true;a.needsRoute=true;a.trial=null;a.reason=reason;return false}
+function autoRoute(f,reason){
+ let a=s.automation;if(!autoEligible(f,a)||!autoRisk(f).trial)return false;
+ if(s.mode!=='farm'||s.floor!==f||s.enemy?.boss){s.mode='farm';s.floor=f;s.enemy=null;s.count=0}
+ // Existing enemy is preserved when continuing the same farming floor; never reset wait or HP.
+ a.dwellMs=a.dwellKills=0;a.needsRoute=false;a.blocked=false;a.rejected=0;a.reason=reason;
+ if(autoQualified(f,a))a.trial=null;else{if(!a.tried.includes(f))a.tried.push(f);a.trial={floor:f,ms:0,kills:0}}
+ autoRow(f);return true
+}
+function autoLower(start){const a=s.automation;for(let f=Math.min(start,autoFloorLimit(a));f>=1;f--)if(!a.tried.includes(f)&&!(a.rows[f]?.defeats>0)&&autoRisk(f).trial)return f;return 0}
+function autoFallback(reason,start=s.floor-1){
+ const a=s.automation,rank=autoRank(a).filter(f=>f!==a.rejected),f=rank[0]||autoLower(start);
+ if(f&&autoRoute(f,reason+' · floor '+f))return true;
+ return autoPause(reason+' · no safer measured/eligible floor; adjust equipment or choose a route')
+}
+function autoInitialRoute(forcePreferred){
+ const a=s.automation,limit=autoFloorLimit(a);
+ if(!limit)return autoPause('Auto Farm requires a cleared floor');
+ if(!autoGoalAvailable(a.goal))return autoPause('Selected goal needs matching equipped gear');
+ const requested=forcePreferred&&autoEligible(a.preferred,a)?a.preferred:0;
+ const ranked=autoRank(a),current=s.mode==='farm'&&autoEligible(s.floor,a)?s.floor:0;
+ const desired=requested||ranked[0]||current||Math.max(1,limit-2);
+ if(!(a.rows[desired]?.defeats>0)&&autoRoute(desired,'Auto Farm · floor '+desired))return true;
+ a.rejected=desired;if(!a.tried.includes(desired))a.tried.push(desired);
+ return autoFallback('Initial floor forecast at risk',desired-1)
+}
+function startAutoFarm(){
+ if(saveLock||!s.chosen||autoPolicy()!=='farm')return false;
+ return commitForgeMutation(()=>{const a=s.automation;if(!autoFloorLimit(a)||!autoGoalAvailable(a.goal)){a.reason=!autoFloorLimit(a)?'Clear a floor before Auto Farm':'Selected goal needs matching gear';s.running=false;return true}
+  if(!a.needsRoute&&!a.blocked&&s.mode==='farm'&&autoEligible(s.floor,a)&&!s.enemy?.boss){s.running=true;return true}
+  // Explicit Start can select a new floor. No automatic scheduler interrupts a living enemy.
+  a.tried=[];a.blocked=false;a.rejected=0;s.running=true;autoInitialRoute(true);return true
+ })
+}
+function toggleCombat(){if(saveLock||!s.chosen)return;if(s.running)return commitForgeMutation(()=>{s.running=false});if(autoPolicy()==='farm')return startAutoFarm();if(autoPolicy()==='adaptive')return startAdaptive();return commitForgeMutation(()=>{s.running=true})}
+function autoBoundary(){
+ if(!autoEnabled())return true;
+ const a=s.automation;if(autoPolicy()==='adaptive'&&s.mode==='push')return adaptivePushBoundary();if(!autoGoalAvailable(a.goal))return autoPause('Selected goal needs matching equipped gear');
+ if(!autoFloorLimit(a))return autoPause('Automation requires a cleared farming floor');
+ if(autoPolicy()==='adaptive'&&adaptiveRetry())return true;
+ if(a.needsRoute){
+  if(a.rejected)return autoFallback('Recovering from unsafe floor',Math.min(s.floor,a.rejected-1));
+  // During a committed build change, previously tracked data was invalidated. Begin new measurement at boundary.
+  return autoInitialRoute(false)
+ }
+ if(s.mode!=='farm'||!autoEligible(s.floor,a))return autoFallback('Route outside cleared floor limit',autoFloorLimit(a));
+ const f=s.floor,r=a.rows[f],risk=autoRisk(f);
+ if(!risk.trial||r?.defeats>0){a.rejected=f;a.trial=null;return autoFallback('Floor forecast unsafe')}
+ if(a.trial?.floor===f){
+  if(autoMeasured(r,a)&&risk.safe){const back=a.trial.returnFloor;if(back&&autoQualified(back,a)&&autoRate(r,a)<autoRate(a.rows[back],a)*AUTO_IMPROVE){autoRoute(back,'Trial did not improve rate by 15% · floor '+back);return true}a.trial=null;a.reason='Qualified current-build route · floor '+f}
+  else if(a.trial.ms>=AUTO_TRIAL_MS){a.rejected=f;a.trial=null;return autoFallback('Trial ended without qualified yield')}
+  else return true
+ }
+ if(!autoMeasured(r,a)||!risk.safe){a.rejected=f;return autoFallback('Route no longer qualifies')}
+ if(a.dwellMs<AUTO_SAMPLE_MS||a.dwellKills<AUTO_SAMPLE_KILLS)return true;
+ const better=autoRank(a)[0];if(better&&better!==f&&autoRate(a.rows[better],a)>=autoRate(r,a)*AUTO_IMPROVE){autoRoute(better,'Better measured route · floor '+better);return true}const trial=autoHistoryCandidate(f);if(trial&&autoRoute(trial,'Historical candidate trial · floor '+trial)&&a.trial)a.trial.returnFloor=f;
+ return true
+}
+function automationUI(){
+ const a=s.automation||newAutomation(),on=a.policy!=='off',row=a.rows[s.floor],rate=autoRate(row,a),available=autoGoalAvailable(a.goal);
+ return `<div class="ability dungeon-automation"><b>Dungeon automation</b><label>Policy <select aria-label="Dungeon automation policy" ${saveLock||!s.chosen?'disabled':''} onchange="setAutomationPolicy(this.value)"><option value="off" ${a.policy==='off'?'selected':''}>Manual (off)</option><option value="farm" ${a.policy==='farm'?'selected':''}>Auto Farm</option><option value="adaptive" ${a.policy==='adaptive'?'selected':''}>Adaptive Progression</option></select></label>${on?`<label>Farming goal <select aria-label="Farming goal" onchange="setAutomationGoal(this.value)" ${saveLock?'disabled':''}>${Object.entries(AUTO_GOALS).filter(([k])=>autoGoalAvailable(k)||k===a.goal).map(([k,v])=>`<option value="${k}" ${k===a.goal?'selected':''} ${autoGoalAvailable(k)?'':'disabled'}>${safe(v)}${autoGoalAvailable(k)?'':' (unavailable)'}</option>`).join('')}</select></label><label>Floor ceiling <input type="number" min="1" max="${MAX_FLOOR}" value="${a.ceiling}" aria-label="Automatic dungeon floor ceiling" onchange="setAutomationCeiling(this.value)" ${saveLock?'disabled':''}></label><label>Starting floor <select aria-label="Automatic farming starting floor" onchange="setAutomationFloor(this.value)" ${saveLock?'disabled':''}><option value="0" ${a.preferred===0?'selected':''}>Automatic</option>${Array.from({length:autoFloorLimit(a)},(_,j)=>`<option value="${j+1}" ${a.preferred===j+1?'selected':''}>Floor ${j+1}</option>`).join('')}</select></label><label class="auto-boss-toggle" ${a.policy==='adaptive'?'':'hidden'}><input type="checkbox" aria-label="Allow automatic bosses" ${a.allowBoss?'checked':''} onchange="setAutoBosses(this.checked)" ${saveLock?'disabled':''}> Allow automatic bosses</label>${a.policy==='adaptive'&&a.frontier?`<small class="block">Frontier ${a.frontier.floor} · training ${Math.floor(a.frontier.ms/1000)}s / 300s · ${a.frontier.kills} / 20 kills · ${a.frontier.used?'retry used':'retry available'}</small>${a.frontier.used?`<button onclick="rearmAutoFrontier()" ${saveLock?'disabled':''}>Re-arm frontier retry</button>`:''}`:''}<small class="block">${safe(a.reason)}${!available?' · Goal unavailable':''}</small><small class="block">${row?`Current-build sample: ${Math.floor(row.ms/1000)}s · ${row.kills} kills · ${row.defeats} defeats${autoMeasured(row,a)?' · '+fmt(Math.round(rate))+'/h (measured)':''}`:'No current-build sample yet.'}</small>`:''}</div>`
+}
+// Adaptive progression adds route decisions only; forecasts are conservative estimates, not guarantees.
+function autoPower(){return gear().reduce((n,i)=>n+(i.level||0)+masteryRank(i),0)}
+function blockFrontier(f,reason){
+ const a=s.automation,used=a.frontier?.floor===f&&a.frontier.used===true;
+ a.frontier={floor:f,ms:0,kills:0,epoch:a.epoch,power:autoPower(),used};
+ a.reason=reason;a.trial=null;a.needsRoute=true;a.rejected=0;a.blocked=false
+}
+function autoPushRisk(f,count=0,allowBoss=true){
+ if(!Number.isInteger(f)||f<1||f>MAX_FLOOR||!pools[f-1])return false;
+ const hp=s.hp,max=vit();if(!Number.isFinite(hp)||!Number.isFinite(max)||max<=0||hp<max*AUTO_RESERVE)return false;
+ const remaining=Math.max(0,requiredEncounters(f)-count);
+ const normals=remaining?pools[f-1].map(j=>{const m=mobs[j],h=regularHP(f,m);return pick({name:m[0],hp:h,max:h,atk:regularATK(f,m),boss:false})}):[];
+ const boss=bosses[f],b=boss&&allowBoss?pick({name:boss[0],hp:boss[1],max:boss[1],atk:boss[2],boss:true}):null;
+ const valid=x=>x&&Number.isFinite(x.net)&&Number.isFinite(x.time)&&x.time>0&&x.survive;
+ if((remaining&&!normals.length)||!normals.every(valid)||(b&&!valid(b)))return false;
+ const worst=normals.length?Math.min(...normals.map(x=>x.net),0):0;
+ return hp+worst*remaining+Math.min(0,b?.net||0)>=max*AUTO_RESERVE
+}
+function setAutoBosses(v){if(typeof v!=='boolean')return false;return autoSettings(a=>{if(a.allowBoss===v)return false;a.allowBoss=v;a.reason=v?'Automatic bosses allowed; press Start':'Automatic bosses disabled; press Start'})}
+function rearmAutoFrontier(){if(autoPolicy()!=='adaptive'||!s.automation.frontier?.used)return false;return autoSettings(a=>{a.frontier.used=false;a.reason='Retry re-armed; press Start to continue training'})}
+function autoPushRoute(f,reason){
+ if(!Number.isInteger(f)||f!==s.cleared+1||f>Math.min(MAX_FLOOR,s.automation.ceiling))return false;
+ s.mode='push';s.floor=f;s.count=0;s.enemy=null;
+ const a=s.automation;a.trial=null;a.needsRoute=false;a.blocked=false;a.rejected=0;a.dwellMs=a.dwellKills=0;a.reason=reason;return true
+}
+function startAdaptive(){
+ if(saveLock||!s.chosen||autoPolicy()!=='adaptive')return false;
+ return commitForgeMutation(()=>{const a=s.automation;
+  if(!autoGoalAvailable(a.goal)){autoPause('Selected farming goal needs matching equipped gear');return true}
+  if(a.frontier&&a.frontier.floor<=s.cleared)a.frontier=null;
+  if(s.cleared>=Math.min(MAX_FLOOR,a.ceiling)&&s.mode!=='push'){autoPause('Progression limit reached; select Auto Farm to train');return true}
+  s.running=true;a.blocked=false;
+  // Resume an already engaged push without discarding count, enemy or waits.
+  if(s.mode==='push'){a.needsRoute=false;a.reason='Adaptive Progression · floor '+s.floor;return true}
+  // A blocked frontier is a training phase. Starting again is not permission to reset retry budget.
+  if(a.frontier){if(!a.needsRoute&&autoEligible(s.floor)&&!s.enemy?.boss)return true;a.tried=[];a.rejected=0;autoInitialRoute(true);return true}
+  if(!autoPushRoute(s.cleared+1,'Adaptive Progression · advancing'))autoPause('Progression limit reached');return true
+ })
+}
+function adaptivePushBoundary(){
+ const a=s.automation,f=s.floor;
+ if(!Number.isInteger(f)||f!==s.cleared+1||f>Math.min(MAX_FLOOR,a.ceiling)||s.cleared>=MAX_FLOOR)return autoPause('Progression floor limit reached');
+ if(bosses[f]&&s.count>=requiredEncounters(f)&&!a.allowBoss)return autoPause('Boss blocked; enable automatic bosses or manually advance');
+ if(autoPushRisk(f,s.count,a.allowBoss)){a.needsRoute=false;return true}
+ if(s.count>0)return autoPause('Frontier forecast unsafe; partial clear preserved');
+ if(!s.cleared)return autoPause('Frontier forecast unsafe; no cleared floor available');
+ blockFrontier(f,'Frontier forecast unsafe; training on cleared floors');
+ return autoInitialRoute(true)
+}
+function autoTrainTick(ms){
+ const a=s.automation;if(autoPolicy()==='adaptive'&&a.frontier&&s.mode==='farm'&&s.running&&autoEligible(s.floor))addEff(a.frontier,'ms',ms)
+}
+function autoTrainReward(){
+ const a=s.automation;if(autoPolicy()==='adaptive'&&a.frontier&&s.mode==='farm'&&autoEligible(s.floor))addEff(a.frontier,'kills',1)
+}
+function autoFrontierCleared(){const a=s.automation;if(a?.frontier&&s.cleared>=a.frontier.floor)a.frontier=null}
+function adaptiveRetry(){
+ const a=s.automation,b=a.frontier;
+ if(!b)return false;
+ if(b.floor<=s.cleared){a.frontier=null;return false}
+ if(b.used){if(!a.reason.includes('manual retry required'))a.reason='Training · manual retry required (automatic retry used)';return false}
+ if(b.floor!==s.cleared+1||b.floor>Math.min(a.ceiling,MAX_FLOOR)||bosses[b.floor]&&!a.allowBoss)return false;
+ if(b.ms<AUTO_SAMPLE_MS||b.kills<AUTO_SAMPLE_KILLS||s.hp<.8*vit()||!(a.epoch!==b.epoch||autoPower()>b.power)||!autoPushRisk(b.floor,0,a.allowBoss))return false;
+ if(!autoPushRoute(b.floor,'Automatic frontier retry · floor '+b.floor))return false;
+ b.used=true;return true
+}
+// Pooled historical samples may nominate a bounded experiment, never qualify as a current-build route.
+function autoHistoryCandidate(f){
+ const a=s.automation,here=a.rows[f],rate=autoRate(here,a);
+ if(!autoQualified(f,a)||a.trial)return 0;
+ return Object.keys(s.efficiency.floors).map(Number).filter(g=>{
+  const r=s.efficiency.floors[g];return autoEligible(g,a)&&g!==f&&!a.tried.includes(g)&&!a.rows[g]?.defeats&&!autoMeasured(a.rows[g],a)&&r&&r.ms>=AUTO_SAMPLE_MS&&r.kills>=AUTO_SAMPLE_KILLS&&r.defeats===0&&autoRate(r,a)>0&&autoRate(r,a)>=rate*AUTO_IMPROVE&&autoRisk(g).trial
+ }).sort((g,h)=>autoRate(s.efficiency.floors[h],a)-autoRate(s.efficiency.floors[g],a)||g-h)[0]||0
+}
+
+const EF_KEY='everforge01', EF_BACKUP='everforge01-pre-foundation', EF_IMPORT='everforge01-pre-foundation-import';
+const efRefs=new WeakMap(), efEnemyRefs=new WeakMap();
+const EF_REENTRY='everforge01-pre-foundation-reentry', EF_IMPORT_LIVE='everforge01-pre-foundation-import-live';
+let efExpected=null,efOwner=false,efRecovery='',efRecoveryRaw=null,efUnsaved=null,efInAction=false,efEpoch=0,efSession='',efRelease=null;
+function efFail(message){throw new Error(message)}
+function efUUID(prefix){
+ const c=globalThis.crypto;
+ if(!c?.getRandomValues)efFail('Secure equipment identity unavailable.');
+ let a=new Uint8Array(16);c.getRandomValues(a);
+ return prefix+'-'+Array.from(a,v=>v.toString(16).padStart(2,'0')).join('');
+}
+function efValidId(v,p){return typeof v==='string'&&new RegExp('^'+p+'-[0-9a-f]{32}$').test(v)}
+function efRecord(v){return v!==null&&typeof v==='object'&&!Array.isArray(v)}
+function efWhole(v){return Number.isSafeInteger(v)&&v>=0}
+function efFinite(v){return typeof v==='number'&&Number.isFinite(v)}
+function efCopy(v){return JSON.parse(JSON.stringify(v))}
+function efIds(x){
+ let seen=new Set();
+ for(const [list,key,p] of [[x.items,'itemId','i'],[x.crystals||[],'crystalId','c']]){
+  for(const i of list){if(i[key]===undefined)i[key]=efUUID(p);if(!efValidId(i[key],p)||seen.has(i[key]))efFail('Invalid or duplicate '+key);seen.add(i[key]);}
+ }
+}
+function efItemId(x,n){let i=x.items[n];if(!i||!Number.isInteger(n)||n<0)efFail('Invalid equipment reference');if(!i.itemId)i.itemId=efUUID('i');return i.itemId}
+function efIndex(x,id){return x.items.findIndex(i=>i.itemId===id)}
+function efCrystalIndex(x,id){return (x.crystals||[]).findIndex(i=>i.crystalId===id)}
+function efSlotCheck(x,arr){
+ if(!Array.isArray(arr)||!arr.length||new Set(arr).size!==arr.length||arr.some(j=>!Number.isInteger(j)||j<0||!x.items[j]))efFail('Invalid or duplicate equipped reference');
+ if(x.items[arr[0]].cat!=='weapon')efFail('Primary weapon missing');
+ let weapons=0,ring=0,parts=new Set();
+ for(let j of arr){let i=x.items[j];if(i.cat==='weapon')weapons++;else if(i.cat==='accessory')ring++;else if(i.cat==='armor'){let p=armorPart(i);if(!['Torso','Legs'].includes(p)||parts.has(p))efFail('Duplicate or invalid armor slot');parts.add(p)}else efFail('Invalid equipment category')}
+ if(weapons>2||ring>1)efFail('Invalid weapon or ring slots');
+}
+function efAttach(x){
+ if(efRefs.has(x))return x;
+ x.crystals||=[];x.carry||={};x.presets||={};x.selected??=x.equipped[0];efValidateRefs(x);efIds(x);
+ x.equipmentSchema=1;x.saveLineage||=efUUID('s');x.saveRevision??=0;
+ let r={equipped:x.equipped.map(n=>efItemId(x,n)),selected:efItemId(x,x.selected??0),presets:Object.create(null),carry:Object.create(null),enemy:null};
+ for(let [k,p] of Object.entries(x.presets||{}))r.presets[k]=p.map(n=>efItemId(x,n));
+ for(let [k,v] of Object.entries(x.carry||{}))r.carry[/^xp\d+$/.test(k)?'id:'+efItemId(x,Number(k.slice(2))):k]=v;
+ const arr=(ids,write)=>new Proxy(ids.map(id=>efIndex(x,id)),{get(t,k){if(['push','pop','shift','unshift','splice','sort','reverse','copyWithin','fill'].includes(k))return (...a)=>{let out=Array.prototype[k].apply(t,a);write(t);return out};return Reflect.get(t,k)},set(t,k,v){Reflect.set(t,k,v);write(t);return true}});
+ const props={equipped:{get:()=>arr(r.equipped,v=>{r.equipped=v.map(n=>efItemId(x,n))}),set:v=>{r.equipped=v.map(n=>efItemId(x,n))}},
+ selected:{get:()=>efIndex(x,r.selected),set:n=>{r.selected=efItemId(x,n)}},
+ presets:{get:()=>Object.fromEntries(Object.entries(r.presets).map(([k,p])=>[k,p.map(id=>efIndex(x,id))])),set:v=>{r.presets=Object.fromEntries(Object.entries(v||{}).map(([k,p])=>[k,p.map(n=>efItemId(x,n))]))}},
+ carry:{get:()=>Object.fromEntries(Object.entries(r.carry).map(([k,v])=>[k.startsWith('id:')?'xp'+efIndex(x,k.slice(3)):k,v])),set:v=>{r.carry=Object.fromEntries(Object.entries(v||{}).map(([k,n])=>[/^xp\d+$/.test(k)?'id:'+efItemId(x,Number(k.slice(2))):k,n]))}},
+ enemy:{get:()=>r.enemy,set:e=>{if(e){let id=e.weapon===undefined?undefined:efItemId(x,e.weapon);
+    efEnemyRefs.set(e,id);Object.defineProperty(e,'weapon',{configurable:true,enumerable:true,get:()=>{let a=efEnemyRefs.get(e);return a===undefined?undefined:efIndex(x,a)},set:n=>efEnemyRefs.set(e,n===undefined?undefined:efItemId(x,n))});}r.enemy=e}}};
+ let enemy=x.enemy??null;
+ for(let [k,v] of Object.entries(props))Object.defineProperty(x,k,{enumerable:true,configurable:true,...v});
+ efRefs.set(x,r);x.enemy=enemy;
+ return x;
+}
+function efProjection(x){return JSON.stringify(x)}
+function efFoundationBackup(raw){
+ if(raw===null)return;let prior=localStorage.getItem(EF_BACKUP);
+ if(prior===null)efBackup(EF_BACKUP,raw,true);else if(prior!==raw)efBackup(EF_REENTRY,raw);
+}
+function efBackup(key,raw,immutable=false){
+ if(raw===null)return;
+ let prior=localStorage.getItem(key);
+ if(immutable&&prior!==null){if(typeof prior!=='string')efFail('Invalid backup');return}
+ localStorage.setItem(key,raw);if(localStorage.getItem(key)!==raw)efFail('Backup verification failed: '+key);
+}
+function efRemove(j){
+ let id=efItemId(s,j),r=efRefs.get(s);
+ if(r.equipped.includes(id))efFail('Unequip before removal');
+ for(let k of Object.keys(r.presets))if(r.presets[k].includes(id))r.presets[k]=[];
+ delete r.carry['id:'+id];s.items.splice(j,1);r.selected=s.items[0].itemId;
+}
+function efDownload(raw,name){if(typeof raw!=='string'){notice='No recovery copy available.';render();return false}let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([raw],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}
+function efExportRaw(){let v=efRecoveryRaw;try{v=localStorage.getItem(EF_KEY)??v}catch{}return efDownload(v,'everforge-recovery-raw.json')}
+function efExportVerified(){return efDownload(efExpected,'everforge-last-verified.json')}
+function efExportImportLive(){try{return efDownload(localStorage.getItem(EF_IMPORT_LIVE),'everforge-before-import-live.json')}catch(e){notice=e.message;render();return false}}
+function efBackupLive(raw){if(!s||saveLock)return;let snapshot=JSON.parse(efProjection(s));snapshot.savedAt=Date.now();efValidate(snapshot);let data=JSON.stringify(snapshot);if(data!==raw)efBackup(EF_IMPORT_LIVE,data)}
+function efExportUnsaved(){return efDownload(efUnsaved,'everforge-unsaved-candidate.json')}
+function efExportBackup(){try{return efDownload(localStorage.getItem(EF_BACKUP),'everforge-pre-foundation.json')}catch(e){notice=e.message;render();return false}}
+function efExportReentry(){try{return efDownload(localStorage.getItem(EF_REENTRY),'everforge-pre-foundation-reentry.json')}catch(e){notice=e.message;render();return false}}
+function efImportBackup(){try{return efDownload(localStorage.getItem(EF_IMPORT),'everforge-before-import.json')}catch(e){notice=e.message;render();return false}}
+
+function efValidateRefs(x,legacy=false){
+ if(x.equipmentSchema!==undefined&&x.equipmentSchema!==1)efFail('Unsupported equipment schema');
+ if(x.saveRevision!==undefined&&!efWhole(x.saveRevision))efFail('Invalid revision');
+ if(x.saveLineage!==undefined&&!efValidId(x.saveLineage,'s'))efFail('Invalid lineage');
+ const seen=new Set();
+ for(const [list,k,p] of [[x.items,'itemId','i'],[x.crystals||[],'crystalId','c']])for(const i of list){
+ if(!efRecord(i))efFail('Invalid record');if(i[k]!==undefined){if(!efValidId(i[k],p)||seen.has(i[k]))efFail('Invalid or duplicate '+k);seen.add(i[k])}}
+ for(const c of x.crystals||[]){
+  const cat=c.cat||'weapon';
+  if(!['weapon','armor','accessory'].includes(cat)||c.grade!==undefined&&!validEquipmentGrade({...c,cat}))efFail('Invalid crystal category/grade');
+  for(const m of [c.stats,c.abilities])if(m!==undefined&&(!efRecord(m)||Object.values(m).some(v=>!efFinite(v)||v<0)))efFail('Invalid crystal contents');
+  if(c.abilities&&Object.entries(c.abilities).some(([k,v])=>!Object.hasOwn(abilities,k)||abilities[k][0]!==cat||!Number.isInteger(v)||v>5))efFail('Invalid crystal ability');
+ }
+ efSlotCheck(x,x.equipped);
+ if((!legacy||x.selected!==undefined)&&(!Number.isInteger(x.selected)||!x.items[x.selected]))efFail('Invalid selected reference');
+ if(x.presets!==undefined){if(!efRecord(x.presets))efFail('Invalid presets');for(const p of Object.values(x.presets)){if(!Array.isArray(p))efFail('Invalid preset');if(p.length)efSlotCheck(x,p)}}
+ if(x.enemy?.weapon!==undefined&&(!Number.isInteger(x.enemy.weapon)||!x.equipped.includes(x.enemy.weapon)||x.items[x.enemy.weapon]?.cat!=='weapon'))efFail('Invalid enemy weapon');
+ if(x.carry!==undefined){if(!efRecord(x.carry))efFail('Invalid carry');for(const [k,v] of Object.entries(x.carry)){if(!efFinite(v)||v<0)efFail('Invalid carry amount');if(k.startsWith('xp')&&(!/^xp[0-9]+$/.test(k)||!x.items[Number(k.slice(2))]))efFail('Invalid XP carry reference')}}
+ for(const v of [x.expansion,x.masterySchema,x.prestige?.schema,x.efficiency?.schema])if(v!==undefined&&v!==1)efFail('Unsupported subsystem schema');
+ return x
+}
+function efValidate(x){if(!validImportStructure(x))efFail('Invalid save structure');return efValidateRefs(x)}
+function efSelectedId(){return s?.items[s.selected]?.itemId}
+function efHandler(name,id,other,...args){return safe('efIntent('+[name,id||'',other||'',efEpoch,...args].map(v=>JSON.stringify(v)).join(',')+')')}
+function efStale(){notice='That equipment action is outdated. Reopen the item.';render();return false}
+function efIntent(name,id,other,epoch,...args){
+ if(!efOwner||saveLock||!s||epoch!==efEpoch)return efStale();
+ const j=efIndex(s,id),d=efIndex(s,other),c=efCrystalIndex(s,other);
+ if(j<0)return efStale();
+ if(name==='select'){s.selected=j;evolutionChoice='';efEpoch++;render();return true}
+ if(!['equipArmor','equipRing','equipWeapon','sellGear'].includes(name)&&id!==efSelectedId())return efStale();
+ switch(name){
+ case 'equipArmor':return equipArmor(j);case 'equipRing':return equipRing(j);case 'equipWeapon':return equipWeapon(j,...args);
+ case 'sellGear':return sellGear(j);case 'spectrum':return spectrum(j);case 'fuse':return d>=0?fuse(d,...args):efStale();
+ case 'transfer':return c>=0?transfer(c,...args):efStale();case 'transferAbility':return c>=0?transferAbility(c,...args):efStale();
+ case 'refine':return refine(...args);case 'teach':return teach(...args);case 'toggleAbility':return toggleAbility(...args);case 'powder':return powder(...args);
+ case 'synth':return synth(...args);case 'selectIdentity':return selectIdentity(...args);case 'chooseTrait':return chooseTrait(...args);
+ case 'evolve':return evolve(...args);case 'advanceWeaponRarity':return advanceWeaponRarity();case 'toggleLock':return toggleLock();
+ case 'upgradeChoice':evolutionChoice=args[0];efEpoch++;render();return true;
+ }return false
+}
+function efExportKey(k){try{return efDownload(localStorage.getItem(k),k+'.json')}catch(e){notice='Storage unavailable';render();return false}}
+function efRecoveryPanel(){const app=document.getElementById('app');if(!app)return;app.innerHTML='<section class="panel-section"><h2>Save protection</h2><p>'+safe(saveLockMessage())+'</p><p>No account reset performed. Export before recovery.</p><p>'+safe(notice||'')+'</p><button onclick="efExportKey(&quot;everforge01&quot;)">Export stored save</button><button onclick="efExportVerified()">Export last verified save</button><button onclick="efExportUnsaved()">Export uncommitted candidate</button><button onclick="efExportBackup()">Export pre-foundation</button><button onclick="exportImportBackup()">Export pre-import</button><button onclick="exportTierBackup()">Export pre-Tier II backup</button><button onclick="exportRarityBackup()">Export pre-rarity</button>'+(efOwner&&saveLock==='recovery'?'<label>Restore a whole-save file <input type="file" accept=".json" onchange="importSave(this.files[0])"></label>':'')+'<button onclick="location.reload()">Close other sessions, then reload</button></section>'}
+function efBootState(){
+ try{
+  try{expectedPrimaryRaw=localStorage.getItem(EF_KEY)}catch(e){saveLock='unreadable';notice=e.message;return}efExpected=null;
+  if(expectedPrimaryRaw===null){s=fresh();return}
+  const raw=JSON.parse(expectedPrimaryRaw);if(!validImportStructure(raw))efFail('Invalid stored save');efValidateRefs(raw,true);
+  const next=migrate(JSON.parse(expectedPrimaryRaw));if(!validImportStructure(next))efFail('Invalid migrated save');next.selected??=next.equipped[0];
+  if(raw.equipmentSchema!==1||raw.items.some(i=>!i.itemId)||(raw.crystals||[]).some(c=>!c.crystalId))efFoundationBackup(expectedPrimaryRaw);
+  for(const [ok,key] of [[raw.efficiency?.schema===1,'everforge01-v0.4.2-backup'],[raw.masterySchema,'everforge01-v0.4.1-backup'],[raw.expansion,'everforge01-v0.4.0-backup'],[raw.prestige,'everforge01-v0.3.6-backup']])if(!ok)efBackup(key,expectedPrimaryRaw,true);
+  s=efAttach(next);efExpected=expectedPrimaryRaw;if(JSON.stringify(s)!==expectedPrimaryRaw&&!writePrimary(s)){saveLock='recovery';efUnsaved=JSON.stringify(s)}
+ }catch(e){saveLock='recovery';s=undefined;notice=e.message}
+}
+function efStartWriter(){
+ if(!globalThis.navigator?.locks?.request||!globalThis.crypto?.getRandomValues){saveLock='unsupported';render();return}
+ navigator.locks.request('everforge01-writer',{ifAvailable:true,mode:'exclusive'},lock=>{
+  if(!lock){saveLock='busy';render();return}
+  efOwner=true;saveLock='';efBootState();notice=saveLock?saveLockMessage():'';
+  if(!saveLock&&s){const away=s.savedAt;render();catchup(away);if(s.chosen&&!saveLock)save();if(document.hidden)suspendLifecycle()}else render();
+  return new Promise(resolve=>{efRelease=resolve})
+ }).catch(e=>{efOwner=false;saveLock='unsupported';notice=e.message;render()})
+}
+
+function fresh(f='Sword'){return efAttach(initEfficiency(initPrestige({version:2,expansion:1,masterySchema:1,chosen:false,gold:50,floor:1,cleared:0,count:0,mode:'push',running:false,hp:125,items:[item({Sword:'Rusty Sword',Hammer:'Wooden Mallet',Bracelet:'Copper Bracelet'}[f],'weapon',f),item('Traveler Tunic','armor'),item('Traveler Trousers','armor')],equipped:[0,1,2],materials:{},cores:0,log:['Welcome to Verdant Hollow.'],time:0,enemy:null,clock:0,enemyClock:0,wait:0,kills:0,selected:0}),true))};
+// The exact primary bytes last observed by this page are its optimistic write token.
+let s,expectedPrimaryRaw=null,saveLock='pending',suspendedAt=null,offlineAppliedThrough=-Infinity;
+function migrate(x){if(x.version===1){x.version=2;x.chosen=true;if(x.cleared===20){x.floor=21;x.mode='push';x.count=0;x.enemy=null;x.clock=0;x.enemyClock=0;}}initPrestige(x);initEfficiency(x);x.expansion=1;x.masterySchema=1;if(x.cleared===100&&x.floor===100&&x.mode==='push'){x.mode='farm';x.running=false;x.enemy=null;x.count=0}x.carry=x.carry||{};x.crystals=x.crystals||[];for(const i of x.items||[]){initNatural(i);migrateIdentity(i);normalizeRefinement(i);normalizeMastery(i)}if(x.prestige.lifetime>=20&&Array.isArray(x.items)&&!x.items.some(i=>i.cat==='accessory')){x.equipped.push(x.items.length);x.items.push(item('Copper Ring','accessory'))}return initAutomation(x)}let away;let updateStatus="Development candidate · Phase 04C2",updateReady=false;let bagView=false;let notice=saveLock?saveLockMessage():'';let tab='equipment',merchantTab='buy';let eqPage='gear',detailPage='Overview',shopQty=1;function switchGear(v){if(!efOwner||saveLock)return;efEpoch++;evolutionChoice='';eqPage=v==='Presets'?'presets':'gear';if(eqPage==='gear'){bagView=v==='Bag';let j=s.items.findIndex((i,j)=>bagView!==s.equipped.includes(j));if(j>=0&&bagView===s.equipped.includes(s.selected))s.selected=j;}render()}function preset(n,load){return commitForgeMutation(()=>{if(s.running)return false;s.presets||={};if(!load){s.presets={...s.presets,[n]:[...s.equipped]};(s.presetStrategies||={})[n]=strategy()}else{let p=s.presets[n];if(!p?.length||p.some(j=>!s.items[j]))return false;s.equipped=[...p];s.strategy=s.presetStrategies?.[n]||'Adaptive';if(s.enemy){s.enemy.weapon=undefined;s.clock=0} s.hp=Math.min(s.hp,vit())}})}function setTab(v){tab=v;render();if(typeof window.matchMedia==="function"&&window.matchMedia("(max-width:1023px)").matches)document.getElementById("panel-"+v)?.scrollIntoView?.({block:"start",behavior:"auto"})}function focusCombat(){document.getElementById("combat")?.scrollIntoView?.({block:"start",behavior:"auto"})}function saveLockMessage(){return saveLock==='pending'?'Checking exclusive save access…':saveLock==='busy'?'Everforge is open in another tab or window. Close it, then reload.':saveLock==='unsupported'?'Exclusive save locking unavailable. Use a supported secure browser.':saveLock==='closed'?'Save ownership ended. Reload to resume.':saveLock==='conflict'?'Another tab changed this save. Progress is paused here. Export current progress if needed, then reload.':saveLock==='recovery'?'Saved data needs recovery. Original data has been preserved. Export it or import a valid backup; reload to retry.':saveLock==='unreadable'?'Saved data could not be read. Nothing will be overwritten. Reload when storage is available.':''}
+function lockConflict(){if(s){efUnsaved=JSON.stringify(s);s.running=false}saveLock='conflict';efEpoch++;notice=saveLockMessage()}
+function primaryCurrent(allowRecovery=false){
+ if(!efOwner||saveLock&&!(allowRecovery&&saveLock==='recovery')){notice=saveLockMessage();return false}
+ try{if(localStorage.getItem('everforge01')!==expectedPrimaryRaw){lockConflict();return false}return true}catch(e){notice='Local storage unavailable; export your save.';return false}
+}
+
+function writePrimary(next,allowRecovery=false){
+ if(!primaryCurrent(allowRecovery))return false;
+ let oldRev=next.saveRevision,bytes=null,wrote=false;
+ try{efAttach(next);efIds(next);efValidate(next);oldRev=next.saveRevision;next.saveRevision++;if(!efWhole(next.saveRevision))efFail('Revision exhausted');
+ bytes=JSON.stringify(next);localStorage.setItem(EF_KEY,bytes);wrote=true;if(localStorage.getItem(EF_KEY)!==bytes)efFail('Primary readback mismatch');
+ expectedPrimaryRaw=bytes;efExpected=bytes;if(allowRecovery&&saveLock==='recovery')saveLock='';return true
+ }catch(e){if(oldRev!==undefined)next.saveRevision=oldRev;let unchanged=false;try{unchanged=localStorage.getItem(EF_KEY)===expectedPrimaryRaw}catch{}
+ if(wrote||!unchanged){efUnsaved=bytes||JSON.stringify(next);saveLock='recovery';efEpoch++;notice='Save outcome uncertain. Export both copies and reload.'}
+ else notice='Local storage unavailable; export your save.';return false}
+}
+function save(){if(!efOwner||saveLock||!s){notice=saveLockMessage();return false}if(!s.chosen&&expectedPrimaryRaw===null)return false;if(!primaryCurrent())return false;const old=s.savedAt;s.savedAt=suspendedAt===null?Date.now():suspendedAt;if(writePrimary(s))return true;if(old===undefined)delete s.savedAt;else s.savedAt=old;return false}
+// Deliberate synchronous forge transactions: no mutation is accepted unless the save succeeds.
+function commitForgeMutation(action){if(!efOwner||saveLock||!s){notice=saveLockMessage();render();alert(notice);return false}if(!primaryCurrent()){render();alert(notice);return false}efAttach(s);const before=JSON.stringify(s),view=bagView,choice=evolutionChoice,selectedBefore=efSelectedId(),buildBefore=s.automation?autoBuildSignature():null;const rollback=()=>{s=efAttach(JSON.parse(before));bagView=view;evolutionChoice=choice;if(saveLock)s.running=false};try{if(action()===false){rollback();return false}if(buildBefore!==null&&s.automation&&buildBefore!==autoBuildSignature())autoInvalidate();if(!save())throw Error('Save failed')}catch(e){rollback();notice=saveLock?saveLockMessage():'Action cancelled: progress could not be saved. Export your save and retry.';render();alert(notice);return false}if(notice.startsWith('Action cancelled:')||notice.startsWith('Forge action cancelled:'))notice='';if(efSelectedId()!==selectedBefore)evolutionChoice='';efEpoch++;render();return true}function log(t){s.log.unshift(t);s.log=s.log.slice(0,8)}function strategy(){return ['Adaptive','Aggressive','Defensive','Manual'].includes(s.strategy)?s.strategy:'Adaptive'}function weapons(){return gear().filter(i=>i.cat==='weapon')}function activeWeapon(){return weapons().find(w=>s.items.indexOf(w)===s.enemy?.weapon)||weapons()[0]}function setStrategy(v){if(!['Adaptive','Aggressive','Defensive','Manual'].includes(v))return;return commitForgeMutation(()=>{s.strategy=v})}function recovery(w,e){return 5+effect(w,'Heal')+vit()*heartRate(artifactLevel('heart'))+vit()*((trait(w,3,1)&&matching(w,e)?.01:0)+gear().filter(i=>i.cat==='armor').reduce((n,i)=>n+(trait(i,3,2)?.01:0)+(trait(i,4,2)?.02:0),0))+gear().filter(i=>i.cat==='armor').reduce((n,i)=>n+i.grade*3,0)}function forecast(w,e){let hp=Math.max(1,e.hp??e.max),dmg=Math.max(1,hitBase(w,e)*(1+.5*(.05+effect(w,'Critical')/100))),hits=Math.ceil(hp/dmg),time=hits*attackInterval(w),m=magicEnemy(e),loss=Math.max(0,Math.ceil(time/2)-1)*e.atk*100/(100+defense(m))*incomingFactor(m,w),heal=hp*effect(w,'Absorb')/100+(trait(w,4,1)&&matching(w,e)?Math.floor(hits/5)*vit()*.02:0),shield=trait(w,4,0)?Math.min(loss,Math.floor(hits/5)*vit()*.05):0,net=heal+shield-loss+recovery(w,e),survive=s.hp+heal+shield-loss>0;return {w,time,net,survive,dps:dmg/attackInterval(w)}}function pick(e){let a=weapons().map(w=>forecast(w,e)),mode=strategy();if(mode==='Manual')return a[0];let defensive=mode==='Defensive'||(mode==='Adaptive'&&s.hp<vit()*.6);return a.sort((x,y)=>Number(y.survive)-Number(x.survive)||(defensive?y.net-x.net||x.time-y.time:x.time-y.time||y.net-x.net))[0]}function assignWeapon(e){let w=pick(e).w;e.weapon=s.items.indexOf(w);return w}function combatUI(e){return `<div class="ability strategy"><div class="strategy-head"><span>Combat strategy</span><strong>${strategy()}</strong></div><div class="tabs strategy-tabs">${['Adaptive','Aggressive','Defensive','Manual'].map(v=>`<button aria-pressed="${strategy()===v}" onclick="setStrategy('${v}')">${v}</button>`).join('')}</div><small>Changes apply next encounter. Manual uses primary.</small>${e?weapons().map(w=>{let f=forecast(w,e),active=w===activeWeapon();return `<div class="weapon-forecast ${active?'fighting':''}"><div class="weapon-line"><b>${safe(w.name)}</b><span class="weapon-role">${active?'Fighting · '+(weapons().length===1?'100':'80')+'% EXP':'Standby · 20% EXP'}</span></div><div class="weapon-metrics"><span><b>${f.dps.toFixed(1)}</b> DPS</span><span>~${f.time.toFixed(1)}s</span><span class="${f.net>=0?'positive':'negative'}">HP ${f.net>=0?'+':''}${Math.round(f.net)}</span></div><small class="${f.survive?'positive':'negative'}">${f.survive?'Survivable estimate':'Lethal risk'}</small></div>`}).join(''):''}</div>`}
+function gear(){return s.equipped.map(i=>s.items[i])}function ar(i,k){return i.active?.includes(k)?Math.min(rankCap(i),i.abilities?.[k]||0):0}function effect(i,k){let rank=ar(i,k);return rank?abilities[k][rank]*(1+masteryRate(i,'ability')):0}function sumEffect(k){return gear().reduce((n,i)=>n+effect(i,k),0)}function slots(i){return gradeRule(i)?.abilitySlots}function coins(){return s.coins||={}}function buyCoin(k,n=1){return commitForgeMutation(()=>{if(!abilities[k])return false;let q=Math.min(quantity(n),Math.floor(s.gold/25));if(!q)return false;s.gold-=25*q;coins()[k]=(coins()[k]||0)+q;})}function teach(k){return commitForgeMutation(()=>{let i=s.items[s.selected];if(s.running||abilities[k]?.[0]!==i.cat||i.abilities?.[k]||!coins()[k]||i.sp<3)return false;i.sp-=3;coins()[k]--; (i.abilities||={})[k]=1;i.active||=[];if(i.active.length<slots(i))i.active.push(k);})}function toggleAbility(k){return commitForgeMutation(()=>{let i=s.items[s.selected];if(s.running||!i.abilities?.[k])return false;i.active||=[];if(i.active.includes(k))i.active=i.active.filter(x=>x!==k);else if(i.active.length<slots(i))i.active.push(k);})}function rankCap(i){return gradeRule(i)?.abilityRankCap}function fusionPoints(a,b){return b>=a?100:a-b===1?50:a-b===2?20:a-b===3?10:5}function abilityPlan(i,k,r){let a=i.abilities?.[k]||0;if(abilities[k]?.[0]!==i.cat||!Number.isInteger(r)||r<1||r>rankCap(i))return null;if(r>a)return {learn:r};if(a>=rankCap(i))return null;return {points:fusionPoints(a,r)}}function absorbEssence(i,k,r){let p=abilityPlan(i,k,r);if(!p)return false;i.abilities||={};i.fusionProgress||={};i.active||=[];if(p.learn){i.abilities[k]=p.learn;i.fusionProgress[k]=0;if(!i.active.includes(k)&&i.active.length<slots(i))i.active.push(k)}else{let n=(i.fusionProgress[k]||0)+p.points;if(n>=100){i.abilities[k]++;n=0}i.fusionProgress[k]=n}return true}function crystalFrom(i){return {name:i.name,cat:i.cat,stats:donorYield(i),abilities:{...i.abilities},grade:i.grade,...(isT2(i)?{tier:2}: {})}}function crystalEmpty(c){return !Object.values(c.stats||{}).some(v=>v>0)&&!Object.values(c.abilities||{}).some(v=>v>0)}function fusionOK(i,j,k){let b=s.items[j];return !s.running&&b&&b!==i&&b.cat===i.cat&&b.level>=5&&!b.locked&&!s.equipped.includes(j)&&!!abilityPlan(i,k,b.abilities?.[k])}function fuse(j,k){return commitForgeMutation(()=>{let i=s.items[s.selected];if(!fusionOK(i,j,k))return false;let b=s.items[j],c=crystalFrom(b);absorbEssence(i,k,c.abilities[k]);delete c.abilities[k];if(!crystalEmpty(c))(s.crystals||=[]).push(c);refundRefinement(b);removeGear(j);s.selected=s.items.indexOf(i);})}function transferAbility(j,k){return commitForgeMutation(()=>{let i=s.items[s.selected],c=s.crystals?.[j];if(s.running||!c||!i||(c.cat||'weapon')!==i.cat||!absorbEssence(i,k,c.abilities?.[k]))return false;delete c.abilities[k];if(crystalEmpty(c))s.crystals.splice(j,1);})}function essenceLabel(i,k,r){let p=abilityPlan(i,k,r);return !p?'Blocked by rank or category':p.learn?'Learn rank '+p.learn+' · 0 SP': '+'+p.points+'% fusion progress · 0 SP'} function buyPowder(n=1){return commitForgeMutation(()=>{let q=Math.min(quantity(n),Math.floor(s.gold/25));if(!q)return false;s.gold-=25*q;s.powders=(s.powders||0)+q;})}function powder(n=1){return commitForgeMutation(()=>{let i=s.items[s.selected],q=Math.min(quantity(n),s.powders||0,levelCap(i)-i.level);if(!q)return false;for(let j=0;j<q;j++){s.powders--;gain(i,xp(i)-i.xp)}})}function abilityUI(i){let desc={Absorb:'% damage restored as HP',Heal:' HP per kill',Critical:' percentage points critical chance',Wisdom:'% weapon EXP',Fortification:' physical defense',Ward:' magic defense',Enduring:' minutes offline capacity',Fortune:'% relative material chance'};return `<h3>Abilities · ${(i.active||[]).length}/${slots(i)} active</h3><small class="block">Pause combat to modify abilities. Rank cap ${rankCap(i)}.</small>${Object.keys(abilities).filter(k=>abilities[k][0]===i.cat).map(k=>{let a=i.abilities?.[k]||0,active=i.active?.includes(k),donors=s.items.map((b,j)=>fusionOK(i,j,k)?`<button class="danger" onclick="if(confirm('Consume donor permanently? Mastery and refined stats are lost; half refinement materials are refunded.'))${efHandler('fuse',i.itemId,b.itemId,k)}">Fuse ${safe(b.name)} +${b.level} · ${essenceLabel(i,k,b.abilities[k])}${Object.keys(refinementRefund(b)).length?' · refund '+refundText(b):''}</button>`:'').join('');return `<div class="ability"><b>${k}${a?' '+['','I','II','III','IV','V'][a]:''}</b> · ${a?(active?'Active':'Learned · inactive'):'Unlearned'}<p><small>${Number((abilities[k][a||1]*(1+masteryRate(i,'ability'))).toFixed(2))}${desc[k]} · Coins ${coins()[k]||0}</small></p>${a?`<button ${s.running||(!active&&(i.active||[]).length>=slots(i))?'disabled':''} onclick="${efHandler('toggleAbility',i.itemId,'',k)}">${active?'Deactivate':'Activate'}</button>${a<rankCap(i)?`<small class="block">Next rank: ${Number((abilities[k][a+1]*(1+masteryRate(i,'ability'))).toFixed(2))}${desc[k]} · Fusion progress ${i.fusionProgress?.[k]||0}% · unequipped unlocked donor +5</small>${donors||'<small>No eligible donor currently.</small>'}`:'<small class="block">Current grade rank cap reached.</small>'}`:`<button ${s.running||!coins()[k]||i.sp<3?'disabled':''} onclick="${efHandler('teach',i.itemId,'',k)}">Teach · 3 SP</button>`}</div>`}).join('')}`}function trainingUI(i){return `<h3>Training</h3><p>Level-up powder · ${s.powders||0} owned</p><small class="block">Temporary test item. Each powder grants one normal level, up to the grade cap. Mastery requires combat XP.</small><div class="tabs">${[1,5,'max'].map(n=>`<button ${!s.powders||i.level>=levelCap(i)?'disabled':''} onclick="${efHandler('powder',i.itemId,'',n)}">Use ${n}</button>`).join('')}</div>`} function stat(i,k){return i.stats[k]||0}function vit(){return 125+(lifetimeCleared()>=10?10:0)+(lifetimeCleared()>=20?15:0)+gear().filter(i=>i.cat==='armor').reduce((a,i)=>a+(effectiveStat(i,'Vitality')*(1+armorRate(i,'Vitality')+(trait(i,2,2)?.1:0))+i.grade*15+(i.special==='Vitality'?30:0))*(1+masteryRate(i,'guard')),0)}function defense(magic){return sumEffect(magic?'Ward':'Fortification')+(magic?15:12)+gear().filter(i=>i.cat==='armor').reduce((a,i)=>a+(effectiveStat(i,magic?'Ward':'Defense')*(1+armorRate(i,magic?'Ward':'Defense')+(trait(i,2,magic?1:0)?.1:0))+i.grade*8+(i.special===(magic?'Ward':'Defense')?15:0))*(1+masteryRate(i,'guard')),0)}function xp(i){return Math.round((i.cat==='weapon'?100:40)*(gradeRule(i)?.xpMultiplier||1)*Math.pow(i.level+1,1.35))}function gain(i,n,fromCombat=false){if(!Number.isFinite(n)||n<=0)return;if(masteryAtCap(i)){i.xp=0;if(fromCombat)gainMastery(i,n);return}i.xp+=n;while(i.level<(levelCap(i))&&i.xp>=xp(i)){i.xp-=xp(i);i.level++;i.sp+=gradeRule(i).spPerLevel;if(i.cat==='weapon'){initNatural(i);if(stat(i,"Attack")<cap(i)){i.stats.Attack=stat(i,"Attack")+1;i.natural.Attack=(i.natural.Attack||0)+1}};log(i.name+' +'+i.level)}if(masteryAtCap(i)){let overflow=i.xp;i.xp=0;if(fromCombat)gainMastery(i,overflow)}}function spawn(){let f=s.floor,b=s.mode==='push'&&!!bosses[f]&&s.count>=requiredEncounters(f);let m=b?bosses[f]:mobs[pools[f-1][Math.floor(Math.random()*pools[f-1].length)]];let hp=b?m[1]:regularHP(f,m);s.enemy={name:m[0],hp,max:hp,atk:b?m[2]:regularATK(f,m),xp:b?m[3]:regularXP(f,m),gold:b?m[4]:regularGold(f,m),mat:m[5],boss:b};rememberEnemy(s.enemy);assignWeapon(s.enemy);s.clock=0;s.enemyClock=0}const ringBranches=['Merchant','Prospector','Scholar'];const ringKeys=['Gold','Materials','ABS'];function ringBonus(r,k){return (effectiveStat(r,k)+(r.identity===k?r.grade*10:!r.grade&&k==='Gold'?3:0)+[2,3,4].reduce((n,g)=>n+(trait(r,g,['Gold','Materials','ABS'].indexOf(k))?g*5:0),0))*(1+masteryRate(r,'economy'))}function bonus(k){let r=gear().find(i=>i.cat==='accessory');return r?ringBonus(r,k):0}function credit(k,n){efAttach(s);const c=efRefs.get(s).carry,key=k.startsWith('xp')?'id:'+efItemId(s,Number(k.slice(2))):k;let v=(c[key]||0)+n,q=Math.floor(v+1e-9);c[key]=Math.max(0,v-q);return q}let rateSamples=[],rateKey='',rateStart=null;function sampleKey(){return [s.floor,s.mode,strategy(),JSON.stringify(s.prestige.artifacts),...s.equipped,...gear().map(i=>JSON.stringify([i.family,i.grade,i.stats,i.refinement,i.identity,i.traits,i.active,i.abilities,masteryRank(i)]))].join('|')}function combatExperience(i,e){let n=i.cat==='weapon'?e.xp*(weapons().length===2?(i===activeWeapon()?.8:.2):1)*(1+bonus('ABS')/100):e.xp*.4*(1+bonus(i.cat==='armor'?'ArmorXP':'AccessoryXP')/100);return n*(1+effect(i,'Wisdom')/100+(i.cat==='weapon'&&trait(i,2,2)&&matching(i,e)?.1:0))*economyMult('insight')*(1+masteryRate(i,'xp'))}
+function trackXP(e){let key=sampleKey();if(key!==rateKey){rateKey=key;rateSamples=[];rateStart=s.time;return}let dt=s.time-rateStart;rateStart=s.time;if(dt>0){let shares=Object.fromEntries(gear().map(i=>[s.items.indexOf(i),combatExperience(i,e)]));rateSamples.push([dt,e.xp,shares]);if(rateSamples.length>8)rateSamples.shift()}}
+function eta(i){let atCap=masteryAtCap(i);if(atCap&&masteryRank(i)>=MASTERY_LIMIT)return 'Mastery technical max';if(!s.equipped.includes(s.items.indexOf(i)))return 'Not equipped';if(!s.running)return 'Paused';if(rateKey!==sampleKey()||rateSamples.length<2)return 'Measuring XP rate…';let total=rateSamples.reduce((a,v)=>a+v[0],0),actual=rateSamples.reduce((n,v)=>n+(v[2]?.[s.items.indexOf(i)]||0),0),required=atCap?masteryCost(i)-masteryXP(i):xp(i)-i.xp,sec=Math.ceil(required*total/actual);if(!Number.isFinite(sec)||sec<0)return 'Measuring XP rate…';return '~'+(sec>=3600?Math.floor(sec/3600)+'h '+Math.ceil(sec%3600/60)+'m':sec>=60?Math.floor(sec/60)+'m '+sec%60+'s':sec+'s')+(atCap?' to next mastery':' to next level')}
+function reward(){let e=s.enemy,row=effRow(),goldBefore=s.gold,coresBefore=s.cores,autoMark=autoRewardBefore(row);autoTrainReward();addEff(row,"kills",1);rememberEnemy(e,true);trackXP(e);let firstBoss=e.boss&&s.mode==='push'&&s.floor>lifetimeCleared(),chance=firstBoss?(s.floor%20===0?.1:.05):s.floor>20?.005:s.floor>10?.0025:0;if(Math.random()<chance){let keys=Object.keys(abilities),k=keys[Math.floor(Math.random()*keys.length)];coins()[k]=(coins()[k]||0)+1;addEff(row,'coins',1);log('Ability coin: '+k)}s.gold+=credit('gold',e.gold*(1+bonus('Gold')/100)*economyMult('treasury'));let g=gear(),fighter=activeWeapon(),awards=g.map(i=>[i,combatExperience(i,e)]),matYield=(1+bonus('Materials')/100)*economyMult('harvest'),fortune=1+sumEffect('Fortune')/100;fighter.combatKills=(fighter.combatKills||0)+1;awards.forEach(([i,n])=>effGain(i,credit('xp'+s.items.indexOf(i),n),row));function drop(k){let n=credit('mat'+k,matYield);s.materials[k]=(s.materials[k]||0)+n;addEff(row.materials,k,n)}if(Math.random()<.45*fortune)drop(e.mat);if(Math.random()<.25*fortune)drop(['Leather','Plating','Fabric','Fiber'][Math.floor(Math.random()*4)]);if(lifetimeCleared()>=20&&Math.random()<.25*fortune)drop(['CopperDust','Amber','PolishedQuartz','SpiritPearl','Gemstone'][Math.floor(Math.random()*5)]);tierNormalReward(e,s.floor);s.kills++;s.hp=Math.min(vit(),s.hp+recovery(fighter,e));if(s.mode==='push'){s.count++;if(e.boss||(!bosses[s.floor]&&s.count>=requiredEncounters(s.floor))){s.cleared=Math.max(s.cleared,s.floor);autoFrontierCleared();s.prestige.lifetime=Math.max(s.prestige.lifetime,s.cleared);tierEarnEntitlement();log('Cleared floor '+s.floor);if(firstBoss){s.cores++;if(s.floor===20&&!s.items.some(i=>i.cat==='accessory')){s.items.push(item('Copper Ring','accessory'));s.equipped=[...s.equipped,s.items.length-1];autoInvalidate()}}if(s.floor===20)log('Verdant Hollow complete! Ironroot Mines unlocked.');if(s.floor%20===0&&s.floor>=40)log(biome(s.floor)+' complete!');if(s.floor===100)log('First realm complete! The Shattered Expanse unlocked.');if(s.floor===MAX_FLOOR){s.mode='farm';s.running=false;log('Second realm complete!')}else s.floor++;s.count=0}}addEff(row,'gold',s.gold-goldBefore);addEff(row,'cores',s.cores-coresBefore);autoRewardAfter(autoMark,row);s.enemy=null;s.wait=2}function hitBase(w,e){let f=forms[w.family],p=profile(e),a=f.base+effectiveStat(w,'Attack')+gradeRule(w).weaponHitBonus,el=['Flame','Lightning','Chill','Cyclone'].reduce((n,k)=>n+effectiveStat(w,k)*.5*affinity(e,k),0),spec=p.classes.reduce((n,k)=>n+effectiveStat(w,k)*.5*(1+(w.identity===k?gradeRule(w).identityContribution:0)),0),special=w.special==='Flame'?effectiveStat(w,'Flame')*.25*affinity(e,'Flame'):p.classes.includes(w.special)?effectiveStat(w,w.special)*.5:0;return (a*familyMult(w,e)+el+spec+(w.family==='Bracelet'?5:0)+special)/(e.boss?1.2:1)*(1+(matching(w,e)&&trait(w,2,0)&&(e.hp??e.max)>.7*e.max?.1:0)+(matching(w,e)&&trait(w,4,2)&&s.hp>.8*vit()?.1:0))*artifactDamage(e)*(1+masteryRate(w,'damage'))}function expectedDPS(w,e){return hitBase(w,e)*(1+.5*(.05+effect(w,'Critical')/100))/attackInterval(w)}function rememberEnemy(e,killed=false){let book=s.bestiary||={},r=book[e.name]||={kills:0,min:s.floor,max:s.floor};r.min=Math.min(r.min,s.floor);r.max=Math.max(r.max,s.floor);r.hp=e.max;r.atk=e.atk;r.xp=e.xp;r.gold=e.gold;r.mat=e.mat;r.boss=e.boss;if(killed)r.kills++;}var enemyOpen=false,compareOpen=false;function enemyInfo(e){let p=profile(e);return `<div class="ability enemy-info"><b>${safe(e.name)}</b><p>Max HP ${e.max} · Attack ${e.atk.toFixed(1)} · ${p.magic?'Magical':'Physical'} · 2s attack interval</p><p>Class weakness: ${p.classes.join(', ')}</p><p>Elemental weakness: ${p.weak.join(', ')||'None'} (+50% contribution)</p><p>Resistance: ${p.resist.join(', ')||'None'} (−50% contribution)</p><p>Family base: ${Object.keys(forms).map(f=>f+' '+Math.round(100*familyMult({family:f},e))+'%').join(' · ')}</p><small>Boss mitigation: ${e.boss?'damage divided by 1.2':'none'} · Base rewards: ${e.xp} EXP, ${e.gold}g · Material: ${safe(e.mat)}</small></div>`}function compareUI(e){return `<small class="block">Expected damage/sec including critical chance and current HP conditions; excludes reactive counterattacks, recovery, overkill and downtime. Current armor and HP; only equipped weapons can be selected.</small>${s.items.filter(w=>w.cat==='weapon').map(w=>({w,d:expectedDPS(w,e)})).sort((a,b)=>b.d-a.d).map(({w,d})=>`<div class="entry"><div><b>${safe(w.name)} +${w.level}</b><small>${w.family}${w===activeWeapon()?' · Fighting':weapons().includes(w)?' · Equipped':''}</small></div><b>${d.toFixed(1)} DPS</b></div>`).join('')}`}function bestiaryUI(){let book=s.bestiary||{};return Object.entries(book).sort(([a],[b])=>a.localeCompare(b)).map(([name,r])=>`<div class="ability bestiary-record">${enemyInfo({name,max:r.hp,atk:r.atk,xp:r.xp,gold:r.gold,mat:r.mat,boss:r.boss})}<small>Observed floors ${r.min}–${r.max} · Recorded kills ${r.kills} · Stats from last encounter</small></div>`).join('')||'<div class="empty-state">Encounter enemies to populate the bestiary.</div>'} function risk(e){let w=activeWeapon(),f=forecast(w,e),loss=Math.max(0,-f.net)/Math.max(1,s.hp);if(!f.survive)return ['Lethal','#ef4444'];return loss>=1?['Lethal','#ef4444']:loss>=.6?['Dangerous','#ef4444']:loss>=.2?['Challenging','#f59e0b']:['Easy','#e5e9df']}function enemyLabel(e){let r=risk(e),kind=e.boss?(s.floor%20===0?'Biome boss':'Miniboss'):'Regular enemy',color=e.boss?(s.floor%20===0?'#c3a6f6':'#80bfff'):r[1];return `<div><strong style="color:${color}">${safe(e.name)}</strong><br><small>${kind} · <span style="color:${r[1]}">${r[0]}</span></small></div><span class="enemy-hp">${fmt(Math.max(0,Math.ceil(e.hp)))}/${fmt(e.max)}</span>` }
+function floorETA(){if(!s.running)return 'Paused';if(rateKey!==sampleKey()||rateSamples.length<2)return 'Measuring kill rate…';let avg=rateSamples.reduce((a,v)=>a+v[0],0)/rateSamples.length;if(s.mode==='farm')return avg.toFixed(1)+'s/kill · ~'+Math.round(3600/avg)+' kills/hour';let remaining=Math.max(0,requiredEncounters(s.floor)-s.count),sec=remaining*avg;if(bosses[s.floor]){let m=bosses[s.floor],e={name:m[0],max:m[1],boss:true};sec+=Math.ceil((s.enemy?.boss?s.enemy.hp:m[1])/Math.max(1,hitBase(pick({...e,hp:e.max,atk:m[2]}).w,e)))*attackInterval(pick({...e,hp:e.max,atk:m[2]}).w)}return '~'+Math.floor(sec/60)+'m '+Math.ceil(sec%60)+'s to clear (estimate)'}function tick(dt){if(saveLock||!s.running||!s.chosen)return;if(autoEnabled()&&!s.enemy&&s.wait<=0&&!autoBoundary())return;s.time+=dt;effTick(dt);if(s.wait>0){s.wait-=dt;return}if(!s.enemy)spawn();let e=s.enemy,w=weapons().some(w=>s.items.indexOf(w)===e.weapon)?activeWeapon():assignWeapon(e),f=forms[w.family];s.clock+=dt;s.enemyClock+=dt;let state=w.combatState||={hits:0,matchHits:0,counter:false,shield:0,until:0};if(s.time>=state.until)state.shield=0;if(s.clock>=attackInterval(w)){s.clock-=attackInterval(w);let damage=hitBase(w,e)*(Math.random()<.05+effect(w,'Critical')/100?1.5:1);if(trait(w,3,2)&&state.counter)damage*=1.15;state.counter=false;state.hits=(state.hits||0)+1;if(state.hits%5===0&&trait(w,4,0)){state.shield=vit()*.05;state.until=s.time+6}if(trait(w,4,1)&&matching(w,e)){state.matchHits=(state.matchHits||0)+1;if(state.matchHits%5===0)s.hp=Math.min(vit(),s.hp+vit()*.02)}s.hp=Math.min(vit(),s.hp+Math.min(e.hp,damage)*effect(w,'Absorb')/100);e.hp-=damage;if(e.hp<=0){reward();return}}if(s.enemyClock>=2){s.enemyClock-=2;let m=magicEnemy(e),loss=e.atk*100/(100+defense(m))*incomingFactor(m),blocked=Math.min(state.shield||0,loss);state.shield=(state.shield||0)-blocked;s.hp-=loss-blocked;if(m&&loss>blocked)state.counter=true;if(s.hp<=0){addEff(effRow(),'defeats',1);autoDefeat();log('Defeated. Recovered at safe floor.');s.hp=vit();state.shield=0;state.until=0;state.counter=false;state.hits=0;state.matchHits=0;s.floor=Math.max(1,s.cleared-2);s.mode='farm';s.count=0;s.enemy=null;s.wait=5}}}function quantity(n){return n==='max'?Infinity:Math.max(0,Math.floor(Number(n)||0))}function buy(k,n=1){return commitForgeMutation(()=>{if(k!=='Core'&&!mats[k])return false;let price=k==='Core'?150:12;let q=Math.min(quantity(n),Math.floor(s.gold/price));if(!q)return false;s.gold-=q*price;if(k==='Core')s.cores+=q;else s.materials[k]=(s.materials[k]||0)+q;})}function allowed(i,k){return i.cat==='accessory'?accessoryKeys.includes(k):i.cat==='weapon'?['Attack','Flame','Lightning','Chill','Beast','Smash','Cyclone','Exorcism'].includes(k):['Vitality','Defense','Ward','Endurance'].includes(k)}function cap(i){return gradeRule(i)?.statCap}function initNatural(i){if(!i.natural){if(i.cat==='weapon'&&i.grade>=5)throw Error('Advanced weapon natural ledger missing');i.natural=i.cat==='weapon'?{Attack:Math.min(stat(i,'Attack'),(i.level||0)+gradeRule(i).legacyNaturalAllowance)}:{}}}function synthCount(i,k){let m=mats[k];return m&&allowed(i,m[0])?Math.max(0,Math.min(s.materials[k]||0,i.sp,Math.ceil((cap(i)-stat(i,m[0]))/m[1]))):0}function synth(k,n=1){let i=s.items[s.selected],m=mats[k],q=Math.min(quantity(n),synthCount(i,k));if(!q)return;return commitForgeMutation(()=>{initNatural(i);i.stats[m[0]]=Math.min(cap(i),stat(i,m[0])+q*m[1]);i.sp-=q;s.materials[k]-=q})}function synthReason(i,k){let m=mats[k];return [!s.materials[k]?'No material':'',!i.sp?'No SP':'',stat(i,m[0])>=cap(i)?'Stat cap':''].filter(Boolean).join(' · ')}function donorYield(i){initNatural(i);let r=gradeRule(i).donorRetention;return Object.fromEntries(Object.entries(i.stats).filter(([k])=>allowed(i,k)).map(([k,v])=>[k,Math.floor((v-Math.min(v,i.natural[k]||0)/2)*r)]).filter(([k,v])=>v>0))}function donorBlock(j){let i=s.items[j];if(s.running)return 'Pause combat first';if(!i||!['weapon','armor','accessory'].includes(i.cat))return 'Unsupported equipment';if(i.locked)return 'Unlock this item first';if(s.equipped.includes(j))return 'Unequip this item first';if(i.level<5)return 'Requires equipment level +5';if(crystalEmpty(crystalFrom(i))&&!Object.keys(refinementRefund(i)).length)return 'No transferable attributes, abilities or refinement refund';return ''}function canDonor(j){return !donorBlock(j)}function spectrum(j){return commitForgeMutation(()=>{if(s.running||!canDonor(j))return false;let i=s.items[j];let c=crystalFrom(i);if(!crystalEmpty(c))(s.crystals||=[]).push(c);refundRefinement(i);removeGear(j)})}function crystalCapacity(i){return Math.max(0,Math.min(7,Math.floor(i.crystalCredit||0)))+i.sp*8}function transfer(j,k,n='max'){let i=s.items[s.selected],c=s.crystals?.[j];if(s.running||!i||!c||(c.cat||'weapon')!==i.cat||!allowed(i,k))return false;let q=Math.max(0,Math.min(quantity(n),c.stats[k]||0,cap(i)-stat(i,k),crystalCapacity(i)));if(!q)return;return commitForgeMutation(()=>{initNatural(i);i.stats[k]=stat(i,k)+q;let credit=Math.max(0,Math.min(7,Math.floor(i.crystalCredit||0))),cost=Math.ceil(Math.max(0,q-credit)/8);i.sp-=cost;i.crystalCredit=credit+cost*8-q;c.stats[k]-=q;if(crystalEmpty(c))s.crystals.splice(j,1)})}function toggleLock(){return commitForgeMutation(()=>{let i=s.items[s.selected];i.locked=!i.locked;})}function spectrumUI(i){let j=s.selected,preview=crystalFrom(i);return `<h3>Spectrumization</h3><small class="block">Weapons, armor and accessories: unequipped, unlocked, +5 minimum. Same-category transfers only. All learned abilities retain rank; identities, traits, mastery and refined attributes do not transfer. Pause combat before extraction or crystal transfer.</small><div class="ability"><b>Extraction preview</b><p>Attributes: ${Object.entries(preview.stats).map(([k,v])=>k+' +'+v).join(' · ')||'None'}</p><p>Abilities: ${Object.entries(preview.abilities).map(([k,v])=>k+' '+v).join(' · ')||'None'}</p><p>Refinement material refund: ${refundText(i)}. Refined stats, mastery and spent gold are lost.</p><button class="danger" ${canDonor(j)?'':'disabled'} onclick="if(confirm('Permanently consume this equipment? Mastery and refined stats do not transfer.'))${efHandler('spectrum',i.itemId)}">Create spectrum crystal</button>${donorBlock(j)?'<p><small>'+safe(donorBlock(j))+'</small></p>':''}</div><h3>Stored crystals</h3><small class="block">Attribute capacity ${crystalCapacity(i)} points · Ability transfers cost 0 SP</small>${(s.crystals||[]).map((c,j)=>(c.cat||'weapon')!==i.cat?'':`<div class="ability"><b>${safe(c.name)} crystal</b><h4>Attribute essence</h4>${Object.entries(c.stats||{}).filter(([k,v])=>v>0).map(([k,v])=>{let q=allowed(i,k)?Math.max(0,Math.min(v,cap(i)-stat(i,k),crystalCapacity(i))):0;return `<div class="entry"><div>${safe(k)}<small>${v} stored · ${q} transferable</small></div><button ${!s.running&&q&&allowed(i,k)?'':'disabled'} onclick="${efHandler('transfer',i.itemId,c.crystalId,k)}">+${q} · ${Math.ceil(Math.max(0,q-(i.crystalCredit||0))/8)} SP</button></div>`}).join('')||'None'}<h4>Ability essence</h4>${Object.entries(c.abilities||{}).map(([k,r])=>`<div class="entry"><div>${safe(k)} ${r}<small>${essenceLabel(i,k,r)} · ${i.fusionProgress?.[k]||0}% accumulated</small></div><button ${!s.running&&abilityPlan(i,k,r)?'':'disabled'} onclick="${efHandler('transferAbility',i.itemId,c.crystalId,k)}">Transfer</button></div>`).join('')||'None'}<small>Unused contents remain stored.</small></div>`) .join('')||'No compatible crystals'}`} function identities(i){return i.cat==='weapon'?['Smash','Beast','Exorcism']:i.cat==='armor'?['Light','Medium','Heavy']:['Gold','Materials','ABS']}function identityNames(i){return i.cat==='weapon'?forms[i.family].branches:i.cat==='armor'?['Silkweave','Ranger','Iron']:['Merchant Ring','Prospector Ring','Scholar Ring']}function migrateIdentity(i){
+ if(!i.grade)return;
+ if(i.cat==='weapon'){
+  const ids=identities(i),branches=Object.hasOwn(forms,i.family)?forms[i.family].branches:[];
+  // Preserve explicitly assigned valid identity even if the stored legacy name differs.
+  if(ids.includes(i.identity)){if(i.identityPending)delete i.identityPending;return}
+  // An invalid explicitly set value or an already-pending item requires deliberate selection.
+  if(i.identity!==undefined&&i.identity!==null&&i.identity!==''||i.identityPending){delete i.identity;i.identityPending=true;return}
+  const j=branches.findIndex(n=>i.name===n||i.name==='Greater '+n);
+  if(j>=0)i.identity=ids[j];else{delete i.identity;i.identityPending=true}
+  return
+ }
+ if(i.identity)return;let ns=i.cat==='armor'?['Silkweave','Ranger','Iron']:['Merchant','Prospector','Scholar'];let j=ns.findIndex(n=>i.name.includes(n));if(j>=0)i.identity=identities(i)[j];else i.identityPending=true
+}function selectIdentity(j){return commitForgeMutation(()=>{let i=s.items[s.selected];if(s.running||!i.identityPending||!identities(i)[j]||(i.cat==='weapon'&&identities(i).includes(i.identity)))return false;i.identity=identities(i)[j];delete i.identityPending;s.hp=Math.min(s.hp,vit());})}function armorRate(i,k){return ({Light:{Ward:.25,Speed:.05},Medium:{Defense:.1,Ward:.1,Vitality:.05,Endurance:.2},Heavy:{Defense:.25,Vitality:.1}}[i.identity]?.[k]||0)*i.grade/3}function attackInterval(w){return forms[w.family].interval/((1+gear().filter(i=>i.cat==='armor').reduce((n,i)=>n+armorRate(i,'Speed'),0))*(1+masteryRate(w,'speed')))}function identityText(i,g=i.grade,id=i.identity){if(!id)return 'No permanent identity selected';if(i.cat==='weapon')return id+' contribution +'+Math.round(100*(gradeRule({...i,grade:g})?.identityContribution??0))+'%';if(i.cat==='accessory')return id+' bonus +'+g*10+' percentage points';return ['Defense','Ward','Vitality','Endurance','Speed'].map(k=>{let v=armorRate({...i,grade:g,identity:id},k);return v?k+' +'+(v*100).toFixed(1)+'%':''}).filter(Boolean).join(' · ')}function traitOptions(i,g){let c=i.cat;if(c==='weapon')return ({2:[['Wraithbane','10% damage against matching enemies above 70% HP'],['Soulwarden','5% less incoming magical damage'],['Spiritreaver','10% weapon EXP from matching enemies']],3:[['Grave Sentinel','5% less incoming magical damage'],['Soul Devourer','Restore 1% max HP per matching kill'],['Phantom Judge','Next hit after magical damage deals 15% extra damage']],4:[['Eternal Warden','Every fifth attack grants a 5% max HP shield for 6 seconds'],['Requiem','Every fifth matching attack restores 2% max HP'],['Soul Sovereign','10% matching damage while above 80% HP']]}[g]||[]);if(c==='armor')return ({2:[['Bastion','10% extra synthesized Defense'],['Runeguard','10% extra synthesized Ward'],['Vanguard','10% extra synthesized Vitality']],3:[['Bulwark','3% less physical damage'],['Spellguard','3% less magical damage'],['Restoration','Restore 1% max HP per kill']],4:[['Sentinel','5% less physical damage'],['Aegis','5% less magical damage'],['Renewal','Restore 2% max HP per kill']]}[g]||[]);return ({2:[['Commerce','10 percentage points Gold'],['Harvest','10 percentage points Materials'],['Study','10 percentage points ABS']],3:[['Treasury','15 percentage points Gold'],['Gatherer','15 percentage points Materials'],['Mentor','15 percentage points ABS']],4:[['Fortune','20 percentage points Gold'],['Abundance','20 percentage points Materials'],['Mastery','20 percentage points ABS']]}[g]||[])}function trait(i,g,j){return Number.isInteger(j)&&i?.traits?.[g]===j}function matching(i,e){return !!i.identity&&profile(e).classes.includes(i.identity)}function traitReady(i){return !!i.identity&&[2,3,4].every(g=>g>i.grade||Number.isInteger(i.traits?.[g]))}function chooseTrait(g,j){return commitForgeMutation(()=>{let i=s.items[s.selected];if(s.running||!i.identity||g>i.grade||!traitOptions(i,g)[j]||Number.isInteger(i.traits?.[g])||[2,3,4].some(k=>k<g&&!Number.isInteger(i.traits?.[k])))return false;(i.traits||={})[g]=j;})}function traitUI(i){return [2,3,4].filter(g=>g<=i.grade).map(g=>{let opts=traitOptions(i,g),j=i.traits?.[g];return `<div class="ability"><b>${['','','Rare','Superior','Unique'][g]} trait</b>${Number.isInteger(j)?'<p>'+opts[j][0]+' · '+opts[j][1]+'</p>':i.identity?opts.map(([n,t],j)=>`<p><b>${n}</b> · ${t}</p><button ${s.running||[2,3,4].some(k=>k<g&&!Number.isInteger(i.traits?.[k]))?'disabled':''} onclick="if(confirm('Choose permanent trait?'))${efHandler('chooseTrait',i.itemId,'',g,j)}">Choose free</button>`).join(''):'<p>Select identity first.</p>'}</div>`}).join('')}function armorTrait(k){return gear().filter(i=>i.cat==='armor').reduce((n,i)=>n+(trait(i,2,({Defense:0,Ward:1,Vitality:2}[k]))?.1:0),0)}function incomingFactor(m,w=activeWeapon()){let n=(m&&trait(w,2,1)?.05:0)+(m&&trait(w,3,0)?.05:0);for(let i of gear().filter(i=>i.cat==='armor'))n+=(trait(i,3,m?1:0)?.03:0)+(trait(i,4,m?1:0)?.05:0);return 1-Math.min(.5,n)}function identityUI(i){return `<div class="ability"><b>Permanent identity: ${i.identity||'Unassigned'}</b><p>${identityText(i)}</p>${i.identityPending?`<small>One-time free legacy selection. Pause combat.</small>${identities(i).map((k,j)=>`<button ${s.running?'disabled':''} onclick="if(confirm('Choose permanent identity?'))${efHandler('selectIdentity',i.itemId,'',j)}">${k} · ${identityText(i,i.grade,k)}</button>`).join('')}`:''}${i.special&&i.cat!=='accessory'?'<small>Legacy specialization retained: '+safe(i.special)+'</small>':''}</div>`}function requirement(i){return i.cat==='armor'?({Light:'Ward',Medium:'Endurance',Heavy:'Defense'}[i.identity]):i.identity}function rareOK(i){const gate=evolutionGate(i);return !!gate&&i.grade===1&&i.identity&&i.level>=gate.minLevel&&s.gold>=gate.gold&&s.cores}
+function branchOK(i,j){const gate=evolutionGate(i);return !!gate&&!!traitOptions(i,3)[j]&&traitReady(i)&&i.identity&&i.grade===2&&i.level>=gate.minLevel&&s.gold>=gate.gold&&s.cores>=gate.cores&&stat(i,requirement(i))>=gate.spec&&(i.cat!=='weapon'||stat(i,'Attack')>=gate.weaponAttack)} var evolutionChoice='';function evolutionUpgrade(i){let k=evolutionChoice,a=i.abilities?.[k];if(a&&a<rankCap(i)){i.abilities[k]++;if(i.fusionProgress)i.fusionProgress[k]=0}evolutionChoice=''}function uniqueOK(i){const gate=evolutionGate(i);return !!gate&&traitReady(i)&&i.grade===3&&i.level>=gate.minLevel&&lifetimeCleared()>=gate.lifetimeFloor&&s.gold>=gate.gold&&s.cores>=gate.cores&&i.identity&&stat(i,requirement(i))>=gate.spec}function evolve(j){if(isT2(s.items[s.selected]))return tierEvolve(j);return commitForgeMutation(()=>{let i=s.items[s.selected];const gate=evolutionGate(i);if(isT2(i)||!gate||s.running||!Number.isInteger(j)||j<0||j>2)return false;initNatural(i);if(i.grade===3){if(!uniqueOK(i))return false;s.gold-=gate.gold;s.cores-=gate.cores;i.grade=4;(i.traits||={})[4]=j;i.level=0;i.xp=0;evolutionUpgrade(i);log(i.name+' reached Unique');;return true}if(i.grade===2){if(!branchOK(i,j))return false;s.gold-=gate.gold;s.cores-=gate.cores;i.grade=3;(i.traits||={})[3]=j;i.level=0;i.xp=0;evolutionUpgrade(i);log('Evolved '+i.name);;return true}if(i.grade===1){if(!rareOK(i))return false;s.gold-=gate.gold;s.cores-=gate.cores;i.grade=2;(i.traits||={})[2]=j;i.name="Greater "+i.name;i.level=0;i.xp=0;evolutionUpgrade(i);log("Evolved "+i.name);;return true}if(i.grade||i.level<gate.minLevel||s.gold<gate.gold)return false;if(i.cat==='weapon'){let f=forms[i.family],r=f.req[j];if(!s.cores||stat(i,r[0])+(r[0]==='Attack'?f.base:0)<r[1])return false;s.cores-=gate.cores;i.name=f.branches[j]}else if(i.cat==='armor'){i.name=['Silkweave','Ranger','Iron'][j]+(' '+armorPart(i));i.stats.Ward=stat(i,'Ward')+[10,5,2][j];i.stats.Defense=stat(i,'Defense')+[2,5,10][j]}else if(i.cat==='accessory'){if(!ringBranches[j]||stat(i,ringKeys[j])<gate.accessorySpec)return false;i.name=ringBranches[j]+' Ring'}else return false;i.identity=identities(i)[j];s.gold-=gate.gold;i.grade=1;i.level=0;i.xp=0;evolutionUpgrade(i);log('Evolved '+i.name);})}function choose(f){if(s.chosen||!forms[f])return false;return commitForgeMutation(()=>{s=fresh(f);s.chosen=true})}function buyArmor(part){return commitForgeMutation(()=>{if(s.gold<100||!['Torso','Legs'].includes(part))return false;s.gold-=100;let i=item('Traveler '+part,'armor');i.part=part;s.items.push(i);s.selected=s.items.length-1;bagView=true;})}function armorPart(i){return i.part||(/Tunic|Torso/.test(i.name)?'Torso':'Legs')}function equipArmor(j){return commitForgeMutation(()=>{let i=s.items[j];if(i?.cat!=='armor')return false;s.equipped=s.equipped.filter(k=>s.items[k].cat!=='armor'||armorPart(s.items[k])!==armorPart(i));s.equipped=[...s.equipped,j];s.hp=Math.min(s.hp,vit());bagView=false;})}function buyRing(){return commitForgeMutation(()=>{if(lifetimeCleared()<20||s.gold<100)return false;s.gold-=100;s.items.push(item('Copper Ring','accessory'));s.selected=s.items.length-1;bagView=true;})}function equipRing(j){return commitForgeMutation(()=>{if(lifetimeCleared()<20||s.items[j]?.cat!=='accessory')return false;s.equipped=s.equipped.filter(k=>s.items[k].cat!=='accessory');s.equipped=[...s.equipped,j];bagView=false;})}function buyWeapon(f){return commitForgeMutation(()=>{if(!forms[f]||s.gold<100)return false;s.gold-=100;s.items.push(item(names[f],'weapon',f));s.selected=s.items.length-1;bagView=true;})}function equipWeapon(j,role){return commitForgeMutation(()=>{if(s.running)return false;if(s.items[j]?.cat!=='weapon')return false;let primary=s.equipped[0],secondary=s.equipped.find(k=>k!==primary&&s.items[k].cat==='weapon');let rest=s.equipped.filter(k=>s.items[k].cat!=='weapon');if(role==='primary'){if(j===secondary)secondary=primary;primary=j}else{if(j===primary){if(secondary===undefined)return false;primary=secondary}secondary=j}s.equipped=[primary,...rest,...(secondary===undefined||secondary===primary?[]:[secondary])];if(s.enemy)s.enemy.weapon=undefined;s.clock=0;})}function sell(k,n=1){return commitForgeMutation(()=>{if(k!=='Core'&&!mats[k])return false;let q=Math.min(quantity(n),k==='Core'?s.cores:s.materials[k]||0);if(!q)return false;if(k==='Core'){s.cores-=q;s.gold+=30*q}else{s.materials[k]-=q;s.gold+=3*q}})}function sellGear(j){return commitForgeMutation(()=>{if(s.running||s.equipped.includes(j)||s.items[j]?.cat!=='weapon'||s.items[j].locked)return false;s.gold+=25*(s.items[j].grade+1);removeGear(j);})}function removeGear(j){efAttach(s);efRemove(j)}function farm(f){if(saveLock||!Number.isInteger(Number(f))||Number(f)<1||Number(f)>s.cleared)return;const go=()=>{autoOff();s.running=true;s.floor=Number(f);s.mode='farm';s.enemy=null;s.count=0};return commitForgeMutation(go)}function push(){if(saveLock||s.mode==='push'||s.cleared>=MAX_FLOOR)return;const go=()=>{autoOff();s.running=true;s.floor=Math.min(MAX_FLOOR,s.cleared+1);s.mode='push';s.enemy=null;s.count=0};return commitForgeMutation(go)}function manualSave(){const ok=save();if(ok)notice='Saved';render();return ok}
+function exportRawRecovery(){if(saveLock!=='recovery'||expectedPrimaryRaw===null){notice='No readable recovery data is available. Reload to retry.';render();return false}try{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([expectedPrimaryRaw],{type:'application/json'}));a.download='everforge-recovery-original.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}catch(e){notice='Recovery export unavailable.';render();return false}}
+function exportSave(){if(saveLock==='recovery')return exportRawRecovery();if(saveLock==='unreadable'){notice=saveLockMessage();render();return false}const ok=save();if(!ok){notice=(saveLock?saveLockMessage():'Local storage unavailable.')+' Exporting current in-memory progress.';render()}try{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s)],{type:'application/json'}));a.download='everforge-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}catch(e){notice='Save export unavailable.';render();return false}}function importRecord(v){return !!v&&typeof v==='object'&&!Array.isArray(v)}
+function tierWhole(n){return Number.isSafeInteger(n)&&n>=0}
+function tierMap(m,ids,check){return importRecord(m)&&Object.entries(m).every(([k,v])=>Object.hasOwn(ids,k)&&check(v))}
+function validTierState(x){
+ const all=[...x.items,...(x.crystals||[])];if(all.some(i=>i.resonance!==undefined||i.resonanceCharge!==undefined||i.tierCombat!==undefined)||x.tier2?.resonantDust!==undefined||x.tier2?.challengeWins!==undefined)return false;if(all.some(i=>i.ancestry!==undefined))return false;
+ if(x.version!==3)return x.tier2===undefined&&all.every(i=>i.tier===undefined&&i.ancestry===undefined&&i.resonance===undefined&&i.tierCombat===undefined);
+ const t=x.tier2;if(!importRecord(t)||t.schema!==1||!['locked','available','redeemed'].includes(t.entitlement)||!tierMap(t.stock,T2_COMPONENTS,tierWhole)||!tierMap(t.discovered,T2_COMPONENTS,v=>v===true)||!tierMap(t.protection,T2_COMPONENTS,v=>tierWhole(v)&&v<=1000000)||!tierMap(t.forms,T2_CONFIG.names,v=>v===true))return false;
+ const life=Math.max(x.cleared,x.prestige?.lifetime||0);
+ if((t.entitlement==='locked')!==(life<100)||Object.entries(t.stock).some(([k,n])=>n>0&&!t.discovered[k]))return false;
+ for(const i of x.items){
+  if(i.tier===undefined){if(i.ancestry!==undefined||i.resonance!==undefined||i.tierCombat!==undefined)return false;continue}
+  if(!isT2(i)||!validEquipmentGrade(i)||!validNaturalLedger(i)||!validAdvancedAbilities(i)||i.identityPending||i.grade===0&&i.identity!==undefined||i.grade>0&&!identities(i).includes(i.identity)||i.name!==weaponConceptLabel(i)||!t.forms[weaponNodeId(i)]||Object.entries(i.stats).some(([k,v])=>!allowed(i,k)||!tierWhole(v)||v>cap(i)))return false;
+  if([2,3,4].some(g=>g<=i.grade?!Number.isInteger(i.traits?.[g])||!traitOptions(i,g)[i.traits[g]]:i.traits?.[g]!==undefined))return false;
+ }
+ for(const c of x.crystals||[])if(c.tier!==undefined&&(!isT2(c)||!validEquipmentGrade(c)||!importRecord(c.stats)||!Object.entries(c.stats).every(([k,v])=>allowed(c,k)&&tierWhole(v))))return false;
+ return true;
+}
+function tierActive(){return s.version===3&&!!s.tier2}
+function tierUnlock(epoch){
+ if(epoch!==efEpoch||s.running||!s.chosen||tierActive()||lifetimeCleared()<T2_CONFIG.activationFloor||!T2_CONFIG.live)return false;
+ if(!confirm('Enable Tier II development? A verified pre-Tier II save is retained. Older versions cannot open this save.'))return false;
+ return commitForgeMutation(()=>{
+  if(!validImportStructure(s)||s.version!==2)return false;
+  const snapshot=JSON.stringify(s);efBackup(T2_BACKUP,snapshot);
+  s.version=3;s.tier2={schema:1,entitlement:lifetimeCleared()>=100?'available':'locked',stock:{},discovered:{},protection:{},forms:{}};
+ });
+}
+function exportTierBackup(){try{return efDownload(localStorage.getItem(T2_BACKUP),'everforge-pre-tier2.json')}catch(e){notice=e.message;render();return false}}
+function tierEarnEntitlement(){if(tierActive()&&s.tier2.entitlement==='locked'&&lifetimeCleared()>=100){s.tier2.entitlement='available';log('Tier II: first signature entitlement unlocked')}}
+function tierGrant(id){if(!tierActive()||!Object.hasOwn(T2_COMPONENTS,id))return false;const t=s.tier2,n=t.stock[id]||0;if(!Number.isSafeInteger(n+1))return false;t.stock[id]=n+1;t.discovered[id]=true;t.protection[id]=0;log('Component: '+T2_COMPONENTS[id].name);return true}
+function tierRoll(id,random=Math.random){
+ const t=s.tier2,first=!t.discovered[id],threshold=first?T2_CONFIG.firstThreshold:T2_CONFIG.repeatThreshold,p=first?T2_CONFIG.firstChance:T2_CONFIG.repeatChance;
+ t.protection[id]=Math.min(threshold,(t.protection[id]||0)+1);
+ if(t.protection[id]>=threshold||random()<p)return tierGrant(id);return false;
+}
+function tierNormalReward(e,f){
+ if(!tierActive()||e.boss)return;
+ const slot=T2_CONFIG.bands.findIndex(([a,b])=>f>=a&&f<=b);
+ if(slot<0)return;for(const cs of Object.values(T2_CONFIG.roots))tierRoll(cs[slot].id);
+}
+function tierGradeBlock(i,j){
+ if(!isT2(i)||!tierActive()||!hasNextGrade(i))return 'No further Tier II grade available';
+ const [floor,level,attack,spec,gold,cores]=T2_CONFIG.gates[i.grade],id=i.grade?i.identity:identities(i)[j];
+ if(s.running)return 'Pause combat first';
+ if(!id||!Number.isInteger(j)||j<0||j>2)return 'Select a discipline or trait';
+ if(lifetimeCleared()<floor)return 'Requires lifetime floor '+floor;
+ if(i.level<level)return 'Requires level +'+level;
+ if(stat(i,'Attack')<attack||stat(i,id)<spec)return 'Requires '+attack+' ordinary Attack and '+spec+' '+id;
+ if(s.gold<gold||s.cores<cores)return 'Requires '+gold+' gold and '+cores+' cores';
+ return '';
+}
+function tierEvolve(j){return commitForgeMutation(()=>{
+ const i=s.items[s.selected];if(tierGradeBlock(i,j))return false;
+ const [,,,,gold,cores]=T2_CONFIG.gates[i.grade];s.gold-=gold;s.cores-=cores;
+ if(i.grade===0)i.identity=identities(i)[j];else (i.traits||={})[i.grade+1]=j;
+ i.grade++;i.level=0;i.xp=0;i.name=weaponConceptLabel(i);evolutionUpgrade(i);s.tier2.forms[weaponNodeId(i)]=true;log('Evolved '+i.name);
+})}
+function tierEvolutionUI(i){
+ if(!hasNextGrade(i))return '<div class="ability">Tier II Unique · pilot grade cap</div>';
+ const [floor,level,attack,spec,gold,cores]=T2_CONFIG.gates[i.grade];
+ return '<div class="ability"><b>Tier II evolution</b><p>Lifetime floor '+floor+' · +'+level+' · '+attack+' ordinary Attack · '+spec+' discipline · '+fmt(gold)+'g · '+cores+' cores</p>'+ (i.grade===0?identities(i).map((k,j)=>[weaponConceptLabel({...i,identity:k},1),identityText(i,1,k)]):traitOptions(i,i.grade+1)).map(([n,d],j)=>'<div class="ability"><b>'+n+'</b><p>'+d+'</p><small>'+safe(tierGradeBlock(i,j))+'</small><button '+(tierGradeBlock(i,j)?'disabled':'')+' onclick="'+efHandler('evolve',i.itemId,'',j)+'">Advance</button></div>').join('')+'</div>';
+}
+function tierForgeBlock(f,source){
+ if(!T2_CONFIG.live||!tierActive()||!Object.hasOwn(T2_CONFIG.roots,f))return 'Tier II unavailable';
+ if(s.running)return 'Pause combat first';
+ if(lifetimeCleared()<100)return 'Defeat Hollow Monarch at floor 100 first';
+ const t=s.tier2,cs=T2_CONFIG.roots[f];
+ if(cs.slice(0,3).some(c=>!(t.stock[c.id]>0)))return 'Missing structural components';
+ if(source==='entitlement'?t.entitlement!=='available':source==='stock'?!(t.stock[cs[3].id]>0):true)return 'Missing selected signature source';
+ if(s.gold<T2_CONFIG.fee)return 'Not enough gold';
+ return '';
+}
+function tierForge(f,source,epoch){
+ if(epoch!==efEpoch||tierForgeBlock(f,source))return false;
+ if(!confirm('Reconstruct '+f+' using '+source+' and '+T2_CONFIG.fee+' gold? Equipment will not be auto-equipped.'))return false;
+ return commitForgeMutation(()=>{
+  if(tierForgeBlock(f,source))return false;
+  const t=s.tier2,cs=T2_CONFIG.roots[f];for(const c of cs.slice(0,3))t.stock[c.id]--;
+  if(source==='entitlement'){t.entitlement='redeemed';t.discovered[cs[3].id]=true;t.protection[cs[3].id]=0}else t.stock[cs[3].id]--;
+  s.gold-=T2_CONFIG.fee;const id='weapon.t2.'+f.toLowerCase()+'.base.g00',i={...item(T2_CONFIG.names[id],'weapon',f),tier:2,natural:{}};
+  s.items.push(i);t.forms[id]=true;s.selected=s.items.length-1;bagView=true;log('Reconstructed '+i.name);
+ });
+}
+function tierUI(){
+ if(!T2_CONFIG.live)return '<div class="ability"><b>Tier II Forge</b><p>Development catalog staged; acquisition not active.</p></div>';
+ if(!tierActive())return '<div class="ability"><b>Tier II Forge · development playtest</b><p>Enable at lifetime floor '+T2_CONFIG.activationFloor+'. Existing gear is preserved; a verified pre-Tier II backup is kept.</p><button '+(s.running||lifetimeCleared()<T2_CONFIG.activationFloor?'disabled':'')+' onclick="tierUnlock('+efEpoch+')">Enable Tier II</button></div>';
+ const t=s.tier2;
+ return '<div class="ability"><b>Tier II Forge · temporary playtest balance</b><p>First signature: '+t.entitlement+' · repeat challenge pending</p><small>Three structural parts plus one matching signature; '+fmt(T2_CONFIG.fee)+' gold. No automatic equipment changes.</small>'+Object.entries(T2_CONFIG.roots).map(([f,cs])=>'<div class="ability"><b>'+T2_CONFIG.names['weapon.t2.'+f.toLowerCase()+'.base.g00']+'</b>'+cs.map((c,j)=>'<p>'+c.name+' · '+(t.stock[c.id]||0)+' owned'+(t.discovered[c.id]?' · discovered':'')+(j<3?' · floors '+T2_CONFIG.bands[j].join('–'):' · Hollow Monarch')+' · protection '+(t.protection[c.id]||0)+'/'+(t.discovered[c.id]?T2_CONFIG.repeatThreshold:T2_CONFIG.firstThreshold)+'</p>').join('')+['entitlement','stock'].map(source=>'<button '+(tierForgeBlock(f,source)?'disabled':'')+' onclick="'+safe('tierForge('+JSON.stringify(f)+','+JSON.stringify(source)+','+efEpoch+')')+'">'+(source==='entitlement'?'Use first entitlement':'Use stored signature')+'</button><small class="block">'+safe(tierForgeBlock(f,source))+'</small>').join('')+'</div>').join('')+'</div>';
+}
+
+function validImportStructure(x){
+ if(!importRecord(x)||![1,2,3].includes(x.version)||!Array.isArray(x.items)||!x.items.length||!Array.isArray(x.equipped)||!x.equipped.length)return false;
+ if(!Number.isInteger(x.floor)||x.floor<1||x.floor>MAX_FLOOR||!Number.isInteger(x.cleared)||x.cleared<0||x.cleared>MAX_FLOOR||!Number.isFinite(x.gold)||x.gold<0||!Number.isFinite(x.cores)||x.cores<0||!importRecord(x.materials)||!Array.isArray(x.log)||!['farm','push'].includes(x.mode))return false;
+ if(!x.items.every(i=>importRecord(i)&&['weapon','armor','accessory'].includes(i.cat)&&(i.cat!=='weapon'||Object.hasOwn(forms,i.family))&&validEquipmentGrade(i)&&Number.isInteger(i.level)&&i.level>=0&&i.level<=levelCap(i)&&Number.isFinite(i.xp)&&i.xp>=0&&Number.isFinite(i.sp)&&i.sp>=0&&importRecord(i.stats)&&Object.values(i.stats).every(v=>Number.isFinite(v)&&v>=0)&&(i.grade<=4||validAdvancedWeapon(i))))return false;
+ if(new Set(x.equipped).size!==x.equipped.length||!x.equipped.every(j=>Number.isInteger(j)&&j>=0&&j<x.items.length)||x.items[x.equipped[0]].cat!=='weapon')return false;
+ if(x.equipped.filter(j=>x.items[j].cat==='weapon').length>2)return false;
+ if(x.crystals!==undefined&&(!Array.isArray(x.crystals)||!x.crystals.every(validAdvancedCrystal)))return false;
+ if(hasAdvancedRarity(x)&&x.version===1)return false;
+ if(!validTierState(x))return false;
+ return Object.values(x.materials).every(v=>Number.isFinite(v)&&v>=0);
+}
+let importAttempt=0;
+async function importSave(file){if(!file||!efOwner||saveLock&&saveLock!=='recovery')return false;const attempt=++importAttempt,epoch=efEpoch,expected=expectedPrimaryRaw;let next;
+ try{const rawText=await file.text();if(rawText.length>32*1024*1024)efFail('Save too large');const raw=JSON.parse(rawText);if(attempt!==importAttempt)return false;if(!validImportStructure(raw))throw Error('Invalid save structure');efValidateRefs(raw,true);next=migrate(raw);if(!validImportStructure(next))throw Error('Invalid migrated save');if(!Number.isInteger(next.selected)||!next.items[next.selected])next.selected=next.equipped[0];next=efAttach(next);next.saveLineage=efUUID('s');next.saveRevision=0;next.running=false;if(next.automation){let same=next.automation.frontier?.epoch===next.automation.epoch;autoInvalidate(next);if(same&&next.automation.frontier)next.automation.frontier.epoch=next.automation.epoch}next.savedAt=Date.now()}catch(e){if(attempt!==importAttempt)return false;notice='Invalid save; current progress is unchanged.';render();alert(notice);return false}
+ // Save the current in-memory account first. A failed primary write never replaces current memory.
+ try{if(!confirm('Replace the entire save with floor '+next.floor+', '+next.items.length+' equipment? Current progress is backed up; combat pauses.'))return false;if(epoch!==efEpoch||expected!==expectedPrimaryRaw||!primaryCurrent(true))throw Error('Save conflict');efBackup(EF_IMPORT,expectedPrimaryRaw);efBackupLive(expectedPrimaryRaw);if(!saveLock&&hasAdvancedRarity(next)&&!hasAdvancedRarity(s))savePreRarityBackup(s);if(!saveLock&&next.version===3&&s.version!==3)efBackup(T2_BACKUP,JSON.stringify({...s,running:false}));efBackup('everforge01-preimport',saveLock==='recovery'?expectedPrimaryRaw:JSON.stringify(s));if(!writePrimary(next,true))throw Error('Save failed')}catch(e){notice=saveLock?saveLockMessage():'Import cancelled: backup or save failed. Current progress is unchanged.';render();alert(notice);return false}
+ s=next;efEpoch++;offlineAppliedThrough=-Infinity;if(suspendedAt!==null)suspendedAt=next.savedAt;rateSamples=[];rateKey='';rateStart=null;bagView=!s.equipped.includes(s.selected);evolutionChoice='';notice='Save imported. Previous progress is available in the pre-import backup.';render();return true
+}
+function exportRarityBackup(){try{const data=localStorage.getItem(PRE_RARITY_BACKUP_KEY);if(!data){notice='No compatible pre-rarity backup on this device. Export current progress before changing versions.';render();return false}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-pre-rarity-v1.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}catch(e){notice='Backup export unavailable.';render();return false}}
+function exportImportBackup(){try{const data=localStorage.getItem('everforge01-preimport');if(!data){notice='No pre-import backup on this device.';render();return false}let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='everforge-preimport.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return true}catch(e){notice='Backup export unavailable.';render();return false}}
+// Reconcile existing nodes instead of replacing live controls on every tick.
+function patch(parent, next){
+ const old=Array.from(parent.childNodes), fresh=Array.from(next.childNodes);
+ for(let j=0;j<fresh.length;j++){let a=old[j],b=fresh[j];if(!a){parent.appendChild(b.cloneNode(true));continue}if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName){a.replaceWith(b.cloneNode(true));continue}if(a.nodeType===3){if(a.nodeValue!==b.nodeValue)a.nodeValue=b.nodeValue;continue}if(a.nodeType!==1)continue;
+ for(const at of Array.from(a.attributes))if(!b.hasAttribute(at.name))a.removeAttribute(at.name);
+ for(const at of Array.from(b.attributes))if(a.getAttribute(at.name)!==at.value)a.setAttribute(at.name,at.value);
+ if(a.tagName==='SELECT'&&document.activeElement===a)continue;
+ if(a.tagName!=='INPUT')patch(a,b);
+ }for(let j=fresh.length;j<old.length;j++)old[j].remove();
+}
+function safe(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function shopRow(k,owned,price,action,buying){let q=Math.min(quantity(shopQty),buying?Math.floor(s.gold/price):owned);return `<div class="entry"><div><b>${safe(k)}</b><small>${fmt(owned)} owned · ${fmt(price)}g each</small></div><button ${q?'':'disabled'} onclick="${action}">${buying?'Buy':'Sell'} ${fmt(q)} · ${fmt(q*price)}g</button></div>`}
+const gradeNames=LEGACY_GRADE_RULES.map(g=>g.rarity);
+function fmt(n){return Number(n).toLocaleString('en-US')}
+function gearRole(j){return s.equipped[0]===j?'Primary':s.equipped.includes(j)?(s.items[j].cat==='weapon'?'Secondary':'Equipped'):'Bag'}
+function gearCard(j){
+ const x=s.items[j],role=gearRole(j),grade=gradeLabel(x);
+ return `<button class="gear-card grade-${x.grade} ${s.selected===j?'selected':''}" aria-pressed="${s.selected===j}" aria-label="${safe(x.name)} +${x.level} · ${role}" onclick="${efHandler('select',x.itemId)}"><span class="gear-symbol" aria-hidden="true">${x.cat==='weapon'?'⚔':x.cat==='accessory'?'◇':'▣'}</span><span class="gear-main"><b>${safe(x.name)}</b>${advancedWeaponLabel(x)?'<small>'+safe(advancedWeaponLabel(x))+'</small>':''}<small>${grade} · ${role}${masteryRank(x)?' · M'+fmt(masteryRank(x)):''}${x.locked?' · Locked':''}</small></span><span class="gear-level">+${x.level}</span></button>`
+}
+function uiNav(){
+ const tabs=[['equipment','Equipment','Gear','⚔'],['merchant','Merchant','Shop','◉'],['relics','Relics','Relics','◇'],['bestiary','Bestiary','Foes','▤'],['journal','Journal','Stats','≡'],['save','Save','Save','↓']];
+ return `<nav aria-label="Game navigation"><button class="fight-nav" aria-label="Combat" onclick="focusCombat()"><span class="nav-icon" aria-hidden="true">⚡</span><span>Fight</span></button>${tabs.map(([v,label,short,icon])=>`<button aria-label="${label}" aria-pressed="${tab===v}" onclick="setTab('${v}')"><span class="nav-icon" aria-hidden="true">${icon}</span><span class="nav-long">${label}</span><span class="nav-short">${short}</span></button>`).join('')}</nav>`
+}
+function resource(name,value,kind=''){return `<div class="resource ${kind}"><span>${name}</span><strong>${fmt(value)}</strong></div>`}
+function combatPanel(e){
+ const advance=s.mode==='push',target=requiredEncounters(s.floor),hp=vit();
+ return `<section class="combat-panel" id="combat" aria-label="Combat">
+ ${saveLock?`<div class="ability" role="alert">${safe(saveLockMessage())} <button onclick="setTab('save')">Open Save</button></div>`:''}
+ <div class="floor-heading"><div><div class="floor-number">Floor ${s.floor}<small> / ${MAX_FLOOR}</small></div><div class="floor-biome">${biome(s.floor)} · ${advance?'Advancing':'Farming'}</div></div><span class="status-chip ${s.running?'live':''}">${s.running?'In combat':'Paused'}</span></div>
+ <div class="resources">${resource('Gold',s.gold,'gold')}${resource('Cores',s.cores)}${resource('Relics',s.prestige.relics,'relic')}</div>
+ <div class="combat-vitals"><div><div class="bar-head"><span>Your HP</span><strong>${fmt(Math.ceil(s.hp))} / ${fmt(hp)}</strong></div><progress class="health-bar" aria-label="Your HP" value="${s.hp}" max="${hp}"></progress></div><div><div class="enemy-row">${e?enemyLabel(e):'<span class="muted">Awaiting encounter</span>'}</div><progress class="enemy-bar" aria-label="Enemy HP" value="${e?Math.max(0,e.hp):0}" max="${e?e.max:1}"></progress></div></div>
+ ${e?`<div class="tabs enemy-tools" style="grid-template-columns:1fr 1fr"><button aria-pressed="${enemyOpen}" onclick="enemyOpen=!enemyOpen;render()">Enemy details</button><button aria-pressed="${compareOpen}" onclick="compareOpen=!compareOpen;render()">Compare weapons</button></div>${enemyOpen?enemyInfo(e):''}${compareOpen?compareUI(e):''}`:''}
+ <div class="floor-track"><div class="bar-head"><span>Floor encounters</span><strong>${s.count} / ${target}${advance&&bosses[s.floor]?' + boss':''}</strong></div><progress aria-label="Floor encounter progress" value="${Math.min(s.count,target)}" max="${target}"></progress><div class="floor-meta"><div><span>Run frontier</span><b>${s.cleared}/${MAX_FLOOR}</b></div><div><span>Lifetime</span><b>${lifetimeCleared()}/${MAX_FLOOR}</b></div><div><span>Total kills</span><b>${fmt(s.kills)}</b></div></div></div>
+ ${!s.chosen&&!saveLock?`<div class="start-choice"><h3>Choose a starting weapon</h3><div class="tabs">${Object.keys(forms).map(f=>`<button onclick="choose('${f}')">Choose ${f}</button>`).join('')}</div></div>`:''}
+ <div class="combat-actions"><button class="primary" ${!s.chosen||saveLock?"disabled":""} onclick="toggleCombat()">${s.running?'Pause':autoPolicy()==='farm'?'Start Auto Farm':autoPolicy()==='adaptive'?'Start Adaptive':'Start combat'}</button><button ${saveLock||s.mode==='push'||s.cleared>=MAX_FLOOR?'disabled':''} onclick="push()">Advance dungeon</button></div>
+ <div class="farm-row"><label for="farmChoice">Farm cleared floor</label><select id="farmChoice" ${!s.cleared?"disabled":""}>${Array.from({length:s.cleared},(_,j)=>`<option value="${j+1}">${j+1}</option>`).join('')}</select><button ${!s.cleared||saveLock?"disabled":""} onclick="farm(document.getElementById('farmChoice').value)">Start farming</button></div>
+ ${automationUI()}
+ <div class="forecast-box"><b>${floorETA()}</b><small>${estimate()}</small><button class="eff-quick" onclick="openEfficiency()">Farming efficiency</button></div>${combatUI(e)}
+  </section>`
+}
+
+function render(){if(saveLock||!s){efRecoveryPanel();return}efAttach(s);efIds(s);let i=s.items[s.selected]||s.items[0],e=s.enemy;let template=document.createElement('template');template.innerHTML=`${combatPanel(e)}${uiNav()}<section id="panel-equipment" class="panel-section" ${tab==='equipment'?'':'hidden'}><div class="panel-head"><h2>Equipment</h2><small>${s.items.length} items</small></div>${tierUI()}<div class="tabs">${['Equipped','Bag','Presets'].map(v=>`<button aria-pressed="${v==='Presets'?eqPage==='presets':eqPage==='gear'&&bagView===(v==='Bag')}" onclick="switchGear('${v}')">${v}</button>`).join('')}</div><div ${eqPage==='presets'?'':'hidden'}><small class="block">Pause to save or load equipped gear.</small>${['Assault','Guardian','Sustain','Prospector','Specialist'].map(n=>`<div class="entry"><div><b>${n}</b><small>${s.presets?.[n]?.length?'Saved · '+s.presets[n].length+' items':'Empty'}</small></div><button ${s.running?'disabled':''} onclick="preset('${n}',false)">Save</button><button ${s.running||!s.presets?.[n]?.length?'disabled':''} onclick="preset('${n}',true)">Load</button></div>`).join('')}</div><div ${eqPage==='gear'?'':'hidden'}><div class="gear-grid">${s.items.map((_,j)=>bagView===s.equipped.includes(j)?'':gearCard(j)).join('')||'<div class="empty-state">No equipment in this view.</div>'}</div><div class="detail" ${bagView===s.equipped.includes(s.selected)?'hidden':''}><div class="gear-title grade-${i.grade}"><h3>${safe(i.name)} <span class="level">+${i.level}/${levelCap(i)}</span></h3><div><span class="grade-label">${gradeLabel(i)}</span>${advancedWeaponLabel(i)?' <small>'+safe(advancedWeaponLabel(i))+'</small>':''} <span class="sp-badge">${fmt(i.sp)} SP</span></div></div><div class="gear-progress grade-${i.grade}">${masteryAtCap(i)?`<div class="bar-head"><b>Mastery rank ${fmt(masteryRank(i))}</b><small>Level MAX</small></div><progress class="mastery-bar" aria-label="Equipment mastery" value="${masteryRank(i)>=MASTERY_LIMIT?1:masteryXP(i)}" max="${masteryRank(i)>=MASTERY_LIMIT?1:masteryCost(i)}"></progress><small>${masteryRank(i)>=MASTERY_LIMIT?'Technical max':fmt(masteryXP(i))+'/'+fmt(masteryCost(i))+' mastery XP · '+eta(i)}</small>`:`<progress aria-label="Equipment experience" value="${i.xp}" max="${xp(i)}"></progress><small>${fmt(i.xp)}/${fmt(xp(i))} EXP · ${eta(i)}${masteryRank(i)?' · Mastery '+fmt(masteryRank(i))+' retained':''}</small>`}</div><div class="tabs detail-tabs">${['Overview','Synthesis','Refinement','Mastery','Abilities','Spectrum','Evolution','Training'].map(v=>`<button aria-pressed="${detailPage===v}" onclick="detailPage='${v}';render()">${v}</button>`).join('')}</div><div ${detailPage==='Overview'?'':'hidden'}><div class="stats">${Object.values(mats).filter(m=>allowed(i,m[0])).map(m=>`<div class="attribute-stat ${stat(i,m[0])>=cap(i)?'max':''}"><div class="stat-label"><b>${m[0]}</b><strong>${fmt(effectiveStat(i,m[0]))}</strong></div><small class="block">Base ${stat(i,m[0])}/${cap(i)}${refinementRank(i,m[0])?' · +'+fmt(refinedPoints(i,m[0]))+' refined':''}</small><progress aria-label="${m[0]} attribute" value="${stat(i,m[0])}" max="${cap(i)}"></progress></div>`).join('')}</div><div class="action-group">${i.cat==='weapon'?`<button onclick="${efHandler('equipWeapon',i.itemId,'','primary')}">Set primary</button><button onclick="${efHandler('equipWeapon',i.itemId,'','secondary')}" ${s.selected===s.equipped[0]&&!gear().slice(1).some(x=>x.cat==='weapon')?'disabled':''}>Set secondary</button><small>Current encounter’s fighting weapon gets 80% EXP; standby gets 20%.</small>`:''}${i.cat==='accessory'?`<button ${s.equipped.includes(s.selected)?'disabled':''} onclick="${efHandler('equipRing',i.itemId)}">Equip ring</button><p><small>Ring bonuses: ${accessoryKeys.map(k=>k+' '+(Number(ringBonus(i,k).toFixed(2)))+'%').join(' · ')}</small></p>`:''}${i.cat==='armor'?`<button onclick="${efHandler('equipArmor',i.itemId)}">Equip ${armorPart(i)}</button>`:''}<button onclick="${efHandler('toggleLock',i.itemId)}">${i.locked?'Unlock equipment':'Lock equipment'}</button></div>${identityUI(i)}${traitUI(i)}</div><div ${detailPage==='Synthesis'?'':'hidden'}><h3>Synthesis</h3><small class="block">${fmt(i.sp)} SP available · 1 SP per material</small><div class="synth-grid">${Object.entries(mats).filter(([k,m])=>allowed(i,m[0])).map(([k,m])=>`<div class="ability"><div class="stat-label"><b>${m[0]}</b><strong>${stat(i,m[0])}/${cap(i)}</strong></div><progress aria-label="${m[0]} synthesis progress" value="${stat(i,m[0])}" max="${cap(i)}"></progress><small class="block">${k} · ${fmt(s.materials[k]||0)} owned · Up to +${m[1]} per synthesis</small><div class="tabs" style="grid-template-columns:1fr 1fr"><button ${synthCount(i,k)?'':'disabled'} onclick="${efHandler('synth',i.itemId,'',k)}">Use 1</button><button ${synthCount(i,k)?'':'disabled'} onclick="${efHandler('synth',i.itemId,'',k,'max')}">Max (${synthCount(i,k)})</button></div><small>${synthReason(i,k)||'Ready'}</small></div>`).join('')}</div></div><div ${detailPage==='Refinement'?'':'hidden'}>${detailPage==='Refinement'?refinementUI(i):''}</div><div ${detailPage==='Mastery'?'':'hidden'}>${detailPage==='Mastery'?masteryUI(i):''}</div><div ${detailPage==='Abilities'?'':'hidden'}>${abilityUI(i)}</div><div ${detailPage==='Spectrum'?'':'hidden'}>${spectrumUI(i)}</div><div ${detailPage==='Training'?'':'hidden'}>${trainingUI(i)}</div><div ${detailPage==='Evolution'?'':'hidden'}><h3>Evolution</h3><small>Optional free ability rank upgrade on evolution:</small><button onclick="${efHandler('upgradeChoice',i.itemId,'','')}">None</button>${Object.keys(i.abilities||{}).filter(k=>i.abilities[k]<Math.min(5,i.grade+2)).map(k=>`<button aria-pressed="${evolutionChoice===k}" onclick="${efHandler('upgradeChoice',i.itemId,'',k)}">${k} → Rank ${i.abilities[k]+1}</button>`).join('')}${identityUI(i)}${traitUI(i)}${isT2(i)?tierEvolutionUI(i):!i.grade?identityNames(i).map((n,j)=>{let k=identities(i)[j],req=i.cat==='weapon'?12:i.cat==='accessory'?5:0,ok=i.level>=5&&s.gold>=250&&(i.cat!=='weapon'||s.cores>0)&&(!req||stat(i,k)>=req);return `<div class="ability"><b>${n}</b><p>${identityText(i,1,k)}</p><small>+5 · 250g ${req?'· '+k+' '+req:''} ${i.cat==='weapon'?'· 1 core':''}</small><button ${ok&&!s.running?'':'disabled'} onclick="${efHandler('evolve',i.itemId,'',j)}">Evolve</button></div>`}).join(''):i.cat==='weapon'&&i.grade>=4?advancedEvolutionUI(i):hasNextGrade(i)?`<div class="ability"><b>Advance to ${gradeLabel({...i,grade:i.grade+1})}</b><p>${identityText(i,i.grade+1)}</p><small>${i.grade===1?'+8 · 750g · 1 core':i.grade===2?'+15 · 1500g · 2 cores · '+requirement(i)+' 60'+(i.cat==='weapon'?' · Attack 90':''):'+20 · lifetime floor 60 · 5000g · 4 cores · '+requirement(i)+' 100'}</small>${traitOptions(i,i.grade+1).map(([n,t],j)=>`<div class="ability"><b>${n}</b><p>${t}</p><button ${!s.running&&(i.grade===1?rareOK(i):i.grade===2?branchOK(i,j):uniqueOK(i))?'':'disabled'} onclick="if(confirm('Choose permanent evolution trait?'))${efHandler('evolve',i.itemId,'',j)}">Advance grade</button></div>`).join('')}</div>`:'Further evolution not implemented.'}</div></div></div></section><section id="panel-merchant" class="panel-section" ${tab==='merchant'?'':'hidden'}><div class="panel-head"><h2>Merchant</h2><span class="shop-balance">${fmt(s.gold)} gold</span></div><div class="tabs" style="grid-template-columns:1fr 1fr">${['buy','sell'].map(v=>`<button aria-pressed="${merchantTab===v}" onclick="merchantTab='${v}';render()">${v==='buy'?'Buy':'Sell'}</button>`).join('')}</div><small class="block">Quantity · applies to stackable items</small><div class="qty">${[1,5,10,100,'max'].map(n=>`<button aria-pressed="${String(shopQty)===String(n)}" onclick="shopQty='${n}';render()">${n==='max'?'Max':n}</button>`).join('')}</div><div ${merchantTab==='buy'?'':'hidden'}><h3>Temporary playtest shop</h3><small class="block">Experimental items, 25g each.</small><div class="shop-group">${Object.keys(abilities).map(k=>shopRow(k+' coin',coins()[k]||0,25,"buyCoin('"+k+"',shopQty)",true)).join('')}${shopRow('Level-up powder',s.powders||0,25,'buyPowder(shopQty)',true)}</div><h3>Equipment · one per purchase</h3><div class="stack"><button ${s.gold<100?'disabled':''} onclick="buyArmor('Torso')">Spare torso · 100g</button><button ${s.gold<100?'disabled':''} onclick="buyArmor('Legs')">Spare legs · 100g</button>${lifetimeCleared()>=20?`<button ${s.gold<100?'disabled':''} onclick="buyRing()">Copper Ring · 100g</button>`:'<small>Jewelry unlocks after floor 20.</small>'}${Object.keys(forms).map(f=>`<button ${s.gold<100?'disabled':''} onclick="buyWeapon('${f}')">${names[f]} · 100g</button>`).join('')}</div><h3>Materials</h3><div class="shop-group">${Object.keys(mats).map(k=>shopRow(k,s.materials[k]||0,12,"buy('"+k+"',shopQty)",true)).join('')}${shopRow('Core',s.cores,150,"buy('Core',shopQty)",true)}</div></div><div ${merchantTab==='sell'?'':'hidden'}><h3>Sell materials</h3><div class="shop-group">${Object.keys(mats).map(k=>shopRow(k,s.materials[k]||0,3,"sell('"+k+"',shopQty)",false)).join('')}${shopRow('Core',s.cores,30,"sell('Core',shopQty)",false)}</div><h3>Sell spare weapons · individually</h3><div class="stack">${s.items.map((x,j)=>x.cat==='weapon'&&!s.equipped.includes(j)&&!x.locked?`<button class="danger" ${s.running?'disabled':''} onclick="if(confirm('Sell this weapon permanently? Mastery, refined stats and invested materials are lost. Spectrumization refunds half of refinement materials.'))${efHandler('sellGear',x.itemId)}">${safe(x.name)} · ${25*(x.grade+1)}g</button>`:'').join('')}</div></div></section><section id="panel-relics" class="panel-section" ${tab==='relics'?'':'hidden'}>${tab==='relics'?relicUI():''}</section><section id="panel-bestiary" class="panel-section" ${tab==='bestiary'?'':'hidden'}><h2>Bestiary</h2><small class="block">Records are retained across prestige; kills before tracking was introduced are not reconstructed.</small><div class="bestiary-grid">${tab==='bestiary'?bestiaryUI():''}</div></section><section id="panel-journal" class="panel-section" ${tab==='journal'?'':'hidden'}><h2>Progression insights</h2><div class="tabs" style="grid-template-columns:1fr 1fr">${['Efficiency','Journal'].map(v=>`<button aria-pressed="${journalPage===v}" onclick="journalPage='${v}';render()">${v}</button>`).join('')}</div>${tab==='journal'?(journalPage==='Efficiency'?efficiencyUI():`<div class="journal-list">${s.log.map(t=>`<p>${safe(t)}</p>`).join('')}</div>`):''}</section><section id="panel-save" class="panel-section" ${tab==='save'?'':'hidden'}><h2>Save &amp; Settings</h2><div class="save-group"><h3>Progress backups</h3><small>Your progress is saved on this device. Export a backup before changing devices or updating.</small><div class="action-group"><button class="primary" onclick="manualSave()">Save</button><button onclick="exportSave()">Export save</button><button onclick="exportImportBackup()">Export pre-import backup</button><button onclick="efExportBackup()">Export pre-foundation backup</button><button onclick="efExportReentry()">Export legacy reentry backup</button><button onclick="efImportBackup()">Export exact pre-import raw</button><button onclick="exportTierBackup()">Export pre-Tier II backup</button><button onclick="exportRarityBackup()">Export pre-rarity backup</button><button onclick="exportPrestigeBackup()">Export last pre-prestige backup</button><button onclick="exportExpansionBackup()">Export pre-4.1 backup</button><button onclick="exportMasteryBackup()">Export pre-4.2 backup</button><button onclick="exportEfficiencyBackup()">Export pre-4.3 backup</button></div><label>Import save <input type="file" accept=".json" onchange="importSave(this.files[0])"></label><p class="notice">${safe(notice)}</p></div><div class="save-group"><h3>Updates</h3><p id="updateStatus">${safe(updateStatus)}</p><button onclick="checkUpdate()">Check for update</button><button class="primary" id="updateButton" ${updateReady?'':'hidden'} onclick="applyUpdate()">Save &amp; Update</button><small class="block">Offline combat cap: ${Math.floor(capSeconds()/60)} minutes. Two realms: 200 floors. Mastery and realm balance are experimental.</small></div><div class="save-group"><h3>Reset account</h3><small class="block">Permanently resets the local save. Export a backup first.</small><button class="danger" onclick="if(confirm('Reset all progress? Current progress is backed up.'))commitForgeMutation(()=>{efBackup(EF_IMPORT,expectedPrimaryRaw);efBackupLive(expectedPrimaryRaw);efBackup('everforge01-preimport',JSON.stringify(s));s=fresh()})">Reset</button></div></section>`;patch(document.getElementById('app'),template.content)}async function checkUpdate(){updateStatus='Development candidate · update disabled';render()}function applyUpdate(){return false}function estimate(){let f=s.floor,regular=pools[f-1].map(j=>{let m=mobs[j],hp=regularHP(f,m);return pick({name:m[0],hp,max:hp,atk:regularATK(f,m),boss:false})}),net=regular.reduce((n,v)=>n+v.net,0)/regular.length,remaining=s.mode==='push'?Math.max(0,requiredEncounters(f)-s.count):1,boss=bosses[f],bossNet=s.mode==='push'&&boss?pick({name:boss[0],hp:boss[1],max:boss[1],atk:boss[2],boss:true}).net:0,total=Math.min(0,net)*remaining+Math.min(0,bossNet);return 'Estimated HP/kill '+(net>=0?'+':'')+Math.round(net)+' · '+(s.mode==='push'?'remaining floor loss ~'+Math.round(-total)+' HP · ':'')+(regular.some(v=>!v.survive)||s.hp+total<=0?'At risk':'Likely manageable')+' (approximate)'} function capSeconds(){return 21600+300*artifactLevel('hourglass')+60*sumEffect('Enduring')+60*gear().filter(i=>i.cat==='armor').reduce((a,i)=>a+15+effectiveStat(i,'Endurance')*(1+armorRate(i,'Endurance'))+i.grade*10,0)}function catchup(from){if(!Number.isFinite(from)||saveLock||!s.running||!s.chosen)return;primaryCurrent();if(saveLock)return;const now=Date.now();from=Math.max(from,offlineAppliedThrough);let elapsed=Math.max(0,(now-from)/1000),duration=Math.min(elapsed,capSeconds());if(duration<1)return;const original=s,oldThrough=offlineAppliedThrough;s=efAttach(JSON.parse(JSON.stringify(s)));let before={gold:s.gold,kills:s.kills,cores:s.cores,floor:s.floor,materials:{...s.materials},items:s.items.map(i=>({...i}))};let steps=Math.floor(duration*5),done=0;for(;done<steps&&s.running;done++)tick(.2);let lines=[`Away ${Math.floor(elapsed/60)} min · simulated ${Math.floor(done/300)} min`,`Gold +${s.gold-before.gold} · Kills +${s.kills-before.kills} · Cores +${s.cores-before.cores}`,`Floor ${before.floor} → ${s.floor}`,...s.items.map((i,j)=>`${i.name}: +${i.level}, ${i.sp} SP, ${i.xp} EXP${masteryRank(i)||masteryXP(i)?' · Mastery '+masteryRank(i)+' (+'+(masteryRank(i)-masteryRank(before.items[j]))+' ranks), '+fmt(masteryXP(i))+' XP':''}${i.cat==='weapon'?' · '+((i.combatKills||0)-(before.items[j]?.combatKills||0))+' kills ('+Math.round(100*((i.combatKills||0)-(before.items[j]?.combatKills||0))/Math.max(1,s.kills-before.kills))+'%)':''}`),...Object.entries(s.materials).filter(([k,v])=>v>(before.materials[k]||0)).map(([k,v])=>`${k} +${v-(before.materials[k]||0)}`)];if(!save()){efUnsaved=JSON.stringify(s);s=original;offlineAppliedThrough=oldThrough;saveLock='recovery';notice='Offline catch-up could not be saved. Reload to retry.';return false}offlineAppliedThrough=now;let d=document.getElementById('offlineReport');if(d){d.textContent=lines.join('\n');(()=>{const dialog=document.getElementById('offlineDialog');if(dialog&&!dialog.open)dialog.showModal()})()}}function suspendLifecycle(){if(suspendedAt!==null)return;suspendedAt=Date.now();if(s?.chosen)save()}
+function resumeLifecycle(){if(suspendedAt===null)return;const from=suspendedAt;suspendedAt=null;if(!saveLock){catchup(from);if(!saveLock)save()}render()}
+function checkExternalSave(e){if(e.key==='everforge01'||e.key===null){if(!saveLock){primaryCurrent();if(saveLock)render()}}}
+
+// render();catchup(away);save(); historical VM bootstrap marker
+efStartWriter();
+setInterval(()=>{if(efOwner&&s&&!document.hidden&&suspendedAt===null&&!saveLock&&s.running){tick(.2);render()}},200);
+setInterval(()=>{if(efOwner&&s?.chosen&&!document.hidden&&suspendedAt===null&&!saveLock){const ok=save();if(!ok)render()}},5000);
+document.addEventListener('visibilitychange',()=>{if(!efOwner||!s||saveLock)return;if(document.hidden)suspendLifecycle();else resumeLifecycle()});
+window.addEventListener('pagehide',()=>{if(efOwner&&s&&!saveLock&&s.chosen)suspendLifecycle();efOwner=false;efRelease?.();efRelease=null;saveLock='closed'});
+window.addEventListener('pageshow',e=>{if(e.persisted&&saveLock==='closed')location.reload()});
+window.addEventListener('storage',e=>{if(efOwner&&s)checkExternalSave(e)});
+</script></body></html>

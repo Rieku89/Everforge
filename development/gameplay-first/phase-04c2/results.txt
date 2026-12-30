@@ -1,0 +1,36 @@
+PASS fresh v2, no Tier II state
+PASS cannot activate before floor 80
+PASS verified backup required before opt-in
+PASS primary failure leaves v2 untouched
+PASS paused opt-in preserves exact backup and gear IDs
+PASS opting in again cannot overwrite backup
+PASS 39 Tier II unique nodes, 75 Tier I nodes unchanged
+PASS no pre-F100 reconstruction
+PASS first entitlement only once
+PASS forge primary failure rolls back all fee/components and entitlement
+PASS reconstruct consumes exactly matching data, unique ID and no auto-equip
+PASS cannot replay entitlement
+PASS v3 reload preserves discovered forms and entitlement
+PASS v2 with incompatible state fails closed
+PASS unknown component fails closed
+PASS negative stock fails closed
+PASS invalid tier grade fails closed
+PASS invalid T2 identity fails closed
+PASS missing discovery fails closed
+PASS retroactive validated F100 lifetime opts in with only entitlement
+PASS forge interface can render
+PASS normal reward engine awards only eligible source band
+PASS repeat protection persists when stock is depleted
+PASS repeat threshold awards exactly one
+PASS no component credit on boss or out-of-band normal
+PASS normal F100 clear grants one entitlement and normal first core
+PASS Sword Smash root and all four actual evolution commits
+PASS Sword Beast root and all four actual evolution commits
+PASS Sword Exorcism root and all four actual evolution commits
+PASS Hammer Smash root and all four actual evolution commits
+PASS Hammer Beast root and all four actual evolution commits
+PASS Hammer Exorcism root and all four actual evolution commits
+PASS Bracelet Smash root and all four actual evolution commits
+PASS Bracelet Beast root and all four actual evolution commits
+PASS Bracelet Exorcism root and all four actual evolution commits
+TIER C2 35 passed, 0 failed

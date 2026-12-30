@@ -1,0 +1,3 @@
+# Phase 04C2 immutable candidate checkpoint
+Parent runtime Git blob 6a4f0767adb81abdf9b014fef75d02d3cabc2bb5. Candidate index.html Git blob 78f5f984c384484fa47d51476d7e33f776a4d832; SHA256 312c89c157ba8686a3314b6d228da1fb7b8c0a9b72eecb46ddcf0d67ba9b6020.
+35/35 cumulative targeted VM checks in this checkpoint (overlap across phases). Run: node tier_test.cjs from this directory. Source and tests are synthetic, not live player progression. Preserve prior checkpoints. No deployment/merge; only development branch. Actual browser, physical iPhone/PWA, real storage/races, full progression and final balancing remain open. Next Phase 04D.

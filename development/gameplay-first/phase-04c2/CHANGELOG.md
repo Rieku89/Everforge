@@ -1,0 +1,3 @@
+# Phase 04C2 changelog
+- Enable development-only opt-in at lifetime floor 80. Actual normal kills within floors 81–85, 86–89 and 91–99 independently roll the corresponding structural parts for each family. Actual normal F100 clear unlocks the flexible signature once; retroactive eligible saves receive only the entitlement. Three roots and all nine four-step grade lineages active; 39 total forms. Exact temporary costs and gates below. Repeat boss source pending until 04E; second roots cannot normally be acquired yet.
+- No new visuals, music, armor/accessory slots, hybrid families, collection bonuses, events or production changes.
