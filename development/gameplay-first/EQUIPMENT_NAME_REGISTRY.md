@@ -251,3 +251,143 @@ Compared registry set/piece/accessory/cosmetic/achievement labels with Tier I an
 | EF-CMP-T2-B-03 | Resonant Cuff | Inscribed Conduit | regional elite |
 | EF-CMP-T2-B-04 | Resonant Cuff | Harmonic Core | boss signature |
 Three structural components and one signature per root, 12 distinct draft components. Resonant Forging provisional ancient/foreign craftsmanship; Aethersteel pale blue-gray blade alloy, Gravimetal dense striking alloy, Auralith engraved antique metal, Harmonic signature violet resonance motif. No confirmed civilization, material properties, floor assignments, rates, quantities beyond conceptual recipe slots, or fees. First acquisition protection per eligible component proposed; permanent discovery separate from current stock. Candidate F100 guaranteed signature choice or reconstruction entitlement; preserve accessible first root, reconcile Phase 04A before implementation. Components may be gathered before boss if progression allows; no circular Tier II requirement. Repeat boss policy, targeted farming and atomic reconstruction deferred to High. All advanced forms remain evolution-only. No runtime/art/deployment. Next armor restoration catalog.
+
+## Armor restoration catalog — draft
+| Set ID | Piece | Slot | Acquisition condition |
+|---|---|---|---|
+| EF-ARM-L-T1-01 | Wayfarer Hood | Head | Intact |
+| EF-ARM-L-T1-01 | Wayfarer Jacket | Torso | Intact |
+| EF-ARM-L-T1-01 | Wayfarer Trousers | Legs | Intact |
+| EF-ARM-L-T1-01 | Wayfarer Gloves | Hands | Crafted |
+| EF-ARM-L-T1-01 | Wayfarer Boots | Feet | Crafted |
+| EF-ARM-L-T1-02 | Veilweaver Cowl | Head | Intact |
+| EF-ARM-L-T1-02 | Veilweaver Jacket | Torso | Damaged |
+| EF-ARM-L-T1-02 | Veilweaver Leggings | Legs | Intact |
+| EF-ARM-L-T1-02 | Veilweaver Gloves | Hands | Crafted |
+| EF-ARM-L-T1-02 | Veilweaver Slippers | Feet | Intact |
+| EF-ARM-L-T1-03 | Emberthread Cap | Head | Crafted |
+| EF-ARM-L-T1-03 | Emberthread Coat | Torso | Crafted |
+| EF-ARM-L-T1-03 | Emberthread Trousers | Legs | Crafted |
+| EF-ARM-L-T1-03 | Emberthread Handwraps | Hands | Crafted |
+| EF-ARM-L-T1-03 | Emberthread Shoes | Feet | Crafted |
+| EF-ARM-L-T2-01 | Vespercourt Veil | Head | Damaged |
+| EF-ARM-L-T2-01 | Vespercourt Robe | Torso | Fragmented |
+| EF-ARM-L-T2-01 | Vespercourt Skirt | Legs | Damaged |
+| EF-ARM-L-T2-01 | Vespercourt Gloves | Hands | Crafted |
+| EF-ARM-L-T2-01 | Vespercourt Sandals | Feet | Intact |
+| EF-ARM-L-T2-02 | Sirocco Headdress | Head | Damaged |
+| EF-ARM-L-T2-02 | Sirocco Tunic | Torso | Intact |
+| EF-ARM-L-T2-02 | Sirocco Legwraps | Legs | Damaged |
+| EF-ARM-L-T2-02 | Sirocco Bracers | Hands | Crafted |
+| EF-ARM-L-T2-02 | Sirocco Boots | Feet | Crafted |
+| EF-ARM-L-T2-03 | Pale Archive Circlet | Head | Crafted |
+| EF-ARM-L-T2-03 | Pale Archive Robe | Torso | Fragmented |
+| EF-ARM-L-T2-03 | Pale Archive Trousers | Legs | Damaged |
+| EF-ARM-L-T2-03 | Pale Archive Gloves | Hands | Crafted |
+| EF-ARM-L-T2-03 | Pale Archive Shoes | Feet | Crafted |
+| EF-ARM-L-T3-01 | Celestial Diadem | Head | Fragmented |
+| EF-ARM-L-T3-01 | Celestial Robe | Torso | Fragmented |
+| EF-ARM-L-T3-01 | Celestial Leggings | Legs | Damaged |
+| EF-ARM-L-T3-01 | Celestial Gloves | Hands | Crafted |
+| EF-ARM-L-T3-01 | Celestial Shoes | Feet | Intact |
+| EF-ARM-L-T3-02 | Sovereign Crown | Head | Damaged |
+| EF-ARM-L-T3-02 | Sovereign Coat | Torso | Fragmented |
+| EF-ARM-L-T3-02 | Sovereign Trousers | Legs | Crafted |
+| EF-ARM-L-T3-02 | Sovereign Gloves | Hands | Fragmented |
+| EF-ARM-L-T3-02 | Sovereign Boots | Feet | Damaged |
+| EF-ARM-L-T3-03 | Pilgrim's Halo | Head | Crafted |
+| EF-ARM-L-T3-03 | Pilgrim's Mantle | Torso | Fragmented |
+| EF-ARM-L-T3-03 | Pilgrim's Legwraps | Legs | Damaged |
+| EF-ARM-L-T3-03 | Pilgrim's Gloves | Hands | Crafted |
+| EF-ARM-L-T3-03 | Pilgrim's Boots | Feet | Crafted |
+| EF-ARM-M-T1-01 | Ironwood Mask | Head | Intact |
+| EF-ARM-M-T1-01 | Ironwood Hauberk | Torso | Crafted |
+| EF-ARM-M-T1-01 | Ironwood Legguards | Legs | Intact |
+| EF-ARM-M-T1-01 | Ironwood Bracers | Hands | Crafted |
+| EF-ARM-M-T1-01 | Ironwood Boots | Feet | Crafted |
+| EF-ARM-M-T1-02 | Freeguard Helm | Head | Intact |
+| EF-ARM-M-T1-02 | Freeguard Harness | Torso | Intact |
+| EF-ARM-M-T1-02 | Freeguard Chausses | Legs | Crafted |
+| EF-ARM-M-T1-02 | Freeguard Gauntlets | Hands | Crafted |
+| EF-ARM-M-T1-02 | Freeguard Sabatons | Feet | Intact |
+| EF-ARM-M-T1-03 | Saltmarsh Hood | Head | Crafted |
+| EF-ARM-M-T1-03 | Saltmarsh Scalemail | Torso | Crafted |
+| EF-ARM-M-T1-03 | Saltmarsh Leggings | Legs | Intact |
+| EF-ARM-M-T1-03 | Saltmarsh Grips | Hands | Crafted |
+| EF-ARM-M-T1-03 | Saltmarsh Treads | Feet | Crafted |
+| EF-ARM-M-T2-01 | Pursuer's Visor | Head | Damaged |
+| EF-ARM-M-T2-01 | Pursuer's Carapace | Torso | Fragmented |
+| EF-ARM-M-T2-01 | Pursuer's Legplates | Legs | Damaged |
+| EF-ARM-M-T2-01 | Pursuer's Vambraces | Hands | Intact |
+| EF-ARM-M-T2-01 | Pursuer's Boots | Feet | Intact |
+| EF-ARM-M-T2-02 | Chitin Crest | Head | Crafted |
+| EF-ARM-M-T2-02 | Chitin Shell | Torso | Fragmented |
+| EF-ARM-M-T2-02 | Chitin Tassets | Legs | Crafted |
+| EF-ARM-M-T2-02 | Chitin Claws | Hands | Crafted |
+| EF-ARM-M-T2-02 | Chitin Striders | Feet | Crafted |
+| EF-ARM-M-T2-03 | Mirrorbound Mask | Head | Damaged |
+| EF-ARM-M-T2-03 | Mirrorbound Cuirass | Torso | Fragmented |
+| EF-ARM-M-T2-03 | Mirrorbound Legguards | Legs | Damaged |
+| EF-ARM-M-T2-03 | Mirrorbound Bracers | Hands | Crafted |
+| EF-ARM-M-T2-03 | Mirrorbound Boots | Feet | Intact |
+| EF-ARM-M-T3-01 | Sunforged Crest | Head | Damaged |
+| EF-ARM-M-T3-01 | Sunforged Breastplate | Torso | Fragmented |
+| EF-ARM-M-T3-01 | Sunforged Legplates | Legs | Fragmented |
+| EF-ARM-M-T3-01 | Sunforged Gauntlets | Hands | Crafted |
+| EF-ARM-M-T3-01 | Sunforged Greaves | Feet | Intact |
+| EF-ARM-M-T3-02 | Leviathan's Crown | Head | Crafted |
+| EF-ARM-M-T3-02 | Leviathan's Carapace | Torso | Fragmented |
+| EF-ARM-M-T3-02 | Leviathan's Tassets | Legs | Fragmented |
+| EF-ARM-M-T3-02 | Leviathan's Grips | Hands | Crafted |
+| EF-ARM-M-T3-02 | Leviathan's Striders | Feet | Crafted |
+| EF-ARM-M-T3-03 | Verdigris Circlet | Head | Crafted |
+| EF-ARM-M-T3-03 | Verdigris Brigandine | Torso | Fragmented |
+| EF-ARM-M-T3-03 | Verdigris Legguards | Legs | Crafted |
+| EF-ARM-M-T3-03 | Verdigris Bracers | Hands | Crafted |
+| EF-ARM-M-T3-03 | Verdigris Boots | Feet | Crafted |
+| EF-ARM-H-T1-01 | Bastion Helm | Head | Crafted |
+| EF-ARM-H-T1-01 | Bastion Cuirass | Torso | Crafted |
+| EF-ARM-H-T1-01 | Bastion Legguards | Legs | Crafted |
+| EF-ARM-H-T1-01 | Bastion Gauntlets | Hands | Crafted |
+| EF-ARM-H-T1-01 | Bastion Sabatons | Feet | Crafted |
+| EF-ARM-H-T1-02 | Bloodstone Warhelm | Head | Intact |
+| EF-ARM-H-T1-02 | Bloodstone Chestplate | Torso | Damaged |
+| EF-ARM-H-T1-02 | Bloodstone Tassets | Legs | Intact |
+| EF-ARM-H-T1-02 | Bloodstone Fists | Hands | Intact |
+| EF-ARM-H-T1-02 | Bloodstone Stompers | Feet | Intact |
+| EF-ARM-H-T1-03 | Deepdelver Helmet | Head | Intact |
+| EF-ARM-H-T1-03 | Deepdelver Breastplate | Torso | Crafted |
+| EF-ARM-H-T1-03 | Deepdelver Legplates | Legs | Damaged |
+| EF-ARM-H-T1-03 | Deepdelver Gauntlets | Hands | Crafted |
+| EF-ARM-H-T1-03 | Deepdelver Boots | Feet | Crafted |
+| EF-ARM-H-T2-01 | Gravebound Helm | Head | Damaged |
+| EF-ARM-H-T2-01 | Gravebound Cuirass | Torso | Fragmented |
+| EF-ARM-H-T2-01 | Gravebound Tassets | Legs | Damaged |
+| EF-ARM-H-T2-01 | Gravebound Gauntlets | Hands | Crafted |
+| EF-ARM-H-T2-01 | Gravebound Greaves | Feet | Intact |
+| EF-ARM-H-T2-02 | Siegeborn Visor | Head | Damaged |
+| EF-ARM-H-T2-02 | Siegeborn Breastplate | Torso | Fragmented |
+| EF-ARM-H-T2-02 | Siegeborn Legplates | Legs | Damaged |
+| EF-ARM-H-T2-02 | Siegeborn Gauntlets | Hands | Damaged |
+| EF-ARM-H-T2-02 | Siegeborn Sabatons | Feet | Intact |
+| EF-ARM-H-T2-03 | Cathedral Greathelm | Head | Crafted |
+| EF-ARM-H-T2-03 | Cathedral Cuirass | Torso | Fragmented |
+| EF-ARM-H-T2-03 | Cathedral Legguards | Legs | Damaged |
+| EF-ARM-H-T2-03 | Cathedral Gauntlets | Hands | Crafted |
+| EF-ARM-H-T2-03 | Cathedral Sabatons | Feet | Crafted |
+| EF-ARM-H-T3-01 | Imperial Warcrest | Head | Damaged |
+| EF-ARM-H-T3-01 | Imperial Breastplate | Torso | Fragmented |
+| EF-ARM-H-T3-01 | Imperial Tassets | Legs | Fragmented |
+| EF-ARM-H-T3-01 | Imperial Gauntlets | Hands | Damaged |
+| EF-ARM-H-T3-01 | Imperial Sabatons | Feet | Intact |
+| EF-ARM-H-T3-02 | Worldroot Crown | Head | Fragmented |
+| EF-ARM-H-T3-02 | Worldroot Shell | Torso | Fragmented |
+| EF-ARM-H-T3-02 | Worldroot Pillars | Legs | Fragmented |
+| EF-ARM-H-T3-02 | Worldroot Grips | Hands | Crafted |
+| EF-ARM-H-T3-02 | Worldroot Anchors | Feet | Crafted |
+| EF-ARM-H-T3-03 | Crucible Visor | Head | Crafted |
+| EF-ARM-H-T3-03 | Crucible Cuirass | Torso | Fragmented |
+| EF-ARM-H-T3-03 | Crucible Legplates | Legs | Fragmented |
+| EF-ARM-H-T3-03 | Crucible Gauntlets | Hands | Crafted |
+| EF-ARM-H-T3-03 | Crucible Greaves | Feet | Crafted |
+Intact: merchant or eligible drop ready to equip. Damaged: one-time repair with materials and gold, no recurring durability. Fragmented: limited structural components plus optional signature component, exact recipes pending. Crafted: ordinary/specialized materials, selected rare ingredients. Conditions refine earlier source associations, not exact drop assignments. Tier I no fragmentation; Tier II mostly one centerpiece per set; Tier III variable complexity. No mandatory full-set reconstruction or duplicate conversion assumed. First-acquisition protection and collection tracking proposed, exact policy pending. Damaged/fragmented stock cannot equip until completed; permanent finished-item discovery only after valid acquisition. Gold fees, component names, rates, source floors, inventory and transactions deferred. No runtime or art changes. Counts: {"T1":{"Intact":17,"Crafted":25,"Damaged":3},"T2":{"Damaged":15,"Fragmented":8,"Crafted":15,"Intact":7},"T3":{"Fragmented":17,"Damaged":7,"Crafted":18,"Intact":3}}
