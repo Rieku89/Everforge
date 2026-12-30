@@ -40,3 +40,6 @@ User approves implementation and production deployment of agreed changes without
 
 ## Gameplay-first direction (2026-12-30, development branch)
 User approved gameplay-first sequencing: development/gameplay-first/ROADMAP.md. Phase 01A candidate and verified test record: development/gameplay-first/phase-01/README.md. Next Phase 01B (High): remaining critical forge/save transaction integrity. Production remains v0.4.3; phase-01/index.html is not a release and must not be deployed directly. Preserve v0.4.4 art and the presentation checkpoint branch; defer further presentation work until playable alpha. Follow all existing release gates.
+
+## Phase 01B checkpoint (2026-12-30, development branch)
+Latest development candidate: development/gameplay-first/phase-01b/index.html, verified blob 91bb0585b9702fc4d7dd2565ca331f57966a3153. See phase-01b/README.md and results.txt. 296/296 isolated checks, including 32 additional mutation paths with rollback and success parity, backup-first import, manual save and export. New additive everforge01-preimport recovery key. No gameplay/balance changes or deployment. Browser/Safari and full historical regression still unverified; do not promote. Next Phase 01C (High): save/offline lifecycle integrity, deterministic testing, multi-tab review and release gates; then Phase 02 combat and automation.
