@@ -1,0 +1,877 @@
+Phase 03C verified candidate f9be825f01ffec9c489a9131375940428f080a25
+SHA256 49188e885cfdcde21504c3875f3a028e6b097b4e08ade00ed7ab0b5ebe56366c
+2196/2196 assertions across suites (overlap); no candidate failures.
+
+===== engine =====
+Summary: 23 passed, 0 failed, 0 reproduced defects.
+
+===== forge =====
+Summary: 23 passed, 0 failed.
+
+===== remaining_atomic =====
+Summary: 250 passed, 0 failed; 32 baseline mutation paths reproduced.
+
+===== lifecycle =====
+Summary: 53 passed, 0 failed; 5 baseline lifecycle defects reproduced.
+
+===== historical =====
+TOTAL 168 checks passed
+
+===== auto_farm =====
+Summary: 50 passed, 0 failed.
+
+===== adaptive =====
+Summary: 47 passed, 0 failed.
+
+===== soak =====
+Summary: 45 passed, 0 failed.
+
+===== grade =====
+Summary: 105 passed, 0 failed.
+
+===== roster =====
+Summary: 563 passed, 0 failed.
+
+===== advanced =====
+Summary: 774 passed, 0 failed.
+
+===== balance =====
+LEDGER TOTAL {"totalXP":6351395,"totalGold":672500,"totalCore":59,"totalOre":236,"totalSpecMats":200,"unusedSP":936,"merchantMaterialsGold":5232,"merchantCoreGold":8850}
+FARM {"grade":4,"profile":"moderate","family":"Sword","identity":"Smash","floor":90,"endFloor":90,"hp":1019,"maxHP":1003,"kills":128,"defeats":0,"ms":600000,"goldHour":836394,"primaryMasteryHour":1325634,"materialsHour":4224,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"moderate","family":"Sword","identity":"Smash","floor":90,"outcome":"cleared","seconds":8.8,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+FARM {"grade":4,"profile":"moderate","family":"Hammer","identity":"Beast","floor":90,"endFloor":90,"hp":1000,"maxHP":1003,"kills":92,"defeats":0,"ms":600000,"goldHour":603354,"primaryMasteryHour":954036,"materialsHour":3048,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"moderate","family":"Hammer","identity":"Beast","floor":90,"outcome":"cleared","seconds":16.4,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+FARM {"grade":4,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":90,"endFloor":90,"hp":1019,"maxHP":1003,"kills":111,"defeats":0,"ms":600000,"goldHour":725862,"primaryMasteryHour":1149348,"materialsHour":3636,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":90,"outcome":"cleared","seconds":13.8,"cleared":90,"endFloor":91,"kills":1,"hp":1003,"maxHP":1003,"cores":1}
+FARM {"grade":4,"profile":"developed","family":"Sword","identity":"Smash","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":177,"defeats":0,"ms":600000,"goldHour":1903662,"primaryMasteryHour":2964348,"materialsHour":9216,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"developed","family":"Sword","identity":"Smash","floor":90,"outcome":"cleared","seconds":1.2,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":4,"profile":"developed","family":"Hammer","identity":"Beast","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":150,"defeats":0,"ms":600000,"goldHour":1614024,"primaryMasteryHour":2512518,"materialsHour":7464,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"developed","family":"Hammer","identity":"Beast","floor":90,"outcome":"cleared","seconds":1.8,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":4,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":90,"endFloor":90,"hp":1154,"maxHP":1147,"kills":167,"defeats":0,"ms":600000,"goldHour":1795392,"primaryMasteryHour":2795604,"materialsHour":8184,"qualified":true,"running":true}
+BOSS {"grade":4,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":90,"outcome":"cleared","seconds":2.8,"cleared":90,"endFloor":91,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":5,"profile":"moderate","family":"Sword","identity":"Smash","floor":120,"endFloor":120,"hp":1023,"maxHP":1003,"kills":58,"defeats":0,"ms":600000,"goldHour":1241490,"primaryMasteryHour":1857066,"materialsHour":2052,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"moderate","family":"Sword","identity":"Smash","floor":120,"outcome":"cleared","seconds":44.8,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+FARM {"grade":5,"profile":"moderate","family":"Hammer","identity":"Beast","floor":120,"endFloor":120,"hp":1019,"maxHP":1003,"kills":41,"defeats":0,"ms":600000,"goldHour":853836,"primaryMasteryHour":1291230,"materialsHour":1392,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"moderate","family":"Hammer","identity":"Beast","floor":120,"outcome":"cleared","seconds":72.8,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+FARM {"grade":5,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":120,"endFloor":120,"hp":1023,"maxHP":1003,"kills":48,"defeats":0,"ms":600000,"goldHour":1008486,"primaryMasteryHour":1520034,"materialsHour":1758,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":120,"outcome":"cleared","seconds":35.6,"cleared":120,"endFloor":121,"kills":1,"hp":1008,"maxHP":1008,"cores":1}
+FARM {"grade":5,"profile":"developed","family":"Sword","identity":"Smash","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":137,"defeats":0,"ms":600000,"goldHour":4799652,"primaryMasteryHour":7085502,"materialsHour":7908,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"developed","family":"Sword","identity":"Smash","floor":120,"outcome":"cleared","seconds":5.4,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":5,"profile":"developed","family":"Hammer","identity":"Beast","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":116,"defeats":0,"ms":600000,"goldHour":4058382,"primaryMasteryHour":5990142,"materialsHour":6450,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"developed","family":"Hammer","identity":"Beast","floor":120,"outcome":"cleared","seconds":9,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":5,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":120,"endFloor":120,"hp":1165,"maxHP":1147,"kills":135,"defeats":0,"ms":600000,"goldHour":4673652,"primaryMasteryHour":6938388,"materialsHour":7896,"qualified":true,"running":true}
+BOSS {"grade":5,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":120,"outcome":"cleared","seconds":5.4,"cleared":120,"endFloor":121,"kills":1,"hp":1147,"maxHP":1147,"cores":1}
+FARM {"grade":6,"profile":"moderate","family":"Sword","identity":"Smash","floor":150,"endFloor":150,"hp":939,"maxHP":1003,"kills":23,"defeats":0,"ms":600000,"goldHour":1441698,"primaryMasteryHour":1968516,"materialsHour":954,"qualified":true,"running":true}
+BOSS {"grade":6,"profile":"moderate","family":"Sword","identity":"Smash","floor":150,"outcome":"cleared","seconds":67.8,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+FARM {"grade":6,"profile":"moderate","family":"Hammer","identity":"Beast","floor":150,"endFloor":150,"hp":936,"maxHP":1003,"kills":15,"defeats":0,"ms":600000,"goldHour":945882,"primaryMasteryHour":1287048,"materialsHour":462,"qualified":false,"running":true}
+BOSS {"grade":6,"profile":"moderate","family":"Hammer","identity":"Beast","floor":150,"outcome":"cleared","seconds":98.2,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+FARM {"grade":6,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":150,"endFloor":150,"hp":1019,"maxHP":1003,"kills":16,"defeats":0,"ms":600000,"goldHour":1028106,"primaryMasteryHour":1390818,"materialsHour":522,"qualified":false,"running":true}
+BOSS {"grade":6,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":150,"outcome":"cleared","seconds":113.2,"cleared":150,"endFloor":151,"kills":1,"hp":1015,"maxHP":1015,"cores":1}
+FARM {"grade":6,"profile":"developed","family":"Sword","identity":"Smash","floor":150,"endFloor":150,"hp":1178,"maxHP":1147,"kills":88,"defeats":0,"ms":600000,"goldHour":9209220,"primaryMasteryHour":12360822,"materialsHour":5034,"qualified":true,"running":true}
+BOSS {"grade":6,"profile":"developed","family":"Sword","identity":"Smash","floor":150,"outcome":"cleared","seconds":8.6,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+FARM {"grade":6,"profile":"developed","family":"Hammer","identity":"Beast","floor":150,"endFloor":150,"hp":1171,"maxHP":1147,"kills":63,"defeats":0,"ms":600000,"goldHour":6571458,"primaryMasteryHour":8813892,"materialsHour":3210,"qualified":true,"running":true}
+BOSS {"grade":6,"profile":"developed","family":"Hammer","identity":"Beast","floor":150,"outcome":"cleared","seconds":12.6,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+FARM {"grade":6,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":150,"endFloor":150,"hp":1111,"maxHP":1147,"kills":76,"defeats":0,"ms":600000,"goldHour":7955382,"primaryMasteryHour":10669482,"materialsHour":4362,"qualified":true,"running":true}
+BOSS {"grade":6,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":150,"outcome":"cleared","seconds":12.2,"cleared":150,"endFloor":151,"kills":1,"hp":1151,"maxHP":1151,"cores":1}
+FARM {"grade":7,"profile":"moderate","family":"Sword","identity":"Smash","floor":180,"endFloor":180,"hp":1023,"maxHP":1003,"kills":8,"defeats":0,"ms":600000,"goldHour":1493310,"primaryMasteryHour":1852164,"materialsHour":150,"qualified":false,"running":true}
+BOSS {"grade":7,"profile":"moderate","family":"Sword","identity":"Smash","floor":180,"outcome":"cleared","seconds":247.6,"cleared":180,"endFloor":181,"kills":1,"hp":1027,"maxHP":1027,"cores":1}
+FARM {"grade":7,"profile":"moderate","family":"Hammer","identity":"Beast","floor":180,"endFloor":180,"hp":837,"maxHP":1003,"kills":5,"defeats":0,"ms":600000,"goldHour":915546,"primaryMasteryHour":1139514,"materialsHour":120,"qualified":false,"running":true}
+BOSS {"grade":7,"profile":"moderate","family":"Hammer","identity":"Beast","floor":180,"outcome":"cleared","seconds":458.2,"cleared":180,"endFloor":181,"kills":1,"hp":1027,"maxHP":1027,"cores":1}
+FARM {"grade":7,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":180,"endFloor":180,"hp":842,"maxHP":1003,"kills":7,"defeats":0,"ms":600000,"goldHour":1278888,"primaryMasteryHour":1596000,"materialsHour":240,"qualified":false,"running":true}
+BOSS {"grade":7,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":180,"outcome":"cleared","seconds":275.4,"cleared":180,"endFloor":181,"kills":1,"hp":1005,"maxHP":1027,"cores":1}
+FARM {"grade":7,"profile":"developed","family":"Sword","identity":"Smash","floor":180,"endFloor":180,"hp":1187,"maxHP":1147,"kills":40,"defeats":0,"ms":600000,"goldHour":12639996,"primaryMasteryHour":15365070,"materialsHour":1830,"qualified":true,"running":true}
+BOSS {"grade":7,"profile":"developed","family":"Sword","identity":"Smash","floor":180,"outcome":"cleared","seconds":28,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+FARM {"grade":7,"profile":"developed","family":"Hammer","identity":"Beast","floor":180,"endFloor":180,"hp":1171,"maxHP":1147,"kills":26,"defeats":0,"ms":600000,"goldHour":8029254,"primaryMasteryHour":9803970,"materialsHour":1578,"qualified":true,"running":true}
+BOSS {"grade":7,"profile":"developed","family":"Hammer","identity":"Beast","floor":180,"outcome":"cleared","seconds":51.8,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+FARM {"grade":7,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":180,"endFloor":180,"hp":1010,"maxHP":1147,"kills":34,"defeats":0,"ms":600000,"goldHour":10557060,"primaryMasteryHour":12890184,"materialsHour":2040,"qualified":true,"running":true}
+BOSS {"grade":7,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":180,"outcome":"cleared","seconds":32.2,"cleared":180,"endFloor":181,"kills":1,"hp":1158,"maxHP":1158,"cores":1}
+FARM {"grade":8,"profile":"moderate","family":"Sword","identity":"Smash","floor":200,"endFloor":200,"hp":1027,"maxHP":1003,"kills":4,"defeats":0,"ms":600000,"goldHour":1627080,"primaryMasteryHour":1907328,"materialsHour":180,"qualified":false,"running":true}
+BOSS {"grade":8,"profile":"moderate","family":"Sword","identity":"Smash","floor":200,"outcome":"cleared","seconds":438.4,"cleared":200,"endFloor":200,"kills":1,"hp":1042,"maxHP":1042,"cores":1}
+FARM {"grade":8,"profile":"moderate","family":"Hammer","identity":"Beast","floor":200,"endFloor":200,"hp":1015,"maxHP":1003,"kills":2,"defeats":0,"ms":600000,"goldHour":772944,"primaryMasteryHour":913824,"materialsHour":30,"qualified":false,"running":true}
+BOSS {"grade":8,"profile":"moderate","family":"Hammer","identity":"Beast","floor":200,"outcome":"cleared","seconds":825.2,"cleared":200,"endFloor":200,"kills":1,"hp":926,"maxHP":1042,"cores":1}
+FARM {"grade":8,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":200,"endFloor":200,"hp":698,"maxHP":1003,"kills":2,"defeats":0,"ms":600000,"goldHour":800370,"primaryMasteryHour":939246,"materialsHour":60,"qualified":false,"running":true}
+BOSS {"grade":8,"profile":"moderate","family":"Bracelet","identity":"Exorcism","floor":200,"outcome":"cleared","seconds":488.2,"cleared":200,"endFloor":200,"kills":1,"hp":1042,"maxHP":1042,"cores":1}
+FARM {"grade":8,"profile":"developed","family":"Sword","identity":"Smash","floor":200,"endFloor":200,"hp":1190,"maxHP":1147,"kills":23,"defeats":0,"ms":600000,"goldHour":15220614,"primaryMasteryHour":17706954,"materialsHour":1212,"qualified":true,"running":true}
+BOSS {"grade":8,"profile":"developed","family":"Sword","identity":"Smash","floor":200,"outcome":"cleared","seconds":51.6,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+FARM {"grade":8,"profile":"developed","family":"Hammer","identity":"Beast","floor":200,"endFloor":200,"hp":899,"maxHP":1147,"kills":13,"defeats":0,"ms":600000,"goldHour":8636196,"primaryMasteryHour":9996972,"materialsHour":1044,"qualified":false,"running":true}
+BOSS {"grade":8,"profile":"developed","family":"Hammer","identity":"Beast","floor":200,"outcome":"cleared","seconds":91.2,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+FARM {"grade":8,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":200,"endFloor":200,"hp":1187,"maxHP":1147,"kills":20,"defeats":0,"ms":600000,"goldHour":13130082,"primaryMasteryHour":15284076,"materialsHour":1212,"qualified":true,"running":true}
+BOSS {"grade":8,"profile":"developed","family":"Bracelet","identity":"Exorcism","floor":200,"outcome":"cleared","seconds":60.4,"cleared":200,"endFloor":200,"kills":1,"hp":1165,"maxHP":1165,"cores":1}
+Summary: 95 passed, 0 failed.
+
+Complete new promotion assertion log:
+PASS All nine weapon grades and only five armor/accessory grades active
+PASS weapon.sword.base.g00 actual runtime ID and text label
+PASS weapon.hammer.base.g00 actual runtime ID and text label
+PASS weapon.bracelet.base.g00 actual runtime ID and text label
+PASS weapon.sword.smash.g01 actual runtime ID and text label
+PASS weapon.sword.smash.g02 actual runtime ID and text label
+PASS weapon.sword.smash.g03 actual runtime ID and text label
+PASS weapon.sword.smash.g04 actual runtime ID and text label
+PASS weapon.sword.smash.g05 actual runtime ID and text label
+PASS weapon.sword.smash.g06 actual runtime ID and text label
+PASS weapon.sword.smash.g07 actual runtime ID and text label
+PASS weapon.sword.smash.g08 actual runtime ID and text label
+PASS weapon.sword.beast.g01 actual runtime ID and text label
+PASS weapon.sword.beast.g02 actual runtime ID and text label
+PASS weapon.sword.beast.g03 actual runtime ID and text label
+PASS weapon.sword.beast.g04 actual runtime ID and text label
+PASS weapon.sword.beast.g05 actual runtime ID and text label
+PASS weapon.sword.beast.g06 actual runtime ID and text label
+PASS weapon.sword.beast.g07 actual runtime ID and text label
+PASS weapon.sword.beast.g08 actual runtime ID and text label
+PASS weapon.sword.exorcism.g01 actual runtime ID and text label
+PASS weapon.sword.exorcism.g02 actual runtime ID and text label
+PASS weapon.sword.exorcism.g03 actual runtime ID and text label
+PASS weapon.sword.exorcism.g04 actual runtime ID and text label
+PASS weapon.sword.exorcism.g05 actual runtime ID and text label
+PASS weapon.sword.exorcism.g06 actual runtime ID and text label
+PASS weapon.sword.exorcism.g07 actual runtime ID and text label
+PASS weapon.sword.exorcism.g08 actual runtime ID and text label
+PASS weapon.hammer.smash.g01 actual runtime ID and text label
+PASS weapon.hammer.smash.g02 actual runtime ID and text label
+PASS weapon.hammer.smash.g03 actual runtime ID and text label
+PASS weapon.hammer.smash.g04 actual runtime ID and text label
+PASS weapon.hammer.smash.g05 actual runtime ID and text label
+PASS weapon.hammer.smash.g06 actual runtime ID and text label
+PASS weapon.hammer.smash.g07 actual runtime ID and text label
+PASS weapon.hammer.smash.g08 actual runtime ID and text label
+PASS weapon.hammer.beast.g01 actual runtime ID and text label
+PASS weapon.hammer.beast.g02 actual runtime ID and text label
+PASS weapon.hammer.beast.g03 actual runtime ID and text label
+PASS weapon.hammer.beast.g04 actual runtime ID and text label
+PASS weapon.hammer.beast.g05 actual runtime ID and text label
+PASS weapon.hammer.beast.g06 actual runtime ID and text label
+PASS weapon.hammer.beast.g07 actual runtime ID and text label
+PASS weapon.hammer.beast.g08 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g01 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g02 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g03 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g04 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g05 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g06 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g07 actual runtime ID and text label
+PASS weapon.hammer.exorcism.g08 actual runtime ID and text label
+PASS weapon.bracelet.smash.g01 actual runtime ID and text label
+PASS weapon.bracelet.smash.g02 actual runtime ID and text label
+PASS weapon.bracelet.smash.g03 actual runtime ID and text label
+PASS weapon.bracelet.smash.g04 actual runtime ID and text label
+PASS weapon.bracelet.smash.g05 actual runtime ID and text label
+PASS weapon.bracelet.smash.g06 actual runtime ID and text label
+PASS weapon.bracelet.smash.g07 actual runtime ID and text label
+PASS weapon.bracelet.smash.g08 actual runtime ID and text label
+PASS weapon.bracelet.beast.g01 actual runtime ID and text label
+PASS weapon.bracelet.beast.g02 actual runtime ID and text label
+PASS weapon.bracelet.beast.g03 actual runtime ID and text label
+PASS weapon.bracelet.beast.g04 actual runtime ID and text label
+PASS weapon.bracelet.beast.g05 actual runtime ID and text label
+PASS weapon.bracelet.beast.g06 actual runtime ID and text label
+PASS weapon.bracelet.beast.g07 actual runtime ID and text label
+PASS weapon.bracelet.beast.g08 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g01 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g02 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g03 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g04 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g05 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g06 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g07 actual runtime ID and text label
+PASS weapon.bracelet.exorcism.g08 actual runtime ID and text label
+PASS Ethereal exact approved grade rule
+PASS armor Ethereal invalid grade
+PASS accessory Ethereal invalid grade
+PASS Ethereal real XP/SP/base cap/level/natural and donor formulas
+PASS Mythical exact approved grade rule
+PASS armor Mythical invalid grade
+PASS accessory Mythical invalid grade
+PASS Mythical real XP/SP/base cap/level/natural and donor formulas
+PASS Legendary exact approved grade rule
+PASS armor Legendary invalid grade
+PASS accessory Legendary invalid grade
+PASS Legendary real XP/SP/base cap/level/natural and donor formulas
+PASS Deity exact approved grade rule
+PASS armor Deity invalid grade
+PASS accessory Deity invalid grade
+PASS Deity real XP/SP/base cap/level/natural and donor formulas
+PASS Sword Smash 4→5 rejects level
+PASS Sword Smash 4→5 rejects lifetime floor
+PASS Sword Smash 4→5 rejects base Attack not refined
+PASS Sword Smash 4→5 rejects base specialty
+PASS Sword Smash 4→5 rejects gold
+PASS Sword Smash 4→5 rejects cores
+PASS Sword Smash 4→5 rejects running
+PASS Sword Smash 4→5 rejects pending identity
+PASS Sword Smash 4→5 rejects invalid prior trait
+PASS Sword Smash 4→5 rejects missing ledger
+PASS Sword Smash 4→5 rejects ability above rank V
+PASS Sword Smash 4→5 UI shows real next rarity and required floor
+PASS Sword Smash 4→5 old trait action cannot advance or reroll
+PASS Sword Smash 4→5 commits exact costs and one grade, resets level/XP
+PASS Sword Smash 4→5 retains entire permanent equipment identity and progression
+PASS Sword Smash 4→5 runtime label and valid durable save
+PASS Sword Smash 4→5 first backup is compatible, paused, unspent
+PASS Sword Smash 5→6 rejects level
+PASS Sword Smash 5→6 rejects lifetime floor
+PASS Sword Smash 5→6 rejects base Attack not refined
+PASS Sword Smash 5→6 rejects base specialty
+PASS Sword Smash 5→6 rejects gold
+PASS Sword Smash 5→6 rejects cores
+PASS Sword Smash 5→6 rejects running
+PASS Sword Smash 5→6 rejects pending identity
+PASS Sword Smash 5→6 rejects invalid prior trait
+PASS Sword Smash 5→6 rejects missing ledger
+PASS Sword Smash 5→6 rejects ability above rank V
+PASS Sword Smash 5→6 UI shows real next rarity and required floor
+PASS Sword Smash 5→6 old trait action cannot advance or reroll
+PASS Sword Smash 5→6 commits exact costs and one grade, resets level/XP
+PASS Sword Smash 5→6 retains entire permanent equipment identity and progression
+PASS Sword Smash 5→6 runtime label and valid durable save
+PASS Sword Smash 5→6 never overwrites first compatible backup
+PASS Sword Smash 6→7 rejects level
+PASS Sword Smash 6→7 rejects lifetime floor
+PASS Sword Smash 6→7 rejects base Attack not refined
+PASS Sword Smash 6→7 rejects base specialty
+PASS Sword Smash 6→7 rejects gold
+PASS Sword Smash 6→7 rejects cores
+PASS Sword Smash 6→7 rejects running
+PASS Sword Smash 6→7 rejects pending identity
+PASS Sword Smash 6→7 rejects invalid prior trait
+PASS Sword Smash 6→7 rejects missing ledger
+PASS Sword Smash 6→7 rejects ability above rank V
+PASS Sword Smash 6→7 UI shows real next rarity and required floor
+PASS Sword Smash 6→7 old trait action cannot advance or reroll
+PASS Sword Smash 6→7 commits exact costs and one grade, resets level/XP
+PASS Sword Smash 6→7 retains entire permanent equipment identity and progression
+PASS Sword Smash 6→7 runtime label and valid durable save
+PASS Sword Smash 6→7 never overwrites first compatible backup
+PASS Sword Smash 7→8 rejects level
+PASS Sword Smash 7→8 rejects lifetime floor
+PASS Sword Smash 7→8 rejects base Attack not refined
+PASS Sword Smash 7→8 rejects base specialty
+PASS Sword Smash 7→8 rejects gold
+PASS Sword Smash 7→8 rejects cores
+PASS Sword Smash 7→8 rejects running
+PASS Sword Smash 7→8 rejects pending identity
+PASS Sword Smash 7→8 rejects invalid prior trait
+PASS Sword Smash 7→8 rejects missing ledger
+PASS Sword Smash 7→8 rejects ability above rank V
+PASS Sword Smash 7→8 UI shows real next rarity and required floor
+PASS Sword Smash 7→8 old trait action cannot advance or reroll
+PASS Sword Smash 7→8 commits exact costs and one grade, resets level/XP
+PASS Sword Smash 7→8 retains entire permanent equipment identity and progression
+PASS Sword Smash 7→8 runtime label and valid durable save
+PASS Sword Smash 7→8 never overwrites first compatible backup
+PASS Sword Smash Deity terminal and UI maximum
+PASS Sword Smash Deity boot roundtrip retains item
+PASS Sword Smash old runtime refuses incompatible higher grade without overwriting
+PASS Sword Beast 4→5 rejects level
+PASS Sword Beast 4→5 rejects lifetime floor
+PASS Sword Beast 4→5 rejects base Attack not refined
+PASS Sword Beast 4→5 rejects base specialty
+PASS Sword Beast 4→5 rejects gold
+PASS Sword Beast 4→5 rejects cores
+PASS Sword Beast 4→5 rejects running
+PASS Sword Beast 4→5 rejects pending identity
+PASS Sword Beast 4→5 rejects invalid prior trait
+PASS Sword Beast 4→5 rejects missing ledger
+PASS Sword Beast 4→5 rejects ability above rank V
+PASS Sword Beast 4→5 UI shows real next rarity and required floor
+PASS Sword Beast 4→5 old trait action cannot advance or reroll
+PASS Sword Beast 4→5 commits exact costs and one grade, resets level/XP
+PASS Sword Beast 4→5 retains entire permanent equipment identity and progression
+PASS Sword Beast 4→5 runtime label and valid durable save
+PASS Sword Beast 4→5 first backup is compatible, paused, unspent
+PASS Sword Beast 5→6 rejects level
+PASS Sword Beast 5→6 rejects lifetime floor
+PASS Sword Beast 5→6 rejects base Attack not refined
+PASS Sword Beast 5→6 rejects base specialty
+PASS Sword Beast 5→6 rejects gold
+PASS Sword Beast 5→6 rejects cores
+PASS Sword Beast 5→6 rejects running
+PASS Sword Beast 5→6 rejects pending identity
+PASS Sword Beast 5→6 rejects invalid prior trait
+PASS Sword Beast 5→6 rejects missing ledger
+PASS Sword Beast 5→6 rejects ability above rank V
+PASS Sword Beast 5→6 UI shows real next rarity and required floor
+PASS Sword Beast 5→6 old trait action cannot advance or reroll
+PASS Sword Beast 5→6 commits exact costs and one grade, resets level/XP
+PASS Sword Beast 5→6 retains entire permanent equipment identity and progression
+PASS Sword Beast 5→6 runtime label and valid durable save
+PASS Sword Beast 5→6 never overwrites first compatible backup
+PASS Sword Beast 6→7 rejects level
+PASS Sword Beast 6→7 rejects lifetime floor
+PASS Sword Beast 6→7 rejects base Attack not refined
+PASS Sword Beast 6→7 rejects base specialty
+PASS Sword Beast 6→7 rejects gold
+PASS Sword Beast 6→7 rejects cores
+PASS Sword Beast 6→7 rejects running
+PASS Sword Beast 6→7 rejects pending identity
+PASS Sword Beast 6→7 rejects invalid prior trait
+PASS Sword Beast 6→7 rejects missing ledger
+PASS Sword Beast 6→7 rejects ability above rank V
+PASS Sword Beast 6→7 UI shows real next rarity and required floor
+PASS Sword Beast 6→7 old trait action cannot advance or reroll
+PASS Sword Beast 6→7 commits exact costs and one grade, resets level/XP
+PASS Sword Beast 6→7 retains entire permanent equipment identity and progression
+PASS Sword Beast 6→7 runtime label and valid durable save
+PASS Sword Beast 6→7 never overwrites first compatible backup
+PASS Sword Beast 7→8 rejects level
+PASS Sword Beast 7→8 rejects lifetime floor
+PASS Sword Beast 7→8 rejects base Attack not refined
+PASS Sword Beast 7→8 rejects base specialty
+PASS Sword Beast 7→8 rejects gold
+PASS Sword Beast 7→8 rejects cores
+PASS Sword Beast 7→8 rejects running
+PASS Sword Beast 7→8 rejects pending identity
+PASS Sword Beast 7→8 rejects invalid prior trait
+PASS Sword Beast 7→8 rejects missing ledger
+PASS Sword Beast 7→8 rejects ability above rank V
+PASS Sword Beast 7→8 UI shows real next rarity and required floor
+PASS Sword Beast 7→8 old trait action cannot advance or reroll
+PASS Sword Beast 7→8 commits exact costs and one grade, resets level/XP
+PASS Sword Beast 7→8 retains entire permanent equipment identity and progression
+PASS Sword Beast 7→8 runtime label and valid durable save
+PASS Sword Beast 7→8 never overwrites first compatible backup
+PASS Sword Beast Deity terminal and UI maximum
+PASS Sword Beast Deity boot roundtrip retains item
+PASS Sword Beast old runtime refuses incompatible higher grade without overwriting
+PASS Sword Exorcism 4→5 rejects level
+PASS Sword Exorcism 4→5 rejects lifetime floor
+PASS Sword Exorcism 4→5 rejects base Attack not refined
+PASS Sword Exorcism 4→5 rejects base specialty
+PASS Sword Exorcism 4→5 rejects gold
+PASS Sword Exorcism 4→5 rejects cores
+PASS Sword Exorcism 4→5 rejects running
+PASS Sword Exorcism 4→5 rejects pending identity
+PASS Sword Exorcism 4→5 rejects invalid prior trait
+PASS Sword Exorcism 4→5 rejects missing ledger
+PASS Sword Exorcism 4→5 rejects ability above rank V
+PASS Sword Exorcism 4→5 UI shows real next rarity and required floor
+PASS Sword Exorcism 4→5 old trait action cannot advance or reroll
+PASS Sword Exorcism 4→5 commits exact costs and one grade, resets level/XP
+PASS Sword Exorcism 4→5 retains entire permanent equipment identity and progression
+PASS Sword Exorcism 4→5 runtime label and valid durable save
+PASS Sword Exorcism 4→5 first backup is compatible, paused, unspent
+PASS Sword Exorcism 5→6 rejects level
+PASS Sword Exorcism 5→6 rejects lifetime floor
+PASS Sword Exorcism 5→6 rejects base Attack not refined
+PASS Sword Exorcism 5→6 rejects base specialty
+PASS Sword Exorcism 5→6 rejects gold
+PASS Sword Exorcism 5→6 rejects cores
+PASS Sword Exorcism 5→6 rejects running
+PASS Sword Exorcism 5→6 rejects pending identity
+PASS Sword Exorcism 5→6 rejects invalid prior trait
+PASS Sword Exorcism 5→6 rejects missing ledger
+PASS Sword Exorcism 5→6 rejects ability above rank V
+PASS Sword Exorcism 5→6 UI shows real next rarity and required floor
+PASS Sword Exorcism 5→6 old trait action cannot advance or reroll
+PASS Sword Exorcism 5→6 commits exact costs and one grade, resets level/XP
+PASS Sword Exorcism 5→6 retains entire permanent equipment identity and progression
+PASS Sword Exorcism 5→6 runtime label and valid durable save
+PASS Sword Exorcism 5→6 never overwrites first compatible backup
+PASS Sword Exorcism 6→7 rejects level
+PASS Sword Exorcism 6→7 rejects lifetime floor
+PASS Sword Exorcism 6→7 rejects base Attack not refined
+PASS Sword Exorcism 6→7 rejects base specialty
+PASS Sword Exorcism 6→7 rejects gold
+PASS Sword Exorcism 6→7 rejects cores
+PASS Sword Exorcism 6→7 rejects running
+PASS Sword Exorcism 6→7 rejects pending identity
+PASS Sword Exorcism 6→7 rejects invalid prior trait
+PASS Sword Exorcism 6→7 rejects missing ledger
+PASS Sword Exorcism 6→7 rejects ability above rank V
+PASS Sword Exorcism 6→7 UI shows real next rarity and required floor
+PASS Sword Exorcism 6→7 old trait action cannot advance or reroll
+PASS Sword Exorcism 6→7 commits exact costs and one grade, resets level/XP
+PASS Sword Exorcism 6→7 retains entire permanent equipment identity and progression
+PASS Sword Exorcism 6→7 runtime label and valid durable save
+PASS Sword Exorcism 6→7 never overwrites first compatible backup
+PASS Sword Exorcism 7→8 rejects level
+PASS Sword Exorcism 7→8 rejects lifetime floor
+PASS Sword Exorcism 7→8 rejects base Attack not refined
+PASS Sword Exorcism 7→8 rejects base specialty
+PASS Sword Exorcism 7→8 rejects gold
+PASS Sword Exorcism 7→8 rejects cores
+PASS Sword Exorcism 7→8 rejects running
+PASS Sword Exorcism 7→8 rejects pending identity
+PASS Sword Exorcism 7→8 rejects invalid prior trait
+PASS Sword Exorcism 7→8 rejects missing ledger
+PASS Sword Exorcism 7→8 rejects ability above rank V
+PASS Sword Exorcism 7→8 UI shows real next rarity and required floor
+PASS Sword Exorcism 7→8 old trait action cannot advance or reroll
+PASS Sword Exorcism 7→8 commits exact costs and one grade, resets level/XP
+PASS Sword Exorcism 7→8 retains entire permanent equipment identity and progression
+PASS Sword Exorcism 7→8 runtime label and valid durable save
+PASS Sword Exorcism 7→8 never overwrites first compatible backup
+PASS Sword Exorcism Deity terminal and UI maximum
+PASS Sword Exorcism Deity boot roundtrip retains item
+PASS Sword Exorcism old runtime refuses incompatible higher grade without overwriting
+PASS Hammer Smash 4→5 rejects level
+PASS Hammer Smash 4→5 rejects lifetime floor
+PASS Hammer Smash 4→5 rejects base Attack not refined
+PASS Hammer Smash 4→5 rejects base specialty
+PASS Hammer Smash 4→5 rejects gold
+PASS Hammer Smash 4→5 rejects cores
+PASS Hammer Smash 4→5 rejects running
+PASS Hammer Smash 4→5 rejects pending identity
+PASS Hammer Smash 4→5 rejects invalid prior trait
+PASS Hammer Smash 4→5 rejects missing ledger
+PASS Hammer Smash 4→5 rejects ability above rank V
+PASS Hammer Smash 4→5 UI shows real next rarity and required floor
+PASS Hammer Smash 4→5 old trait action cannot advance or reroll
+PASS Hammer Smash 4→5 commits exact costs and one grade, resets level/XP
+PASS Hammer Smash 4→5 retains entire permanent equipment identity and progression
+PASS Hammer Smash 4→5 runtime label and valid durable save
+PASS Hammer Smash 4→5 first backup is compatible, paused, unspent
+PASS Hammer Smash 5→6 rejects level
+PASS Hammer Smash 5→6 rejects lifetime floor
+PASS Hammer Smash 5→6 rejects base Attack not refined
+PASS Hammer Smash 5→6 rejects base specialty
+PASS Hammer Smash 5→6 rejects gold
+PASS Hammer Smash 5→6 rejects cores
+PASS Hammer Smash 5→6 rejects running
+PASS Hammer Smash 5→6 rejects pending identity
+PASS Hammer Smash 5→6 rejects invalid prior trait
+PASS Hammer Smash 5→6 rejects missing ledger
+PASS Hammer Smash 5→6 rejects ability above rank V
+PASS Hammer Smash 5→6 UI shows real next rarity and required floor
+PASS Hammer Smash 5→6 old trait action cannot advance or reroll
+PASS Hammer Smash 5→6 commits exact costs and one grade, resets level/XP
+PASS Hammer Smash 5→6 retains entire permanent equipment identity and progression
+PASS Hammer Smash 5→6 runtime label and valid durable save
+PASS Hammer Smash 5→6 never overwrites first compatible backup
+PASS Hammer Smash 6→7 rejects level
+PASS Hammer Smash 6→7 rejects lifetime floor
+PASS Hammer Smash 6→7 rejects base Attack not refined
+PASS Hammer Smash 6→7 rejects base specialty
+PASS Hammer Smash 6→7 rejects gold
+PASS Hammer Smash 6→7 rejects cores
+PASS Hammer Smash 6→7 rejects running
+PASS Hammer Smash 6→7 rejects pending identity
+PASS Hammer Smash 6→7 rejects invalid prior trait
+PASS Hammer Smash 6→7 rejects missing ledger
+PASS Hammer Smash 6→7 rejects ability above rank V
+PASS Hammer Smash 6→7 UI shows real next rarity and required floor
+PASS Hammer Smash 6→7 old trait action cannot advance or reroll
+PASS Hammer Smash 6→7 commits exact costs and one grade, resets level/XP
+PASS Hammer Smash 6→7 retains entire permanent equipment identity and progression
+PASS Hammer Smash 6→7 runtime label and valid durable save
+PASS Hammer Smash 6→7 never overwrites first compatible backup
+PASS Hammer Smash 7→8 rejects level
+PASS Hammer Smash 7→8 rejects lifetime floor
+PASS Hammer Smash 7→8 rejects base Attack not refined
+PASS Hammer Smash 7→8 rejects base specialty
+PASS Hammer Smash 7→8 rejects gold
+PASS Hammer Smash 7→8 rejects cores
+PASS Hammer Smash 7→8 rejects running
+PASS Hammer Smash 7→8 rejects pending identity
+PASS Hammer Smash 7→8 rejects invalid prior trait
+PASS Hammer Smash 7→8 rejects missing ledger
+PASS Hammer Smash 7→8 rejects ability above rank V
+PASS Hammer Smash 7→8 UI shows real next rarity and required floor
+PASS Hammer Smash 7→8 old trait action cannot advance or reroll
+PASS Hammer Smash 7→8 commits exact costs and one grade, resets level/XP
+PASS Hammer Smash 7→8 retains entire permanent equipment identity and progression
+PASS Hammer Smash 7→8 runtime label and valid durable save
+PASS Hammer Smash 7→8 never overwrites first compatible backup
+PASS Hammer Smash Deity terminal and UI maximum
+PASS Hammer Smash Deity boot roundtrip retains item
+PASS Hammer Smash old runtime refuses incompatible higher grade without overwriting
+PASS Hammer Beast 4→5 rejects level
+PASS Hammer Beast 4→5 rejects lifetime floor
+PASS Hammer Beast 4→5 rejects base Attack not refined
+PASS Hammer Beast 4→5 rejects base specialty
+PASS Hammer Beast 4→5 rejects gold
+PASS Hammer Beast 4→5 rejects cores
+PASS Hammer Beast 4→5 rejects running
+PASS Hammer Beast 4→5 rejects pending identity
+PASS Hammer Beast 4→5 rejects invalid prior trait
+PASS Hammer Beast 4→5 rejects missing ledger
+PASS Hammer Beast 4→5 rejects ability above rank V
+PASS Hammer Beast 4→5 UI shows real next rarity and required floor
+PASS Hammer Beast 4→5 old trait action cannot advance or reroll
+PASS Hammer Beast 4→5 commits exact costs and one grade, resets level/XP
+PASS Hammer Beast 4→5 retains entire permanent equipment identity and progression
+PASS Hammer Beast 4→5 runtime label and valid durable save
+PASS Hammer Beast 4→5 first backup is compatible, paused, unspent
+PASS Hammer Beast 5→6 rejects level
+PASS Hammer Beast 5→6 rejects lifetime floor
+PASS Hammer Beast 5→6 rejects base Attack not refined
+PASS Hammer Beast 5→6 rejects base specialty
+PASS Hammer Beast 5→6 rejects gold
+PASS Hammer Beast 5→6 rejects cores
+PASS Hammer Beast 5→6 rejects running
+PASS Hammer Beast 5→6 rejects pending identity
+PASS Hammer Beast 5→6 rejects invalid prior trait
+PASS Hammer Beast 5→6 rejects missing ledger
+PASS Hammer Beast 5→6 rejects ability above rank V
+PASS Hammer Beast 5→6 UI shows real next rarity and required floor
+PASS Hammer Beast 5→6 old trait action cannot advance or reroll
+PASS Hammer Beast 5→6 commits exact costs and one grade, resets level/XP
+PASS Hammer Beast 5→6 retains entire permanent equipment identity and progression
+PASS Hammer Beast 5→6 runtime label and valid durable save
+PASS Hammer Beast 5→6 never overwrites first compatible backup
+PASS Hammer Beast 6→7 rejects level
+PASS Hammer Beast 6→7 rejects lifetime floor
+PASS Hammer Beast 6→7 rejects base Attack not refined
+PASS Hammer Beast 6→7 rejects base specialty
+PASS Hammer Beast 6→7 rejects gold
+PASS Hammer Beast 6→7 rejects cores
+PASS Hammer Beast 6→7 rejects running
+PASS Hammer Beast 6→7 rejects pending identity
+PASS Hammer Beast 6→7 rejects invalid prior trait
+PASS Hammer Beast 6→7 rejects missing ledger
+PASS Hammer Beast 6→7 rejects ability above rank V
+PASS Hammer Beast 6→7 UI shows real next rarity and required floor
+PASS Hammer Beast 6→7 old trait action cannot advance or reroll
+PASS Hammer Beast 6→7 commits exact costs and one grade, resets level/XP
+PASS Hammer Beast 6→7 retains entire permanent equipment identity and progression
+PASS Hammer Beast 6→7 runtime label and valid durable save
+PASS Hammer Beast 6→7 never overwrites first compatible backup
+PASS Hammer Beast 7→8 rejects level
+PASS Hammer Beast 7→8 rejects lifetime floor
+PASS Hammer Beast 7→8 rejects base Attack not refined
+PASS Hammer Beast 7→8 rejects base specialty
+PASS Hammer Beast 7→8 rejects gold
+PASS Hammer Beast 7→8 rejects cores
+PASS Hammer Beast 7→8 rejects running
+PASS Hammer Beast 7→8 rejects pending identity
+PASS Hammer Beast 7→8 rejects invalid prior trait
+PASS Hammer Beast 7→8 rejects missing ledger
+PASS Hammer Beast 7→8 rejects ability above rank V
+PASS Hammer Beast 7→8 UI shows real next rarity and required floor
+PASS Hammer Beast 7→8 old trait action cannot advance or reroll
+PASS Hammer Beast 7→8 commits exact costs and one grade, resets level/XP
+PASS Hammer Beast 7→8 retains entire permanent equipment identity and progression
+PASS Hammer Beast 7→8 runtime label and valid durable save
+PASS Hammer Beast 7→8 never overwrites first compatible backup
+PASS Hammer Beast Deity terminal and UI maximum
+PASS Hammer Beast Deity boot roundtrip retains item
+PASS Hammer Beast old runtime refuses incompatible higher grade without overwriting
+PASS Hammer Exorcism 4→5 rejects level
+PASS Hammer Exorcism 4→5 rejects lifetime floor
+PASS Hammer Exorcism 4→5 rejects base Attack not refined
+PASS Hammer Exorcism 4→5 rejects base specialty
+PASS Hammer Exorcism 4→5 rejects gold
+PASS Hammer Exorcism 4→5 rejects cores
+PASS Hammer Exorcism 4→5 rejects running
+PASS Hammer Exorcism 4→5 rejects pending identity
+PASS Hammer Exorcism 4→5 rejects invalid prior trait
+PASS Hammer Exorcism 4→5 rejects missing ledger
+PASS Hammer Exorcism 4→5 rejects ability above rank V
+PASS Hammer Exorcism 4→5 UI shows real next rarity and required floor
+PASS Hammer Exorcism 4→5 old trait action cannot advance or reroll
+PASS Hammer Exorcism 4→5 commits exact costs and one grade, resets level/XP
+PASS Hammer Exorcism 4→5 retains entire permanent equipment identity and progression
+PASS Hammer Exorcism 4→5 runtime label and valid durable save
+PASS Hammer Exorcism 4→5 first backup is compatible, paused, unspent
+PASS Hammer Exorcism 5→6 rejects level
+PASS Hammer Exorcism 5→6 rejects lifetime floor
+PASS Hammer Exorcism 5→6 rejects base Attack not refined
+PASS Hammer Exorcism 5→6 rejects base specialty
+PASS Hammer Exorcism 5→6 rejects gold
+PASS Hammer Exorcism 5→6 rejects cores
+PASS Hammer Exorcism 5→6 rejects running
+PASS Hammer Exorcism 5→6 rejects pending identity
+PASS Hammer Exorcism 5→6 rejects invalid prior trait
+PASS Hammer Exorcism 5→6 rejects missing ledger
+PASS Hammer Exorcism 5→6 rejects ability above rank V
+PASS Hammer Exorcism 5→6 UI shows real next rarity and required floor
+PASS Hammer Exorcism 5→6 old trait action cannot advance or reroll
+PASS Hammer Exorcism 5→6 commits exact costs and one grade, resets level/XP
+PASS Hammer Exorcism 5→6 retains entire permanent equipment identity and progression
+PASS Hammer Exorcism 5→6 runtime label and valid durable save
+PASS Hammer Exorcism 5→6 never overwrites first compatible backup
+PASS Hammer Exorcism 6→7 rejects level
+PASS Hammer Exorcism 6→7 rejects lifetime floor
+PASS Hammer Exorcism 6→7 rejects base Attack not refined
+PASS Hammer Exorcism 6→7 rejects base specialty
+PASS Hammer Exorcism 6→7 rejects gold
+PASS Hammer Exorcism 6→7 rejects cores
+PASS Hammer Exorcism 6→7 rejects running
+PASS Hammer Exorcism 6→7 rejects pending identity
+PASS Hammer Exorcism 6→7 rejects invalid prior trait
+PASS Hammer Exorcism 6→7 rejects missing ledger
+PASS Hammer Exorcism 6→7 rejects ability above rank V
+PASS Hammer Exorcism 6→7 UI shows real next rarity and required floor
+PASS Hammer Exorcism 6→7 old trait action cannot advance or reroll
+PASS Hammer Exorcism 6→7 commits exact costs and one grade, resets level/XP
+PASS Hammer Exorcism 6→7 retains entire permanent equipment identity and progression
+PASS Hammer Exorcism 6→7 runtime label and valid durable save
+PASS Hammer Exorcism 6→7 never overwrites first compatible backup
+PASS Hammer Exorcism 7→8 rejects level
+PASS Hammer Exorcism 7→8 rejects lifetime floor
+PASS Hammer Exorcism 7→8 rejects base Attack not refined
+PASS Hammer Exorcism 7→8 rejects base specialty
+PASS Hammer Exorcism 7→8 rejects gold
+PASS Hammer Exorcism 7→8 rejects cores
+PASS Hammer Exorcism 7→8 rejects running
+PASS Hammer Exorcism 7→8 rejects pending identity
+PASS Hammer Exorcism 7→8 rejects invalid prior trait
+PASS Hammer Exorcism 7→8 rejects missing ledger
+PASS Hammer Exorcism 7→8 rejects ability above rank V
+PASS Hammer Exorcism 7→8 UI shows real next rarity and required floor
+PASS Hammer Exorcism 7→8 old trait action cannot advance or reroll
+PASS Hammer Exorcism 7→8 commits exact costs and one grade, resets level/XP
+PASS Hammer Exorcism 7→8 retains entire permanent equipment identity and progression
+PASS Hammer Exorcism 7→8 runtime label and valid durable save
+PASS Hammer Exorcism 7→8 never overwrites first compatible backup
+PASS Hammer Exorcism Deity terminal and UI maximum
+PASS Hammer Exorcism Deity boot roundtrip retains item
+PASS Hammer Exorcism old runtime refuses incompatible higher grade without overwriting
+PASS Bracelet Smash 4→5 rejects level
+PASS Bracelet Smash 4→5 rejects lifetime floor
+PASS Bracelet Smash 4→5 rejects base Attack not refined
+PASS Bracelet Smash 4→5 rejects base specialty
+PASS Bracelet Smash 4→5 rejects gold
+PASS Bracelet Smash 4→5 rejects cores
+PASS Bracelet Smash 4→5 rejects running
+PASS Bracelet Smash 4→5 rejects pending identity
+PASS Bracelet Smash 4→5 rejects invalid prior trait
+PASS Bracelet Smash 4→5 rejects missing ledger
+PASS Bracelet Smash 4→5 rejects ability above rank V
+PASS Bracelet Smash 4→5 UI shows real next rarity and required floor
+PASS Bracelet Smash 4→5 old trait action cannot advance or reroll
+PASS Bracelet Smash 4→5 commits exact costs and one grade, resets level/XP
+PASS Bracelet Smash 4→5 retains entire permanent equipment identity and progression
+PASS Bracelet Smash 4→5 runtime label and valid durable save
+PASS Bracelet Smash 4→5 first backup is compatible, paused, unspent
+PASS Bracelet Smash 5→6 rejects level
+PASS Bracelet Smash 5→6 rejects lifetime floor
+PASS Bracelet Smash 5→6 rejects base Attack not refined
+PASS Bracelet Smash 5→6 rejects base specialty
+PASS Bracelet Smash 5→6 rejects gold
+PASS Bracelet Smash 5→6 rejects cores
+PASS Bracelet Smash 5→6 rejects running
+PASS Bracelet Smash 5→6 rejects pending identity
+PASS Bracelet Smash 5→6 rejects invalid prior trait
+PASS Bracelet Smash 5→6 rejects missing ledger
+PASS Bracelet Smash 5→6 rejects ability above rank V
+PASS Bracelet Smash 5→6 UI shows real next rarity and required floor
+PASS Bracelet Smash 5→6 old trait action cannot advance or reroll
+PASS Bracelet Smash 5→6 commits exact costs and one grade, resets level/XP
+PASS Bracelet Smash 5→6 retains entire permanent equipment identity and progression
+PASS Bracelet Smash 5→6 runtime label and valid durable save
+PASS Bracelet Smash 5→6 never overwrites first compatible backup
+PASS Bracelet Smash 6→7 rejects level
+PASS Bracelet Smash 6→7 rejects lifetime floor
+PASS Bracelet Smash 6→7 rejects base Attack not refined
+PASS Bracelet Smash 6→7 rejects base specialty
+PASS Bracelet Smash 6→7 rejects gold
+PASS Bracelet Smash 6→7 rejects cores
+PASS Bracelet Smash 6→7 rejects running
+PASS Bracelet Smash 6→7 rejects pending identity
+PASS Bracelet Smash 6→7 rejects invalid prior trait
+PASS Bracelet Smash 6→7 rejects missing ledger
+PASS Bracelet Smash 6→7 rejects ability above rank V
+PASS Bracelet Smash 6→7 UI shows real next rarity and required floor
+PASS Bracelet Smash 6→7 old trait action cannot advance or reroll
+PASS Bracelet Smash 6→7 commits exact costs and one grade, resets level/XP
+PASS Bracelet Smash 6→7 retains entire permanent equipment identity and progression
+PASS Bracelet Smash 6→7 runtime label and valid durable save
+PASS Bracelet Smash 6→7 never overwrites first compatible backup
+PASS Bracelet Smash 7→8 rejects level
+PASS Bracelet Smash 7→8 rejects lifetime floor
+PASS Bracelet Smash 7→8 rejects base Attack not refined
+PASS Bracelet Smash 7→8 rejects base specialty
+PASS Bracelet Smash 7→8 rejects gold
+PASS Bracelet Smash 7→8 rejects cores
+PASS Bracelet Smash 7→8 rejects running
+PASS Bracelet Smash 7→8 rejects pending identity
+PASS Bracelet Smash 7→8 rejects invalid prior trait
+PASS Bracelet Smash 7→8 rejects missing ledger
+PASS Bracelet Smash 7→8 rejects ability above rank V
+PASS Bracelet Smash 7→8 UI shows real next rarity and required floor
+PASS Bracelet Smash 7→8 old trait action cannot advance or reroll
+PASS Bracelet Smash 7→8 commits exact costs and one grade, resets level/XP
+PASS Bracelet Smash 7→8 retains entire permanent equipment identity and progression
+PASS Bracelet Smash 7→8 runtime label and valid durable save
+PASS Bracelet Smash 7→8 never overwrites first compatible backup
+PASS Bracelet Smash Deity terminal and UI maximum
+PASS Bracelet Smash Deity boot roundtrip retains item
+PASS Bracelet Smash old runtime refuses incompatible higher grade without overwriting
+PASS Bracelet Beast 4→5 rejects level
+PASS Bracelet Beast 4→5 rejects lifetime floor
+PASS Bracelet Beast 4→5 rejects base Attack not refined
+PASS Bracelet Beast 4→5 rejects base specialty
+PASS Bracelet Beast 4→5 rejects gold
+PASS Bracelet Beast 4→5 rejects cores
+PASS Bracelet Beast 4→5 rejects running
+PASS Bracelet Beast 4→5 rejects pending identity
+PASS Bracelet Beast 4→5 rejects invalid prior trait
+PASS Bracelet Beast 4→5 rejects missing ledger
+PASS Bracelet Beast 4→5 rejects ability above rank V
+PASS Bracelet Beast 4→5 UI shows real next rarity and required floor
+PASS Bracelet Beast 4→5 old trait action cannot advance or reroll
+PASS Bracelet Beast 4→5 commits exact costs and one grade, resets level/XP
+PASS Bracelet Beast 4→5 retains entire permanent equipment identity and progression
+PASS Bracelet Beast 4→5 runtime label and valid durable save
+PASS Bracelet Beast 4→5 first backup is compatible, paused, unspent
+PASS Bracelet Beast 5→6 rejects level
+PASS Bracelet Beast 5→6 rejects lifetime floor
+PASS Bracelet Beast 5→6 rejects base Attack not refined
+PASS Bracelet Beast 5→6 rejects base specialty
+PASS Bracelet Beast 5→6 rejects gold
+PASS Bracelet Beast 5→6 rejects cores
+PASS Bracelet Beast 5→6 rejects running
+PASS Bracelet Beast 5→6 rejects pending identity
+PASS Bracelet Beast 5→6 rejects invalid prior trait
+PASS Bracelet Beast 5→6 rejects missing ledger
+PASS Bracelet Beast 5→6 rejects ability above rank V
+PASS Bracelet Beast 5→6 UI shows real next rarity and required floor
+PASS Bracelet Beast 5→6 old trait action cannot advance or reroll
+PASS Bracelet Beast 5→6 commits exact costs and one grade, resets level/XP
+PASS Bracelet Beast 5→6 retains entire permanent equipment identity and progression
+PASS Bracelet Beast 5→6 runtime label and valid durable save
+PASS Bracelet Beast 5→6 never overwrites first compatible backup
+PASS Bracelet Beast 6→7 rejects level
+PASS Bracelet Beast 6→7 rejects lifetime floor
+PASS Bracelet Beast 6→7 rejects base Attack not refined
+PASS Bracelet Beast 6→7 rejects base specialty
+PASS Bracelet Beast 6→7 rejects gold
+PASS Bracelet Beast 6→7 rejects cores
+PASS Bracelet Beast 6→7 rejects running
+PASS Bracelet Beast 6→7 rejects pending identity
+PASS Bracelet Beast 6→7 rejects invalid prior trait
+PASS Bracelet Beast 6→7 rejects missing ledger
+PASS Bracelet Beast 6→7 rejects ability above rank V
+PASS Bracelet Beast 6→7 UI shows real next rarity and required floor
+PASS Bracelet Beast 6→7 old trait action cannot advance or reroll
+PASS Bracelet Beast 6→7 commits exact costs and one grade, resets level/XP
+PASS Bracelet Beast 6→7 retains entire permanent equipment identity and progression
+PASS Bracelet Beast 6→7 runtime label and valid durable save
+PASS Bracelet Beast 6→7 never overwrites first compatible backup
+PASS Bracelet Beast 7→8 rejects level
+PASS Bracelet Beast 7→8 rejects lifetime floor
+PASS Bracelet Beast 7→8 rejects base Attack not refined
+PASS Bracelet Beast 7→8 rejects base specialty
+PASS Bracelet Beast 7→8 rejects gold
+PASS Bracelet Beast 7→8 rejects cores
+PASS Bracelet Beast 7→8 rejects running
+PASS Bracelet Beast 7→8 rejects pending identity
+PASS Bracelet Beast 7→8 rejects invalid prior trait
+PASS Bracelet Beast 7→8 rejects missing ledger
+PASS Bracelet Beast 7→8 rejects ability above rank V
+PASS Bracelet Beast 7→8 UI shows real next rarity and required floor
+PASS Bracelet Beast 7→8 old trait action cannot advance or reroll
+PASS Bracelet Beast 7→8 commits exact costs and one grade, resets level/XP
+PASS Bracelet Beast 7→8 retains entire permanent equipment identity and progression
+PASS Bracelet Beast 7→8 runtime label and valid durable save
+PASS Bracelet Beast 7→8 never overwrites first compatible backup
+PASS Bracelet Beast Deity terminal and UI maximum
+PASS Bracelet Beast Deity boot roundtrip retains item
+PASS Bracelet Beast old runtime refuses incompatible higher grade without overwriting
+PASS Bracelet Exorcism 4→5 rejects level
+PASS Bracelet Exorcism 4→5 rejects lifetime floor
+PASS Bracelet Exorcism 4→5 rejects base Attack not refined
+PASS Bracelet Exorcism 4→5 rejects base specialty
+PASS Bracelet Exorcism 4→5 rejects gold
+PASS Bracelet Exorcism 4→5 rejects cores
+PASS Bracelet Exorcism 4→5 rejects running
+PASS Bracelet Exorcism 4→5 rejects pending identity
+PASS Bracelet Exorcism 4→5 rejects invalid prior trait
+PASS Bracelet Exorcism 4→5 rejects missing ledger
+PASS Bracelet Exorcism 4→5 rejects ability above rank V
+PASS Bracelet Exorcism 4→5 UI shows real next rarity and required floor
+PASS Bracelet Exorcism 4→5 old trait action cannot advance or reroll
+PASS Bracelet Exorcism 4→5 commits exact costs and one grade, resets level/XP
+PASS Bracelet Exorcism 4→5 retains entire permanent equipment identity and progression
+PASS Bracelet Exorcism 4→5 runtime label and valid durable save
+PASS Bracelet Exorcism 4→5 first backup is compatible, paused, unspent
+PASS Bracelet Exorcism 5→6 rejects level
+PASS Bracelet Exorcism 5→6 rejects lifetime floor
+PASS Bracelet Exorcism 5→6 rejects base Attack not refined
+PASS Bracelet Exorcism 5→6 rejects base specialty
+PASS Bracelet Exorcism 5→6 rejects gold
+PASS Bracelet Exorcism 5→6 rejects cores
+PASS Bracelet Exorcism 5→6 rejects running
+PASS Bracelet Exorcism 5→6 rejects pending identity
+PASS Bracelet Exorcism 5→6 rejects invalid prior trait
+PASS Bracelet Exorcism 5→6 rejects missing ledger
+PASS Bracelet Exorcism 5→6 rejects ability above rank V
+PASS Bracelet Exorcism 5→6 UI shows real next rarity and required floor
+PASS Bracelet Exorcism 5→6 old trait action cannot advance or reroll
+PASS Bracelet Exorcism 5→6 commits exact costs and one grade, resets level/XP
+PASS Bracelet Exorcism 5→6 retains entire permanent equipment identity and progression
+PASS Bracelet Exorcism 5→6 runtime label and valid durable save
+PASS Bracelet Exorcism 5→6 never overwrites first compatible backup
+PASS Bracelet Exorcism 6→7 rejects level
+PASS Bracelet Exorcism 6→7 rejects lifetime floor
+PASS Bracelet Exorcism 6→7 rejects base Attack not refined
+PASS Bracelet Exorcism 6→7 rejects base specialty
+PASS Bracelet Exorcism 6→7 rejects gold
+PASS Bracelet Exorcism 6→7 rejects cores
+PASS Bracelet Exorcism 6→7 rejects running
+PASS Bracelet Exorcism 6→7 rejects pending identity
+PASS Bracelet Exorcism 6→7 rejects invalid prior trait
+PASS Bracelet Exorcism 6→7 rejects missing ledger
+PASS Bracelet Exorcism 6→7 rejects ability above rank V
+PASS Bracelet Exorcism 6→7 UI shows real next rarity and required floor
+PASS Bracelet Exorcism 6→7 old trait action cannot advance or reroll
+PASS Bracelet Exorcism 6→7 commits exact costs and one grade, resets level/XP
+PASS Bracelet Exorcism 6→7 retains entire permanent equipment identity and progression
+PASS Bracelet Exorcism 6→7 runtime label and valid durable save
+PASS Bracelet Exorcism 6→7 never overwrites first compatible backup
+PASS Bracelet Exorcism 7→8 rejects level
+PASS Bracelet Exorcism 7→8 rejects lifetime floor
+PASS Bracelet Exorcism 7→8 rejects base Attack not refined
+PASS Bracelet Exorcism 7→8 rejects base specialty
+PASS Bracelet Exorcism 7→8 rejects gold
+PASS Bracelet Exorcism 7→8 rejects cores
+PASS Bracelet Exorcism 7→8 rejects running
+PASS Bracelet Exorcism 7→8 rejects pending identity
+PASS Bracelet Exorcism 7→8 rejects invalid prior trait
+PASS Bracelet Exorcism 7→8 rejects missing ledger
+PASS Bracelet Exorcism 7→8 rejects ability above rank V
+PASS Bracelet Exorcism 7→8 UI shows real next rarity and required floor
+PASS Bracelet Exorcism 7→8 old trait action cannot advance or reroll
+PASS Bracelet Exorcism 7→8 commits exact costs and one grade, resets level/XP
+PASS Bracelet Exorcism 7→8 retains entire permanent equipment identity and progression
+PASS Bracelet Exorcism 7→8 runtime label and valid durable save
+PASS Bracelet Exorcism 7→8 never overwrites first compatible backup
+PASS Bracelet Exorcism Deity terminal and UI maximum
+PASS Bracelet Exorcism Deity boot roundtrip retains item
+PASS Bracelet Exorcism old runtime refuses incompatible higher grade without overwriting
+PASS Every one of 36 advanced forms observed via actual four promotions across nine paths
+PASS First expansion backup write failure rolls back all weapon state and durable data
+PASS Primary write failure after compatible backup leaves current grade and funds unchanged
+PASS Retry after storage recovery promotes successfully
+PASS Compatible backup export contains exact preserved data
+PASS Actual advanced import over compatible local account backs up and pauses
+PASS Advanced import backup failure preserves current durable account
+PASS Stale rarity promotion denied before backup write
+PASS missing natural ledger boot recovery preserves raw bytes
+PASS missing natural ledger import rejected without overwrite or backup
+PASS natural above base boot recovery preserves raw bytes
+PASS natural above base import rejected without overwrite or backup
+PASS missing trait boot recovery preserves raw bytes
+PASS missing trait import rejected without overwrite or backup
+PASS invalid trait boot recovery preserves raw bytes
+PASS invalid trait import rejected without overwrite or backup
+PASS invalid weapon ability rank boot recovery preserves raw bytes
+PASS invalid weapon ability rank import rejected without overwrite or backup
+PASS excess active abilities boot recovery preserves raw bytes
+PASS excess active abilities import rejected without overwrite or backup
+PASS invalid fusion progress boot recovery preserves raw bytes
+PASS invalid fusion progress import rejected without overwrite or backup
+PASS unknown identity boot recovery preserves raw bytes
+PASS unknown identity import rejected without overwrite or backup
+PASS pending identity boot recovery preserves raw bytes
+PASS pending identity import rejected without overwrite or backup
+PASS beyond Deity boot recovery preserves raw bytes
+PASS beyond Deity import rejected without overwrite or backup
+PASS level above grade cap boot recovery preserves raw bytes
+PASS level above grade cap import rejected without overwrite or backup
+PASS armor above Unique boot recovery preserves raw bytes
+PASS armor above Unique import rejected without overwrite or backup
+PASS old root with new rarity boot recovery preserves raw bytes
+PASS old root with new rarity import rejected without overwrite or backup
+PASS invalid advanced crystal category boot recovery preserves raw bytes
+PASS invalid advanced crystal category import rejected without overwrite or backup
+PASS invalid advanced crystal rank boot recovery preserves raw bytes
+PASS invalid advanced crystal rank import rejected without overwrite or backup
+PASS Actual Ethereal spectrumization produces valid 55% base-stat crystal
+PASS Advanced crystal roundtrip retains donor grade, stats and abilities
+PASS Actual advanced automated farm 10min direct/offline exact state parity
+PASS Advanced offline rewards cannot replay
+PASS Advanced promotion invalidates equipped automation build epoch but preserves spent retry budget
+Summary: 774 passed, 0 failed.
