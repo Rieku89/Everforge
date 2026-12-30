@@ -1,0 +1,602 @@
+PASS Runtime is exact verified Phase 02D source
+PASS Atlas exact original repository blob
+PASS Nine preserved rarity indices
+PASS 75 unique stable concept IDs
+PASS Three roots, nine 8-node lineages
+PASS 39 implemented-grade and 36 future-only nodes
+PASS Presentation map has exactly implemented-grade IDs
+PASS weapon.sword.base.g00 stable ID/parent/grade
+PASS weapon.hammer.base.g00 stable ID/parent/grade
+PASS weapon.bracelet.base.g00 stable ID/parent/grade
+PASS weapon.sword.smash.g01 stable ID/parent/grade
+PASS weapon.sword.smash.g02 stable ID/parent/grade
+PASS weapon.sword.smash.g03 stable ID/parent/grade
+PASS weapon.sword.smash.g04 stable ID/parent/grade
+PASS weapon.sword.smash.g05 stable ID/parent/grade
+PASS weapon.sword.smash.g06 stable ID/parent/grade
+PASS weapon.sword.smash.g07 stable ID/parent/grade
+PASS weapon.sword.smash.g08 stable ID/parent/grade
+PASS weapon.sword.beast.g01 stable ID/parent/grade
+PASS weapon.sword.beast.g02 stable ID/parent/grade
+PASS weapon.sword.beast.g03 stable ID/parent/grade
+PASS weapon.sword.beast.g04 stable ID/parent/grade
+PASS weapon.sword.beast.g05 stable ID/parent/grade
+PASS weapon.sword.beast.g06 stable ID/parent/grade
+PASS weapon.sword.beast.g07 stable ID/parent/grade
+PASS weapon.sword.beast.g08 stable ID/parent/grade
+PASS weapon.sword.exorcism.g01 stable ID/parent/grade
+PASS weapon.sword.exorcism.g02 stable ID/parent/grade
+PASS weapon.sword.exorcism.g03 stable ID/parent/grade
+PASS weapon.sword.exorcism.g04 stable ID/parent/grade
+PASS weapon.sword.exorcism.g05 stable ID/parent/grade
+PASS weapon.sword.exorcism.g06 stable ID/parent/grade
+PASS weapon.sword.exorcism.g07 stable ID/parent/grade
+PASS weapon.sword.exorcism.g08 stable ID/parent/grade
+PASS weapon.hammer.smash.g01 stable ID/parent/grade
+PASS weapon.hammer.smash.g02 stable ID/parent/grade
+PASS weapon.hammer.smash.g03 stable ID/parent/grade
+PASS weapon.hammer.smash.g04 stable ID/parent/grade
+PASS weapon.hammer.smash.g05 stable ID/parent/grade
+PASS weapon.hammer.smash.g06 stable ID/parent/grade
+PASS weapon.hammer.smash.g07 stable ID/parent/grade
+PASS weapon.hammer.smash.g08 stable ID/parent/grade
+PASS weapon.hammer.beast.g01 stable ID/parent/grade
+PASS weapon.hammer.beast.g02 stable ID/parent/grade
+PASS weapon.hammer.beast.g03 stable ID/parent/grade
+PASS weapon.hammer.beast.g04 stable ID/parent/grade
+PASS weapon.hammer.beast.g05 stable ID/parent/grade
+PASS weapon.hammer.beast.g06 stable ID/parent/grade
+PASS weapon.hammer.beast.g07 stable ID/parent/grade
+PASS weapon.hammer.beast.g08 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g01 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g02 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g03 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g04 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g05 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g06 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g07 stable ID/parent/grade
+PASS weapon.hammer.exorcism.g08 stable ID/parent/grade
+PASS weapon.bracelet.smash.g01 stable ID/parent/grade
+PASS weapon.bracelet.smash.g02 stable ID/parent/grade
+PASS weapon.bracelet.smash.g03 stable ID/parent/grade
+PASS weapon.bracelet.smash.g04 stable ID/parent/grade
+PASS weapon.bracelet.smash.g05 stable ID/parent/grade
+PASS weapon.bracelet.smash.g06 stable ID/parent/grade
+PASS weapon.bracelet.smash.g07 stable ID/parent/grade
+PASS weapon.bracelet.smash.g08 stable ID/parent/grade
+PASS weapon.bracelet.beast.g01 stable ID/parent/grade
+PASS weapon.bracelet.beast.g02 stable ID/parent/grade
+PASS weapon.bracelet.beast.g03 stable ID/parent/grade
+PASS weapon.bracelet.beast.g04 stable ID/parent/grade
+PASS weapon.bracelet.beast.g05 stable ID/parent/grade
+PASS weapon.bracelet.beast.g06 stable ID/parent/grade
+PASS weapon.bracelet.beast.g07 stable ID/parent/grade
+PASS weapon.bracelet.beast.g08 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g01 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g02 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g03 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g04 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g05 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g06 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g07 stable ID/parent/grade
+PASS weapon.bracelet.exorcism.g08 stable ID/parent/grade
+PASS Sword family stats and lineage order match atlas
+PASS Sword fresh Common root matches atlas
+PASS Sword merchant sells Common for 100 gold
+PASS Hammer family stats and lineage order match atlas
+PASS Hammer fresh Common root matches atlas
+PASS Hammer merchant sells Common for 100 gold
+PASS Bracelet family stats and lineage order match atlas
+PASS Bracelet fresh Common root matches atlas
+PASS Bracelet merchant sells Common for 100 gold
+PASS Common current caps, XP, SP, natural Attack, donor yield
+PASS Common mastery threshold uses level cap
+PASS Common damage scaling and family base intervals
+PASS Uncommon current caps, XP, SP, natural Attack, donor yield
+PASS Uncommon mastery threshold uses level cap
+PASS Uncommon damage scaling and family base intervals
+PASS Rare current caps, XP, SP, natural Attack, donor yield
+PASS Rare mastery threshold uses level cap
+PASS Rare damage scaling and family base intervals
+PASS Superior current caps, XP, SP, natural Attack, donor yield
+PASS Superior mastery threshold uses level cap
+PASS Superior damage scaling and family base intervals
+PASS Unique current caps, XP, SP, natural Attack, donor yield
+PASS Unique mastery threshold uses level cap
+PASS Unique damage scaling and family base intervals
+PASS Sword Smash Common→Uncommon rejects minimum level
+PASS Sword Smash Common→Uncommon rejects gold
+PASS Sword Smash Common→Uncommon rejects cores
+PASS Sword Smash Common→Uncommon rejects combat running
+PASS Sword Smash Common→Uncommon rejects specialization base stat
+PASS Sword Smash Common→Uncommon actual evolution and exact costs
+PASS Sword Smash Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Smash Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.smash.g01","name":"Ironblade","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Sword Smash Uncommon→Rare rejects minimum level
+PASS Sword Smash Uncommon→Rare rejects gold
+PASS Sword Smash Uncommon→Rare rejects cores
+PASS Sword Smash Uncommon→Rare rejects combat running
+PASS Sword Smash Uncommon→Rare rejects identity missing
+PASS Sword Smash Uncommon→Rare actual evolution and exact costs
+PASS Sword Smash Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Smash Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.smash.g02","name":"Greater Ironblade","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":1}
+PASS Sword Smash Rare→Superior rejects minimum level
+PASS Sword Smash Rare→Superior rejects gold
+PASS Sword Smash Rare→Superior rejects cores
+PASS Sword Smash Rare→Superior rejects combat running
+PASS Sword Smash Rare→Superior rejects base Attack, refined points excluded
+PASS Sword Smash Rare→Superior rejects specialization base stat
+PASS Sword Smash Rare→Superior rejects prior trait missing
+PASS Sword Smash Rare→Superior actual evolution and exact costs
+PASS Sword Smash Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Smash Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.smash.g03","name":"Greater Ironblade","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":2}
+PASS Sword Smash Superior→Unique rejects minimum level
+PASS Sword Smash Superior→Unique rejects gold
+PASS Sword Smash Superior→Unique rejects cores
+PASS Sword Smash Superior→Unique rejects combat running
+PASS Sword Smash Superior→Unique rejects lifetime floor
+PASS Sword Smash Superior→Unique rejects specialization base stat
+PASS Sword Smash Superior→Unique rejects prior trait missing
+PASS Sword Smash Superior→Unique actual evolution and exact costs
+PASS Sword Smash Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Smash Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.smash.g04","name":"Greater Ironblade","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":0}
+PASS Sword Smash Unique blocks further evolution
+PASS Sword Smash grade5 save rejected by current schema
+PASS Sword Beast Common→Uncommon rejects minimum level
+PASS Sword Beast Common→Uncommon rejects gold
+PASS Sword Beast Common→Uncommon rejects cores
+PASS Sword Beast Common→Uncommon rejects combat running
+PASS Sword Beast Common→Uncommon rejects specialization base stat
+PASS Sword Beast Common→Uncommon actual evolution and exact costs
+PASS Sword Beast Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Beast Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.beast.g01","name":"Fangblade","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Sword Beast Uncommon→Rare rejects minimum level
+PASS Sword Beast Uncommon→Rare rejects gold
+PASS Sword Beast Uncommon→Rare rejects cores
+PASS Sword Beast Uncommon→Rare rejects combat running
+PASS Sword Beast Uncommon→Rare rejects identity missing
+PASS Sword Beast Uncommon→Rare actual evolution and exact costs
+PASS Sword Beast Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Beast Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.beast.g02","name":"Greater Fangblade","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":2}
+PASS Sword Beast Rare→Superior rejects minimum level
+PASS Sword Beast Rare→Superior rejects gold
+PASS Sword Beast Rare→Superior rejects cores
+PASS Sword Beast Rare→Superior rejects combat running
+PASS Sword Beast Rare→Superior rejects base Attack, refined points excluded
+PASS Sword Beast Rare→Superior rejects specialization base stat
+PASS Sword Beast Rare→Superior rejects prior trait missing
+PASS Sword Beast Rare→Superior actual evolution and exact costs
+PASS Sword Beast Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Beast Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.beast.g03","name":"Greater Fangblade","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":0}
+PASS Sword Beast Superior→Unique rejects minimum level
+PASS Sword Beast Superior→Unique rejects gold
+PASS Sword Beast Superior→Unique rejects cores
+PASS Sword Beast Superior→Unique rejects combat running
+PASS Sword Beast Superior→Unique rejects lifetime floor
+PASS Sword Beast Superior→Unique rejects specialization base stat
+PASS Sword Beast Superior→Unique rejects prior trait missing
+PASS Sword Beast Superior→Unique actual evolution and exact costs
+PASS Sword Beast Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Beast Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.beast.g04","name":"Greater Fangblade","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":1}
+PASS Sword Beast Unique blocks further evolution
+PASS Sword Beast grade5 save rejected by current schema
+PASS Sword Exorcism Common→Uncommon rejects minimum level
+PASS Sword Exorcism Common→Uncommon rejects gold
+PASS Sword Exorcism Common→Uncommon rejects cores
+PASS Sword Exorcism Common→Uncommon rejects combat running
+PASS Sword Exorcism Common→Uncommon rejects specialization base stat
+PASS Sword Exorcism Common→Uncommon actual evolution and exact costs
+PASS Sword Exorcism Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Exorcism Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.exorcism.g01","name":"Spiritblade","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Sword Exorcism Uncommon→Rare rejects minimum level
+PASS Sword Exorcism Uncommon→Rare rejects gold
+PASS Sword Exorcism Uncommon→Rare rejects cores
+PASS Sword Exorcism Uncommon→Rare rejects combat running
+PASS Sword Exorcism Uncommon→Rare rejects identity missing
+PASS Sword Exorcism Uncommon→Rare actual evolution and exact costs
+PASS Sword Exorcism Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Exorcism Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.exorcism.g02","name":"Greater Spiritblade","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":0}
+PASS Sword Exorcism Rare→Superior rejects minimum level
+PASS Sword Exorcism Rare→Superior rejects gold
+PASS Sword Exorcism Rare→Superior rejects cores
+PASS Sword Exorcism Rare→Superior rejects combat running
+PASS Sword Exorcism Rare→Superior rejects base Attack, refined points excluded
+PASS Sword Exorcism Rare→Superior rejects specialization base stat
+PASS Sword Exorcism Rare→Superior rejects prior trait missing
+PASS Sword Exorcism Rare→Superior actual evolution and exact costs
+PASS Sword Exorcism Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Exorcism Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.exorcism.g03","name":"Greater Spiritblade","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":1}
+PASS Sword Exorcism Superior→Unique rejects minimum level
+PASS Sword Exorcism Superior→Unique rejects gold
+PASS Sword Exorcism Superior→Unique rejects cores
+PASS Sword Exorcism Superior→Unique rejects combat running
+PASS Sword Exorcism Superior→Unique rejects lifetime floor
+PASS Sword Exorcism Superior→Unique rejects specialization base stat
+PASS Sword Exorcism Superior→Unique rejects prior trait missing
+PASS Sword Exorcism Superior→Unique actual evolution and exact costs
+PASS Sword Exorcism Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Sword Exorcism Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.sword.exorcism.g04","name":"Greater Spiritblade","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":2}
+PASS Sword Exorcism Unique blocks further evolution
+PASS Sword Exorcism grade5 save rejected by current schema
+PASS Hammer Smash Common→Uncommon rejects minimum level
+PASS Hammer Smash Common→Uncommon rejects gold
+PASS Hammer Smash Common→Uncommon rejects cores
+PASS Hammer Smash Common→Uncommon rejects combat running
+PASS Hammer Smash Common→Uncommon rejects specialization base stat
+PASS Hammer Smash Common→Uncommon actual evolution and exact costs
+PASS Hammer Smash Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Smash Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.smash.g01","name":"Ironbreaker","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Hammer Smash Uncommon→Rare rejects minimum level
+PASS Hammer Smash Uncommon→Rare rejects gold
+PASS Hammer Smash Uncommon→Rare rejects cores
+PASS Hammer Smash Uncommon→Rare rejects combat running
+PASS Hammer Smash Uncommon→Rare rejects identity missing
+PASS Hammer Smash Uncommon→Rare actual evolution and exact costs
+PASS Hammer Smash Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Smash Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.smash.g02","name":"Greater Ironbreaker","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":1}
+PASS Hammer Smash Rare→Superior rejects minimum level
+PASS Hammer Smash Rare→Superior rejects gold
+PASS Hammer Smash Rare→Superior rejects cores
+PASS Hammer Smash Rare→Superior rejects combat running
+PASS Hammer Smash Rare→Superior rejects base Attack, refined points excluded
+PASS Hammer Smash Rare→Superior rejects specialization base stat
+PASS Hammer Smash Rare→Superior rejects prior trait missing
+PASS Hammer Smash Rare→Superior actual evolution and exact costs
+PASS Hammer Smash Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Smash Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.smash.g03","name":"Greater Ironbreaker","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":2}
+PASS Hammer Smash Superior→Unique rejects minimum level
+PASS Hammer Smash Superior→Unique rejects gold
+PASS Hammer Smash Superior→Unique rejects cores
+PASS Hammer Smash Superior→Unique rejects combat running
+PASS Hammer Smash Superior→Unique rejects lifetime floor
+PASS Hammer Smash Superior→Unique rejects specialization base stat
+PASS Hammer Smash Superior→Unique rejects prior trait missing
+PASS Hammer Smash Superior→Unique actual evolution and exact costs
+PASS Hammer Smash Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Smash Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.smash.g04","name":"Greater Ironbreaker","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":0}
+PASS Hammer Smash Unique blocks further evolution
+PASS Hammer Smash grade5 save rejected by current schema
+PASS Hammer Beast Common→Uncommon rejects minimum level
+PASS Hammer Beast Common→Uncommon rejects gold
+PASS Hammer Beast Common→Uncommon rejects cores
+PASS Hammer Beast Common→Uncommon rejects combat running
+PASS Hammer Beast Common→Uncommon rejects specialization base stat
+PASS Hammer Beast Common→Uncommon actual evolution and exact costs
+PASS Hammer Beast Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Beast Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.beast.g01","name":"Bonecrusher","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Hammer Beast Uncommon→Rare rejects minimum level
+PASS Hammer Beast Uncommon→Rare rejects gold
+PASS Hammer Beast Uncommon→Rare rejects cores
+PASS Hammer Beast Uncommon→Rare rejects combat running
+PASS Hammer Beast Uncommon→Rare rejects identity missing
+PASS Hammer Beast Uncommon→Rare actual evolution and exact costs
+PASS Hammer Beast Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Beast Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.beast.g02","name":"Greater Bonecrusher","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":2}
+PASS Hammer Beast Rare→Superior rejects minimum level
+PASS Hammer Beast Rare→Superior rejects gold
+PASS Hammer Beast Rare→Superior rejects cores
+PASS Hammer Beast Rare→Superior rejects combat running
+PASS Hammer Beast Rare→Superior rejects base Attack, refined points excluded
+PASS Hammer Beast Rare→Superior rejects specialization base stat
+PASS Hammer Beast Rare→Superior rejects prior trait missing
+PASS Hammer Beast Rare→Superior actual evolution and exact costs
+PASS Hammer Beast Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Beast Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.beast.g03","name":"Greater Bonecrusher","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":0}
+PASS Hammer Beast Superior→Unique rejects minimum level
+PASS Hammer Beast Superior→Unique rejects gold
+PASS Hammer Beast Superior→Unique rejects cores
+PASS Hammer Beast Superior→Unique rejects combat running
+PASS Hammer Beast Superior→Unique rejects lifetime floor
+PASS Hammer Beast Superior→Unique rejects specialization base stat
+PASS Hammer Beast Superior→Unique rejects prior trait missing
+PASS Hammer Beast Superior→Unique actual evolution and exact costs
+PASS Hammer Beast Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Beast Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.beast.g04","name":"Greater Bonecrusher","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":1}
+PASS Hammer Beast Unique blocks further evolution
+PASS Hammer Beast grade5 save rejected by current schema
+PASS Hammer Exorcism Common→Uncommon rejects minimum level
+PASS Hammer Exorcism Common→Uncommon rejects gold
+PASS Hammer Exorcism Common→Uncommon rejects cores
+PASS Hammer Exorcism Common→Uncommon rejects combat running
+PASS Hammer Exorcism Common→Uncommon rejects specialization base stat
+PASS Hammer Exorcism Common→Uncommon actual evolution and exact costs
+PASS Hammer Exorcism Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Exorcism Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.exorcism.g01","name":"Soulbreaker","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Hammer Exorcism Uncommon→Rare rejects minimum level
+PASS Hammer Exorcism Uncommon→Rare rejects gold
+PASS Hammer Exorcism Uncommon→Rare rejects cores
+PASS Hammer Exorcism Uncommon→Rare rejects combat running
+PASS Hammer Exorcism Uncommon→Rare rejects identity missing
+PASS Hammer Exorcism Uncommon→Rare actual evolution and exact costs
+PASS Hammer Exorcism Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Exorcism Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.exorcism.g02","name":"Greater Soulbreaker","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":0}
+PASS Hammer Exorcism Rare→Superior rejects minimum level
+PASS Hammer Exorcism Rare→Superior rejects gold
+PASS Hammer Exorcism Rare→Superior rejects cores
+PASS Hammer Exorcism Rare→Superior rejects combat running
+PASS Hammer Exorcism Rare→Superior rejects base Attack, refined points excluded
+PASS Hammer Exorcism Rare→Superior rejects specialization base stat
+PASS Hammer Exorcism Rare→Superior rejects prior trait missing
+PASS Hammer Exorcism Rare→Superior actual evolution and exact costs
+PASS Hammer Exorcism Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Exorcism Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.exorcism.g03","name":"Greater Soulbreaker","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":1}
+PASS Hammer Exorcism Superior→Unique rejects minimum level
+PASS Hammer Exorcism Superior→Unique rejects gold
+PASS Hammer Exorcism Superior→Unique rejects cores
+PASS Hammer Exorcism Superior→Unique rejects combat running
+PASS Hammer Exorcism Superior→Unique rejects lifetime floor
+PASS Hammer Exorcism Superior→Unique rejects specialization base stat
+PASS Hammer Exorcism Superior→Unique rejects prior trait missing
+PASS Hammer Exorcism Superior→Unique actual evolution and exact costs
+PASS Hammer Exorcism Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Hammer Exorcism Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.hammer.exorcism.g04","name":"Greater Soulbreaker","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":2}
+PASS Hammer Exorcism Unique blocks further evolution
+PASS Hammer Exorcism grade5 save rejected by current schema
+PASS Bracelet Smash Common→Uncommon rejects minimum level
+PASS Bracelet Smash Common→Uncommon rejects gold
+PASS Bracelet Smash Common→Uncommon rejects cores
+PASS Bracelet Smash Common→Uncommon rejects combat running
+PASS Bracelet Smash Common→Uncommon rejects specialization base stat
+PASS Bracelet Smash Common→Uncommon actual evolution and exact costs
+PASS Bracelet Smash Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Smash Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.smash.g01","name":"Ruin Bracelet","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Bracelet Smash Uncommon→Rare rejects minimum level
+PASS Bracelet Smash Uncommon→Rare rejects gold
+PASS Bracelet Smash Uncommon→Rare rejects cores
+PASS Bracelet Smash Uncommon→Rare rejects combat running
+PASS Bracelet Smash Uncommon→Rare rejects identity missing
+PASS Bracelet Smash Uncommon→Rare actual evolution and exact costs
+PASS Bracelet Smash Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Smash Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.smash.g02","name":"Greater Ruin Bracelet","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":1}
+PASS Bracelet Smash Rare→Superior rejects minimum level
+PASS Bracelet Smash Rare→Superior rejects gold
+PASS Bracelet Smash Rare→Superior rejects cores
+PASS Bracelet Smash Rare→Superior rejects combat running
+PASS Bracelet Smash Rare→Superior rejects base Attack, refined points excluded
+PASS Bracelet Smash Rare→Superior rejects specialization base stat
+PASS Bracelet Smash Rare→Superior rejects prior trait missing
+PASS Bracelet Smash Rare→Superior actual evolution and exact costs
+PASS Bracelet Smash Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Smash Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.smash.g03","name":"Greater Ruin Bracelet","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":2}
+PASS Bracelet Smash Superior→Unique rejects minimum level
+PASS Bracelet Smash Superior→Unique rejects gold
+PASS Bracelet Smash Superior→Unique rejects cores
+PASS Bracelet Smash Superior→Unique rejects combat running
+PASS Bracelet Smash Superior→Unique rejects lifetime floor
+PASS Bracelet Smash Superior→Unique rejects specialization base stat
+PASS Bracelet Smash Superior→Unique rejects prior trait missing
+PASS Bracelet Smash Superior→Unique actual evolution and exact costs
+PASS Bracelet Smash Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Smash Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.smash.g04","name":"Greater Ruin Bracelet","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":0}
+PASS Bracelet Smash Unique blocks further evolution
+PASS Bracelet Smash grade5 save rejected by current schema
+PASS Bracelet Beast Common→Uncommon rejects minimum level
+PASS Bracelet Beast Common→Uncommon rejects gold
+PASS Bracelet Beast Common→Uncommon rejects cores
+PASS Bracelet Beast Common→Uncommon rejects combat running
+PASS Bracelet Beast Common→Uncommon rejects specialization base stat
+PASS Bracelet Beast Common→Uncommon actual evolution and exact costs
+PASS Bracelet Beast Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Beast Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.beast.g01","name":"Wild Bangle","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Bracelet Beast Uncommon→Rare rejects minimum level
+PASS Bracelet Beast Uncommon→Rare rejects gold
+PASS Bracelet Beast Uncommon→Rare rejects cores
+PASS Bracelet Beast Uncommon→Rare rejects combat running
+PASS Bracelet Beast Uncommon→Rare rejects identity missing
+PASS Bracelet Beast Uncommon→Rare actual evolution and exact costs
+PASS Bracelet Beast Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Beast Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.beast.g02","name":"Greater Wild Bangle","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":2}
+PASS Bracelet Beast Rare→Superior rejects minimum level
+PASS Bracelet Beast Rare→Superior rejects gold
+PASS Bracelet Beast Rare→Superior rejects cores
+PASS Bracelet Beast Rare→Superior rejects combat running
+PASS Bracelet Beast Rare→Superior rejects base Attack, refined points excluded
+PASS Bracelet Beast Rare→Superior rejects specialization base stat
+PASS Bracelet Beast Rare→Superior rejects prior trait missing
+PASS Bracelet Beast Rare→Superior actual evolution and exact costs
+PASS Bracelet Beast Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Beast Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.beast.g03","name":"Greater Wild Bangle","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":0}
+PASS Bracelet Beast Superior→Unique rejects minimum level
+PASS Bracelet Beast Superior→Unique rejects gold
+PASS Bracelet Beast Superior→Unique rejects cores
+PASS Bracelet Beast Superior→Unique rejects combat running
+PASS Bracelet Beast Superior→Unique rejects lifetime floor
+PASS Bracelet Beast Superior→Unique rejects specialization base stat
+PASS Bracelet Beast Superior→Unique rejects prior trait missing
+PASS Bracelet Beast Superior→Unique actual evolution and exact costs
+PASS Bracelet Beast Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Beast Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.beast.g04","name":"Greater Wild Bangle","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":1}
+PASS Bracelet Beast Unique blocks further evolution
+PASS Bracelet Beast grade5 save rejected by current schema
+PASS Bracelet Exorcism Common→Uncommon rejects minimum level
+PASS Bracelet Exorcism Common→Uncommon rejects gold
+PASS Bracelet Exorcism Common→Uncommon rejects cores
+PASS Bracelet Exorcism Common→Uncommon rejects combat running
+PASS Bracelet Exorcism Common→Uncommon rejects specialization base stat
+PASS Bracelet Exorcism Common→Uncommon actual evolution and exact costs
+PASS Bracelet Exorcism Common→Uncommon preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Exorcism Common→Uncommon selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.exorcism.g01","name":"Spirit Bangle","level":5,"gold":250,"cores":1,"sp_left":11,"spec":12,"attack":5,"trait":null}
+PASS Bracelet Exorcism Uncommon→Rare rejects minimum level
+PASS Bracelet Exorcism Uncommon→Rare rejects gold
+PASS Bracelet Exorcism Uncommon→Rare rejects cores
+PASS Bracelet Exorcism Uncommon→Rare rejects combat running
+PASS Bracelet Exorcism Uncommon→Rare rejects identity missing
+PASS Bracelet Exorcism Uncommon→Rare actual evolution and exact costs
+PASS Bracelet Exorcism Uncommon→Rare preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Exorcism Uncommon→Rare selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.exorcism.g02","name":"Greater Spirit Bangle","level":8,"gold":750,"cores":1,"sp_left":43,"spec":12,"attack":13,"trait":0}
+PASS Bracelet Exorcism Rare→Superior rejects minimum level
+PASS Bracelet Exorcism Rare→Superior rejects gold
+PASS Bracelet Exorcism Rare→Superior rejects cores
+PASS Bracelet Exorcism Rare→Superior rejects combat running
+PASS Bracelet Exorcism Rare→Superior rejects base Attack, refined points excluded
+PASS Bracelet Exorcism Rare→Superior rejects specialization base stat
+PASS Bracelet Exorcism Rare→Superior rejects prior trait missing
+PASS Bracelet Exorcism Rare→Superior actual evolution and exact costs
+PASS Bracelet Exorcism Rare→Superior preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Exorcism Rare→Superior selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.exorcism.g03","name":"Greater Spirit Bangle","level":15,"gold":1500,"cores":2,"sp_left":71,"spec":60,"attack":90,"trait":1}
+PASS Bracelet Exorcism Superior→Unique rejects minimum level
+PASS Bracelet Exorcism Superior→Unique rejects gold
+PASS Bracelet Exorcism Superior→Unique rejects cores
+PASS Bracelet Exorcism Superior→Unique rejects combat running
+PASS Bracelet Exorcism Superior→Unique rejects lifetime floor
+PASS Bracelet Exorcism Superior→Unique rejects specialization base stat
+PASS Bracelet Exorcism Superior→Unique rejects prior trait missing
+PASS Bracelet Exorcism Superior→Unique actual evolution and exact costs
+PASS Bracelet Exorcism Superior→Unique preserves item stats, natural, SP, mastery, refinement, lock, legacy special, active ability and equipment order
+PASS Bracelet Exorcism Superior→Unique selected ability increments within cap; traits remain independent of identity
+EVOLUTION {"id":"weapon.bracelet.exorcism.g04","name":"Greater Spirit Bangle","level":20,"gold":5000,"cores":4,"sp_left":177,"spec":102,"attack":110,"trait":2}
+PASS Bracelet Exorcism Unique blocks further evolution
+PASS Bracelet Exorcism grade5 save rejected by current schema
+PASS All 39 playable forms observed from actual fresh/evolve paths
+PASS 21 distinct observed stored item names
+PASS weapon.sword.base.g00 read-only resolver active
+PASS weapon.hammer.base.g00 read-only resolver active
+PASS weapon.bracelet.base.g00 read-only resolver active
+PASS weapon.sword.smash.g01 read-only resolver active
+PASS weapon.sword.smash.g02 read-only resolver active
+PASS weapon.sword.smash.g03 read-only resolver active
+PASS weapon.sword.smash.g04 read-only resolver active
+PASS weapon.sword.smash.g05 read-only resolver future inactive
+PASS weapon.sword.smash.g06 read-only resolver future inactive
+PASS weapon.sword.smash.g07 read-only resolver future inactive
+PASS weapon.sword.smash.g08 read-only resolver future inactive
+PASS weapon.sword.beast.g01 read-only resolver active
+PASS weapon.sword.beast.g02 read-only resolver active
+PASS weapon.sword.beast.g03 read-only resolver active
+PASS weapon.sword.beast.g04 read-only resolver active
+PASS weapon.sword.beast.g05 read-only resolver future inactive
+PASS weapon.sword.beast.g06 read-only resolver future inactive
+PASS weapon.sword.beast.g07 read-only resolver future inactive
+PASS weapon.sword.beast.g08 read-only resolver future inactive
+PASS weapon.sword.exorcism.g01 read-only resolver active
+PASS weapon.sword.exorcism.g02 read-only resolver active
+PASS weapon.sword.exorcism.g03 read-only resolver active
+PASS weapon.sword.exorcism.g04 read-only resolver active
+PASS weapon.sword.exorcism.g05 read-only resolver future inactive
+PASS weapon.sword.exorcism.g06 read-only resolver future inactive
+PASS weapon.sword.exorcism.g07 read-only resolver future inactive
+PASS weapon.sword.exorcism.g08 read-only resolver future inactive
+PASS weapon.hammer.smash.g01 read-only resolver active
+PASS weapon.hammer.smash.g02 read-only resolver active
+PASS weapon.hammer.smash.g03 read-only resolver active
+PASS weapon.hammer.smash.g04 read-only resolver active
+PASS weapon.hammer.smash.g05 read-only resolver future inactive
+PASS weapon.hammer.smash.g06 read-only resolver future inactive
+PASS weapon.hammer.smash.g07 read-only resolver future inactive
+PASS weapon.hammer.smash.g08 read-only resolver future inactive
+PASS weapon.hammer.beast.g01 read-only resolver active
+PASS weapon.hammer.beast.g02 read-only resolver active
+PASS weapon.hammer.beast.g03 read-only resolver active
+PASS weapon.hammer.beast.g04 read-only resolver active
+PASS weapon.hammer.beast.g05 read-only resolver future inactive
+PASS weapon.hammer.beast.g06 read-only resolver future inactive
+PASS weapon.hammer.beast.g07 read-only resolver future inactive
+PASS weapon.hammer.beast.g08 read-only resolver future inactive
+PASS weapon.hammer.exorcism.g01 read-only resolver active
+PASS weapon.hammer.exorcism.g02 read-only resolver active
+PASS weapon.hammer.exorcism.g03 read-only resolver active
+PASS weapon.hammer.exorcism.g04 read-only resolver active
+PASS weapon.hammer.exorcism.g05 read-only resolver future inactive
+PASS weapon.hammer.exorcism.g06 read-only resolver future inactive
+PASS weapon.hammer.exorcism.g07 read-only resolver future inactive
+PASS weapon.hammer.exorcism.g08 read-only resolver future inactive
+PASS weapon.bracelet.smash.g01 read-only resolver active
+PASS weapon.bracelet.smash.g02 read-only resolver active
+PASS weapon.bracelet.smash.g03 read-only resolver active
+PASS weapon.bracelet.smash.g04 read-only resolver active
+PASS weapon.bracelet.smash.g05 read-only resolver future inactive
+PASS weapon.bracelet.smash.g06 read-only resolver future inactive
+PASS weapon.bracelet.smash.g07 read-only resolver future inactive
+PASS weapon.bracelet.smash.g08 read-only resolver future inactive
+PASS weapon.bracelet.beast.g01 read-only resolver active
+PASS weapon.bracelet.beast.g02 read-only resolver active
+PASS weapon.bracelet.beast.g03 read-only resolver active
+PASS weapon.bracelet.beast.g04 read-only resolver active
+PASS weapon.bracelet.beast.g05 read-only resolver future inactive
+PASS weapon.bracelet.beast.g06 read-only resolver future inactive
+PASS weapon.bracelet.beast.g07 read-only resolver future inactive
+PASS weapon.bracelet.beast.g08 read-only resolver future inactive
+PASS weapon.bracelet.exorcism.g01 read-only resolver active
+PASS weapon.bracelet.exorcism.g02 read-only resolver active
+PASS weapon.bracelet.exorcism.g03 read-only resolver active
+PASS weapon.bracelet.exorcism.g04 read-only resolver active
+PASS weapon.bracelet.exorcism.g05 read-only resolver future inactive
+PASS weapon.bracelet.exorcism.g06 read-only resolver future inactive
+PASS weapon.bracelet.exorcism.g07 read-only resolver future inactive
+PASS weapon.bracelet.exorcism.g08 read-only resolver future inactive
+PASS weapon.sword.smash.g01 exact historical name migration
+PASS weapon.sword.smash.g02 exact historical name migration
+PASS weapon.sword.smash.g03 exact historical name migration
+PASS weapon.sword.smash.g04 exact historical name migration
+PASS weapon.sword.beast.g01 exact historical name migration
+PASS weapon.sword.beast.g02 exact historical name migration
+PASS weapon.sword.beast.g03 exact historical name migration
+PASS weapon.sword.beast.g04 exact historical name migration
+PASS weapon.sword.exorcism.g01 exact historical name migration
+PASS weapon.sword.exorcism.g02 exact historical name migration
+PASS weapon.sword.exorcism.g03 exact historical name migration
+PASS weapon.sword.exorcism.g04 exact historical name migration
+PASS weapon.hammer.smash.g01 exact historical name migration
+PASS weapon.hammer.smash.g02 exact historical name migration
+PASS weapon.hammer.smash.g03 exact historical name migration
+PASS weapon.hammer.smash.g04 exact historical name migration
+PASS weapon.hammer.beast.g01 exact historical name migration
+PASS weapon.hammer.beast.g02 exact historical name migration
+PASS weapon.hammer.beast.g03 exact historical name migration
+PASS weapon.hammer.beast.g04 exact historical name migration
+PASS weapon.hammer.exorcism.g01 exact historical name migration
+PASS weapon.hammer.exorcism.g02 exact historical name migration
+PASS weapon.hammer.exorcism.g03 exact historical name migration
+PASS weapon.hammer.exorcism.g04 exact historical name migration
+PASS weapon.bracelet.smash.g01 exact historical name migration
+PASS weapon.bracelet.smash.g02 exact historical name migration
+PASS weapon.bracelet.smash.g03 exact historical name migration
+PASS weapon.bracelet.smash.g04 exact historical name migration
+PASS weapon.bracelet.beast.g01 exact historical name migration
+PASS weapon.bracelet.beast.g02 exact historical name migration
+PASS weapon.bracelet.beast.g03 exact historical name migration
+PASS weapon.bracelet.beast.g04 exact historical name migration
+PASS weapon.bracelet.exorcism.g01 exact historical name migration
+PASS weapon.bracelet.exorcism.g02 exact historical name migration
+PASS weapon.bracelet.exorcism.g03 exact historical name migration
+PASS weapon.bracelet.exorcism.g04 exact historical name migration
+PASS Unresolved legacy, pending identity, unknown family, invalid identity/grade and wrong category do not resolve
+PASS Unknown legacy name remains pending (no invented identity)
+OBSERVATION current legacy substring migration accepts cross-family name: {"cat":"weapon","family":"Hammer","grade":1,"name":"Ironblade","identity":"Smash"}
+OBSERVATION current legacy substring migration assigns first match: {"cat":"weapon","family":"Sword","grade":2,"name":"Ironblade Spiritblade","identity":"Smash"}
+Summary: 563 passed, 0 failed.
