@@ -1,0 +1,38 @@
+PASS original three starter families unchanged
+PASS hybrid unavailable until version3 opt-in
+PASS unreleased or invalid source blocked
+PASS pre-hybrid backup failure preserves version3 and all resources
+PASS primary failure rolls back version4 opt-in, price, discovery and purchase
+PASS first deliberate purchase v4, exact pre-hybrid backup and stable old gear
+PASS stale hybrid purchase intent rejected
+PASS Tier II entitlement and state still available in v4
+PASS subsequent hybrid purchase distinct physical ID and no backup overwrite
+PASS all proposed hybrid IDs unique, no original/T2 label collision
+PASS Lance path 0 starts neutral; base family role, no specialization yet
+PASS Lance path 0 all eight actual rarity transactions, permanent weights and identity
+PASS Lance path 0 version4 reload persists hybrid node/identity
+PASS Lance path 1 starts neutral; base family role, no specialization yet
+PASS Lance path 1 all eight actual rarity transactions, permanent weights and identity
+PASS Lance path 1 version4 reload persists hybrid node/identity
+PASS Lance path 2 starts neutral; base family role, no specialization yet
+PASS Lance path 2 all eight actual rarity transactions, permanent weights and identity
+PASS Lance path 2 version4 reload persists hybrid node/identity
+PASS ordinary gate cannot be bypassed by one overinvested discipline
+PASS hybrid evolution failed write leaves grade, stats, identity and resources untouched
+PASS correct split commits with grade-specific fixed budget
+PASS pure specialist 100%, hybrid 65/35, multi-class matched power never exceeds 1
+PASS weighted innate matchup is independent of identity and bounded by source families
+PASS grade trait matching bonuses scaled per target; no second full trait award
+PASS v3 with hybrid fails closed
+PASS unknown identity fails closed
+PASS missing discovery fails closed
+PASS unknown hybrid node fails closed
+PASS fake tier II hybrid fails closed
+PASS unbounded stat fails closed
+PASS unknown family fails closed
+PASS actual markup contains hybrid merchant purchase and grade controls
+PASS Lance actual combat online/offline seeded parity
+PASS Lance hybrid ordinary donor extraction remains tier1 compatible, no inherited special bonus
+PASS hybrid can be adjacent lower-tier ancestral donor without inheriting hybrid discipline
+PASS prestige retains hybrid and tier discovery even after donor consumption
+HYBRID 37 passed, 0 failed
