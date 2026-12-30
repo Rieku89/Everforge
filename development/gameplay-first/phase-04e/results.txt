@@ -1,0 +1,59 @@
+PASS fresh v2, no Tier II state
+PASS cannot activate before floor 80
+PASS verified backup required before opt-in
+PASS primary failure leaves v2 untouched
+PASS paused opt-in preserves exact backup and gear IDs
+PASS opting in again cannot overwrite backup
+PASS 39 Tier II unique nodes, 75 Tier I nodes unchanged
+PASS no pre-F100 reconstruction
+PASS first entitlement only once
+PASS forge primary failure rolls back all fee/components and entitlement
+PASS reconstruct consumes exactly matching data, unique ID and no auto-equip
+PASS cannot replay entitlement
+PASS v3 reload preserves discovered forms and entitlement
+PASS v2 with incompatible state fails closed
+PASS unknown component fails closed
+PASS negative stock fails closed
+PASS invalid tier grade fails closed
+PASS invalid T2 identity fails closed
+PASS missing discovery fails closed
+PASS retroactive validated F100 lifetime opts in with only entitlement
+PASS forge interface can render
+PASS normal reward engine awards only eligible source band
+PASS repeat protection persists when stock is depleted
+PASS repeat threshold awards exactly one
+PASS no component credit on boss or out-of-band normal
+PASS normal F100 clear grants one entitlement and normal first core
+PASS Sword Smash root and all four actual evolution commits
+PASS Sword Beast root and all four actual evolution commits
+PASS Sword Exorcism root and all four actual evolution commits
+PASS Hammer Smash root and all four actual evolution commits
+PASS Hammer Beast root and all four actual evolution commits
+PASS Hammer Exorcism root and all four actual evolution commits
+PASS Bracelet Smash root and all four actual evolution commits
+PASS Bracelet Beast root and all four actual evolution commits
+PASS Bracelet Exorcism root and all four actual evolution commits
+PASS tier comparison: T1 up 60%, T2 same/down 100%, unknown no upward
+PASS actual transfer consumes raw ceiling and 8 usable points per SP with carry
+PASS preset-protected donor cannot be inherited
+PASS inheritance write failure preserves actual donor and recipient
+PASS actual adjacent-tier inheritance consumes donor and yields ability-only crystal
+PASS reserve separate from ordinary stats and combat only
+PASS ancestry persists and high-water rises with training
+PASS ancestry cannot be installed twice
+PASS legacy known crystal can be classified but arbitrary name cannot
+PASS reload preserves reserve and one-use flag
+PASS manual challenge pins family and keeps ordinary dungeon state untouched
+PASS challenge disallows mutation and cannot retarget
+PASS cancellation awards nothing
+PASS real shared combat step resolves three victorious challenges and targeted first guarantee
+PASS ordinary dungeon gold/cores/HP/floor/XP/items/time unchanged after challenge
+PASS failed challenge reward write leaves protection and win count unchanged
+PASS background lifecycle cancels challenge, including without resolved win
+PASS training powder cannot generate combat charge
+PASS actual normal fighter rewards generate charge, not installed resonance
+PASS rare material is separate and only normal floors 101–200
+PASS matched discipline only increases actual calculated hit
+PASS same-generation spectrum creates combat charge separately; installed resonance excluded
+PASS apply separate charge to matching generation in one commit; consumed charge not replayable
+TIER E 58 passed, 0 failed

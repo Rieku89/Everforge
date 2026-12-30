@@ -1,0 +1,3 @@
+# Phase 04E changelog
+- Manual targeted repeat Hollow Monarch fight runs actual shared combat step in isolated cloned dungeon state; targets pinned before start and one success commits only matching signature protection/reward. Separate actual primary/active fighter kill count provides resonance charge on extraction; rare Resonant Dust alternate path from F101–200 normal kills. Tier II Uncommon+ can invest bounded charge for only matching discipline contribution. No ordinary challenge rewards, progression, prestige credit, training, automation or offline challenge. Cancellation, defeat, background and reload discard unresolved fight.
+- No new visuals, music, armor/accessory slots, hybrid families, collection bonuses, events or production changes.
