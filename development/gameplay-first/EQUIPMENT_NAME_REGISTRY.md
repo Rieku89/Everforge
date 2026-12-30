@@ -49,3 +49,27 @@ Freeguard replaces historical medium Wayfarer concept; light Wayfarer retained. 
 | EF-ARM-H-T3-03 | Eclipse Crucible | Ability combat | Crucible Visor; Crucible Cuirass; Crucible Legplates; Crucible Gauntlets; Crucible Greaves | Convergent Flame | Heat-treated alloy, violet mineral, copper | Ward; mixed mitigation; endurance; ability potency; sustain |
 ## Heavy review and collection checkpoint
 Bastion Cuirass/Legguards preserve earlier reserved labels. Eclipse, Crucible, Worldroot, Obsidian and Colossus overlap weapon/enemy motifs; review thematic similarity later. No discipline restriction. Deepdelver vs Ironwood/Verdigris: dangerous mineral farming vs general gathering. Gravebound vs Leviathan/Vespercourt: physical attrition vs general/magical sustain. Siegeborn vs Gilded Pursuer: boss focus vs precision. Worldroot maximum defense vs Cathedral mixed defense. All bonuses, thresholds, weights and generation mechanics provisional. No art, numerical balancing, implementation or deployment. Next accessories: independent functional families and multiple choices per generation.
+
+## Rings — 18 draft concepts
+| ID | Name | Signature purpose | Visual direction |
+|---|---|---|---|
+| EF-ACC-R-T1-01 | Merchant's Seal | Gold earned | Bronze guild signet |
+| EF-ACC-R-T1-02 | Gatherer's Band | Ordinary material quantity | Copper harvest engraving |
+| EF-ACC-R-T1-03 | Apprentice's Loop | General weapon EXP | Iron and copper engraving |
+| EF-ACC-R-T1-04 | Vanguard Ring | General offense | Steel and red jasper |
+| EF-ACC-R-T1-05 | Hearthstone Band | Between-encounter recovery | Bronze and amber |
+| EF-ACC-R-T1-06 | Nightwatch Loop | Offline capacity | Dark silver, crescent, blue stone |
+| EF-ACC-R-T2-01 | Prospector's Signet | Rare material discovery | Guild signet, faceted mineral |
+| EF-ACC-R-T2-02 | Echo of Apprenticeship | Secondary weapon training | Interwoven bands, violet stone |
+| EF-ACC-R-T2-03 | Widow's Thorn | Critical damage | Black metal thorns, garnet |
+| EF-ACC-R-T2-04 | Oathkeeper's Knot | Encounter defense | Silver bronze knot |
+| EF-ACC-R-T2-05 | Factor's Ledger | Merchant cost efficiency | Rectangular gold trade signet |
+| EF-ACC-R-T2-06 | Twin Meridian | Dual weapon combat | Split silver, opposing stones |
+| EF-ACC-R-T3-01 | Crown of Abundance | Diverse resource farming | Interlocking metals, gemstones |
+| EF-ACC-R-T3-02 | The Unfinished Circle | Capped equipment mastery | Open metal band |
+| EF-ACC-R-T3-03 | Monarch's Ruin | Boss combat | Broken crown, crimson stone |
+| EF-ACC-R-T3-04 | Last Ember | Bounded emergency survival | Dark mineral, ember stone |
+| EF-ACC-R-T3-05 | Prismatic Concord | Complementary ability synergy | Faceted crystal, silver frame |
+| EF-ACC-R-T3-06 | Hourglass of the Exile | Offline productivity | Silver enclosed mineral dust |
+## Ring design review
+Independent accessory generations; higher development potential proposed, not automatic replacement of signature effects. Six per generation is exploratory. Existing Gold/Materials/ABS identities correspond to Merchant's Seal/Gatherer's Band/Apprentice's Loop; labels draft, not runtime renames. Vanguard previously reserved. Prospector and Crown recover earlier concepts with distinct roles. Two ring slots future only; propose distinct signatures and no duplicate signature stacking, no mandatory matching sets. Offline productivity must preserve online/offline parity; no extra simulated time or unapproved multiplier. Rare material, diverse farming, emergency response, merchant discounts, secondary training and ability synergy need explicit mechanics and balance review; avoid reward loops, artificial switching, mandatory diversity or double dipping. No numbers, runtime, sprites or deployment. Next amulets. Shared motifs Meridian, Monarch, Ember, Crown, Prismatic, Hearthstone flagged for global naming review; exact names unique within ring batch.
