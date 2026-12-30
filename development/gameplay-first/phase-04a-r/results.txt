@@ -1,0 +1,33 @@
+PASS Three roots, twelve unique component IDs, three structural + one signature per family
+PASS Exact rules intentionally unspecified and activation disabled
+PASS Existing Tier I merchant, gear and nine-rarity state not modified by draft
+PASS v2 remains unchanged without eligible explicit backed-up activation
+PASS Opt-in advances schema first, keeps equipped old anchor and resources
+PASS Before activation no fragment, discovery, protection or challenge state appears
+PASS Invalid or unverified source cannot accrue protection or grant
+PASS Eligible first kill adds protection only, not stock or discovery
+PASS First qualifying acquisition commits stock and permanent discovery together
+PASS Pre-boss components reachable in design without Tier II and no early root
+PASS Unverified F100 cannot unlock; failed F100 commit is unchanged
+PASS First normal F100 earns flexible one-time entitlement, no full weapon/signature/core replay
+PASS Existing F100+ v2 milestone is eligible once on opt-in, not invented loot
+PASS Normal clear replay and later milestones cannot add entitlement copies
+PASS Wrong family, missing parts, stale revision or running combat reject forge
+PASS Insufficient gold and failed primary write leave exact same state
+PASS First reconstruction consumes each structural slot, fee and single entitlement, retains anchor
+PASS Signature and finished root independently discovered only on legitimate forge
+PASS After consumption no first-copy reset and no automatic second entitlement
+PASS Second family root requires own matching signature after one entitlement
+PASS No repeat challenge pre-first-guardian; one target pinned per challenge
+PASS Cannot retarget active challenge; offline resolution or wrong ID has no reward
+PASS Failed commit leaves active challenge and all rewards unchanged
+PASS Defeat/cancel yields no signature or protection advance
+PASS Successful isolated challenge grants matching signature once; no ordinary reward
+PASS Repeat assembled copy uses signature stock exactly once, new physical ID and entitlement still redeemed
+PASS Prestige/stock changes do not reset permanent discovery/first protection
+PASS Lower-generation ordinary donors remain eligible; unknown provenance does not authorize up-tier stats
+PASS Inheritance only actual adjacent lower and unused recipient; no same-generation or skip
+PASS Resonance uses same-generation combat-trained donor or material; not installed points, lower tier or Common recipient
+PASS Explicit stocked signature route does not silently consume available single entitlement
+PASS Repeat protection progresses after first discovery and resets only when the next copy is awarded
+DESIGN-ONLY: 32 checks passed; zero runtime tests. Numeric inputs intentionally unset.

@@ -35,3 +35,6 @@ Main START_HERE and ROADMAP describe earlier production/presentation work; devel
 
 ## Phase 04B superseding register
 Latest development runtime phase-04b/index.html blob a7292ae78b00a4913b2887cfd48ebb00f8923f26, additive equipmentSchema=1 root v2. See phase-04b/CHECKPOINT.md. 2,234 overlapping adapted historical and dedicated checks passed; actual browser and production gates remain. 03C remains immutable baseline; Stage B not substituted. Latest design handoff INSTANT_DESIGN_HANDOFF.md indexes detailed EQUIPMENT_NAME_REGISTRY.md and preserves Instant decisions/proposals. Before 04C, explicitly reconcile/approve Tier II acquisition + resonance + inheritance and numeric package; 04A old values not approved.
+
+## 04A-R design checkpoint
+Reconciled structural proposal phase-04a-r/RECONCILED_DESIGN.md, contract.json and 32/32 design reference checks recorded. Approval pending; no exact loot/fee/balance rules or live activation. Phase04B remains latest runtime, production unchanged. Next after structural approval 04C1 catalog/state/save/Forge test prototype; 04C2 actual playable parameters separately approved.

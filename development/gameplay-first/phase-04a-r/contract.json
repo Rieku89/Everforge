@@ -1,0 +1,33 @@
+{
+  "status": "PROPOSED_STRUCTURAL_NOT_RUNTIME_OR_BALANCE_APPROVED",
+  "baseRuntimeBlob": "a7292ae78b00a4913b2887cfd48ebb00f8923f26",
+  "firstGuardian": {"floor": 100, "name": "Hollow Monarch", "oncePerTimeline": true, "reward": "flexible_matching_signature_entitlement", "normalOnlineOffline": true, "retroactiveVerifiedLifetimeClear": true},
+  "tier2": {
+    "gradeRange": [0, 4],
+    "laterGradesDeferred": true,
+    "roots": [
+      {"family":"Sword","nodeId":"weapon.t2.sword.base.g00","name":"Resonant Blade","components":[
+        {"id":"EF-CMP-T2-S-01","name":"Aethersteel Point","slot":"structuralA","sourceClass":"regional-normal"},
+        {"id":"EF-CMP-T2-S-02","name":"Aethersteel Spine","slot":"structuralB","sourceClass":"separate-floor"},
+        {"id":"EF-CMP-T2-S-03","name":"Aethersteel Heel","slot":"structuralC","sourceClass":"upper-regional-or-elite"},
+        {"id":"EF-CMP-T2-S-04","name":"Harmonic Hilt","slot":"signature","sourceClass":"Hollow Monarch"}]},
+      {"family":"Hammer","nodeId":"weapon.t2.hammer.base.g00","name":"Resonant Mallet","components":[
+        {"id":"EF-CMP-T2-H-01","name":"Gravimetal Striking Face","slot":"structuralA","sourceClass":"regional-normal"},
+        {"id":"EF-CMP-T2-H-02","name":"Gravimetal Counterweight","slot":"structuralB","sourceClass":"separate-floor"},
+        {"id":"EF-CMP-T2-H-03","name":"Shockbound Haft","slot":"structuralC","sourceClass":"upper-regional-or-elite"},
+        {"id":"EF-CMP-T2-H-04","name":"Harmonic Keystone","slot":"signature","sourceClass":"Hollow Monarch"}]},
+      {"family":"Bracelet","nodeId":"weapon.t2.bracelet.base.g00","name":"Resonant Cuff","components":[
+        {"id":"EF-CMP-T2-B-01","name":"Auralith Outer Arc","slot":"structuralA","sourceClass":"regional-normal"},
+        {"id":"EF-CMP-T2-B-02","name":"Auralith Inner Arc","slot":"structuralB","sourceClass":"separate-floor"},
+        {"id":"EF-CMP-T2-B-03","name":"Inscribed Conduit","slot":"structuralC","sourceClass":"upper-regional-or-elite"},
+        {"id":"EF-CMP-T2-B-04","name":"Harmonic Core","slot":"signature","sourceClass":"Hollow Monarch"}]}
+    ],
+    "acquisition": {"directMerchant": false, "wholeWeaponDrop": false, "structuralSlots": 3, "signatureSlots": 1, "sourceBandsPreBossReachableWithoutT2": true, "exactSources": null, "componentQuantities": null, "fee": null, "probabilities": null, "firstProtectionThresholds": null, "repeatProtectionThresholds": null},
+    "transfer": {"ordinaryLowerTierAllowed": true, "inheritanceAdjacentLowerOncePerRecipient": true, "resonanceSameGenerationDonorOrMaterial": true, "resonanceNoYieldFromInstalledResonance": true, "numericRules": null},
+    "repeatGuardian": {"targetPinnedBeforeFight": true, "onlineManualOnly": true, "noNormalRewards": true, "signatureOnly": true, "rewardRule": null}
+  },
+  "save": {"proposedVersion": 3, "activation": "explicit_paused_verified_backup_before_any_incompatible_state", "preserveKey":"everforge01", "idempotentWithinTimeline": true, "noCrossTimelineAntiCheatPromise": true},
+  "implementationEnabled": false,
+  "historicalNumericProposal": "../phase-04a/tier-proposal.json",
+  "approval": {"structural": false, "numeric": false, "production": false}
+}

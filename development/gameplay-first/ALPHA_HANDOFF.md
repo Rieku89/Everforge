@@ -32,3 +32,6 @@ Continue Everforge gameplay-first Phase 04B from this branch. Read START_HERE, R
 
 ## Phase04B checkpoint and revised resume order
 04B now implemented and VM-regression tested; read phase-04b/CHECKPOINT.md and README.md. Latest candidate blob a7292ae78b00a4913b2887cfd48ebb00f8923f26. Do not replace with 03C or old Stage B. Read INSTANT_DESIGN_HANDOFF.md plus EQUIPMENT_NAME_REGISTRY.md before further tier/equipment work. Review 04A again with the newer fragment reconstruction, boss signature, first-acquisition accessibility, lower-tier relevance and resonance proposal; obtain explicit approval of acquisition/transfer mechanics and numeric package before 04C. Keep Phase04B device and real-storage gates for alpha testing. Production remains unchanged.
+
+## 04A-R resume
+Read [phase-04a-r/RECONCILED_DESIGN.md](phase-04a-r/RECONCILED_DESIGN.md) before starting 04C. First signature entitlement + distributed structural parts preferred over direct first root; first-copy protection and targeted repeat challenge; same-generation resonance optional and Tier I ordinary donors useful. No numeric tuning inferred; approval of structural contract required, then 04C1 controlled prototype / 04C2 explicitly approved playable source+balance configuration. 32 design-only checks passed, no changes to latest Phase04B runtime. Preserve all release blockers.
