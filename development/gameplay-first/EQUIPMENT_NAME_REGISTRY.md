@@ -103,3 +103,18 @@ Wardstone Pendant preserves earlier reserved name. Needlepoint critical frequenc
 | EF-ACC-C-T3-03 | Witness of Ages | Bounded achievement utility | Living Chronicle | Ivory, milestone embroidery | Broad late-game achievements |
 ## Cloak review
 Wayfarer's Mantle preserves prior reservation, shares theme with light Wayfarer armor without set requirement; Pilgrim's Mantle remains torso draft, flag similar names. Nightwatch Loop also extends offline capacity and Hearthstone Band also supports recovery: distinguish or bound cross-slot stacking during balance. Trailkeeper cleared floors vs Cartographer uncleared frontier. First Forge armor EXP vs Thousandfold accessory EXP. Standard prestige benefit must end at a defined rebuilding boundary; avoid reset farming exploits. Unending Sky sustain must not reward leaving app open or break online/offline parity. Witness achievement utility must be bounded and not universally best; no specific effect approved. Acquisition suggestions not commitments. All nine names unique within batch and no exact collisions with registered armor/rings/amulets. No runtime, numerical balancing, art or deployment. Next talismans.
+
+## Talismans — 9 draft concepts
+| ID | Name | Signature purpose | Draft effect | Visual direction | Guardrail |
+|---|---|---|---|---|---|
+| EF-ACC-T-T1-01 | Runeknot Fetish | Chance-based ability reliability | Steady Invocation | Carved wood, green thread | Only eligible chance-based effects; no magnitude increase |
+| EF-ACC-T-T1-02 | Flintheart Totem | Opening attack | First Spark | Flint, copper cage | Once per new enemy; no switch retrigger |
+| EF-ACC-T-T1-03 | Threefold Token | Weaker discipline contributions | Common Ground | Three mineral fragments, metal frame | No missing discipline grant or specialist displacement |
+| EF-ACC-T-T2-01 | Chalice of Ash | Excess healing protection | Preserved Grace | Miniature chalice, preserved ash | Bounded protection; no healing feedback |
+| EF-ACC-T-T2-02 | Janus Fragment | Weapon transitions | Changing Faces | Two-faced mask fragment | Meaningful between-encounter changes only; no switch spam |
+| EF-ACC-T-T2-03 | Obsidian Rosette | Resistance adaptation | Unyielding Petals | Volcanic glass flower | Cannot erase resistance or invert matchup |
+| EF-ACC-T-T3-01 | The Ninth Verse | Focused ability loadout | Singular Invocation | Nine ivory tablets | No rank or slot cap bypass; meaningful opportunity cost |
+| EF-ACC-T-T3-02 | The Pendulum of Accord | Complementary weapon disciplines | Balanced Resonance | Crystal pendulum, opposing arcs | No permanent transfer or simultaneous full strengths |
+| EF-ACC-T-T3-03 | Heart of the Labyrinth | Repeated damage adaptation | Learned Resistance | Interlocking metal passages, luminous mineral | Capped; resets per encounter; no immunity |
+## Talisman review
+Proposed shared slot with brooches, not implemented. Chance-based ability triggers are not assumed to exist for every current ability; Runeknot requires eligible mechanics. Threefold/Obsidian must preserve discipline and matchup identity. Janus/Pendulum must reward useful transitions, not switch spam, and remain distinct from Twin Meridian. Ninth Verse must not reward unequipping slots artificially or create a universal optimum. Chalice requires bounded overheal conversion and no feedback. All encounter state must preserve save/offline parity. Obsidian and Ash motifs recur elsewhere; Janus is a historical mythological reference, review lore fit. All effects experimental; no numerical rules, runtime, art or deployment. 45 accessories and 135 armor pieces = 180 equipment concepts. Next brooches.
