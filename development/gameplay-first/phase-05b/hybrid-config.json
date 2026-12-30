@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "unlockLifetime": 80,
+  "price": 100,
+  "activeFamilies": [
+    "Lance",
+    "Scythe",
+    "Bow"
+  ],
+  "weights": [
+    [
+      65,
+      35
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      35,
+      65
+    ]
+  ],
+  "families": {
+    "Lance": {
+      "pair": [
+        "Smash",
+        "Beast"
+      ],
+      "sources": [
+        "Hammer",
+        "Sword"
+      ],
+      "base": 16,
+      "interval": 1.6,
+      "root": "Pilgrim Lance",
+      "paths": [
+        [
+          "Rampike",
+          "Bastion Pike",
+          "Riven Standard",
+          "Faultpiercer",
+          "Iron Horizon",
+          "Siege Meridian",
+          "Cathedral Thorn",
+          "The Unyielding Point"
+        ],
+        [
+          "Crosswind Lance",
+          "Accord Pike",
+          "Twinward Spear",
+          "Horizon Standard",
+          "Pillarwind",
+          "Concordant Spire",
+          "Meridian Lance",
+          "The Twofold Oath"
+        ],
+        [
+          "Huntpiercer",
+          "Talon Pike",
+          "Ridgehunter",
+          "Antler Spear",
+          "Sable Hunt",
+          "Wild Meridian",
+          "Sovereign Spur",
+          "The Last Pursuit"
+        ]
+      ]
+    },
+    "Scythe": {
+      "pair": [
+        "Smash",
+        "Exorcism"
+      ],
+      "sources": [
+        "Hammer",
+        "Bracelet"
+      ],
+      "base": 18,
+      "interval": 1.75,
+      "root": "Harvest Scythe",
+      "paths": [
+        [
+          "Slate Reaper",
+          "Rift Scythe",
+          "Boulder Crescent",
+          "Fault Harvester",
+          "Mountain Crescent",
+          "Gravemantle",
+          "Stonefall Scythe",
+          "The Final Harvest"
+        ],
+        [
+          "Twilight Reaper",
+          "Accord Crescent",
+          "Hollow Harvester",
+          "Dusk Meridian",
+          "Silverslate Scythe",
+          "Veilbound Crescent",
+          "Rift of Accord",
+          "The Twofold Reaping"
+        ],
+        [
+          "Mourning Scythe",
+          "Wisp Reaper",
+          "Ashen Dirge",
+          "Moonlit Harvester",
+          "Vesper Crescent",
+          "Quiet Reaping",
+          "Liminal Sickle",
+          "The Last Elegy"
+        ]
+      ]
+    },
+    "Bow": {
+      "pair": [
+        "Beast",
+        "Exorcism"
+      ],
+      "sources": [
+        "Sword",
+        "Bracelet"
+      ],
+      "base": 14,
+      "interval": 1.35,
+      "root": "Ashwood Bow",
+      "paths": [
+        [
+          "Thornbow",
+          "Talon Arc",
+          "Wildwood Longbow",
+          "Huntstring",
+          "Briar Horizon",
+          "Marrow Arc",
+          "Sovereign Draw",
+          "The Last Arrow"
+        ],
+        [
+          "Twilight Bow",
+          "Twinstring Arc",
+          "Accord Longbow",
+          "Silverbriar",
+          "Meridian Draw",
+          "Veilwood Bow",
+          "Horizon String",
+          "The Twofold Flight"
+        ],
+        [
+          "Spiritstring",
+          "Wisp Arc",
+          "Moonveil Bow",
+          "Silent Draw",
+          "Vesper Longbow",
+          "Starlit Fletching",
+          "Quiet Meridian",
+          "The Last Whisper"
+        ]
+      ]
+    }
+  },
+  "nodes": {
+    "weapon.hybrid.lance.base.g00": "Pilgrim Lance",
+    "weapon.hybrid.lance.smash-lead.g01": "Rampike",
+    "weapon.hybrid.lance.smash-lead.g02": "Bastion Pike",
+    "weapon.hybrid.lance.smash-lead.g03": "Riven Standard",
+    "weapon.hybrid.lance.smash-lead.g04": "Faultpiercer",
+    "weapon.hybrid.lance.smash-lead.g05": "Iron Horizon",
+    "weapon.hybrid.lance.smash-lead.g06": "Siege Meridian",
+    "weapon.hybrid.lance.smash-lead.g07": "Cathedral Thorn",
+    "weapon.hybrid.lance.smash-lead.g08": "The Unyielding Point",
+    "weapon.hybrid.lance.balanced.g01": "Crosswind Lance",
+    "weapon.hybrid.lance.balanced.g02": "Accord Pike",
+    "weapon.hybrid.lance.balanced.g03": "Twinward Spear",
+    "weapon.hybrid.lance.balanced.g04": "Horizon Standard",
+    "weapon.hybrid.lance.balanced.g05": "Pillarwind",
+    "weapon.hybrid.lance.balanced.g06": "Concordant Spire",
+    "weapon.hybrid.lance.balanced.g07": "Meridian Lance",
+    "weapon.hybrid.lance.balanced.g08": "The Twofold Oath",
+    "weapon.hybrid.lance.beast-lead.g01": "Huntpiercer",
+    "weapon.hybrid.lance.beast-lead.g02": "Talon Pike",
+    "weapon.hybrid.lance.beast-lead.g03": "Ridgehunter",
+    "weapon.hybrid.lance.beast-lead.g04": "Antler Spear",
+    "weapon.hybrid.lance.beast-lead.g05": "Sable Hunt",
+    "weapon.hybrid.lance.beast-lead.g06": "Wild Meridian",
+    "weapon.hybrid.lance.beast-lead.g07": "Sovereign Spur",
+    "weapon.hybrid.lance.beast-lead.g08": "The Last Pursuit",
+    "weapon.hybrid.scythe.base.g00": "Harvest Scythe",
+    "weapon.hybrid.scythe.smash-lead.g01": "Slate Reaper",
+    "weapon.hybrid.scythe.smash-lead.g02": "Rift Scythe",
+    "weapon.hybrid.scythe.smash-lead.g03": "Boulder Crescent",
+    "weapon.hybrid.scythe.smash-lead.g04": "Fault Harvester",
+    "weapon.hybrid.scythe.smash-lead.g05": "Mountain Crescent",
+    "weapon.hybrid.scythe.smash-lead.g06": "Gravemantle",
+    "weapon.hybrid.scythe.smash-lead.g07": "Stonefall Scythe",
+    "weapon.hybrid.scythe.smash-lead.g08": "The Final Harvest",
+    "weapon.hybrid.scythe.balanced.g01": "Twilight Reaper",
+    "weapon.hybrid.scythe.balanced.g02": "Accord Crescent",
+    "weapon.hybrid.scythe.balanced.g03": "Hollow Harvester",
+    "weapon.hybrid.scythe.balanced.g04": "Dusk Meridian",
+    "weapon.hybrid.scythe.balanced.g05": "Silverslate Scythe",
+    "weapon.hybrid.scythe.balanced.g06": "Veilbound Crescent",
+    "weapon.hybrid.scythe.balanced.g07": "Rift of Accord",
+    "weapon.hybrid.scythe.balanced.g08": "The Twofold Reaping",
+    "weapon.hybrid.scythe.exorcism-lead.g01": "Mourning Scythe",
+    "weapon.hybrid.scythe.exorcism-lead.g02": "Wisp Reaper",
+    "weapon.hybrid.scythe.exorcism-lead.g03": "Ashen Dirge",
+    "weapon.hybrid.scythe.exorcism-lead.g04": "Moonlit Harvester",
+    "weapon.hybrid.scythe.exorcism-lead.g05": "Vesper Crescent",
+    "weapon.hybrid.scythe.exorcism-lead.g06": "Quiet Reaping",
+    "weapon.hybrid.scythe.exorcism-lead.g07": "Liminal Sickle",
+    "weapon.hybrid.scythe.exorcism-lead.g08": "The Last Elegy",
+    "weapon.hybrid.bow.base.g00": "Ashwood Bow",
+    "weapon.hybrid.bow.beast-lead.g01": "Thornbow",
+    "weapon.hybrid.bow.beast-lead.g02": "Talon Arc",
+    "weapon.hybrid.bow.beast-lead.g03": "Wildwood Longbow",
+    "weapon.hybrid.bow.beast-lead.g04": "Huntstring",
+    "weapon.hybrid.bow.beast-lead.g05": "Briar Horizon",
+    "weapon.hybrid.bow.beast-lead.g06": "Marrow Arc",
+    "weapon.hybrid.bow.beast-lead.g07": "Sovereign Draw",
+    "weapon.hybrid.bow.beast-lead.g08": "The Last Arrow",
+    "weapon.hybrid.bow.balanced.g01": "Twilight Bow",
+    "weapon.hybrid.bow.balanced.g02": "Twinstring Arc",
+    "weapon.hybrid.bow.balanced.g03": "Accord Longbow",
+    "weapon.hybrid.bow.balanced.g04": "Silverbriar",
+    "weapon.hybrid.bow.balanced.g05": "Meridian Draw",
+    "weapon.hybrid.bow.balanced.g06": "Veilwood Bow",
+    "weapon.hybrid.bow.balanced.g07": "Horizon String",
+    "weapon.hybrid.bow.balanced.g08": "The Twofold Flight",
+    "weapon.hybrid.bow.exorcism-lead.g01": "Spiritstring",
+    "weapon.hybrid.bow.exorcism-lead.g02": "Wisp Arc",
+    "weapon.hybrid.bow.exorcism-lead.g03": "Moonveil Bow",
+    "weapon.hybrid.bow.exorcism-lead.g04": "Silent Draw",
+    "weapon.hybrid.bow.exorcism-lead.g05": "Vesper Longbow",
+    "weapon.hybrid.bow.exorcism-lead.g06": "Starlit Fletching",
+    "weapon.hybrid.bow.exorcism-lead.g07": "Quiet Meridian",
+    "weapon.hybrid.bow.exorcism-lead.g08": "The Last Whisper"
+  }
+}
