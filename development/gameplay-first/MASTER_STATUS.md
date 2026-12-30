@@ -32,3 +32,6 @@ Actual Safari and standalone PWA, real storage/quota and concurrent writer races
 Final equipment/enemy/player sprites, animations, VFX, environments, audio/music, optimization and final QA after playable alpha. Use existing simple UI/placeholders; preserve archived assets.
 ## Known discrepancies
 Main START_HERE and ROADMAP describe earlier production/presentation work; development START_HERE is newer for candidate status. Gameplay-first roadmap's historical phase descriptions are superseded by 01C/02D/03C checkpoints. Bestiary 56+73 versus reported 56+74 must be reconciled by exact IDs before choosing total. Catalog IDs are not stable inventory instance IDs. No new test or full source audit performed for this register.
+
+## Phase 04B superseding register
+Latest development runtime phase-04b/index.html blob a7292ae78b00a4913b2887cfd48ebb00f8923f26, additive equipmentSchema=1 root v2. See phase-04b/CHECKPOINT.md. 2,234 overlapping adapted historical and dedicated checks passed; actual browser and production gates remain. 03C remains immutable baseline; Stage B not substituted. Latest design handoff INSTANT_DESIGN_HANDOFF.md indexes detailed EQUIPMENT_NAME_REGISTRY.md and preserves Instant decisions/proposals. Before 04C, explicitly reconcile/approve Tier II acquisition + resonance + inheritance and numeric package; 04A old values not approved.

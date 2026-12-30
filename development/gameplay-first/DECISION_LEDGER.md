@@ -34,3 +34,6 @@ Scope: documentary cross-reference, not new approval. Sources: branch START_HERE
 - Original roadmap roster total 129 vs reported 130 is unresolved; no invented missing creature.
 ## Approval gate
 04B foundation independent of numerical approval; 04C onward requires explicit approval of Phase04A package. User's “next” for Instant documentation is not approval of that package. No runtime, tests, deployment or player data changed. I03 next: release blocker inventory. This ledger supplements MASTER_STATUS.md and START_HERE.md, does not replace them.
+
+## Instant continuation and 04B supplement
+See [INSTANT_DESIGN_HANDOFF.md](INSTANT_DESIGN_HANDOFF.md) and [EQUIPMENT_NAME_REGISTRY.md](EQUIPMENT_NAME_REGISTRY.md) for the post-I12 armor/acquisition/collection/horizontal expansion discussions and detailed catalogs. Later reconstruction and resonance are proposals superseding neither the unapproved 04A direct-root model nor existing live acquisition without review. Phase04B only: additive v2 equipmentSchema=1, stable physical IDs, runtime projected references, writer lock and recovery implemented in development candidate; safety pause on sale/spectrum/attribute crystal transfer, verified storage readback, backup and offline failure freeze. No A/C arithmetic or Tier II activation. Numeric review before 04C.

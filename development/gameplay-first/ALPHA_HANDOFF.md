@@ -29,3 +29,6 @@
 - Presentation: use existing icons/placeholders; phases12–19 sprites, animation, VFX, environment, sound/music, optimization and final publish after playable alpha. Preserve presentation checkpoint.
 ## Resume prompt
 Continue Everforge gameplay-first Phase 04B from this branch. Read START_HERE, ROADMAP, ALPHA_HANDOFF, RELEASE_BLOCKERS, phase03c and phase04a checkpoints and older Stage B evidence. Integrate stable equipment/crystal identity and writer safety into latest 03C without losing nine-grade or automation functionality. Do not implement unapproved Tier II numbers or deploy. Run regressions, document actual gaps, commit and verify candidate. Ask only for material unresolved decisions.
+
+## Phase04B checkpoint and revised resume order
+04B now implemented and VM-regression tested; read phase-04b/CHECKPOINT.md and README.md. Latest candidate blob a7292ae78b00a4913b2887cfd48ebb00f8923f26. Do not replace with 03C or old Stage B. Read INSTANT_DESIGN_HANDOFF.md plus EQUIPMENT_NAME_REGISTRY.md before further tier/equipment work. Review 04A again with the newer fragment reconstruction, boss signature, first-acquisition accessibility, lower-tier relevance and resonance proposal; obtain explicit approval of acquisition/transfer mechanics and numeric package before 04C. Keep Phase04B device and real-storage gates for alpha testing. Production remains unchanged.

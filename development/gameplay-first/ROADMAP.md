@@ -22,3 +22,6 @@ Build a functional, balanced, mobile-playable RPG before commissioning or integr
 18. Integration and optimization; performance and accessibility.
 19. Final QA / publish.
 Media can be archived or planned lightly, but is not an alpha dependency. Use simple existing UI/icons/placeholders. Nothing in the roadmap automatically finalizes proposed formulas or authorizes unverified deployment.
+
+## Phase 04 checkpoint
+04A numeric proposal remains unapproved; 04B stable identity/writer candidate completed and VM tested (phase-04b/CHECKPOINT.md). Instant creative designs archived in INSTANT_DESIGN_HANDOFF.md and EQUIPMENT_NAME_REGISTRY.md. Next: 04A revised Tier II design reconciliation and explicit approval, then 04C acquisition/reconstruction, 04D inheritance/transfers, 04E repeat guardians/donor training and 04F integration. Resolve remaining real browser/save and full progression gates before production. Phase06 handles independent armor/accessory generations and expandable catalogs; Phase10 handles collection completion and recurrent event concepts. No presentation-first scope change.
