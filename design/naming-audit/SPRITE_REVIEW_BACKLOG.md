@@ -168,3 +168,8 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Nine sets and 45 pieces reviewed; no individual sprite masters verified. Funeral Silk/Mourning: preserve funerary silk and tarnished silver; Sirocco: gilded thin plates and turquoise; Archivist: ivory, jade seals and bronze.
 - Gilded Pursuer: bronze-gold scales, ivory and crimson; Chitin: insectoid shell and flexible bindings; Looking-Glass: reflective plates, glass and blue cloth. No new reflection effects inferred.
 - Burial: black iron, bronze and funerary cloth; Siege: layered architectural metal; Cathedral: pale steel, gilding and blue cloth. No art changes; retain old labels and historical aliases for lookup.
+
+## N25 — Tier III armor visual checks
+- Nine sets and 45 pieces reviewed; no individual sprite masters verified. Observatory: pearl and astronomical silver; Burgundy: burgundy silk and dark filigree; Jade Pilgrim: jade, pale stone and durable weave.
+- Sunplate: gold segments, indigo and solar ornaments; Leviathan: iridescent scales and pale minerals; Verdigris: oxidized copper, jade and botanical weave. No new effects or creature provenance assumed.
+- Imperial Obsidian: black alloy and silver (not necessarily literal obsidian); Rootstone: mineral plates, petrified roots and stone; Violet Crucible: heat-treated alloy, violet mineral and copper. No redesign confirmed; no art changed.
