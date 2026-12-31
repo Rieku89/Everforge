@@ -1,0 +1,98 @@
+PASS Exact pilot config matches runtime, catalog identity, generation, names, source and weight
+PASS Deeply frozen catalog/effects/materials
+PASS No automatic new items or schema activation at lifetime F15
+PASS F14 purchase denied exactly; F15 merchant unlock hint
+PASS Invalid catalog ID and stale acquisition epoch rejected without writes
+PASS Old generic buyArmor cannot acquire head
+PASS Combat must pause before purchase
+PASS First acquisition refuses unverified backup; exact old bytes and memory unchanged
+PASS First acquisition primary write failure rolls back schema, currency, inventory, and selection
+PASS First deliberate merchant purchase commits exact F15 schema2, same game version, correct debit
+PASS Buying places distinct helmet in bag; no effect until equipped
+PASS Equip light via stable physical intent; only +10 minutes offline
+PASS Preset captures helmet stable ID
+PASS Second merchant purchase costs 200g, backup remains immutable
+PASS Replacing head changes only head slot; original retained in inventory and preset
+PASS Incomplete crafting inputs cause no debit or inventory change
+PASS Craft primary failure rolls back every input and item creation
+PASS Craft exactly 180g + 6 Plating + 4 Leather
+PASS All three physical IDs differ; only one equipped
+PASS Cannot swap, unequip, load preset, or train helmet while running
+PASS Swap failure preserves exact memory and storage
+PASS Heavy only adds 8 physical defense; no legacy passive bonuses
+PASS Unequip failure preserves physical ID and stats
+PASS Explicit unequip preserves item, preset, and restores baseline stats
+PASS Preset safely restores earlier light helmet
+PASS Second copy of same catalog identity distinct; repeat purchase leaves prior copy intact
+PASS Fixed independent level formulas exact at each level and all keys
+PASS Normal armor XP allocation at +0 equals legacy armor; no weapon budget dilution
+PASS Combat growth grants no SP, stats or mastery and caps level/Xp
+PASS Extra combat mastery at cap cannot grow
+PASS Powder training exact +10 and consumes 10; no generic growth
+PASS Level 10 medium produces only +9/+9 defense
+PASS Level 10 heavy produces only +18 physical defense
+PASS Cannot evolve, synthesize, refine, extract, sell, transfer or teach generic helmet
+PASS Head detail exposes effect, level and equip action with no generic forge controls
+PASS Actual merchant markup shows all three sources and backup controls
+PASS Reload preserves schema2, catalog IDs, physical IDs, inventory and exact stats
+PASS Older 06A reader preserves incompatible primary and enters recovery
+PASS Older 06A reader opens genuine pre-helmet backup
+PASS v2 old slot-schema1 boot keeps exactly inventory and game version
+PASS v2 first helmet preserves game version
+PASS v2 schema2 roundtrip retains exact item IDs
+PASS v3 old slot-schema1 boot keeps exactly inventory and game version
+PASS v3 first helmet preserves game version
+PASS v3 schema2 roundtrip retains exact item IDs
+PASS v4 old slot-schema1 boot keeps exactly inventory and game version
+PASS v4 first helmet preserves game version
+PASS v4 schema2 roundtrip retains exact item IDs
+PASS Boot refuses schema1 head before any write
+PASS Import refuses schema1 head with exact old memory/bytes
+PASS Boot refuses unknown schema before any write
+PASS Import refuses unknown schema with exact old memory/bytes
+PASS Boot refuses pre-gate lifetime before any write
+PASS Import refuses pre-gate lifetime with exact old memory/bytes
+PASS Boot refuses wrong game version before any write
+PASS Import refuses wrong game version with exact old memory/bytes
+PASS Boot refuses unknown ID before any write
+PASS Import refuses unknown ID with exact old memory/bytes
+PASS Boot refuses wrong name before any write
+PASS Import refuses wrong name with exact old memory/bytes
+PASS Boot refuses wrong part before any write
+PASS Import refuses wrong part with exact old memory/bytes
+PASS Boot refuses wrong slot before any write
+PASS Import refuses wrong slot with exact old memory/bytes
+PASS Boot refuses wrong category before any write
+PASS Import refuses wrong category with exact old memory/bytes
+PASS Boot refuses grade inflation before any write
+PASS Import refuses grade inflation with exact old memory/bytes
+PASS Boot refuses level overflow before any write
+PASS Import refuses level overflow with exact old memory/bytes
+PASS Boot refuses xp overflow before any write
+PASS Import refuses xp overflow with exact old memory/bytes
+PASS Boot refuses SP injection before any write
+PASS Import refuses SP injection with exact old memory/bytes
+PASS Boot refuses stat injection before any write
+PASS Import refuses stat injection with exact old memory/bytes
+PASS Boot refuses mastery injection before any write
+PASS Import refuses mastery injection with exact old memory/bytes
+PASS Boot refuses refinement injection before any write
+PASS Import refuses refinement injection with exact old memory/bytes
+PASS Boot refuses ability injection before any write
+PASS Import refuses ability injection with exact old memory/bytes
+PASS Boot refuses weight override before any write
+PASS Import refuses weight override with exact old memory/bytes
+PASS Boot refuses duplicate slot before any write
+PASS Import refuses duplicate slot with exact old memory/bytes
+PASS Boot refuses duplicate preset slot before any write
+PASS Import refuses duplicate preset slot with exact old memory/bytes
+PASS Boot refuses duplicate physical ID before any write
+PASS Import refuses duplicate physical ID with exact old memory/bytes
+PASS Boot refuses unreleased future slot before any write
+PASS Import refuses unreleased future slot with exact old memory/bytes
+PASS Schema2 import backup failure actually refuses and preserves primary
+PASS Schema2 import into earlier save backs it up, pauses and retains all physical IDs
+PASS Lifetime gate continues after a reset to lower current floor
+PASS 120 seconds actual online/offline exact gameplay parity including earned helmet XP, IDs, drops, defenses
+PASS Head slot backup export button invokes real download with matching bytes
+Summary: 97 passed, 0 failed.

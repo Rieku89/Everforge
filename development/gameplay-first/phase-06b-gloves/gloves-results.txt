@@ -1,0 +1,155 @@
+PASS Glove config exactly matches runtime and catalog identities, names, source, weight, generation, role
+PASS Helmet config byte-equivalent runtime behavior configuration unchanged
+PASS Deep freezing config, recipe, and effect rules
+PASS All recipes non-circular and reachable from existing 12g merchant resources
+PASS F25 alone does not grant items, schema or backup
+PASS F24 denied without byte changes, exact F25 unlock hint
+PASS Invalid ID, prototype key, stale epoch, generic buyArmor cannot acquire hands
+PASS Cancelled first activation leaves exact bytes and no backup
+PASS Running blocks crafting with no write
+PASS Missing recipe ingredient rejected and UI identifies shortage
+PASS Not enough gold rejected without debit
+PASS Pre-gloves backup write failure leaves exact state and primary
+PASS Primary write failure after backup leaves version, materials and inventory unchanged
+PASS Direct schema1 to schema3 opt-in allowed without helmet; exact cost and input debit
+PASS Purchased gloves placed in bag; no stat effect before equip
+PASS Direct stable-ID equip adds only +3 magic defense and preserves all legacy slots
+PASS Direct first glove save followed by first helmet acquisition does not downgrade schema or overwrite pre-gloves
+PASS Head can be equipped with hands; independent +10 min and +3 ward
+PASS Actual preset binds both physical IDs
+PASS Medium crafting exact 210g, 5 Leather and 4 Fabric after light/helmet
+PASS Light to medium swap removes ward, only adds +1 kill heal; head and old copy untouched
+PASS Repeat crafting write failure rolls back exact debit and inventory
+PASS Heavy crafting exact 240g, 8 plating, 3 leather
+PASS All glove physical IDs differ and only one pair equipped
+PASS Running rejects swaps, unequip, preset load, and powder without writes
+PASS Equip swap failure preserves primary, memory, both slot IDs
+PASS Heavy equipped adds +4 defense and preserves head offline bonus exactly
+PASS Unequip failure rolls back exact memory and bytes
+PASS Unequip hands keeps head, restores baseline combat, preserves old preset
+PASS Preset reload restores head and hands exactly
+PASS Wrong-slot unequip calls cannot remove other armor
+PASS Repeat copy has distinct physical ID and original remains intact
+PASS Glove XP allocation exactly ordinary armor, not weapon XP; 80/20 split unchanged
+PASS Two weapons conserve 100 XP, glove independently gets 40, no dilution
+PASS Fixed gloves formulas exact for every level and bonus type
+PASS Combat growth caps +10, XP0, SP0, no generic mastery at overflow
+PASS Powder exact +10, spends 10, no unbounded training
+PASS Generic evolution, synthesis, refinement, extraction, selling and teaching denied
+PASS Actual hands detail and merchant templates show action, bonus, training limits and recipe
+PASS Actual recovery backup export available and filename exact
+PASS Actual combined +0 slots empty head / empty hands
+PASS Actual combined +0 slots empty head / Veilweaver Gloves
+PASS Actual combined +0 slots empty head / Saltmarsh Grips
+PASS Actual combined +0 slots empty head / Bastion Gauntlets
+PASS Actual combined +0 slots Wayfarer Hood / empty hands
+PASS Actual combined +0 slots Wayfarer Hood / Veilweaver Gloves
+PASS Actual combined +0 slots Wayfarer Hood / Saltmarsh Grips
+PASS Actual combined +0 slots Wayfarer Hood / Bastion Gauntlets
+PASS Actual combined +0 slots Freeguard Helm / empty hands
+PASS Actual combined +0 slots Freeguard Helm / Veilweaver Gloves
+PASS Actual combined +0 slots Freeguard Helm / Saltmarsh Grips
+PASS Actual combined +0 slots Freeguard Helm / Bastion Gauntlets
+PASS Actual combined +0 slots Bastion Helm / empty hands
+PASS Actual combined +0 slots Bastion Helm / Veilweaver Gloves
+PASS Actual combined +0 slots Bastion Helm / Saltmarsh Grips
+PASS Actual combined +0 slots Bastion Helm / Bastion Gauntlets
+PASS Actual combined +10 slots empty head / empty hands
+PASS Actual combined +10 slots empty head / Veilweaver Gloves
+PASS Actual combined +10 slots empty head / Saltmarsh Grips
+PASS Actual combined +10 slots empty head / Bastion Gauntlets
+PASS Actual combined +10 slots Wayfarer Hood / empty hands
+PASS Actual combined +10 slots Wayfarer Hood / Veilweaver Gloves
+PASS Actual combined +10 slots Wayfarer Hood / Saltmarsh Grips
+PASS Actual combined +10 slots Wayfarer Hood / Bastion Gauntlets
+PASS Actual combined +10 slots Freeguard Helm / empty hands
+PASS Actual combined +10 slots Freeguard Helm / Veilweaver Gloves
+PASS Actual combined +10 slots Freeguard Helm / Saltmarsh Grips
+PASS Actual combined +10 slots Freeguard Helm / Bastion Gauntlets
+PASS Actual combined +10 slots Bastion Helm / empty hands
+PASS Actual combined +10 slots Bastion Helm / Veilweaver Gloves
+PASS Actual combined +10 slots Bastion Helm / Saltmarsh Grips
+PASS Actual combined +10 slots Bastion Helm / Bastion Gauntlets
+PASS Actual kill reward gives exactly +3 additional HP at +10, no extra gold/material rewards
+PASS Actual incoming physical hit decreases exactly by bounded defense formula
+PASS Actual incoming magical hit decreases by bounded ward formula
+PASS v2 schema2 reload preserves exact prior inventory, slot IDs and stats
+PASS v2 schema2-to-3 keeps prior head level/item/preset, game version and compatible backup
+PASS v2 schema3 roundtrip keeps all exact items and physical slot IDs
+PASS v2 old helmet runtime refuses schema3, exact bytes not rewritten
+PASS v2 pre-gloves snapshot opens in helmet runtime, retains exact head identity
+PASS v3 schema2 reload preserves exact prior inventory, slot IDs and stats
+PASS v3 schema2-to-3 keeps prior head level/item/preset, game version and compatible backup
+PASS v3 schema3 roundtrip keeps all exact items and physical slot IDs
+PASS v3 old helmet runtime refuses schema3, exact bytes not rewritten
+PASS v3 pre-gloves snapshot opens in helmet runtime, retains exact head identity
+PASS v4 schema2 reload preserves exact prior inventory, slot IDs and stats
+PASS v4 schema2-to-3 keeps prior head level/item/preset, game version and compatible backup
+PASS v4 schema3 roundtrip keeps all exact items and physical slot IDs
+PASS v4 old helmet runtime refuses schema3, exact bytes not rewritten
+PASS v4 pre-gloves snapshot opens in helmet runtime, retains exact head identity
+PASS Boot refuses schema1 with gloves without primary rewrite
+PASS Import refuses schema1 with gloves with exact older bytes and memory
+PASS Boot refuses schema2 with gloves without primary rewrite
+PASS Import refuses schema2 with gloves with exact older bytes and memory
+PASS Boot refuses future schema without primary rewrite
+PASS Import refuses future schema with exact older bytes and memory
+PASS Boot refuses null schema without primary rewrite
+PASS Import refuses null schema with exact older bytes and memory
+PASS Boot refuses before lifetime F25 without primary rewrite
+PASS Import refuses before lifetime F25 with exact older bytes and memory
+PASS Boot refuses unsupported game version without primary rewrite
+PASS Import refuses unsupported game version with exact older bytes and memory
+PASS Boot refuses unknown identity without primary rewrite
+PASS Import refuses unknown identity with exact older bytes and memory
+PASS Boot refuses wrong catalog name without primary rewrite
+PASS Import refuses wrong catalog name with exact older bytes and memory
+PASS Boot refuses wrong part without primary rewrite
+PASS Import refuses wrong part with exact older bytes and memory
+PASS Boot refuses wrong slot without primary rewrite
+PASS Import refuses wrong slot with exact older bytes and memory
+PASS Boot refuses locked feet without primary rewrite
+PASS Import refuses locked feet with exact older bytes and memory
+PASS Boot refuses wrong category without primary rewrite
+PASS Import refuses wrong category with exact older bytes and memory
+PASS Boot refuses grade inflation without primary rewrite
+PASS Import refuses grade inflation with exact older bytes and memory
+PASS Boot refuses level overflow without primary rewrite
+PASS Import refuses level overflow with exact older bytes and memory
+PASS Boot refuses max XP overflow without primary rewrite
+PASS Import refuses max XP overflow with exact older bytes and memory
+PASS Boot refuses SP injection without primary rewrite
+PASS Import refuses SP injection with exact older bytes and memory
+PASS Boot refuses stat injection without primary rewrite
+PASS Import refuses stat injection with exact older bytes and memory
+PASS Boot refuses mastery injection without primary rewrite
+PASS Import refuses mastery injection with exact older bytes and memory
+PASS Boot refuses refinement injection without primary rewrite
+PASS Import refuses refinement injection with exact older bytes and memory
+PASS Boot refuses ability injection without primary rewrite
+PASS Import refuses ability injection with exact older bytes and memory
+PASS Boot refuses weight override without primary rewrite
+PASS Import refuses weight override with exact older bytes and memory
+PASS Boot refuses duplicate hands equipped without primary rewrite
+PASS Import refuses duplicate hands equipped with exact older bytes and memory
+PASS Boot refuses duplicate hands in preset without primary rewrite
+PASS Import refuses duplicate hands in preset with exact older bytes and memory
+PASS Boot refuses duplicate physical ID without primary rewrite
+PASS Import refuses duplicate physical ID with exact older bytes and memory
+PASS Boot refuses catalog crystal injection without primary rewrite
+PASS Import refuses catalog crystal injection with exact older bytes and memory
+PASS Import schema1 to 3 backup failure preserves earlier account
+PASS Import schema1 to 3 primary failure preserves earlier account
+PASS Import schema1 to 3 succeeds with backup, exact items, pause and schema
+PASS Import schema2 to 3 backup failure preserves earlier account
+PASS Import schema2 to 3 primary failure preserves earlier account
+PASS Import schema2 to 3 succeeds with backup, exact items, pause and schema
+PASS Lifetime unlock survives prestige reset to current floor1
+PASS 120 seconds actual deterministic online/offline parity with two weapons and both slots; both earn XP
+PASS Auto-route changes invalidate measured build on real glove switchover
+PASS Prior helmet account first craft backup failure keeps exact level, IDs and bytes
+PASS Prior helmet account first craft primary failure keeps exact state and both backups
+PASS Prior helmet account first craft retry succeeds without overwriting pre-helmet
+PASS Explicit schema2 import from schema3 does not replace compatible pre-helmet backup with incompatible bytes
+PASS Actual reward-level growth invalidates stale route measurements for new glove effects
+Summary: 154 passed, 0 failed.

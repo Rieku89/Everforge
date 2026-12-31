@@ -1,0 +1,96 @@
+PASS 13 reserved positions match approved slot plan in exact order
+PASS Seven positions released; six locked
+PASS Registry and each record immutable
+PASS Exactly six pilot catalog IDs released
+PASS Fresh account schema version, correct legacy types; no pre-choice write
+PASS Fresh primary/torso/legs map resolves physical IDs only
+PASS Existing ring acquisition and equip gates unchanged before F20
+PASS Invalid weapon role rejected without any write
+PASS armor exact existing statCap budget
+PASS armor exact existing levelCap budget
+PASS armor exact existing abilityRankCap budget
+PASS armor exact existing abilitySlots budget
+PASS armor cannot use grade five
+PASS accessory exact existing statCap budget
+PASS accessory exact existing levelCap budget
+PASS accessory exact existing abilityRankCap budget
+PASS accessory exact existing abilitySlots budget
+PASS accessory cannot use grade five
+PASS 135 armor and 54 accessories retain original immutable design records
+PASS 27 sets each link five correctly typed distinct pieces
+PASS Each armor source mode retained and mapped to an explicit contract
+PASS 54 signatures each link exactly one accessory; source classes retained
+PASS All catalog identifiers reject incompatible legacy torso activation
+PASS v2 boot migrates additive schema, keeps game version and exact prior bytes
+PASS v2 migration preserves all gameplay fields, inventory order, references and IDs
+PASS v2 equipped and preset physical ID mapping preserves ordered lineup
+PASS v2 reload stable slot and physical IDs; first migration backup untouched
+PASS v2 H01 can read additive metadata (not an earlier incompatible game version)
+PASS v2 legacy import retains all gear IDs and derived slot types, pauses
+PASS v3 boot migrates additive schema, keeps game version and exact prior bytes
+PASS v3 migration preserves all gameplay fields, inventory order, references and IDs
+PASS v3 equipped and preset physical ID mapping preserves ordered lineup
+PASS v3 reload stable slot and physical IDs; first migration backup untouched
+PASS v3 H01 can read additive metadata (not an earlier incompatible game version)
+PASS v3 legacy import retains all gear IDs and derived slot types, pauses
+PASS v4 boot migrates additive schema, keeps game version and exact prior bytes
+PASS v4 migration preserves all gameplay fields, inventory order, references and IDs
+PASS v4 equipped and preset physical ID mapping preserves ordered lineup
+PASS v4 reload stable slot and physical IDs; first migration backup untouched
+PASS v4 H01 can read additive metadata (not an earlier incompatible game version)
+PASS v4 legacy import retains all gear IDs and derived slot types, pauses
+PASS Everforge_v0.1.1.html additive slot migration, exact backup and historical combat fields
+PASS Everforge_v0.1.html additive slot migration, exact backup and historical combat fields
+PASS Everforge_v0.2.1_reconstructed.html additive slot migration, exact backup and historical combat fields
+PASS Boot refuses migration if exact slot backup write fails
+PASS Primary migration failure preserves original raw and verified slot backup
+PASS Recovery retry commits only after durable migration and preserves first backup
+PASS H01 reentry retains top schema but creates an old-style item with missing slot type
+PASS Older writer reentry safely infers only missing slot type and keeps original IDs
+PASS Failed reentry backup cannot replace primary
+PASS Boot refuses unsupported slot schema without rewriting stored data
+PASS Import rejects unsupported slot schema and preserves exact memory/primary
+PASS Boot refuses null schema without rewriting stored data
+PASS Import rejects null schema and preserves exact memory/primary
+PASS Boot refuses wrong category/type without rewriting stored data
+PASS Import rejects wrong category/type and preserves exact memory/primary
+PASS Boot refuses locked head in bag without rewriting stored data
+PASS Import rejects locked head in bag and preserves exact memory/primary
+PASS Boot refuses locked cloak without rewriting stored data
+PASS Import rejects locked cloak and preserves exact memory/primary
+PASS Boot refuses unreleased future catalog identifier without rewriting stored data
+PASS Import rejects unreleased future catalog identifier and preserves exact memory/primary
+PASS Boot refuses unknown slot type without rewriting stored data
+PASS Import rejects unknown slot type and preserves exact memory/primary
+PASS Boot refuses null slot type without rewriting stored data
+PASS Import rejects null slot type and preserves exact memory/primary
+PASS Boot refuses conflicting armor part without rewriting stored data
+PASS Import rejects conflicting armor part and preserves exact memory/primary
+PASS Boot refuses locked future type even with forged release flags without rewriting stored data
+PASS Import rejects locked future type even with forged release flags and preserves exact memory/primary
+PASS Boot refuses duplicate physical equipped reference without rewriting stored data
+PASS Import rejects duplicate physical equipped reference and preserves exact memory/primary
+PASS Boot refuses second ring while locked without rewriting stored data
+PASS Import rejects second ring while locked and preserves exact memory/primary
+PASS Boot refuses duplicate torso in preset without rewriting stored data
+PASS Import rejects duplicate torso in preset and preserves exact memory/primary
+PASS Boot refuses no primary weapon without rewriting stored data
+PASS Import rejects no primary weapon and preserves exact memory/primary
+PASS Boot refuses third weapon without rewriting stored data
+PASS Import rejects third weapon and preserves exact memory/primary
+PASS Boot refuses bad preset reference without rewriting stored data
+PASS Import rejects bad preset reference and preserves exact memory/primary
+PASS Actual armor replacement primary write failure rolls back slot IDs, metadata, inventory and primary
+PASS Existing same-slot replacement keeps old physical gear in bag
+PASS Existing armor evolution preserves item ID and stable torso type
+PASS Explicit type survives display-name changes; older reader part projection repaired if needed
+PASS Saved preset derives stable physical slot map exactly
+PASS Weapon role swap preserves armor/ring slots and swaps physical weapon IDs
+PASS Preset restores exact prior physical lineup
+PASS New same-family physical donor remains distinct from equipped ID
+PASS Inventory reordering leaves all slot assignments bound to physical IDs
+PASS Spectrum removal of earlier inventory index cannot redirect slot or preset IDs
+PASS 120 seconds actual combat/economy online parity vs H01
+PASS 120 seconds actual offline parity vs H01, no slot-based combat/economy changes
+PASS Recovery and Save export both migration backup types (actual template)
+Summary: 95 passed, 0 failed.

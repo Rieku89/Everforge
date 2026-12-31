@@ -1,0 +1,13 @@
+atomic 0 Summary: 23 passed, 0 failed.
+foundation 0 Summary: 23 passed, 0 failed, 0 reproduced defects.
+roster 0 Summary: 563 passed, 0 failed.
+grade 0 Summary: 105 passed, 0 failed.
+remaining 0 Summary: 250 passed, 0 failed; 32 baseline mutation paths reproduced.
+release 0 PASS offline catchup measures real simulated active time and kills PASS defeat counted on originating floor PASS push boss loot attributed to push, including first clear core TOTAL 168 checks passed 
+autofarm 0 Summary: 50 passed, 0 failed.
+adaptive 0 Summary: 47 passed, 0 failed.
+advanced 0 Summary: 774 passed, 0 failed.
+balance 0 Summary: 95 passed, 0 failed.
+lifecycle 0 Summary: 53 passed, 0 failed; 5 baseline lifecycle defects reproduced.
+soak 0 Summary: 45 passed, 0 failed.
+Logs: /tmp/ef04b-reg-1B6Mrj

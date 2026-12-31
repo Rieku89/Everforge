@@ -1,5 +1,5 @@
 # High thinking roadmap — reconciled H00 sequence
-The older roadmaps/HIGH.md and development/gameplay-first/APPROVED_BATCH_ROADMAP.md are preserved. H00 revealed prior work already implemented in Phase01–05; retain all approved future scope. Change sequence to avoid duplicate feature builds and place identity/slot/acquisition infrastructure before content. H01 is next. Work in verified incremental checkpoints; no production deployment or sprites before stable gameplay gate.
+The older roadmaps/HIGH.md and development/gameplay-first/APPROVED_BATCH_ROADMAP.md are preserved. H00 revealed prior work already implemented in Phase01–05; retain all approved future scope. Change sequence to avoid duplicate feature builds and place identity/slot/acquisition infrastructure before content. Current checkpoint: H01, 06A, 06B.1 helmet and 06B.2 gloves verified in Node VMs (2,780 passing checks). Next 06B.3 boots, with cumulative equipment budget. Work in verified incremental checkpoints; no production deployment or sprites before stable gameplay gate.
 
 | Batch | Original High IDs / controlling phase | Action and completion evidence |
 |---|---|---|
@@ -17,6 +17,7 @@ The older roadmaps/HIGH.md and development/gameplay-first/APPROVED_BATCH_ROADMAP
 | H29–H35 | Phase12–19 | Reuse existing weapon and enemy artwork; new sprites only where missing, environment, animation, VFX, original audio, optimization, presentation QA. No new art before H28. |
 
 ## Immediate order (dependency change)
+**Progress update 2026-12-30:** H01 baseline checks, 06A migration, 06B.1 helmet and 06B.2 gloves completed as development candidates only. Read [current gloves checkpoint](../../gameplay-first/phase-06b-gloves/CHECKPOINT.md). Six catalog identities active across seven total slots, actual device and full natural progression gates still pending. Next 06B.3 boots; track previously completed stages below for historical sequence.
 1. H01 baseline integrity and crosswalk review. Record genuine bugs; don't overwrite verified earlier source. 
 2. 06A (**H08 prerequisite**, deliberately moved ahead of implementing new H02–H07 features) then 06B–F phased equipment. Review H02–H07 while preparing IDs/budget; avoid treating H02 as a new weapon-pilot build. 
 3. H07 / Phase07A–C abilities, donors, ABS and legacy; H09–14/Phase08 creatures, loot & resources; Phase09 companion pilot then Phase10 economy/collections/horizontal & later-tier gates. Use approved scope with sub-batches and tests.

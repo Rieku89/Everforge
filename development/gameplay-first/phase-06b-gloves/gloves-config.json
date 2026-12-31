@@ -1,0 +1,67 @@
+{
+  "schema": 3,
+  "unlockLifetime": 25,
+  "levelCap": 10,
+  "items": {
+    "EF-ARM-L-T1-02-HANDS": {
+      "name": "Veilweaver Gloves",
+      "generation": 1,
+      "weight": "light",
+      "acquisition": "Crafted",
+      "purpose": "defensive ability support",
+      "parentSet": "EF-ARM-L-T1-02",
+      "gold": 170,
+      "materials": {
+        "Fabric": 6,
+        "Fiber": 3
+      },
+      "effects": {
+        "Ward": [
+          3,
+          1,
+          2
+        ]
+      }
+    },
+    "EF-ARM-M-T1-03-HANDS": {
+      "name": "Saltmarsh Grips",
+      "generation": 1,
+      "weight": "medium",
+      "acquisition": "Crafted",
+      "purpose": "healing support",
+      "parentSet": "EF-ARM-M-T1-03",
+      "gold": 210,
+      "materials": {
+        "Leather": 5,
+        "Fabric": 4
+      },
+      "effects": {
+        "Recovery": [
+          1,
+          1,
+          5
+        ]
+      }
+    },
+    "EF-ARM-H-T1-01-HANDS": {
+      "name": "Bastion Gauntlets",
+      "generation": 1,
+      "weight": "heavy",
+      "acquisition": "Crafted",
+      "purpose": "defensive abilities",
+      "parentSet": "EF-ARM-H-T1-01",
+      "gold": 240,
+      "materials": {
+        "Plating": 8,
+        "Leather": 3
+      },
+      "effects": {
+        "Defense": [
+          4,
+          1,
+          2
+        ]
+      }
+    }
+  }
+}
