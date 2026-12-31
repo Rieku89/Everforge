@@ -114,3 +114,9 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Carapace Maul, Thorn Club, Ivory Cradle retain candidate shell, horn-ridged thorn accents and ivory rib-cage designs; later Ram's Crown, Shellback and Stag Beetle are materially distinct alternatives.
 - Handbell, Smoke Cage and The Sexton: confirm bell-shaped head, smoky cage with silver impact block, and dark bell core respectively; alternative Silver Mallet, Sealbreaker and dark-wood/pale-stone Sexton differ. Preserve blunt weapon identity.
 - Grades 5–8 future-only concepts; verify actual art coverage. No direct pixel inspection or edits.
+
+## N16 — Tier II bracelet construction reconciliation
+- Compare all 13 I05 candidate bracelet designs with W06 later alternatives by catalog ID. Inlaid Cuff is a simple mineral-channel band, not automatically the six-segment Jointed Bangle. Pressure Loop retains recessed compression gem; Chainlink refers to wedge plates; Slate Circuit and Square Core retain slate/copper channels and geometric square core respectively, not literal Lockjaw or Black Porcelain alternatives.
+- Marrow Loop, Shell Chain, Crimson Coil and Ivory Lattice retain marrow insert, linked shell, red mineral veining on horn arcs and ivory/seedlike gem respectively; don't substitute later Briar Cuff, Amber Beads, Cicada Shell or Coiled Adder.
+- Prayer Band and The Mourner are names only; preserve candidate silver recessed channel and offset halos/dark gem. Crescent Links and Smokeglass Cuff retain candidate crescent/seal and smoky outer ring rather than later Rosary Cuff or Cloisonné construction.
+- Grades 5–8 are future concepts; preserve wearable wrist aperture, even Coral Cuff and Reliquary Cuff. No exact sprite inspection or modification.
