@@ -61,3 +61,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N02 monster names — 16 accepted including Witchthorn Charger; description-first rule and additional -back naming guardrail](N02_DECISIONS.md). Initial proposal tables are preserved as historical review baselines; this decision overlay supersedes them for accepted labels only. No runtime or asset changes.
 
 - [N03 monster names — 17 accepted, description-led alternatives](N03_DECISIONS.md). Original artwork and runtime names/IDs remain unchanged.
+
+- [N04 monster names — 18 accepted; Ironfin anatomy and two conflicting boss concepts held separately](N04_DECISIONS.md). No changes to gameplay or art.
