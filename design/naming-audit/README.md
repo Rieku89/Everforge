@@ -94,3 +94,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N18 Tier I Scythes — 21 renames and four retains](N18_DECISIONS.md). 200/300 weapon slots reviewed; 399 combined decisions. Hybrid weights unchanged. Next: Tier I Bows.
 
 - [N19 Tier I Bows — 20 renames and five retains](N19_DECISIONS.md). 225/300 weapon slots reviewed; 424 combined decisions. All Tier I and original-family Tier II names reviewed. Next: Tier II hybrid weapons.
+
+- [N20 Tier II Lances — 22 renames and three retains](N20_DECISIONS.md). 250/300 weapon slots reviewed; 449 combined decisions. Future-only draft labels, not runtime activation. Next: Tier II Scythes.
