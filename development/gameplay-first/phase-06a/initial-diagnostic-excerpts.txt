@@ -1,0 +1,74 @@
+===== release.txt initial diagnostic excerpt =====
+
+AssertionError [ERR_ASSERTION]: migration preserves items
+    at check (/tmp/ef04b-reg-SCOvx2/release.cjs:7:34)
+    at Object.<anonymous> (/tmp/ef04b-reg-SCOvx2/release.cjs:20:156)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+
+===== remaining.txt initial diagnostic excerpt =====
+FAIL Common → Uncommon original success-state parity
+FAIL Uncommon → Rare original success-state parity
+FAIL Rare → Superior original success-state parity
+FAIL Superior → Unique original success-state parity
+FAIL Refinement original success-state parity
+FAIL Ability fusion original success-state parity
+FAIL Ability crystal transfer original success-state parity
+FAIL Teach ability original success-state parity
+FAIL Ability selection original success-state parity
+FAIL Legacy trait selection original success-state parity
+FAIL Legacy identity selection original success-state parity
+FAIL Material purchase original success-state parity
+FAIL Core purchase original success-state parity
+FAIL Ability coin purchase original success-state parity
+FAIL Powder purchase original success-state parity
+FAIL Powder use original success-state parity
+FAIL Armor purchase original success-state parity
+FAIL Ring purchase original success-state parity
+FAIL Weapon purchase original success-state parity
+FAIL Material sale original success-state parity
+FAIL Core sale original success-state parity
+FAIL Gear sale original success-state parity
+PASS Gear sale alerts cancellation
+PASS Gear sale retry succeeds
+FAIL Gear sale original success-state parity
+PASS Gear sale committed exactly to storage
+BASELINE DEFECT Armor equip
+evalmachine.<anonymous>:612
+function efFail(message){throw new Error(message)}
+                         ^
+
+Error: Conflicting legacy armor part
+    at efFail (evalmachine.<anonymous>:612:32)
+    at efSlotType (evalmachine.<anonymous>:648:90)
+    at efSlotValidateTypes (evalmachine.<anonymous>:654:25)
+    at efValidateRefs (evalmachine.<anonymous>:732:2)
+    at efAttach (evalmachine.<anonymous>:684:73)
+    at rollback (evalmachine.<anonymous>:818:396)
+    at commitForgeMutation (evalmachine.<anonymous>:818:675)
+    at equipArmor (evalmachine.<anonymous>:837:2795)
+    at evalmachine.<anonymous>:1:1
+    at Script.runInContext (node:vm:150:12)
+
+===== grade.txt initial diagnostic excerpt =====
+FAIL Exact seeded 10-minute combat state parity for current-grade weapon
+Summary: 104 passed, 1 failed.
+
+===== autofarm.txt initial diagnostic excerpt =====
+FAIL Manual/Off exact seeded gameplay parity
+FAIL Auto Farm route measured exact gameplay parity
+Summary: 48 passed, 2 failed.
