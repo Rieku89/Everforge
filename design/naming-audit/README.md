@@ -66,3 +66,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 
 - [N05 monster names — 20 accepted decisions (19 renames and one retain), superseding the initial N01 suggestions for these entries](N05_DECISIONS.md). Cumulative 71 decisions across N02–N05.
 - [Sprite review backlog](SPRITE_REVIEW_BACKLOG.md) — owner-directed deferred visual checks; no sprite edits until naming audit is complete.
+
+- [N06 Realm III monster names — 14 renames and 10 retains](N06_DECISIONS.md). Cumulative 95 decisions across N02–N06; visual checks deferred, no runtime changes.
