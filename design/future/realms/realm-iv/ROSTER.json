@@ -1,0 +1,655 @@
+{
+  "schema": 1,
+  "status": "future_design_provisional",
+  "realm": 4,
+  "floors": [
+    301,
+    400
+  ],
+  "counts": {
+    "biomes": 5,
+    "regular": 50,
+    "miniboss": 5,
+    "boss": 5,
+    "affinities": {
+      "Beast/Smash": 15,
+      "Smash": 5,
+      "Beast": 13,
+      "Smash/Exorcism": 11,
+      "Exorcism": 9,
+      "Beast/Exorcism": 7
+    }
+  },
+  "biomes": [
+    {
+      "id": "draft.realm4.biome16",
+      "name": "The Valley of Giants",
+      "floorStart": 301,
+      "floorEnd": 320,
+      "environment": "Prehistoric ecology and ancient monuments; dry valley, cliff settlements, giant remains hosting ecosystems.",
+      "palette": [
+        "#B56846",
+        "#D6B58B",
+        "#E2D9BC",
+        "#79836B",
+        "#63483C"
+      ],
+      "creatures": [
+        {
+          "id": "draft.realm4.b16.c01",
+          "name": "Dustback Sloth",
+          "bodyType": "Mammal",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Coarse fur, oversized claws, mineral deposits on back.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c02",
+          "name": "Terracotta Crawler",
+          "bodyType": "Myriapod",
+          "affinity": "Smash",
+          "role": "regular",
+          "description": "Low broad millipede, overlapping reddish pottery-like armor.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c03",
+          "name": "Marrow Beetle",
+          "bodyType": "Insect",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Pale bone-nesting beetle, elongated mineral-scraping mandibles.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c04",
+          "name": "Redthorn Lizard",
+          "bodyType": "Reptile",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Squat, sandstone spikes, broad armored head.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c05",
+          "name": "Funeral Condor",
+          "bodyType": "Bird",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Giant scavenger, dark feathers, pale face, accumulated bone necklace.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c06",
+          "name": "The Unburied Face",
+          "bodyType": "Animated sculpture",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Detached cliff carving with orbiting fragments.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c07",
+          "name": "Pilgrim's Hand",
+          "bodyType": "Skeletal appendage",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Walking skeletal hand with ceremonial jewelry.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c08",
+          "name": "Canyon Jumper",
+          "bodyType": "Small mammal",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Burrowing long-legged mammal, oversized ears, balancing tail.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c09",
+          "name": "Wandering Root",
+          "bodyType": "Plant",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Mobile dry roots and seed pods feeding on decomposing giants.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c10",
+          "name": "The Last Mourner",
+          "bodyType": "Possessed artifact",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Ceremonial mask, torn burial cloth, suspended bronze ornaments, no body.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c11",
+          "name": "The Old Bull",
+          "bodyType": "Prehistoric megafauna",
+          "affinity": "Beast/Smash",
+          "role": "miniboss",
+          "proposedFloor": 310,
+          "description": "Arsinoitherium-inspired; chipped twin horns, broad shoulders, short legs, ancient markings; territorial.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b16.c12",
+          "name": "The Walking Grave",
+          "bodyType": "Skeletal ecological colony",
+          "affinity": "Smash/Exorcism",
+          "role": "boss",
+          "proposedFloor": 320,
+          "description": "Colossal reconstructed skeleton, exposed rib cage housing living ecosystem; roots, insects, stone and burial structures animate remains.",
+          "status": "provisional_inactive"
+        }
+      ]
+    },
+    {
+      "id": "draft.realm4.biome17",
+      "name": "The Silken Quarter",
+      "floorStart": 321,
+      "floorEnd": 340,
+      "environment": "Abandoned textile settlement, silk-covered streets, rooftop cocoons and unattended looms; elegant quiet unease.",
+      "palette": [
+        "#8D3D49",
+        "#D5B8A1",
+        "#B78A9E",
+        "#51445D",
+        "#DED4C5"
+      ],
+      "creatures": [
+        {
+          "id": "draft.realm4.b17.c01",
+          "name": "Ivory Silkworm",
+          "bodyType": "Larval insect",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Oversized pale caterpillar, layered folds, trailing silk.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c02",
+          "name": "Velvet Moth",
+          "bodyType": "Winged insect",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Broad wings with dusty rose embroidered-flower markings, fine powder.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c03",
+          "name": "Scarlet Velvetworm",
+          "bodyType": "Velvet worm",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Soft-bodied predator, stubby legs, adhesive secretions.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c04",
+          "name": "The Unfitted",
+          "bodyType": "Artificial humanoid",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Headless mannequin, mismatched wooden limbs, exposed joints, pinned unfinished garments.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c05",
+          "name": "Brass Shears",
+          "bodyType": "Animated tool",
+          "affinity": "Smash",
+          "role": "regular",
+          "description": "Oversized scissors walking on blades, handles as balancing limbs.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c06",
+          "name": "The Empty Gown",
+          "bodyType": "Possessed garment",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Invisible dancer in ceremonial gown, changing embroidery.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c07",
+          "name": "Spindlewalker",
+          "bodyType": "Arachnid",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Harvestman-like, extremely long reinforced spindle legs.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c08",
+          "name": "Stitched Hare",
+          "bodyType": "Textile construct",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Rabbit-shaped fabric scraps and embroidered patches, seams unravel and repair.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c09",
+          "name": "Needlebeak",
+          "bodyType": "Bird",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Small bird, long metallic-looking beak, nests woven from stolen thread.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c10",
+          "name": "Loose Ends",
+          "bodyType": "Amorphous spirit",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Suspended tangled thread, briefly recognizable shapes.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c11",
+          "name": "The Rag Collector",
+          "bodyType": "Armored larval insect",
+          "affinity": "Beast/Smash",
+          "role": "miniboss",
+          "proposedFloor": 330,
+          "description": "Giant bagworm in asymmetrical hanging casing of fabric, furniture, jewelry and weaving equipment; exposed legs and head.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b17.c12",
+          "name": "The Widow's Loom",
+          "bodyType": "Possessed industrial apparatus",
+          "affinity": "Smash/Exorcism",
+          "role": "boss",
+          "proposedFloor": 340,
+          "description": "Wide wooden loom on articulated supports, hanging threads and shuttles weaving apparently living figures.",
+          "status": "provisional_inactive"
+        }
+      ]
+    },
+    {
+      "id": "draft.realm4.biome18",
+      "name": "The Salt Marches",
+      "floorStart": 341,
+      "floorEnd": 360,
+      "environment": "Receded inland sea; shallow rose mineral pools, preserved settlements and ancient marine remains; powdery layered salt, deceptively peaceful.",
+      "palette": [
+        "#E5DED3",
+        "#D6A2AE",
+        "#92B9B6",
+        "#B9B1D0",
+        "#A88D72"
+      ],
+      "creatures": [
+        {
+          "id": "draft.realm4.b18.c01",
+          "name": "Brine Dancer",
+          "bodyType": "Crustacean",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Oversized translucent brine shrimp, delicate swimming appendages, rose organs.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c02",
+          "name": "Saltstilt",
+          "bodyType": "Bird",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Long-legged wader, curved serrated beak, mineral-hardened feathers.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c03",
+          "name": "Chalkhide Iguana",
+          "bodyType": "Reptile",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Heavy reptile accumulating and shedding salt armor.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c04",
+          "name": "Saltpipe Worm",
+          "bodyType": "Annelid",
+          "affinity": "Smash",
+          "role": "regular",
+          "description": "Segmented worm in hollow mineral tube, feathery feeding crown.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c05",
+          "name": "The Saltbound",
+          "bodyType": "Preserved humanoid",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Ancient inhabitant with mineral-encrusted clothing and rigid movements.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c06",
+          "name": "Blushing Colony",
+          "bodyType": "Microbial colony",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Mobile layered soft mound, faintly glowing organisms beneath translucent surface.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c07",
+          "name": "Saltpot Hermit",
+          "bodyType": "Crustacean",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Hermit crab using abandoned ceramic vessels reinforced with minerals.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c08",
+          "name": "Pale Cuttle",
+          "bodyType": "Spectral cephalopod",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Spectral cuttlefish moving through shallows as deep water, skin patterns from former life.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c09",
+          "name": "Bitterbloom",
+          "bodyType": "Plant",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Creeping salt-tolerant plant, fleshy leaves, flexible roots, mineral-excreting flowers.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c10",
+          "name": "The Saltkeeper's Scales",
+          "bodyType": "Possessed artifact",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Animated merchant balance with mineral-filled pans.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c11",
+          "name": "The Brine Butcher",
+          "bodyType": "Prehistoric aquatic arthropod",
+          "affinity": "Beast/Smash",
+          "role": "miniboss",
+          "proposedFloor": 350,
+          "description": "Eurypterid-like flattened body, broad claws, paddle limbs; ivory armor, rose joints, copper markings.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b18.c12",
+          "name": "The Buried Sea",
+          "bodyType": "Fossilized cephalopod",
+          "affinity": "Smash/Exorcism",
+          "role": "boss",
+          "proposedFloor": 360,
+          "description": "Ancient ammonite-like creature, monumental matte layered spiral shell with fossils, translucent limbs; uncertain original identity.",
+          "status": "provisional_inactive"
+        }
+      ]
+    },
+    {
+      "id": "draft.realm4.biome19",
+      "name": "The Living Vault",
+      "floorStart": 361,
+      "floorEnd": 380,
+      "environment": "Ancient life sanctuary grown into living tissue; vascular corridors, membranes and breeding chambers; beautiful biological strangeness, not gore.",
+      "palette": [
+        "#763F50",
+        "#BC817E",
+        "#D5C6AA",
+        "#526D60",
+        "#392E40"
+      ],
+      "creatures": [
+        {
+          "id": "draft.realm4.b19.c01",
+          "name": "Veinskin",
+          "bodyType": "Amphibian",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Translucent skin with branching vessels, internal coloration changes.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c02",
+          "name": "Broodpod",
+          "bodyType": "Mobile plant",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Seed capsule on six thick roots, developing organisms in translucent compartments.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c03",
+          "name": "Petalback",
+          "bodyType": "Gastropod",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Terrestrial slug with flower-like respiratory structures, symbiotic microbes.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c04",
+          "name": "The Wandering Heart",
+          "bodyType": "Animated organ",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Detached circulatory organ, branching vessels like flowering vines, spiritual presence.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c05",
+          "name": "Lattice Cell",
+          "bodyType": "Protozoan-inspired organism",
+          "affinity": "Smash",
+          "role": "regular",
+          "description": "Giant single cell, geometric mineral skeleton, fine living filaments.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c06",
+          "name": "Borrowed Bloom",
+          "bodyType": "Parasitic plant",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Flower occupying animal remains, roots manipulate host, petals conceal body.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c07",
+          "name": "The Fold",
+          "bodyType": "Membranous organism",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Free-moving sheet of living membrane, shape changes via muscular fibers.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c08",
+          "name": "Vault Grazer",
+          "bodyType": "Microfauna-inspired organism",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Giant tardigrade-like grazer, eight stubby limbs, flexible protective cuticle.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c09",
+          "name": "Living Threshold",
+          "bodyType": "Biological architecture",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Detached living arch on muscular supports, opening contracts like valve.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c10",
+          "name": "The Unborn",
+          "bodyType": "Artificial life-form",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Incomplete humanoid without permanent skeleton, limbs joined by translucent membranes.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c11",
+          "name": "The Common Body",
+          "bodyType": "Symbiotic superorganism",
+          "affinity": "Beast/Exorcism",
+          "role": "miniboss",
+          "proposedFloor": 370,
+          "description": "Terrestrial branching asymmetrical colony with shared circulation and specialized members; muscular limbs; dusty rose, ivory, jade.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b19.c12",
+          "name": "The First Garden",
+          "bodyType": "Architectural superorganism",
+          "affinity": "Smash/Exorcism",
+          "role": "boss",
+          "proposedFloor": 380,
+          "description": "Living cathedral around central flower, protective membranes, articulated roots, chambers of developing life; no conventional face; burgundy, ivory, sage, violet.",
+          "status": "provisional_inactive"
+        }
+      ]
+    },
+    {
+      "id": "draft.realm4.biome20",
+      "name": "The Cabinet of Worlds",
+      "floorStart": 381,
+      "floorEnd": 400,
+      "environment": "Unknown civilization's collection of preserved organisms, artifacts and miniature landscapes; escaped specimens; ambiguous preservation versus disappearance.",
+      "palette": [
+        "#514339",
+        "#B59B68",
+        "#53746F",
+        "#C9C2AB",
+        "#46435D"
+      ],
+      "creatures": [
+        {
+          "id": "draft.realm4.b20.c01",
+          "name": "The Last Thylacine",
+          "bodyType": "Extinct marsupial",
+          "affinity": "Beast/Exorcism",
+          "role": "regular",
+          "description": "Reanimated preserved marsupial, faded stripes, restoration seams.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c02",
+          "name": "Broadbill",
+          "bodyType": "Flightless bird",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Dodo-inspired descendant of specimen, heavy beak, powerful legs.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c03",
+          "name": "Specimen No. 9",
+          "bodyType": "Contained organism",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Unidentified organism carrying preservation vessel with limbs through damaged lid.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c04",
+          "name": "The Misaligned Sphere",
+          "bodyType": "Animated scientific instrument",
+          "affinity": "Smash",
+          "role": "regular",
+          "description": "Armillary sphere, rotating rings corresponding to no known sky, independent of stand.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c05",
+          "name": "Needlefoot",
+          "bodyType": "Prehistoric lobopodian",
+          "affinity": "Beast",
+          "role": "regular",
+          "description": "Hallucigenia-inspired tubular legs and oversized dorsal spines.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c06",
+          "name": "The Unfinished Landscape",
+          "bodyType": "Possessed artwork",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Framed moving landscape, roots, water and clouds extend beyond frame.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c07",
+          "name": "Ironjaw",
+          "bodyType": "Prehistoric fish",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Dunkleosteus-inspired armored fish, preserved water envelope, interlocking jaw plates.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c08",
+          "name": "The Wax Anatomist",
+          "bodyType": "Artificial humanoid",
+          "affinity": "Smash/Exorcism",
+          "role": "regular",
+          "description": "Removable wax anatomical sections, rearranges own anatomy.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c09",
+          "name": "The Captive Grove",
+          "bodyType": "Mobile ecosystem",
+          "affinity": "Beast/Smash",
+          "role": "regular",
+          "description": "Miniature woodland beneath glass dome, articulated roots carry ecosystem.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c10",
+          "name": "The Uncatalogued",
+          "bodyType": "Abstract manifestation",
+          "affinity": "Exorcism",
+          "role": "regular",
+          "description": "Shapeless presence with contradictory handwritten specimen labels.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c11",
+          "name": "The First Hunter",
+          "bodyType": "Prehistoric radiodont",
+          "affinity": "Beast",
+          "role": "miniboss",
+          "proposedFloor": 390,
+          "description": "Anomalocaris-inspired escaped predator, swimming lobes, stalked eyes, curved frontal appendages; amber, teal, ivory.",
+          "status": "provisional_inactive"
+        },
+        {
+          "id": "draft.realm4.b20.c12",
+          "name": "The Keeper of All Things",
+          "bodyType": "Possessed architectural apparatus",
+          "affinity": "Smash/Exorcism",
+          "role": "boss",
+          "proposedFloor": 400,
+          "description": "Asymmetrical mobile cabinet of drawers and specimen chambers, articulated wooden supports, mechanical arms; walnut, brass, ivory, violet; simplify to few readable chambers.",
+          "status": "provisional_inactive"
+        }
+      ]
+    }
+  ]
+}
