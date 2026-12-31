@@ -63,3 +63,6 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N03 monster names — 17 accepted, description-led alternatives](N03_DECISIONS.md). Original artwork and runtime names/IDs remain unchanged.
 
 - [N04 monster names — 18 accepted; Ironfin anatomy and two conflicting boss concepts held separately](N04_DECISIONS.md). No changes to gameplay or art.
+
+- [N05 monster names — 20 accepted decisions (19 renames and one retain), superseding the initial N01 suggestions for these entries](N05_DECISIONS.md). Cumulative 71 decisions across N02–N05.
+- [Sprite review backlog](SPRITE_REVIEW_BACKLOG.md) — owner-directed deferred visual checks; no sprite edits until naming audit is complete.
