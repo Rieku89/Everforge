@@ -163,3 +163,8 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 ## N23 — Tier I armor visual checks
 - Nine sets and 45 pieces reviewed; no individual sprite masters verified. Wayfarer, Ironwood, Freeguard, Saltmarsh, Bloodstone and Deepdelver are retain candidates by material and original silhouette; no redesign inferred.
 - Silverstitch (Veilweaver): check silver embroidery and smoky violet fabric, all five piece silhouettes. Kilnworker (Emberthread): check heat-resistant cloth, copper and rust; profession label, not an added tool or flame effect. Riveted (Bastion): check forged steel, rivets and padding, not new protection mechanics. Preserve art, pilot IDs, slot identity and all saved labels until compatible display mapping. No art changed.
+
+## N24 — Tier II armor visual checks
+- Nine sets and 45 pieces reviewed; no individual sprite masters verified. Funeral Silk/Mourning: preserve funerary silk and tarnished silver; Sirocco: gilded thin plates and turquoise; Archivist: ivory, jade seals and bronze.
+- Gilded Pursuer: bronze-gold scales, ivory and crimson; Chitin: insectoid shell and flexible bindings; Looking-Glass: reflective plates, glass and blue cloth. No new reflection effects inferred.
+- Burial: black iron, bronze and funerary cloth; Siege: layered architectural metal; Cathedral: pale steel, gilding and blue cloth. No art changes; retain old labels and historical aliases for lookup.
