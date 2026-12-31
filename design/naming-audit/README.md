@@ -70,3 +70,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N06 Realm III monster names — 14 renames and 10 retains](N06_DECISIONS.md). Cumulative 95 decisions across N02–N06; visual checks deferred, no runtime changes.
 
 - [N07 final Realm III names — 10 renames and 14 retains](N07_DECISIONS.md). Cumulative 119 decisions across N02–N07; Realm III review complete, no runtime changes.
+
+- [N08 Realm IV names — 12 renames and 12 retains](N08_DECISIONS.md). Cumulative 143 decisions across N02–N08; art checks deferred, no runtime changes.
