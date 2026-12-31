@@ -80,3 +80,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N11 Tier I swords — 18 renames and seven retains](N11_DECISIONS.md). 25/300 weapon slots reviewed; 224 combined decisions. Stored Greater aliases unchanged. Next: Tier I hammers.
 
 - [N12 Tier I hammers — 19 renames and six retains](N12_DECISIONS.md). 50/300 weapon slots reviewed; 249 combined decisions. Next: Tier I bracelets.
+
+- [N13 Tier I bracelets — 21 renames and four retains](N13_DECISIONS.md). 75/300 weapon slots reviewed; 274 combined decisions. Tier I naming complete; Tier II next.
