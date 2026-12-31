@@ -181,3 +181,8 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 ## N27 — Tier II accessory visual checks
 - All 18 future-catalog entries; exact sprite masters unverified. Journeyman's Ring: interwoven bands/violet stone; Knot Ring: silver-bronze knot; Split Silver Ring: split silver/opposing stones; Crimson Lattice: silver lattice/crimson mineral; Caged Hourglass: miniature hourglass/bronze cage.
 - Mapmaker's Cloak: embroidered maps; Mothsilk Cape: pale moth-wing textile; Two-Faced Fragment: two-faced mask; Prism Brooch: triangular crystal/geometric frame; Engraved Fibula: inscribed fastening. Preserve original categories, acquisition, signature ingredients and effects. No art changed.
+
+## N28 — Tier III accessory visual checks
+- All 18 future-catalog entries; exact sprite masters unverified. Mosaic Band: interlocking metals/gems; Open Circle: open band; Broken Crown Ring: broken crown/crimson stone; Cut Crystal Ring: faceted crystal/silver; Exile's Ring: silver enclosure and mineral dust.
+- Open Sun Pendant: golden disk with empty center; Stillwater Pearl: iridescent pearl/waves; Star Chart Cloak: midnight fabric/constellations; Patchwork Tapestry: multicolored panels; Chronicle Cloak: ivory/milestone embroidery.
+- Ninth Verse: nine ivory tablets; Crystal Pendulum: opposing arcs; Maze Token: interlocking passages and luminous mineral; Heirloom Key: gold inscriptions; Amber Eye: dark metal and amber; Weaver's Brooch: silver, jade and gold threads. No art changes or new effects.
