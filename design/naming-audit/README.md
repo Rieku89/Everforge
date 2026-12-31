@@ -90,3 +90,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N16 Tier II bracelets — 18 renames and seven retains](N16_DECISIONS.md). 150/300 weapon slots reviewed; 349 combined decisions. Original-family Tier I–II naming complete. Next: hybrid families.
 
 - [N17 Tier I Lances — 21 renames and four retains](N17_DECISIONS.md). 175/300 weapon slots reviewed; 374 combined decisions. Hybrid branch weights preserved. Next: Tier I Scythes.
+
+- [N18 Tier I Scythes — 21 renames and four retains](N18_DECISIONS.md). 200/300 weapon slots reviewed; 399 combined decisions. Hybrid weights unchanged. Next: Tier I Bows.
