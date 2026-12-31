@@ -134,3 +134,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Balanced: Steel Hook, Ashen Divide, Double Crescent, Half-Light, Lightstitch, Crystal Yoke, Equinox, Parting Gift: verify physical/spectral blade balance, double crescent, luminous seams/threads, crystal frame and solid support, not two unrelated weapons.
 - Exorcism-lean: Mourning Scythe through Mercy retain slender spectral crescents, silver framework and solid spine/shaft; Pearl Lantern is a scythe with pearl core, not a handheld lantern. No Beast branch.
 - No exact visual inspection or changes; retain original versions and check latest masters after audit.
+
+## N19 — Tier I Bow visual checks
+- Compare all 25 candidate IDs with W03 later draft construction descriptions; no verified standalone official sprites in this name review. Preserve bow limbs, string, grip and distinct lineage silhouettes, not arrow or fletching icons.
+- Beast-lean: verify hardwood, antler/sinew, swept bone, amber seed, luminous horn, scale/cartilage, wood/claw and ivory/jade respectively. Names are not material or new effect approvals.
+- Balanced: verify silver inlay, violet crystal thorns, symmetrical horn, intertwined roots/crystal, pale limbs/spectral fibers, living branches, wood/horn/crystal, organic frame/spectral string.
+- Exorcism-lean: verify spectral fiber, crystal limbs, feather inlays, silver/pearl crescent frame, transparent limbs/luminous thread, crystal grip with overlapping curves, suspended pearls and luminous filaments. Crystal Arc labels the bow, not the former arrow-related Starlit Fletching.
+- All actual visual decisions deferred; no pixel inspection or edits.
