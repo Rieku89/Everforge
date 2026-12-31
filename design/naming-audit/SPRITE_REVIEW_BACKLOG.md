@@ -88,3 +88,9 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Hunting Hook, Scaled Saber, Primeval Tusk, Amber Tooth, Blackhorn, Ivory Crescent: hook, bronze scales, tusk profile, translucent amber edge, dark horn and ivory crescent respectively; retain Beast green accents.
 - Silver Ring Sword, Violet Foil, Pale Rapier, Pearl Halo, Midnight Script, The White Needle: verify ring/halo geometry, narrow blade, violet inlays, script and pale spectral material; preserve distinct silhouettes across grades. Earlier board review found low grade and high grade similarities; verify before changes.
 - Rusty Sword: prior concept simplification candidate. All checks deferred; no sprite edits or exact pixel inspection in N11.
+
+## N12 — Tier I hammer visual checks
+- Iron Sledge, Gate Ram, Brass-Clad Maul, Split Anvil, Basalt Maul, Tectonic Maul, Black Anvil: verify rectangular iron, side plates, brass clamps, split core, basalt bands, overlapping plates and anvil shape respectively.
+- Fossil Club, Jawhammer, Amber Jaw, Tusk Crown, The Ivory Fist: fossil bulb, blunt jawbone, translucent amber jaw, tusk arc around jade stone, ivory knuckle. Preserve blunt silhouettes; no weapon family changes.
+- Seal Hammer, Chapel Bell, Cage Maul, Talisman Hammer, Ghost Bell, Triple Ring, Star Cage: maintain ritual hammer solid hafts and striking cores; verify seals, bell silhouette, cage geometry, talismans, translucency, three rings and star-like details respectively.
+- Check all mapped individual assets and advanced concept art against original grade/branch IDs. No exact sprite inspection or modification in this name audit.
