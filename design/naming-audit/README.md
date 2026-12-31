@@ -98,3 +98,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N20 Tier II Lances — 22 renames and three retains](N20_DECISIONS.md). 250/300 weapon slots reviewed; 449 combined decisions. Future-only draft labels, not runtime activation. Next: Tier II Scythes.
 
 - [N21 Tier II Scythes — 19 renames and six retains](N21_DECISIONS.md). 275/300 weapon slots reviewed; 474 combined decisions. Future-only labels, no activation. Next: Tier II Bows.
+
+- [N22 Tier II Bows — 18 renames and seven retains](N22_DECISIONS.md). All 300/300 weapon slots reviewed; 499 combined decisions. Future-only labels; no activation. Next: Tier I armor sets and pieces.
