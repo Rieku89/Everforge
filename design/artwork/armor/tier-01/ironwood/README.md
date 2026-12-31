@@ -1,0 +1,2 @@
+# A04 Ironwood concepts
+Torso and legs approved: file_0000000060d891fdb7d6840e7d78ed37, generation 104ace24-a8f7-4a71-989b-80e42058d608. Head/hands/feet: file_000000009ec092a7ad86d04980ff6eba, generation f51e3bb8-1469-4c7e-b093-28cd6e3349f7. Owner agreed to defer corrections: goggles must become Ironwood Mask, gloves must become Ironwood Bracers. Check hardwood scales and separate footwear from legs. Nine provisional visual grades. PNG archive pending; references only. Next A05 Freeguard Harness. No runtime changes.
