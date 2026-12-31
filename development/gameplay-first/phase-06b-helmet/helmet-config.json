@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "unlockLifetime": 15,
+  "levelCap": 10,
+  "items": {
+    "EF-ARM-L-T1-01-HEAD": {
+      "name": "Wayfarer Hood",
+      "generation": 1,
+      "weight": "light",
+      "acquisition": "Intact",
+      "purpose": "endurance",
+      "parentSet": "EF-ARM-L-T1-01",
+      "gold": 160,
+      "materials": {},
+      "effects": {
+        "Endurance": [
+          10,
+          1,
+          1
+        ]
+      }
+    },
+    "EF-ARM-M-T1-02-HEAD": {
+      "name": "Freeguard Helm",
+      "generation": 1,
+      "weight": "medium",
+      "acquisition": "Intact",
+      "purpose": "Balanced defense",
+      "parentSet": "EF-ARM-M-T1-02",
+      "gold": 200,
+      "materials": {},
+      "effects": {
+        "Defense": [
+          4,
+          1,
+          2
+        ],
+        "Ward": [
+          4,
+          1,
+          2
+        ]
+      }
+    },
+    "EF-ARM-H-T1-01-HEAD": {
+      "name": "Bastion Helm",
+      "generation": 1,
+      "weight": "heavy",
+      "acquisition": "Crafted",
+      "purpose": "Defense",
+      "parentSet": "EF-ARM-H-T1-01",
+      "gold": 180,
+      "materials": {
+        "Plating": 6,
+        "Leather": 4
+      },
+      "effects": {
+        "Defense": [
+          8,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}
