@@ -49,3 +49,12 @@ No verified sprites for these provisional concepts. These are art brief continui
 - Funeral Carriage: six-legged walking vehicle, distinguish from the linked rolling Procession boss.
 - Wandering Mosaic: suspended ceramic sculpture fragments, not a flat mosaic tile panel.
 - Burgundy Octopus: burgundy body and pale suckers.
+
+## N07 — Realm III future visual checks
+- Gravel Worm: mineral-plated annelid; contrast with the unarmored Velvet Worm and future salt-tube annelids.
+- Folded Apparition: folded pale membrane opening to empty interior, not a conventional ghost.
+- Silk Slug: airborne nudibranch with fabric-like fins; distinguish from Nimbus Sail.
+- Plummet and Sea Clock: distinct depth-sounding instrument and monumental pendulum silhouettes.
+- Sporebed: fungal supercolony, contrast with Milkcap Colony.
+- Elsewhere Window: vertical water sheet showing distant shoreline, not a physical framed window.
+No verified sprites in these provisional records; review only after name audit.
