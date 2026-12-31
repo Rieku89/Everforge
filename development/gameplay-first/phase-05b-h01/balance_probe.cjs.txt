@@ -1,0 +1,37 @@
+PASS finite matched budget Beast
+MATCHUP Slime Beast [{"family":"Sword","dps":583,"weight":1,"familyMult":1},{"family":"Hammer","dps":336,"weight":0,"familyMult":1},{"family":"Bracelet","dps":444,"weight":0,"familyMult":1},{"family":"Lance","dps":429,"weight":0.5,"familyMult":1},{"family":"Scythe","dps":382,"weight":0,"familyMult":1},{"family":"Bow","dps":506,"weight":0.5,"familyMult":1}]
+PASS finite matched budget Smash
+MATCHUP Crawler Smash [{"family":"Sword","dps":538,"weight":0,"familyMult":0.85},{"family":"Hammer","dps":403,"weight":1,"familyMult":1.2},{"family":"Bracelet","dps":432,"weight":0,"familyMult":0.85},{"family":"Lance","dps":453,"weight":0.5,"familyMult":1.025},{"family":"Scythe","dps":415,"weight":0.5,"familyMult":1.025},{"family":"Bow","dps":479,"weight":0,"familyMult":0.85}]
+PASS finite matched budget Exorcism
+MATCHUP Spirit Exorcism [{"family":"Sword","dps":538,"weight":0,"familyMult":0.85},{"family":"Hammer","dps":326,"weight":0,"familyMult":0.85},{"family":"Bracelet","dps":532,"weight":1,"familyMult":1.2},{"family":"Lance","dps":405,"weight":0,"familyMult":0.85},{"family":"Scythe","dps":415,"weight":0.5,"familyMult":1.025},{"family":"Bow","dps":535,"weight":0.5,"familyMult":1.025}]
+PASS finite matched budget Beast Smash
+MATCHUP Thornback Behemoth Beast Smash [{"family":"Sword","dps":645,"weight":1,"familyMult":0.85},{"family":"Hammer","dps":449,"weight":1,"familyMult":1.2},{"family":"Bracelet","dps":494,"weight":0,"familyMult":0.85},{"family":"Lance","dps":522,"weight":1,"familyMult":1.025},{"family":"Scythe","dps":468,"weight":0.5,"familyMult":1.025},{"family":"Bow","dps":561,"weight":0.5,"familyMult":0.85}]
+PASS finite matched budget Smash Exorcism
+MATCHUP Heartwood Guardian Smash Exorcism [{"family":"Sword","dps":589,"weight":0,"familyMult":0.85},{"family":"Hammer","dps":434,"weight":1,"familyMult":1.2},{"family":"Bracelet","dps":573,"weight":1,"familyMult":1.2},{"family":"Lance","dps":491,"weight":0.5,"familyMult":1.025},{"family":"Scythe","dps":494,"weight":1,"familyMult":1.2},{"family":"Bow","dps":581,"weight":0.5,"familyMult":1.025}]
+PASS finite matched budget Beast Exorcism
+MATCHUP Eye of the Tempest Beast Exorcism [{"family":"Sword","dps":620,"weight":1,"familyMult":0.85},{"family":"Hammer","dps":357,"weight":0,"familyMult":0.85},{"family":"Bracelet","dps":573,"weight":1,"familyMult":1.2},{"family":"Lance","dps":455,"weight":0.5,"familyMult":0.85},{"family":"Scythe","dps":450,"weight":0.5,"familyMult":1.025},{"family":"Bow","dps":594,"weight":1,"familyMult":1.025}]
+PASS Sword actual floor80 farm integrity
+FARM Sword {"floor":80,"kills":51,"hp":739,"seconds":600,"gold":10005111,"defeats":0}
+PASS Sword actual floor80 boss integrity
+BOSS Sword {"cleared":80,"seconds":50,"kills":1,"hp":739,"floor":81}
+PASS Hammer actual floor80 farm integrity
+FARM Hammer {"floor":80,"kills":35,"hp":739,"seconds":600,"gold":10003535,"defeats":0}
+PASS Hammer actual floor80 boss integrity
+BOSS Hammer {"cleared":80,"seconds":84,"kills":1,"hp":533,"floor":81}
+PASS Bracelet actual floor80 farm integrity
+FARM Bracelet {"floor":80,"kills":43,"hp":722,"seconds":600,"gold":10004308,"defeats":0}
+PASS Bracelet actual floor80 boss integrity
+BOSS Bracelet {"cleared":80,"seconds":50,"kills":1,"hp":739,"floor":81}
+PASS Lance actual floor80 farm integrity
+FARM Lance {"floor":80,"kills":41,"hp":739,"seconds":600,"gold":9996523,"defeats":0}
+PASS Lance actual floor80 boss integrity
+BOSS Lance {"cleared":80,"seconds":66,"kills":1,"hp":739,"floor":81}
+PASS Scythe actual floor80 farm integrity
+FARM Scythe {"floor":80,"kills":40,"hp":739,"seconds":600,"gold":9996409,"defeats":0}
+PASS Scythe actual floor80 boss integrity
+BOSS Scythe {"cleared":80,"seconds":65,"kills":1,"hp":739,"floor":81}
+PASS Bow actual floor80 farm integrity
+FARM Bow {"floor":80,"kills":48,"hp":739,"seconds":600,"gold":9997182,"defeats":0}
+PASS Bow actual floor80 boss integrity
+BOSS Bow {"cleared":80,"seconds":49,"kills":1,"hp":739,"floor":81}
+HYBRID BALANCE 18 passed, 0 failed

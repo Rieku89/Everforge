@@ -1,0 +1,145 @@
+FAIL Import rejects non-numeric enemy attack before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: non-numeric enemy attack: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects missing enemy attack before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: missing enemy attack: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects zero encounter maximum before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: zero encounter maximum: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects enemy HP beyond maximum before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: enemy HP beyond maximum: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+PASS Import rejects malformed encounter object before replacing memory or durable save
+PASS Boot preserves exact corrupted bytes for recovery: malformed encounter object
+FAIL Import rejects malformed bestiary attack before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: malformed bestiary attack: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects malformed bestiary object before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: malformed bestiary object: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects non-numeric player HP before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: non-numeric player HP: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects invalid combat clock before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: invalid combat clock: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects malformed combat running flag before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: malformed combat running flag: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects invalid permanent weapon trait before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: invalid permanent weapon trait: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects invalid permanent armor trait before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: invalid permanent armor trait: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects non-array active abilities before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: non-array active abilities: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects fractional learned rank before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: fractional learned rank: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects unknown active ability before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: unknown active ability: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Import rejects missing gear display name before replacing memory or durable save: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Boot preserves exact corrupted bytes for recovery: missing gear display name: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Trait renderer is defensive against invalid indexes: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+FAIL Identity UI escapes legacy text: The expression evaluated to a falsy value:
+
+  assert.ok(fn())
+
+PASS Historic v1 migration remains accepted, with exact migration backup
+PASS Negative fractional wait from tick, unset traits and valid abilities stay compatible
+PASS Valid v2 import retains gold, equipment IDs, and pauses
+PASS Valid v2 native reload retains equipment IDs
+PASS Valid v3 import retains gold, equipment IDs, and pauses
+PASS Valid v3 native reload retains equipment IDs
+PASS Valid v4 import retains gold, equipment IDs, and pauses
+PASS Valid v4 native reload retains equipment IDs
+PASS Archive-generated Everforge_v0.1.1.html preserves gold, kills, floor, inventory stats, and exact migration backup
+PASS Archive-generated Everforge_v0.1.1.html imports and preserves prior gameplay
+PASS Archive-generated Everforge_v0.1.html preserves gold, kills, floor, inventory stats, and exact migration backup
+PASS Archive-generated Everforge_v0.1.html imports and preserves prior gameplay
+PASS Archive-generated Everforge_v0.2.1_reconstructed.html preserves gold, kills, floor, inventory stats, and exact migration backup
+PASS Archive-generated Everforge_v0.2.1_reconstructed.html imports and preserves prior gameplay
+Summary: 16 passed, 32 failed.
