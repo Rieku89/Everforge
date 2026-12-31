@@ -141,3 +141,9 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Balanced: verify silver inlay, violet crystal thorns, symmetrical horn, intertwined roots/crystal, pale limbs/spectral fibers, living branches, wood/horn/crystal, organic frame/spectral string.
 - Exorcism-lean: verify spectral fiber, crystal limbs, feather inlays, silver/pearl crescent frame, transparent limbs/luminous thread, crystal grip with overlapping curves, suspended pearls and luminous filaments. Crystal Arc labels the bow, not the former arrow-related Starlit Fletching.
 - All actual visual decisions deferred; no pixel inspection or edits.
+
+## N20 — Tier II Lance future visual checks
+- All 25 W01-CD entries are future-only draft crosswalk references; no verified production sprites. Splitshaft Lance retains composite shaft and three suspended components, not a new physical restoration mechanic.
+- Smash-lean: Wedge Driver, Sediment Pike, Obsidian Piston, Chambered Pike, Splitpoint, Fossil Engine, Archframe Pike, Downfall retain floating wedges, compressed layers, telescoping core, pressure chamber, disconnected point, mechanical/fossil frame, mineral arches and luminous point respectively.
+- Balanced: Twin Horn, Spliced Pike, Seedframe, Stone Petals, Ivory Weft, Twin Core, Arbor Pike, Flowing Alloy preserve their documented organic/metal hybrid construction. Verify apparent suspended components still form a readable lance.
+- Beast-lean: Fangwake, Ghostscale, Hollowbone Lance, Talon Array, Serpent Pike, Fossil Point, Clear Fang and The Adapted Spear retain ivory, scales, bone lattice, talons, serpentine ivory, mineral skeleton, translucent blade and self-aligning structures respectively. No new effects or additional discipline. Review after audit; no artwork changed.
