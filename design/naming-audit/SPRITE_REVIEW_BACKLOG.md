@@ -1,0 +1,42 @@
+# Sprite review backlog — defer until name audit is complete
+
+Owner instruction, 2026-12-31: keep a running list of discrepancies; no sprite changes during naming. This is a review queue, not an approved redraw list. Inspect the latest exact master and recent A4 atlas revisions before categorizing each: retain/relabel, minor correction, redraw, missing, or unresolved concept. Preserve source IDs, masters and old labels. Add entries as weapons, armor, accessories and biomes are reviewed.
+
+| Creature / approved label where known | Check against latest sprite | Status |
+|---|---|---|
+| Ironfin (sky creature) | Earlier shark vs ray references; reconcile species and fins | Concept conflict |
+| Star Map Ray (formerly Astral Hound/Astral Ray) | Check ray anatomy, not canine, and star-map detail | Verify |
+| Glasshide Armadillo | Former tortoise alias; verify mammalian anatomy | Verify |
+| Frosttusk | Check existing mammoth/permafrost concept and tusks | Verify |
+| Nimbus Sail | Jelly-like vs man-of-war colony anatomy | Verify |
+| Counterflow Hourglass | Old monolith vs approved hourglass with upward sand | Verify |
+| Amber Shrine | Living amber shrine vs earlier guardian; prior revision | Verify previous revision |
+| Crystal Excavator | Prior art revision; check digging silhouette | Verify previous revision |
+| Copper Centipede | Mechanical vs organic anatomy; prior minor review | Verify previous revision |
+| Walking Bastion | Earlier sentinel anatomy vs mobile fortification | Verify previous revision |
+| Bone Throne | Skeletal limbs and possessed throne; prior minor review | Verify previous revision |
+| Orrery | Nonhumanoid astronomical machine, not celestial knight | Verify previous revision |
+| Sixclaw | Six limbs; earlier minor revision | Verify previous revision |
+| The Winter King | Existing retained monarch anatomy; label only if master matches | Retain candidate |
+| Prism Maw | Previously retained anatomy | Retain candidate |
+| Mire Chimera | Confirm anatomy against brief | Verify |
+| Crawling Bog | Confirm body/locomotion against brief | Verify |
+| Living Thunderhead (Storm Oracle) | Cloud form vs humanoid | Verify |
+| Stormwheel (Thunder Crown) | Verify wheel silhouette | Verify |
+| Mine Foreman | Compare profession, equipment and source silhouette | Verify |
+| Scoria Mauler | Match volcanic material and anatomy to brief | Verify |
+| Ice Effigy | Match existing construct material and silhouette | Verify |
+| Quartz Salamander | Verify reptilian/salamander form | Verify |
+| Violet Seraph | Check violet coloration and angelic form | Verify |
+| Blackstone Shieldbearer | Gate-shaped shield and armored knight retained | Verify |
+| Citadel Stalker | Reconcile written concept and artwork | Held |
+| Starforged Juggernaut | Reconcile written concept and artwork | Held |
+| Mireheart | Carnivorous plant vs older island-amphibian proposal | Concept conflict |
+| Dusk Regent | Fungal humanoid undead vs fungal colony proposal | Concept conflict |
+| Haunted Anvil | Spirit silhouette and clearance | Verify atlas |
+| Starseed Polyp | Avoid unintended ordinary starfish silhouette | Verify atlas |
+| Knotwork Engine / Crooked Door | Distinguish mechanism and folding doorway | Verify atlas |
+| Umbral Fens, Astral Foundry, Shattered Expanse | Verify latest sprites/atlases, isolation, ID mappings and alpha edges; examine spectral outlines | Packaging/visual QA |
+| Realm III–IV | Future art coverage; check actual masters before labeling missing | Coverage check |
+
+No exact latest sprite files inspected for this backlog, and previous revisions may already have resolved listed questions. Entries describe checks, not confirmed defects. Equipment and biome entries are added when their name batches reach owner review. No image generation or edits performed.
