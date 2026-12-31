@@ -84,3 +84,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N13 Tier I bracelets — 21 renames and four retains](N13_DECISIONS.md). 75/300 weapon slots reviewed; 274 combined decisions. Tier I naming complete; Tier II next.
 
 - [N14 Tier II swords — 13 renames and 12 retains](N14_DECISIONS.md). 100/300 weapon slots reviewed; 299 combined decisions. Candidate construction and later drafts separate. Next: Tier II hammers.
+
+- [N15 Tier II hammers — 14 renames and 11 retains](N15_DECISIONS.md). 125/300 weapon slots reviewed; 324 combined decisions. Candidate construction and later draft alternatives distinct. Next: Tier II bracelets.
