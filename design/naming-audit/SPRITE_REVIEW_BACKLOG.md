@@ -81,3 +81,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 ## N10 — biome environmental continuity
 - Fernvale, Wintercourt Ruins, The Fallen Citadel, Blackwater Fens, The Starworks, Faultlands, Rose Salt Flats: inspect current maps, scene labels, backgrounds, banners, metadata and exact existing visual masters. Do not infer new vegetation, weather, materials, water color, geometry or architecture solely from new labels. No redesign presumption.
 - Preserve 20 original labels as lookup aliases and historical documentation; verify all floor ranges and scene mappings unchanged during eventual implementation. 50 named subareas separate terminology review; no automatic edits. No visual edits performed.
+
+## N11 — Tier I sword visual checks
+- Compare all 25 concept nodes and 13 mapped individual assets with approved labels in N11. Keep original silhouettes, lineage signatures and masters. No assumed redraw.
+- Siege Chisel, Riveted Cleaver, Darksteel Wedge: chisel point, exposed rivets, and layered dark steel respectively. Strata and Landmark: compressed rock strata vs engraved topographic bands. The Golden Divide: black wedge with gold fault and three luminous rivets; prior concept board had four nodes, verify exact latest master.
+- Hunting Hook, Scaled Saber, Primeval Tusk, Amber Tooth, Blackhorn, Ivory Crescent: hook, bronze scales, tusk profile, translucent amber edge, dark horn and ivory crescent respectively; retain Beast green accents.
+- Silver Ring Sword, Violet Foil, Pale Rapier, Pearl Halo, Midnight Script, The White Needle: verify ring/halo geometry, narrow blade, violet inlays, script and pale spectral material; preserve distinct silhouettes across grades. Earlier board review found low grade and high grade similarities; verify before changes.
+- Rusty Sword: prior concept simplification candidate. All checks deferred; no sprite edits or exact pixel inspection in N11.
