@@ -77,3 +77,7 @@ These are future brief continuity checks, no official sprites verified and no ed
 - Escaped Landscape and Glasshouse Grove: framed landscape spilling outward vs woodland in a glass dome; Misfiled: shapeless specimen distinct from Lost Labels.
 - Crescent Hunter: Anomalocaris-inspired curved frontal appendages, stalked eyes and swimming lobes. The Curator's Cabinet: mobile cabinet, not humanoid.
 No verified official sprites; no visual changes. Biome artwork/label review will follow naming decisions.
+
+## N10 — biome environmental continuity
+- Fernvale, Wintercourt Ruins, The Fallen Citadel, Blackwater Fens, The Starworks, Faultlands, Rose Salt Flats: inspect current maps, scene labels, backgrounds, banners, metadata and exact existing visual masters. Do not infer new vegetation, weather, materials, water color, geometry or architecture solely from new labels. No redesign presumption.
+- Preserve 20 original labels as lookup aliases and historical documentation; verify all floor ranges and scene mappings unchanged during eventual implementation. 50 named subareas separate terminology review; no automatic edits. No visual edits performed.
