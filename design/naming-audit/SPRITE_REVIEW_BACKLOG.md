@@ -177,3 +177,7 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 ## N26 — Tier I accessory visual checks
 - All 18 future-catalog entries; no exact sprite masters verified. Preserve existing ring/amulet/cloak/talisman/brooch category and original materials. Jasper Ring: steel/red jasper; Amber Band: bronze/amber; Crescent Loop: dark silver/blue stone/crescent; Greenstone Pendant: blue-green stone and iron frame; Lion Medallion: hammered bronze lion.
 - Woodland Drape: woodland panels/leather; Forge Banner: crimson banner; Knotted Effigy: carved wood/green thread; Caged Flint: flint/copper cage; Anvil Brooch: bronze hammer/anvil. No additional effects or set linkage inferred; no art changed.
+
+## N27 — Tier II accessory visual checks
+- All 18 future-catalog entries; exact sprite masters unverified. Journeyman's Ring: interwoven bands/violet stone; Knot Ring: silver-bronze knot; Split Silver Ring: split silver/opposing stones; Crimson Lattice: silver lattice/crimson mineral; Caged Hourglass: miniature hourglass/bronze cage.
+- Mapmaker's Cloak: embroidered maps; Mothsilk Cape: pale moth-wing textile; Two-Faced Fragment: two-faced mask; Prism Brooch: triangular crystal/geometric frame; Engraved Fibula: inscribed fastening. Preserve original categories, acquisition, signature ingredients and effects. No art changed.
