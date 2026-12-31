@@ -120,3 +120,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Marrow Loop, Shell Chain, Crimson Coil and Ivory Lattice retain marrow insert, linked shell, red mineral veining on horn arcs and ivory/seedlike gem respectively; don't substitute later Briar Cuff, Amber Beads, Cicada Shell or Coiled Adder.
 - Prayer Band and The Mourner are names only; preserve candidate silver recessed channel and offset halos/dark gem. Crescent Links and Smokeglass Cuff retain candidate crescent/seal and smoky outer ring rather than later Rosary Cuff or Cloisonné construction.
 - Grades 5–8 are future concepts; preserve wearable wrist aperture, even Coral Cuff and Reliquary Cuff. No exact sprite inspection or modification.
+
+## N17 — Tier I Lance future visual checks
+- Reconcile all 25 phase-05b catalog IDs with W01 draft construction; no verified official standalone sprites in this naming review. Ironwood Lance and other later aliases are names only.
+- Smash-lean: verify weighted point, mineral facets, horn braces, pressure crystal, suspended plates, interlocking stone jaws, mineral lattice and monumental point against latest art.
+- Balanced: confirm twin horn braces, metal/root leaf blade, marrow/bone/alloy, horn and mineral, metallic branches, articulated seed plates, root lattice, living ivory; distinguish from both leaning branches.
+- Beast-lean: Tuskpoint, Talon Pike, Ridgehunter, Hornshaft, Veinpoint, Leviathan's Tooth, Crystal Talon, Jade Pursuit should retain distinct curved horn/bone/fang/vein/claw/jade construction as applicable, not convert to other families. Names do not approve new source materials or lore.
+- Keep long shaft and thrust silhouette, no third discipline. All actual art decisions deferred; no artwork modified.
