@@ -173,3 +173,7 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Nine sets and 45 pieces reviewed; no individual sprite masters verified. Observatory: pearl and astronomical silver; Burgundy: burgundy silk and dark filigree; Jade Pilgrim: jade, pale stone and durable weave.
 - Sunplate: gold segments, indigo and solar ornaments; Leviathan: iridescent scales and pale minerals; Verdigris: oxidized copper, jade and botanical weave. No new effects or creature provenance assumed.
 - Imperial Obsidian: black alloy and silver (not necessarily literal obsidian); Rootstone: mineral plates, petrified roots and stone; Violet Crucible: heat-treated alloy, violet mineral and copper. No redesign confirmed; no art changed.
+
+## N26 — Tier I accessory visual checks
+- All 18 future-catalog entries; no exact sprite masters verified. Preserve existing ring/amulet/cloak/talisman/brooch category and original materials. Jasper Ring: steel/red jasper; Amber Band: bronze/amber; Crescent Loop: dark silver/blue stone/crescent; Greenstone Pendant: blue-green stone and iron frame; Lion Medallion: hammered bronze lion.
+- Woodland Drape: woodland panels/leather; Forge Banner: crimson banner; Knotted Effigy: carved wood/green thread; Caged Flint: flint/copper cage; Anvil Brooch: bronze hammer/anvil. No additional effects or set linkage inferred; no art changed.
