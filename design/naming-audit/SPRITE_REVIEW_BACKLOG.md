@@ -153,3 +153,9 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Smash-lean: Split Cleaver, Basalt Reaver, Fracturewheel, Gravestone Arc, Floating Shear, Machine Reaper, Architect's Undoing, Demolition Scythe retain their documented steel/mineral/architectural segments and support frame. No actual wheel rotation or new demolition mechanic assumed.
 - Balanced: Seamcutter, Offset Crescent, Partition Scythe, Split Crescent, Overlap, Memory Loom, Ghostframe, Closing Gate: preserve distinct physical and spectral edges, core arrangement, fibers and frame; no literal gate/loom transformation.
 - Exorcism-lean: Shroud Scythe, Pearl Refrain, Crystal Shepherd, Nightlight, Farewell, Silver Choir, Daybreak, Afterbloom retain silver/crystal frameworks, suspended crescents, lights and threads. Names are metaphorical, not new sound, light or floral effects. No art inspected or altered.
+
+## N22 — Tier II Bow future visual checks
+- All 25 entries future-only; no exact sprites verified. Splitlimb Bow must retain four separated composite limbs, central grip and visible tension field.
+- Beast-lean: retain suspended hardwood/root fibers, skeletal tendons, feather plates and bone, rearranging branches, organic channels, chitin limbs, horn/root/scale and ivory constellation. Leafspring is metaphorical, not a new mechanical spring.
+- Balanced: preserve suspended wood, ivory/violet crystals, floating roots, overlapping frames, spectral thread, independent lights, offset frameworks and living ivory. Lantern Grove and Living Chord do not introduce literal lanterns, sound or new effects.
+- Exorcism-lean: retain silver fragments, translucent crystals, ghostly feather plates, constellation, almost invisible limbs, multi-channel silver frame, pearl cores and luminous arc. No new range, stealth or other effects; no art changed.
