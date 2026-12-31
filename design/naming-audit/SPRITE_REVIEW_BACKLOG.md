@@ -100,3 +100,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Bone Braid, Horn Coil, Tusk Bangle, Amber Loop, Jade Horn, Obsidian Bangle, Emerald Seed: verify bone/bronze arcs, spiral horn, tusks, amber loop, jade inlay, scale construction and emerald seed. No changes to materials implied.
 - Twin Arc Cuff, Pearl Ringlet, Crescent Cuff, Shadow Seam, Opal Lens, Silver Satellites, White Halo: verify suspended core, arc counts, translucency, dark seam, opal and orbiting fragments. Retain wearable inner band; White Halo is not headgear.
 - All 25 existing descriptions reviewed; confirm actual mapped sprites and any advanced masters later. No artwork changed.
+
+## N14 — Tier II sword construction reconciliation
+- Compare all 13 candidate designs in I05 against W04 replacement proposals, with catalog ID mapping. Reforged Longsword, Quarryman, Foundry King and The Confessor adopt later names only; their construction/lore alternatives are not approved by a name decision.
+- Laminar Sword and Keystone Cleaver retain candidate mineral laminations / triangular core; alternative Rivetblade/Billet Sword are not automatic construction changes.
+- Marrowblade, Chitin Edge, Briar Saber, Horn Arc: candidate marrow channel, chitin plates, crimson veining/thorn guard, horn arcs/seed core respectively. Later Sawtooth, Hornback, Mantis Cutter, Sharkjaw concepts differ; hold for visual review.
+- Silver Tracer, Crescent Foil, Dirgeglass, The Confessor: candidate pale channel, crescent guard, smoky translucent edges and pearl blade/ritual arcs. Do not assume W04 alternate silver segmentation, bellmetal strips, wooden burial sword or porcelain guard are approved.
+- Grade 5–8 are future-only construction concepts; confirm visual coverage before claiming missing or completed sprites. No exact sprite inspection or edits.
