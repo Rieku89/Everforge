@@ -1,0 +1,9 @@
+# Preliminary weapon preproduction rules
+Approved preliminary audit corrections; detailed H00/H01 audit remains pending.
+- Mortal: physical load-bearing core; magical accents and suspended secondary ornaments allowed. Resonant: resonance essential to alignment or construction, not merely brighter glow. Preserve existing approved art; review exceptions rather than automatically redraw.
+- Rarity increases craftsmanship and complexity, not necessarily size. Discipline must be readable in grayscale by geometry and material; hybrids retain exactly their two innate disciplines and three permanent branches. Numerical weights remain open.
+- Sword: vary blade and guard; Hammer: varied blunt heads; Bracelet: wearable aperture; Lance: varied point, shaft and collar; Scythe: varied crescent geometry and mount; Bow: longbow, reflex, recurve and segmented profiles. Keep family silhouettes recognizable.
+- Keep 320px transparent PNG masters and 256px WebP game assets as existing baseline. Define family grip anchors, orientation, framing and scale before production. Separate animated effects from base sprites. Pilot Common/Unique/Deity and check grayscale and mobile icon readability before mass production.
+- Preserve original names and IDs, including Faultline (Sword) and Axis of Ruin (Bracelet). Mortal Lance renamed Riftspike and Pillar of Sundering. Avoid overusing Echo, Covenant, Meridian, Horizon and Apex in new names; do not rename noncolliding existing concepts without review.
+- Preserve legacy IDs and custom player names; future generation-aware IDs require H00/H01 schema review. No numerical balancing, sprite regeneration, runtime, save or deployment changes.
+- Recover original Tier II catalog and older archives before filling gaps; detailed audit to verify name/ID uniqueness, evolution edges, asset mapping, hybrid balance, inheritance, per-hit effects and online/offline parity.
