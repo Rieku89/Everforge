@@ -127,3 +127,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Balanced: confirm twin horn braces, metal/root leaf blade, marrow/bone/alloy, horn and mineral, metallic branches, articulated seed plates, root lattice, living ivory; distinguish from both leaning branches.
 - Beast-lean: Tuskpoint, Talon Pike, Ridgehunter, Hornshaft, Veinpoint, Leviathan's Tooth, Crystal Talon, Jade Pursuit should retain distinct curved horn/bone/fang/vein/claw/jade construction as applicable, not convert to other families. Names do not approve new source materials or lore.
 - Keep long shaft and thrust silhouette, no third discipline. All actual art decisions deferred; no artwork modified.
+
+## N18 — Tier I Scythe visual checks
+- Compare all 25 candidate IDs to W02 draft constructions; no verified official individual sprites in this naming review. Name adoption does not approve a later alternative construction or lore.
+- Smash-lean: Ironharrow through Harvest's End should preserve sweeping heavy blade/shaft, mineral edge, jagged black glass, segmented violet channel, suspended fragments, spectral mineral core and angular joined arc as appropriate.
+- Balanced: Steel Hook, Ashen Divide, Double Crescent, Half-Light, Lightstitch, Crystal Yoke, Equinox, Parting Gift: verify physical/spectral blade balance, double crescent, luminous seams/threads, crystal frame and solid support, not two unrelated weapons.
+- Exorcism-lean: Mourning Scythe through Mercy retain slender spectral crescents, silver framework and solid spine/shaft; Pearl Lantern is a scythe with pearl core, not a handheld lantern. No Beast branch.
+- No exact visual inspection or changes; retain original versions and check latest masters after audit.
