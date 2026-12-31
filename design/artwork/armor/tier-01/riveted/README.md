@@ -1,0 +1,2 @@
+# A07 Riveted Plate
+Owner approved industrial revision torso/legs file_00000000a45c92a7a85c041cfb8c7e7a and head/hands/feet file_0000000091e491fd942512efe0ec635c. Original superseded file_00000000e94c91fd9f9b74edf6a30d36. Correct erroneous Rivetwork Bastion title to Riveted Plate. Nine provisional visual grades. PNG archive pending; references only. No runtime changes. Next A08 Bloodstone Warplate.
