@@ -67,3 +67,13 @@ No verified sprites in these provisional records; review only after name audit.
 - Rose Moth: dusty rose embroidered flowers; Scarlet Glueworm: scarlet velvet worm with adhesive secretions, not an annelid.
 - Spindle-Legs: harvestman-like arachnid; Rag Collector: giant bagworm larva and salvaged fabric casing, not a humanoid ragpicker.
 These are future brief continuity checks, no official sprites verified and no edits made.
+
+## N09 — Realm IV future visual checks
+- Salt Mummy: preserved ancient inhabitant, mineral-encrusted clothing; not necessarily bandaged. Merchant's Balance: articulated weighing instrument.
+- Ivory Sea Scorpion: eurypterid-like flattened body, paddle limbs and ivory armor; distinguish from real terrestrial scorpions.
+- Petal Slug: flower-like respiratory structures, not a flower-headed humanoid. Loose Heart and Flesh Gate: detached living organ and contractile living arch respectively.
+- The Nursery: living cathedral with central flower and developing life chambers, no conventional face.
+- Restored Thylacine: striped preserved marsupial with restoration seams, not a prehistoric reptile or wolf. Errant Armillary: rings distinct from the Orrery boss.
+- Escaped Landscape and Glasshouse Grove: framed landscape spilling outward vs woodland in a glass dome; Misfiled: shapeless specimen distinct from Lost Labels.
+- Crescent Hunter: Anomalocaris-inspired curved frontal appendages, stalked eyes and swimming lobes. The Curator's Cabinet: mobile cabinet, not humanoid.
+No verified official sprites; no visual changes. Biome artwork/label review will follow naming decisions.
