@@ -58,3 +58,12 @@ No verified sprites for these provisional concepts. These are art brief continui
 - Sporebed: fungal supercolony, contrast with Milkcap Colony.
 - Elsewhere Window: vertical water sheet showing distant shoreline, not a physical framed window.
 No verified sprites in these provisional records; review only after name audit.
+
+## N08 — Realm IV future visual checks
+- Crag Sloth: mineral deposits and coarse fur, not necessarily full stone armor.
+- Terracotta Millipede: many legs, overlapping reddish ceramic-like armor; distinguish from Copper Centipede.
+- Cliff Face: detached cliff carving with orbiting fragments; Jeweled Hand: skeletal hand with ceremonial jewelry.
+- Twinhorn: prehistoric Arsinoitherium-inspired anatomy, not a modern bull.
+- Rose Moth: dusty rose embroidered flowers; Scarlet Glueworm: scarlet velvet worm with adhesive secretions, not an annelid.
+- Spindle-Legs: harvestman-like arachnid; Rag Collector: giant bagworm larva and salvaged fabric casing, not a humanoid ragpicker.
+These are future brief continuity checks, no official sprites verified and no edits made.
