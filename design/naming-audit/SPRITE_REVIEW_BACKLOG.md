@@ -159,3 +159,7 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Beast-lean: retain suspended hardwood/root fibers, skeletal tendons, feather plates and bone, rearranging branches, organic channels, chitin limbs, horn/root/scale and ivory constellation. Leafspring is metaphorical, not a new mechanical spring.
 - Balanced: preserve suspended wood, ivory/violet crystals, floating roots, overlapping frames, spectral thread, independent lights, offset frameworks and living ivory. Lantern Grove and Living Chord do not introduce literal lanterns, sound or new effects.
 - Exorcism-lean: retain silver fragments, translucent crystals, ghostly feather plates, constellation, almost invisible limbs, multi-channel silver frame, pearl cores and luminous arc. No new range, stealth or other effects; no art changed.
+
+## N23 — Tier I armor visual checks
+- Nine sets and 45 pieces reviewed; no individual sprite masters verified. Wayfarer, Ironwood, Freeguard, Saltmarsh, Bloodstone and Deepdelver are retain candidates by material and original silhouette; no redesign inferred.
+- Silverstitch (Veilweaver): check silver embroidery and smoky violet fabric, all five piece silhouettes. Kilnworker (Emberthread): check heat-resistant cloth, copper and rust; profession label, not an added tool or flame effect. Riveted (Bastion): check forged steel, rivets and padding, not new protection mechanics. Preserve art, pilot IDs, slot identity and all saved labels until compatible display mapping. No art changed.
