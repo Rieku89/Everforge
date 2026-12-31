@@ -1,0 +1,16 @@
+# M03 — Realm III bosses (provisional)
+START_HERE and M01 retrieved. Ten boss concepts, floors provisional. Design only.
+| Floor | Tier | Name | Affinity | Body type | Appearance, history and combat direction |
+|---|---|---|---|---|---|
+| 210 | Mini | The Old Claw | Beast/Smash | Elongated crustacean | Giant lobster, turquoise shell, asymmetric claws, masonry armor; long-lived harbor predator; heavy slow physical attacks, defense. |
+| 220 | Major | The Drowned Cathedral | Smash/Exorcism | Living architecture | Colonial marine tissue incorporates submerged cathedral, coral arches, lit windows and distant singing; memories uncertain; defenses and supernatural attacks. |
+| 230 | Mini | Orchard Drake | Beast | Gliding reptile | Extended ribs, colorful membranes, botanical tail; travels islands, eats fruit and smaller animals; rapid attacks, moderate defense. |
+| 240 | Major | The Mother Garden | Beast/Smash | Botanical superorganism | Root network, flowers, mineralized seed chambers, inverted flower beneath island; cultivated ecosystem regulator; vitality, sustained damage, regeneration candidate. |
+| 250 | Mini | The Procession | Smash | Ceremonial vehicle | Interconnected ceramic animals, brass wheels and painted panels; former celebration machine travels empty streets; repeated impacts and defense. |
+| 260 | Major | The Last Artisan | Smash/Exorcism | Stationary artificial humanoid/machinery | Seated ceramic figure with crafting arms, kilns and molds; maintains and creates companions, possibly reconstructing population; physical and supernatural attacks. |
+| 270 | Mini | Blind Maw | Beast | Aquatic amphibian | Giant flattened eyeless amphibian, pale external gills, broad mouth, vibration-sensitive skin; waterway predator; physical power and vitality. |
+| 280 | Major | The Dreaming Bed | Beast/Exorcism | Fungal supercolony | Translucent mound, luminous fungi and membranes, supports ecosystems; ancient dream accounts; sustained supernatural damage, vitality, regeneration candidate. |
+| 290 | Mini | The Great Pendulum | Smash | Monumental instrument | Suspended mineral weight, bronze supports and counterweights; correlates with ocean movement, causality unknown; slow heavy physical strikes. |
+| 300 | Major | The Sea That Watches | Exorcism | Amorphous marine manifestation | Vast overlapping water sheets, membranes, curved fins and eye/moon-like circles; no head or mouth, contradictory pre-Fracture accounts; supernatural power, ward/endurance emphasis. |
+
+Boss counts: Beast 2, Smash 2, Exorcism 1, Beast/Smash 2, Beast/Exorcism 1, Smash/Exorcism 2. Combined 60: Beast 13, Smash 11, Exorcism 9, Beast/Smash 8, Beast/Exorcism 9, Smash/Exorcism 10. Pure 33, hybrid 27. All five biomes 10 regular + 2 bosses. Diversity flags: Old Claw vs Breakwater Crab, Procession vs Pallbearer, Pendulum vs Sounding Weight, Blind Maw vs Glass Salamander; differentiate anatomy and silhouette. Regeneration and alternating attacks are proposals, not approved new mechanics. Floor 300 reward and ascension status undecided; no automatic tier unlock assumed. Earlier roster reconciliation, numerical stats, IDs, spawn logic, rewards, balance and gameplay testing pending. No sprites, runtime, save or deployment changes. Next M04 regional materials.

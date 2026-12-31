@@ -1,0 +1,1229 @@
+{
+  "status": "condensed design archive; individual assignments not recovered",
+  "families": [
+    {
+      "id": "DEF-01",
+      "name": "Organic physical collapse"
+    },
+    {
+      "id": "DEF-02",
+      "name": "Armored structural settling"
+    },
+    {
+      "id": "DEF-03",
+      "name": "Mechanical sequential shutdown"
+    },
+    {
+      "id": "DEF-04",
+      "name": "Spectral gradual dissolution"
+    },
+    {
+      "id": "DEF-05",
+      "name": "Botanical retraction/wilting"
+    },
+    {
+      "id": "DEF-06",
+      "name": "Elemental energy dissipation"
+    },
+    {
+      "id": "DEF-07",
+      "name": "Crystalline fragmentation"
+    },
+    {
+      "id": "DEF-08",
+      "name": "Possessed release of possession"
+    },
+    {
+      "id": "DEF-09",
+      "name": "Amorphous loss of cohesion"
+    },
+    {
+      "id": "DEF-10",
+      "name": "Spatial dimensional dispersal"
+    }
+  ],
+  "timing": {
+    "standardMs": 800,
+    "standardStagesMs": {
+      "reaction": 100,
+      "signature": 350,
+      "settling": 200,
+      "cleanup": 150
+    },
+    "fullMs": 1200,
+    "fastMs": 250,
+    "staticMs": 0
+  },
+  "rules": [
+    "Cosmetic only; confirmed defeat events",
+    "No reward delay",
+    "No offline rendering",
+    "Reduced motion and static support",
+    "Clean up visual objects",
+    "No gore"
+  ],
+  "entries": [
+    {
+      "archiveNumber": 1,
+      "name": "Slime",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 2,
+      "name": "Rat",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 3,
+      "name": "Spider",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 4,
+      "name": "Wolf",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 5,
+      "name": "Goblin",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 6,
+      "name": "Thornback Behemoth",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 7,
+      "name": "Crawler",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 8,
+      "name": "Spirit",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 9,
+      "name": "Treant",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 10,
+      "name": "Heartwood Guardian",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 11,
+      "name": "Oreclaw Mole",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 12,
+      "name": "Cave Bat",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 13,
+      "name": "Iron Golem",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 14,
+      "name": "Ironroot Sentinel",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 15,
+      "name": "Crystal Wisp",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 16,
+      "name": "Crystal Excavator",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 17,
+      "name": "Ash Hound",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 18,
+      "name": "Cinder Kiln",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 19,
+      "name": "Cinderborn",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 20,
+      "name": "Ashen Ravager",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 21,
+      "name": "Cinder Tyrant",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 22,
+      "name": "Rimehorn",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 23,
+      "name": "Glacier Sentinel",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 24,
+      "name": "Frostbound Remnant",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 25,
+      "name": "Walking Bastion",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 26,
+      "name": "Frostveil Sovereign",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 27,
+      "name": "Citadel Stalker",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 28,
+      "name": "Obsidian Knight",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 29,
+      "name": "Hollow Toll",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 30,
+      "name": "Obsidian Warden",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 31,
+      "name": "Hollow Monarch",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 32,
+      "name": "Glass Jackal",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 33,
+      "name": "Prismback",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 34,
+      "name": "Shatterecho",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 35,
+      "name": "Prism Maw",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 36,
+      "name": "Mirror Sovereign",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 37,
+      "name": "Tempest Drake",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 38,
+      "name": "Volt Crawler",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 39,
+      "name": "Storm Oracle",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 40,
+      "name": "Thunder Crown",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 41,
+      "name": "Eye of the Tempest",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 42,
+      "name": "Mire Chimera",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 43,
+      "name": "Bog Behemoth",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 44,
+      "name": "Mirebone",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 45,
+      "name": "Mireheart",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 46,
+      "name": "Dusk Regent",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 47,
+      "name": "Astral Ray",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 48,
+      "name": "Starforged Juggernaut",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 49,
+      "name": "Nebula Seraph",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 50,
+      "name": "Astral Crucible",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 51,
+      "name": "Celestial Warden",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 52,
+      "name": "Rift Ravager",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 53,
+      "name": "Null Monolith",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 54,
+      "name": "Void Cantor",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 55,
+      "name": "Rift Leviathan",
+      "kind": "mini-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 56,
+      "name": "The Fractured Crown",
+      "kind": "major-boss",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 57,
+      "name": "Mossback Scarab",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 58,
+      "name": "Gravecap",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 59,
+      "name": "Hollow Stag",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 60,
+      "name": "Stone Crab",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 61,
+      "name": "Copper Centipede",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 62,
+      "name": "Hollow Miner",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 63,
+      "name": "The Canary's Bones",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 64,
+      "name": "Quartzbone Salamander",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 65,
+      "name": "Obsidian Scorpion",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 66,
+      "name": "Ashwing Vulture",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 67,
+      "name": "Cinder Vessel",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 68,
+      "name": "Sulfur Basilisk",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 69,
+      "name": "Ashborn Phoenix",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 70,
+      "name": "Clinker Roller",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 71,
+      "name": "Ashen Mummy",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 72,
+      "name": "Glacier Rhinoceros",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 73,
+      "name": "Snowveil Owl",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 74,
+      "name": "Frosttusk Remains",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 75,
+      "name": "Pale Sabertooth",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 76,
+      "name": "Aurora Hare",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 77,
+      "name": "Chronolith Construct",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 78,
+      "name": "Icebound Pilgrim",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 79,
+      "name": "Gargoyle",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 80,
+      "name": "Court Peacock",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 81,
+      "name": "Soulbound Marionette",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 82,
+      "name": "Crypt Gecko",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 83,
+      "name": "Iron Portcullis",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 84,
+      "name": "Royal Chimera",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 85,
+      "name": "Veiled Aristocrat",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 86,
+      "name": "Sarcophagus Mimic",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 87,
+      "name": "Glasshide Armadillo",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 88,
+      "name": "Silica Serpent",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 89,
+      "name": "Mirrorbound",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 90,
+      "name": "Mirage Antelope",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 91,
+      "name": "Glasswheel",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 92,
+      "name": "Shard Mantis",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 93,
+      "name": "False Reflection",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 94,
+      "name": "Opalwing",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 95,
+      "name": "Ironfin Skyshark",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 96,
+      "name": "Cloudpiercer",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 97,
+      "name": "Possessed Gyroscope",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 98,
+      "name": "Nimbus Sail",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 99,
+      "name": "Turbine Walker",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 100,
+      "name": "Thunderclap Pangolin",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 101,
+      "name": "Gale Revenant",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 102,
+      "name": "Choir Kites",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 103,
+      "name": "Graveback Snail",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 104,
+      "name": "Sporetoad",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 105,
+      "name": "Ossuary Crawler",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 106,
+      "name": "Mourning Spoonbill",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 107,
+      "name": "Umbral Leech",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 108,
+      "name": "Mycelial Bastion",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 109,
+      "name": "Bonehide Crocodile",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 110,
+      "name": "Spore Apparition",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 111,
+      "name": "Knotted Eel",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 112,
+      "name": "Meteorhide Trilobite",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 113,
+      "name": "Comet Tapir",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 114,
+      "name": "Soulforge Anvil",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 115,
+      "name": "Nebula Calf",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 116,
+      "name": "Orbital Weaver",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 117,
+      "name": "Astral Nautilus",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 118,
+      "name": "Starseed Polyp",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 119,
+      "name": "Celestial Lotus",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 120,
+      "name": "Orbit Comb Jelly",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 121,
+      "name": "Rift Barnacle",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 122,
+      "name": "Eyeless Wanderer",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 123,
+      "name": "Paradox Engine",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 124,
+      "name": "Veil Siphonophore",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 125,
+      "name": "Entropy Hourglass",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 126,
+      "name": "Fracture Wyrm",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 127,
+      "name": "The Empty Name",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 128,
+      "name": "Hollow Geometry",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    },
+    {
+      "archiveNumber": 129,
+      "name": "Eclipse Lanternfish",
+      "kind": "normal",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "status": "original individual specification recovery pending"
+    }
+  ],
+  "limitations": "Original per-creature assignments unavailable; no inferred replacements. Timing values proposed, not runtime-tested."
+}

@@ -1,0 +1,1269 @@
+{
+  "purpose": "Reconciliation overlay only; existing source fields match between presentation and saved design-v2 archive; 73 design-only additions stay inactive. Five differing labels are provisional candidate mappings, not authorized identity or floor changes. Existing 56 use registered IDs. Realm III separately has 60 future concepts, not activation.",
+  "counts": {
+    "registeredSourceFieldMatches": 56,
+    "expandedExactNameBiomeMatches": 68,
+    "expandedUnresolvedAliasPairs": 5,
+    "expandedDifferentFloorProposals": 39,
+    "held": 1
+  },
+  "existing": [
+    {
+      "id": "enemy.slime",
+      "archiveNumber": 1,
+      "candidateName": "Slime",
+      "presentationName": "Slime",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.rat",
+      "archiveNumber": 2,
+      "candidateName": "Rat",
+      "presentationName": "Rat",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.spider",
+      "archiveNumber": 3,
+      "candidateName": "Spider",
+      "presentationName": "Spider",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.wolf",
+      "archiveNumber": 4,
+      "candidateName": "Wolf",
+      "presentationName": "Wolf",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.goblin",
+      "archiveNumber": 5,
+      "candidateName": "Goblin",
+      "presentationName": "Goblin",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-010",
+      "archiveNumber": 6,
+      "candidateName": "Thornback Behemoth",
+      "presentationName": "Thornback Behemoth",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.crawler",
+      "archiveNumber": 7,
+      "candidateName": "Crawler",
+      "presentationName": "Crawler",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.spirit",
+      "archiveNumber": 8,
+      "candidateName": "Spirit",
+      "presentationName": "Spirit",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.treant",
+      "archiveNumber": 9,
+      "candidateName": "Treant",
+      "presentationName": "Treant",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-020",
+      "archiveNumber": 10,
+      "candidateName": "Heartwood Guardian",
+      "presentationName": "Heartwood Guardian",
+      "biome": "Verdant Hollow",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.mine-rat",
+      "archiveNumber": 11,
+      "candidateName": "Mine Rat",
+      "presentationName": "Oreclaw Mole",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.cave-bat",
+      "archiveNumber": 12,
+      "candidateName": "Cave Bat",
+      "presentationName": "Cave Bat",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.iron-golem",
+      "archiveNumber": 13,
+      "candidateName": "Iron Golem",
+      "presentationName": "Iron Golem",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-030",
+      "archiveNumber": 14,
+      "candidateName": "Ironroot Sentinel",
+      "presentationName": "Ironroot Sentinel",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.crystal-wisp",
+      "archiveNumber": 15,
+      "candidateName": "Crystal Wisp",
+      "presentationName": "Crystal Wisp",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-040",
+      "archiveNumber": 16,
+      "candidateName": "Crystal Colossus",
+      "presentationName": "Crystal Excavator",
+      "biome": "Ironroot Mines",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.ash-hound",
+      "archiveNumber": 17,
+      "candidateName": "Ash Hound",
+      "presentationName": "Ash Hound",
+      "biome": "Ashen Barrens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.cinder-golem",
+      "archiveNumber": 18,
+      "candidateName": "Cinder Golem",
+      "presentationName": "Cinder Kiln",
+      "biome": "Ashen Barrens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.ember-shade",
+      "archiveNumber": 19,
+      "candidateName": "Ember Shade",
+      "presentationName": "Cinderborn",
+      "biome": "Ashen Barrens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-050",
+      "archiveNumber": 20,
+      "candidateName": "Ashen Ravager",
+      "presentationName": "Ashen Ravager",
+      "biome": "Ashen Barrens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-060",
+      "archiveNumber": 21,
+      "candidateName": "Cinder Tyrant",
+      "presentationName": "Cinder Tyrant",
+      "biome": "Ashen Barrens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.frost-wolf",
+      "archiveNumber": 22,
+      "candidateName": "Frost Wolf",
+      "presentationName": "Rimehorn",
+      "biome": "Frostveil Ruins",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.glacier-sentinel",
+      "archiveNumber": 23,
+      "candidateName": "Glacier Sentinel",
+      "presentationName": "Glacier Sentinel",
+      "biome": "Frostveil Ruins",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.rime-wraith",
+      "archiveNumber": 24,
+      "candidateName": "Rime Wraith",
+      "presentationName": "Frostbound Remnant",
+      "biome": "Frostveil Ruins",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-070",
+      "archiveNumber": 25,
+      "candidateName": "Glacier Sentinel Prime",
+      "presentationName": "Walking Bastion",
+      "biome": "Frostveil Ruins",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-080",
+      "archiveNumber": 26,
+      "candidateName": "Frostveil Sovereign",
+      "presentationName": "Frostveil Sovereign",
+      "biome": "Frostveil Ruins",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.citadel-stalker",
+      "archiveNumber": 27,
+      "candidateName": "Citadel Stalker",
+      "presentationName": "Citadel Stalker",
+      "biome": "Hollow Citadel",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.obsidian-knight",
+      "archiveNumber": 28,
+      "candidateName": "Obsidian Knight",
+      "presentationName": "Obsidian Knight",
+      "biome": "Hollow Citadel",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.void-herald",
+      "archiveNumber": 29,
+      "candidateName": "Void Herald",
+      "presentationName": "Hollow Toll",
+      "biome": "Hollow Citadel",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-090",
+      "archiveNumber": 30,
+      "candidateName": "Obsidian Warden",
+      "presentationName": "Obsidian Warden",
+      "biome": "Hollow Citadel",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-100",
+      "archiveNumber": 31,
+      "candidateName": "Hollow Monarch",
+      "presentationName": "Hollow Monarch",
+      "biome": "Hollow Citadel",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.glass-jackal",
+      "archiveNumber": 32,
+      "candidateName": "Glass Jackal",
+      "presentationName": "Glass Jackal",
+      "biome": "Glasswaste",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.prism-colossus",
+      "archiveNumber": 33,
+      "candidateName": "Prism Colossus",
+      "presentationName": "Prismback",
+      "biome": "Glasswaste",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.mirage-specter",
+      "archiveNumber": 34,
+      "candidateName": "Mirage Specter",
+      "presentationName": "Shatterecho",
+      "biome": "Glasswaste",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-110",
+      "archiveNumber": 35,
+      "candidateName": "Prism Maw",
+      "presentationName": "Prism Maw",
+      "biome": "Glasswaste",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-120",
+      "archiveNumber": 36,
+      "candidateName": "Mirror Sovereign",
+      "presentationName": "Mirror Sovereign",
+      "biome": "Glasswaste",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.tempest-drake",
+      "archiveNumber": 37,
+      "candidateName": "Tempest Drake",
+      "presentationName": "Tempest Drake",
+      "biome": "Stormvault",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.thunder-construct",
+      "archiveNumber": 38,
+      "candidateName": "Thunder Construct",
+      "presentationName": "Volt Crawler",
+      "biome": "Stormvault",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.storm-oracle",
+      "archiveNumber": 39,
+      "candidateName": "Storm Oracle",
+      "presentationName": "Storm Oracle",
+      "biome": "Stormvault",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-130",
+      "archiveNumber": 40,
+      "candidateName": "Thunder Crown",
+      "presentationName": "Thunder Crown",
+      "biome": "Stormvault",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-140",
+      "archiveNumber": 41,
+      "candidateName": "Eye of the Tempest",
+      "presentationName": "Eye of the Tempest",
+      "biome": "Stormvault",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.mire-chimera",
+      "archiveNumber": 42,
+      "candidateName": "Mire Chimera",
+      "presentationName": "Mire Chimera",
+      "biome": "Umbral Fens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.bog-behemoth",
+      "archiveNumber": 43,
+      "candidateName": "Bog Behemoth",
+      "presentationName": "Bog Behemoth",
+      "biome": "Umbral Fens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.dusk-revenant",
+      "archiveNumber": 44,
+      "candidateName": "Dusk Revenant",
+      "presentationName": "Mirebone",
+      "biome": "Umbral Fens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-150",
+      "archiveNumber": 45,
+      "candidateName": "Mireheart",
+      "presentationName": "Mireheart",
+      "biome": "Umbral Fens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-160",
+      "archiveNumber": 46,
+      "candidateName": "Dusk Regent",
+      "presentationName": "Dusk Regent",
+      "biome": "Umbral Fens",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.astral-hound",
+      "archiveNumber": 47,
+      "candidateName": "Astral Hound",
+      "presentationName": "Astral Ray",
+      "biome": "Astral Foundry",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.starforged-juggernaut",
+      "archiveNumber": 48,
+      "candidateName": "Starforged Juggernaut",
+      "presentationName": "Starforged Juggernaut",
+      "biome": "Astral Foundry",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.nebula-seraph",
+      "archiveNumber": 49,
+      "candidateName": "Nebula Seraph",
+      "presentationName": "Nebula Seraph",
+      "biome": "Astral Foundry",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-170",
+      "archiveNumber": 50,
+      "candidateName": "Starforged Tyrant",
+      "presentationName": "Astral Crucible",
+      "biome": "Astral Foundry",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-180",
+      "archiveNumber": 51,
+      "candidateName": "Celestial Warden",
+      "presentationName": "Celestial Warden",
+      "biome": "Astral Foundry",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.rift-ravager",
+      "archiveNumber": 52,
+      "candidateName": "Rift Ravager",
+      "presentationName": "Rift Ravager",
+      "biome": "Shattered Expanse",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.null-titan",
+      "archiveNumber": 53,
+      "candidateName": "Null Titan",
+      "presentationName": "Null Monolith",
+      "biome": "Shattered Expanse",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "enemy.void-cantor",
+      "archiveNumber": 54,
+      "candidateName": "Void Cantor",
+      "presentationName": "Void Cantor",
+      "biome": "Shattered Expanse",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-190",
+      "archiveNumber": 55,
+      "candidateName": "Rift Leviathan",
+      "presentationName": "Rift Leviathan",
+      "biome": "Shattered Expanse",
+      "sourceMechanicalFieldsMatch": true
+    },
+    {
+      "id": "boss.floor-200",
+      "archiveNumber": 56,
+      "candidateName": "The Fractured Crown",
+      "presentationName": "The Fractured Crown",
+      "biome": "Shattered Expanse",
+      "sourceMechanicalFieldsMatch": true
+    }
+  ],
+  "expansion": [
+    {
+      "id": "draft.enemy.mossback-scarab",
+      "basis": "exact name and biome",
+      "archiveNumber": 57,
+      "approvedV2Name": "Mossback Scarab",
+      "originalDraftName": "Mossback Scarab",
+      "presentationName": "Mossback Scarab",
+      "biome": "Verdant Hollow",
+      "v2FloorDraft": 5,
+      "presentationFloorDraft": 4
+    },
+    {
+      "id": "draft.enemy.lantern-wisp",
+      "basis": "exact name and biome",
+      "archiveNumber": 58,
+      "approvedV2Name": "Gravecap",
+      "originalDraftName": "Lantern Wisp",
+      "presentationName": "Gravecap",
+      "biome": "Verdant Hollow",
+      "v2FloorDraft": 7,
+      "presentationFloorDraft": 8
+    },
+    {
+      "id": "draft.enemy.hollow-stag",
+      "basis": "exact name and biome",
+      "archiveNumber": 59,
+      "approvedV2Name": "Hollow Stag",
+      "originalDraftName": "Hollow Stag",
+      "presentationName": "Hollow Stag",
+      "biome": "Verdant Hollow",
+      "v2FloorDraft": 18,
+      "presentationFloorDraft": 14
+    },
+    {
+      "id": "draft.enemy.stone-crab",
+      "basis": "exact name and biome",
+      "archiveNumber": 60,
+      "approvedV2Name": "Stone Crab",
+      "originalDraftName": "Stone Crab",
+      "presentationName": "Stone Crab",
+      "biome": "Ironroot Mines",
+      "v2FloorDraft": 23,
+      "presentationFloorDraft": 23
+    },
+    {
+      "id": "draft.enemy.copper-centipede",
+      "basis": "exact name and biome",
+      "archiveNumber": 61,
+      "approvedV2Name": "Copper Centipede",
+      "originalDraftName": "Copper Centipede",
+      "presentationName": "Copper Centipede",
+      "biome": "Ironroot Mines",
+      "v2FloorDraft": 24,
+      "presentationFloorDraft": 25
+    },
+    {
+      "id": "draft.enemy.hollow-miner",
+      "basis": "exact name and biome",
+      "archiveNumber": 62,
+      "approvedV2Name": "Hollow Miner",
+      "originalDraftName": "Hollow Miner",
+      "presentationName": "Hollow Miner",
+      "biome": "Ironroot Mines",
+      "v2FloorDraft": 27,
+      "presentationFloorDraft": 28
+    },
+    {
+      "id": "draft.enemy.lantern-revenant",
+      "basis": "exact name and biome",
+      "archiveNumber": 63,
+      "approvedV2Name": "The Canary's Bones",
+      "originalDraftName": "Lantern Revenant",
+      "presentationName": "The Canary's Bones",
+      "biome": "Ironroot Mines",
+      "v2FloorDraft": 29,
+      "presentationFloorDraft": 33
+    },
+    {
+      "id": "draft.enemy.spectral-salamander",
+      "basis": "exact name and biome",
+      "archiveNumber": 64,
+      "approvedV2Name": "Quartzbone Salamander",
+      "originalDraftName": "Spectral Salamander",
+      "presentationName": "Quartzbone Salamander",
+      "biome": "Ironroot Mines",
+      "v2FloorDraft": 34,
+      "presentationFloorDraft": 36
+    },
+    {
+      "id": "draft.enemy.obsidian-scorpion",
+      "basis": "exact name and biome",
+      "archiveNumber": 65,
+      "approvedV2Name": "Obsidian Scorpion",
+      "originalDraftName": "Obsidian Scorpion",
+      "presentationName": "Obsidian Scorpion",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 43,
+      "presentationFloorDraft": 42
+    },
+    {
+      "id": "draft.enemy.ashwing-vulture",
+      "basis": "exact name and biome",
+      "archiveNumber": 66,
+      "approvedV2Name": "Ashwing Vulture",
+      "originalDraftName": "Ashwing Vulture",
+      "presentationName": "Ashwing Vulture",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 44,
+      "presentationFloorDraft": 44
+    },
+    {
+      "id": "draft.enemy.cinder-vessel",
+      "basis": "exact name and biome",
+      "archiveNumber": 67,
+      "approvedV2Name": "Cinder Vessel",
+      "originalDraftName": "Cinder Vessel",
+      "presentationName": "Cinder Vessel",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 46,
+      "presentationFloorDraft": 46
+    },
+    {
+      "id": "draft.enemy.sulfur-basilisk",
+      "basis": "exact name and biome",
+      "archiveNumber": 68,
+      "approvedV2Name": "Sulfur Basilisk",
+      "originalDraftName": "Sulfur Basilisk",
+      "presentationName": "Sulfur Basilisk",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 48,
+      "presentationFloorDraft": 48
+    },
+    {
+      "id": "draft.enemy.ashborn-phoenix",
+      "basis": "exact name and biome",
+      "archiveNumber": 69,
+      "approvedV2Name": "Ashborn Phoenix",
+      "originalDraftName": "Ashborn Phoenix",
+      "presentationName": "Ashborn Phoenix",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 52,
+      "presentationFloorDraft": 52
+    },
+    {
+      "id": "draft.enemy.furnace-walker",
+      "basis": "exact name and biome",
+      "archiveNumber": 70,
+      "approvedV2Name": "Clinker Roller",
+      "originalDraftName": "Furnace Walker",
+      "presentationName": "Clinker Roller",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 54,
+      "presentationFloorDraft": 55
+    },
+    {
+      "id": "draft.enemy.pale-cinder",
+      "basis": "exact name and biome",
+      "archiveNumber": 71,
+      "approvedV2Name": "Ashen Mummy",
+      "originalDraftName": "Pale Cinder",
+      "presentationName": "Ashen Mummy",
+      "biome": "Ashen Barrens",
+      "v2FloorDraft": 57,
+      "presentationFloorDraft": 58
+    },
+    {
+      "id": "draft.enemy.glacier-rhinoceros",
+      "basis": "exact name and biome",
+      "archiveNumber": 72,
+      "approvedV2Name": "Glacier Rhinoceros",
+      "originalDraftName": "Glacier Rhinoceros",
+      "presentationName": "Glacier Rhinoceros",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 63,
+      "presentationFloorDraft": 62
+    },
+    {
+      "id": "draft.enemy.snowveil-owl",
+      "basis": "exact name and biome",
+      "archiveNumber": 73,
+      "approvedV2Name": "Snowveil Owl",
+      "originalDraftName": "Snowveil Owl",
+      "presentationName": "Snowveil Owl",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 64,
+      "presentationFloorDraft": 64
+    },
+    {
+      "id": "draft.enemy.entombed-knight",
+      "basis": "likely correspondence only \u2014 name differs; unresolved until design review",
+      "archiveNumber": 74,
+      "approvedV2Name": "Permafrost Mammoth Bones",
+      "originalDraftName": "Entombed Knight",
+      "presentationName": "Frosttusk Remains",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 66,
+      "presentationFloorDraft": 66
+    },
+    {
+      "id": "draft.enemy.pale-sabertooth",
+      "basis": "exact name and biome",
+      "archiveNumber": 75,
+      "approvedV2Name": "Pale Sabertooth",
+      "originalDraftName": "Pale Sabertooth",
+      "presentationName": "Pale Sabertooth",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 68,
+      "presentationFloorDraft": 68
+    },
+    {
+      "id": "draft.enemy.aurora-fox",
+      "basis": "exact name and biome",
+      "archiveNumber": 76,
+      "approvedV2Name": "Aurora Hare",
+      "originalDraftName": "Aurora Fox",
+      "presentationName": "Aurora Hare",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 72,
+      "presentationFloorDraft": 72
+    },
+    {
+      "id": "draft.enemy.chronolith-construct",
+      "basis": "exact name and biome",
+      "archiveNumber": 77,
+      "approvedV2Name": "Chronolith Construct",
+      "originalDraftName": "Chronolith Construct",
+      "presentationName": "Chronolith Construct",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 74,
+      "presentationFloorDraft": 75
+    },
+    {
+      "id": "draft.enemy.the-forgotten",
+      "basis": "exact name and biome",
+      "archiveNumber": 78,
+      "approvedV2Name": "Icebound Pilgrim",
+      "originalDraftName": "The Forgotten",
+      "presentationName": "Icebound Pilgrim",
+      "biome": "Frostveil Ruins",
+      "v2FloorDraft": 77,
+      "presentationFloorDraft": 78
+    },
+    {
+      "id": "draft.enemy.gargoyle",
+      "basis": "exact name and biome",
+      "archiveNumber": 79,
+      "approvedV2Name": "Gargoyle",
+      "originalDraftName": "Gargoyle",
+      "presentationName": "Gargoyle",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 83,
+      "presentationFloorDraft": 82
+    },
+    {
+      "id": "draft.enemy.bloodhound",
+      "basis": "exact name and biome",
+      "archiveNumber": 80,
+      "approvedV2Name": "Court Peacock",
+      "originalDraftName": "Bloodhound",
+      "presentationName": "Court Peacock",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 84,
+      "presentationFloorDraft": 84
+    },
+    {
+      "id": "draft.enemy.soulbound-marionette",
+      "basis": "exact name and biome",
+      "archiveNumber": 81,
+      "approvedV2Name": "Soulbound Marionette",
+      "originalDraftName": "Soulbound Marionette",
+      "presentationName": "Soulbound Marionette",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 86,
+      "presentationFloorDraft": 86
+    },
+    {
+      "id": "draft.enemy.omen-raven",
+      "basis": "exact name and biome",
+      "archiveNumber": 82,
+      "approvedV2Name": "Crypt Gecko",
+      "originalDraftName": "Omen Raven",
+      "presentationName": "Crypt Gecko",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 88,
+      "presentationFloorDraft": 88
+    },
+    {
+      "id": "draft.enemy.iron-executioner",
+      "basis": "exact name and biome",
+      "archiveNumber": 83,
+      "approvedV2Name": "Iron Portcullis",
+      "originalDraftName": "Iron Executioner",
+      "presentationName": "Iron Portcullis",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 92,
+      "presentationFloorDraft": 91
+    },
+    {
+      "id": "draft.enemy.royal-chimera",
+      "basis": "exact name and biome",
+      "archiveNumber": 84,
+      "approvedV2Name": "Royal Chimera",
+      "originalDraftName": "Royal Chimera",
+      "presentationName": "Royal Chimera",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 94,
+      "presentationFloorDraft": 93
+    },
+    {
+      "id": "draft.enemy.veiled-aristocrat",
+      "basis": "exact name and biome",
+      "archiveNumber": 85,
+      "approvedV2Name": "Veiled Aristocrat",
+      "originalDraftName": "Veiled Aristocrat",
+      "presentationName": "Veiled Aristocrat",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 96,
+      "presentationFloorDraft": 95
+    },
+    {
+      "id": "draft.enemy.sepulchral-vessel",
+      "basis": "exact name and biome",
+      "archiveNumber": 86,
+      "approvedV2Name": "Sarcophagus Mimic",
+      "originalDraftName": "Sepulchral Vessel",
+      "presentationName": "Sarcophagus Mimic",
+      "biome": "Hollow Citadel",
+      "v2FloorDraft": 98,
+      "presentationFloorDraft": 98
+    },
+    {
+      "id": "draft.enemy.prismback-tortoise",
+      "basis": "likely correspondence only \u2014 name differs; unresolved until design review",
+      "archiveNumber": 87,
+      "approvedV2Name": "Prismback Tortoise",
+      "originalDraftName": "Prismback Tortoise",
+      "presentationName": "Glasshide Armadillo",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 103,
+      "presentationFloorDraft": 102
+    },
+    {
+      "id": "draft.enemy.silica-serpent",
+      "basis": "exact name and biome",
+      "archiveNumber": 88,
+      "approvedV2Name": "Silica Serpent",
+      "originalDraftName": "Silica Serpent",
+      "presentationName": "Silica Serpent",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 104,
+      "presentationFloorDraft": 104
+    },
+    {
+      "id": "draft.enemy.mirrorbound",
+      "basis": "exact name and biome",
+      "archiveNumber": 89,
+      "approvedV2Name": "Mirrorbound",
+      "originalDraftName": "Mirrorbound",
+      "presentationName": "Mirrorbound",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 106,
+      "presentationFloorDraft": 106
+    },
+    {
+      "id": "draft.enemy.mirage-antelope",
+      "basis": "exact name and biome",
+      "archiveNumber": 90,
+      "approvedV2Name": "Mirage Antelope",
+      "originalDraftName": "Mirage Antelope",
+      "presentationName": "Mirage Antelope",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 108,
+      "presentationFloorDraft": 108
+    },
+    {
+      "id": "draft.enemy.silicate-automaton",
+      "basis": "exact name and biome",
+      "archiveNumber": 91,
+      "approvedV2Name": "Glasswheel",
+      "originalDraftName": "Silicate Automaton",
+      "presentationName": "Glasswheel",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 112,
+      "presentationFloorDraft": 111
+    },
+    {
+      "id": "draft.enemy.shard-mantis",
+      "basis": "exact name and biome",
+      "archiveNumber": 92,
+      "approvedV2Name": "Shard Mantis",
+      "originalDraftName": "Shard Mantis",
+      "presentationName": "Shard Mantis",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 114,
+      "presentationFloorDraft": 113
+    },
+    {
+      "id": "draft.enemy.false-reflection",
+      "basis": "exact name and biome",
+      "archiveNumber": 93,
+      "approvedV2Name": "False Reflection",
+      "originalDraftName": "False Reflection",
+      "presentationName": "False Reflection",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 116,
+      "presentationFloorDraft": 115
+    },
+    {
+      "id": "draft.enemy.opalwing",
+      "basis": "exact name and biome",
+      "archiveNumber": 94,
+      "approvedV2Name": "Opalwing",
+      "originalDraftName": "Opalwing",
+      "presentationName": "Opalwing",
+      "biome": "Glasswaste",
+      "v2FloorDraft": 118,
+      "presentationFloorDraft": 118
+    },
+    {
+      "id": "draft.enemy.ironfin-sky-ray",
+      "basis": "likely correspondence only \u2014 name differs; unresolved until design review",
+      "archiveNumber": 95,
+      "approvedV2Name": "Ironfin Sky Ray",
+      "originalDraftName": "Ironfin Sky Ray",
+      "presentationName": "Ironfin Skyshark",
+      "biome": "Stormvault",
+      "v2FloorDraft": 123,
+      "presentationFloorDraft": 122
+    },
+    {
+      "id": "draft.enemy.cloudpiercer",
+      "basis": "exact name and biome",
+      "archiveNumber": 96,
+      "approvedV2Name": "Cloudpiercer",
+      "originalDraftName": "Cloudpiercer",
+      "presentationName": "Cloudpiercer",
+      "biome": "Stormvault",
+      "v2FloorDraft": 124,
+      "presentationFloorDraft": 124
+    },
+    {
+      "id": "draft.enemy.possessed-gyroscope",
+      "basis": "exact name and biome",
+      "archiveNumber": 97,
+      "approvedV2Name": "Possessed Gyroscope",
+      "originalDraftName": "Possessed Gyroscope",
+      "presentationName": "Possessed Gyroscope",
+      "biome": "Stormvault",
+      "v2FloorDraft": 126,
+      "presentationFloorDraft": 126
+    },
+    {
+      "id": "draft.enemy.nimbus-jelly",
+      "basis": "likely correspondence only \u2014 name differs; unresolved until design review",
+      "archiveNumber": 98,
+      "approvedV2Name": "Nimbus Jelly",
+      "originalDraftName": "Nimbus Jelly",
+      "presentationName": "Nimbus Sail",
+      "biome": "Stormvault",
+      "v2FloorDraft": 128,
+      "presentationFloorDraft": 128
+    },
+    {
+      "id": "draft.enemy.turbine-walker",
+      "basis": "exact name and biome",
+      "archiveNumber": 99,
+      "approvedV2Name": "Turbine Walker",
+      "originalDraftName": "Turbine Walker",
+      "presentationName": "Turbine Walker",
+      "biome": "Stormvault",
+      "v2FloorDraft": 132,
+      "presentationFloorDraft": 131
+    },
+    {
+      "id": "draft.enemy.voltcarapace-beetle",
+      "basis": "exact name and biome",
+      "archiveNumber": 100,
+      "approvedV2Name": "Thunderclap Pangolin",
+      "originalDraftName": "Voltcarapace Beetle",
+      "presentationName": "Thunderclap Pangolin",
+      "biome": "Stormvault",
+      "v2FloorDraft": 134,
+      "presentationFloorDraft": 133
+    },
+    {
+      "id": "draft.enemy.gale-revenant",
+      "basis": "exact name and biome",
+      "archiveNumber": 101,
+      "approvedV2Name": "Gale Revenant",
+      "originalDraftName": "Gale Revenant",
+      "presentationName": "Gale Revenant",
+      "biome": "Stormvault",
+      "v2FloorDraft": 136,
+      "presentationFloorDraft": 135
+    },
+    {
+      "id": "draft.enemy.astral-windsnake",
+      "basis": "exact name and biome",
+      "archiveNumber": 102,
+      "approvedV2Name": "Choir Kites",
+      "originalDraftName": "Astral Windsnake",
+      "presentationName": "Choir Kites",
+      "biome": "Stormvault",
+      "v2FloorDraft": 138,
+      "presentationFloorDraft": 138
+    },
+    {
+      "id": "draft.enemy.graveback-snail",
+      "basis": "exact name and biome",
+      "archiveNumber": 103,
+      "approvedV2Name": "Graveback Snail",
+      "originalDraftName": "Graveback Snail",
+      "presentationName": "Graveback Snail",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 143,
+      "presentationFloorDraft": 142
+    },
+    {
+      "id": "draft.enemy.sporetoad",
+      "basis": "exact name and biome",
+      "archiveNumber": 104,
+      "approvedV2Name": "Sporetoad",
+      "originalDraftName": "Sporetoad",
+      "presentationName": "Sporetoad",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 144,
+      "presentationFloorDraft": 144
+    },
+    {
+      "id": "draft.enemy.ossuary-crawler",
+      "basis": "exact name and biome",
+      "archiveNumber": 105,
+      "approvedV2Name": "Ossuary Crawler",
+      "originalDraftName": "Ossuary Crawler",
+      "presentationName": "Ossuary Crawler",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 146,
+      "presentationFloorDraft": 146
+    },
+    {
+      "id": "draft.enemy.mourning-hart",
+      "basis": "exact name and biome",
+      "archiveNumber": 106,
+      "approvedV2Name": "Mourning Spoonbill",
+      "originalDraftName": "Mourning Hart",
+      "presentationName": "Mourning Spoonbill",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 148,
+      "presentationFloorDraft": 148
+    },
+    {
+      "id": "draft.enemy.umbral-leech",
+      "basis": "exact name and biome",
+      "archiveNumber": 107,
+      "approvedV2Name": "Umbral Leech",
+      "originalDraftName": "Umbral Leech",
+      "presentationName": "Umbral Leech",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 151,
+      "presentationFloorDraft": 149
+    },
+    {
+      "id": "draft.enemy.mycelial-bastion",
+      "basis": "exact name and biome",
+      "archiveNumber": 108,
+      "approvedV2Name": "Mycelial Bastion",
+      "originalDraftName": "Mycelial Bastion",
+      "presentationName": "Mycelial Bastion",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 153,
+      "presentationFloorDraft": 152
+    },
+    {
+      "id": "draft.enemy.bonehide-crocodile",
+      "basis": "exact name and biome",
+      "archiveNumber": 109,
+      "approvedV2Name": "Bonehide Crocodile",
+      "originalDraftName": "Bonehide Crocodile",
+      "presentationName": "Bonehide Crocodile",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 155,
+      "presentationFloorDraft": 154
+    },
+    {
+      "id": "draft.enemy.spore-apparition",
+      "basis": "exact name and biome",
+      "archiveNumber": 110,
+      "approvedV2Name": "Spore Apparition",
+      "originalDraftName": "Spore Apparition",
+      "presentationName": "Spore Apparition",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 157,
+      "presentationFloorDraft": 156
+    },
+    {
+      "id": "draft.enemy.soulthread-centipede",
+      "basis": "exact name and biome",
+      "archiveNumber": 111,
+      "approvedV2Name": "Knotted Eel",
+      "originalDraftName": "Soulthread Centipede",
+      "presentationName": "Knotted Eel",
+      "biome": "Umbral Fens",
+      "v2FloorDraft": 158,
+      "presentationFloorDraft": 158
+    },
+    {
+      "id": "draft.enemy.meteorhide",
+      "basis": "exact name and biome",
+      "archiveNumber": 112,
+      "approvedV2Name": "Meteorhide Trilobite",
+      "originalDraftName": "Meteorhide",
+      "presentationName": "Meteorhide Trilobite",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 163,
+      "presentationFloorDraft": 162
+    },
+    {
+      "id": "draft.enemy.constellation-lynx",
+      "basis": "exact name and biome",
+      "archiveNumber": 113,
+      "approvedV2Name": "Comet Tapir",
+      "originalDraftName": "Constellation Lynx",
+      "presentationName": "Comet Tapir",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 164,
+      "presentationFloorDraft": 164
+    },
+    {
+      "id": "draft.enemy.soulforge-anvil",
+      "basis": "exact name and biome",
+      "archiveNumber": 114,
+      "approvedV2Name": "Soulforge Anvil",
+      "originalDraftName": "Soulforge Anvil",
+      "presentationName": "Soulforge Anvil",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 166,
+      "presentationFloorDraft": 166
+    },
+    {
+      "id": "draft.enemy.nebula-calf",
+      "basis": "exact name and biome",
+      "archiveNumber": 115,
+      "approvedV2Name": "Nebula Calf",
+      "originalDraftName": "Nebula Calf",
+      "presentationName": "Nebula Calf",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 168,
+      "presentationFloorDraft": 168
+    },
+    {
+      "id": "draft.enemy.orbital-weaver",
+      "basis": "exact name and biome",
+      "archiveNumber": 116,
+      "approvedV2Name": "Orbital Weaver",
+      "originalDraftName": "Orbital Weaver",
+      "presentationName": "Orbital Weaver",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 171,
+      "presentationFloorDraft": 169
+    },
+    {
+      "id": "draft.enemy.astral-nautilus",
+      "basis": "exact name and biome",
+      "archiveNumber": 117,
+      "approvedV2Name": "Astral Nautilus",
+      "originalDraftName": "Astral Nautilus",
+      "presentationName": "Astral Nautilus",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 173,
+      "presentationFloorDraft": 172
+    },
+    {
+      "id": "draft.enemy.starseed-eidolon",
+      "basis": "exact name and biome",
+      "archiveNumber": 118,
+      "approvedV2Name": "Starseed Polyp",
+      "originalDraftName": "Starseed Eidolon",
+      "presentationName": "Starseed Polyp",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 175,
+      "presentationFloorDraft": 174
+    },
+    {
+      "id": "draft.enemy.celestial-lotus",
+      "basis": "exact name and biome",
+      "archiveNumber": 119,
+      "approvedV2Name": "Celestial Lotus",
+      "originalDraftName": "Celestial Lotus",
+      "presentationName": "Celestial Lotus",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 177,
+      "presentationFloorDraft": 176
+    },
+    {
+      "id": "draft.enemy.astral-lacewing",
+      "basis": "exact name and biome",
+      "archiveNumber": 120,
+      "approvedV2Name": "Orbit Comb Jelly",
+      "originalDraftName": "Astral Lacewing",
+      "presentationName": "Orbit Comb Jelly",
+      "biome": "Astral Foundry",
+      "v2FloorDraft": 178,
+      "presentationFloorDraft": 178
+    },
+    {
+      "id": "draft.enemy.riftcarapace",
+      "basis": "exact name and biome",
+      "archiveNumber": 121,
+      "approvedV2Name": "Rift Barnacle",
+      "originalDraftName": "Riftcarapace",
+      "presentationName": "Rift Barnacle",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 183,
+      "presentationFloorDraft": 182
+    },
+    {
+      "id": "draft.enemy.eyeless-wanderer",
+      "basis": "exact name and biome",
+      "archiveNumber": 122,
+      "approvedV2Name": "Eyeless Wanderer",
+      "originalDraftName": "Eyeless Wanderer",
+      "presentationName": "Eyeless Wanderer",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 184,
+      "presentationFloorDraft": 184
+    },
+    {
+      "id": "draft.enemy.paradox-engine",
+      "basis": "exact name and biome",
+      "archiveNumber": 123,
+      "approvedV2Name": "Paradox Engine",
+      "originalDraftName": "Paradox Engine",
+      "presentationName": "Paradox Engine",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 186,
+      "presentationFloorDraft": 186
+    },
+    {
+      "id": "draft.enemy.veilfin",
+      "basis": "exact name and biome",
+      "archiveNumber": 124,
+      "approvedV2Name": "Veil Siphonophore",
+      "originalDraftName": "Veilfin",
+      "presentationName": "Veil Siphonophore",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 188,
+      "presentationFloorDraft": 188
+    },
+    {
+      "id": "draft.enemy.entropy-monolith",
+      "basis": "likely correspondence only \u2014 name differs; unresolved until design review",
+      "archiveNumber": 125,
+      "approvedV2Name": "Entropy Monolith",
+      "originalDraftName": "Entropy Monolith",
+      "presentationName": "Entropy Hourglass",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 191,
+      "presentationFloorDraft": 189
+    },
+    {
+      "id": "draft.enemy.fracture-wyrm",
+      "basis": "exact name and biome",
+      "archiveNumber": 126,
+      "approvedV2Name": "Fracture Wyrm",
+      "originalDraftName": "Fracture Wyrm",
+      "presentationName": "Fracture Wyrm",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 193,
+      "presentationFloorDraft": 192
+    },
+    {
+      "id": "draft.enemy.the-unremembered",
+      "basis": "exact name and biome",
+      "archiveNumber": 127,
+      "approvedV2Name": "The Empty Name",
+      "originalDraftName": "The Unremembered",
+      "presentationName": "The Empty Name",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 195,
+      "presentationFloorDraft": 194
+    },
+    {
+      "id": "draft.enemy.hollow-geometry",
+      "basis": "exact name and biome",
+      "archiveNumber": 128,
+      "approvedV2Name": "Hollow Geometry",
+      "originalDraftName": "Hollow Geometry",
+      "presentationName": "Hollow Geometry",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 196,
+      "presentationFloorDraft": 196
+    },
+    {
+      "id": "draft.enemy.eclipse-moth",
+      "basis": "exact name and biome",
+      "archiveNumber": 129,
+      "approvedV2Name": "Eclipse Lanternfish",
+      "originalDraftName": "Eclipse Moth",
+      "presentationName": "Eclipse Lanternfish",
+      "biome": "Shattered Expanse",
+      "v2FloorDraft": 198,
+      "presentationFloorDraft": 198
+    }
+  ],
+  "held": {
+    "id": "draft.enemy.the-amalgamation",
+    "status": "unapproved_reserved"
+  }
+}

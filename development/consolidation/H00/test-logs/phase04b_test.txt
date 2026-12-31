@@ -1,0 +1,39 @@
+PASS Fresh boot obtains writer but does not create a save before starter choice
+PASS Starter commits stable item IDs, a lineage and revision
+PASS Same catalog/name copies have different stable IDs
+PASS ID-backed selection and equipped/enemy/preset/XP carry resolve correctly before donor removal
+PASS Spectrum consumes exactly targeted physical copy
+PASS Removal remaps equip, enemy, preset and XP carry by actual IDs; dependent preset cleared
+PASS Stale intent cannot consume the replacement positional neighbor
+PASS Spectrum and attribute transfers blocked during active combat
+PASS Injected primary-write failure rolls back recipient and crystal
+PASS Retry commits the transfer once and removes exhausted crystal
+PASS Old crystal ID cannot transfer again
+PASS Legacy boot backs up exact bytes before additive migration
+PASS Legacy migration preserves gold, order, equipment, presets, enemy and carry
+PASS Reload retains physical item IDs and lineage
+PASS duplicate item ID fails closed without altering stored save
+PASS bad crystal ID fails closed without altering stored save
+PASS unsupported bridge fails closed without altering stored save
+PASS dangling selected fails closed without altering stored save
+PASS dangling preset fails closed without altering stored save
+PASS dangling enemy fails closed without altering stored save
+PASS dangling XP carry fails closed without altering stored save
+PASS Migration backup failure prevents primary replacement
+PASS Migration primary failure leaves original with exact backup
+PASS Cooperating second writer fails closed and does not mutate disk
+PASS Simulated lock handoff preserves IDs and progression
+PASS No Web Locks means fail closed, no fallback writer
+PASS Observed legacy-client overwrite freezes current writer without replacing bytes
+PASS Import backup failure leaves entire prior timeline
+PASS Explicit import pauses, verifies exact prior raw, and creates new lineage
+PASS 60s offline simulation preserves exact combat/economy state versus direct ticks
+PASS Actual render template emits ID/epoch UI handlers
+PASS Every rendered inline click handler compiles
+PASS Stale recipient ID blocks action despite matching epoch
+PASS Failed offline save rolls back in memory, freezes and keeps durable original
+PASS Reload retries failed offline interval once
+PASS Successful offline catch-up cannot repeat
+PASS Legacy reentry preserves prior IDs and assigns only missing new IDs
+PASS Primary readback mismatch freezes writer and keeps uncommitted candidate export
+PHASE04B 38 passed, 0 failed

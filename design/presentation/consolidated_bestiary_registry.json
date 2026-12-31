@@ -1,0 +1,1936 @@
+{
+  "status": "design archive only",
+  "sourcePath": "main:design/v0.4.5/bestiary/bestiary.json",
+  "archiveNumbers": "conversation ordering only; not runtime or original draft IDs",
+  "existing": [
+    {
+      "archiveNumber": 1,
+      "designName": "Slime",
+      "source": {
+        "id": "enemy.slime",
+        "name": "Slime",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 1,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 2,
+      "designName": "Rat",
+      "source": {
+        "id": "enemy.rat",
+        "name": "Rat",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 2,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 3,
+      "designName": "Spider",
+      "source": {
+        "id": "enemy.spider",
+        "name": "Spider",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 4,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 4,
+      "designName": "Wolf",
+      "source": {
+        "id": "enemy.wolf",
+        "name": "Wolf",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 6,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 5,
+      "designName": "Goblin",
+      "source": {
+        "id": "enemy.goblin",
+        "name": "Goblin",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 8,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 6,
+      "designName": "Thornback Behemoth",
+      "source": {
+        "id": "boss.floor-010",
+        "name": "Thornback Behemoth",
+        "kind": "mini-boss",
+        "biome": "Verdant Hollow",
+        "firstFloor": 10,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 7,
+      "designName": "Crawler",
+      "source": {
+        "id": "enemy.crawler",
+        "name": "Crawler",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 11,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Stone",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 8,
+      "designName": "Spirit",
+      "source": {
+        "id": "enemy.spirit",
+        "name": "Spirit",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 12,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 9,
+      "designName": "Treant",
+      "source": {
+        "id": "enemy.treant",
+        "name": "Treant",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 16,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ember",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 10,
+      "designName": "Heartwood Guardian",
+      "source": {
+        "id": "boss.floor-020",
+        "name": "Heartwood Guardian",
+        "kind": "major-boss",
+        "biome": "Verdant Hollow",
+        "firstFloor": 20,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "first-board-concept"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 11,
+      "designName": "Oreclaw Mole",
+      "source": {
+        "id": "enemy.mine-rat",
+        "name": "Mine Rat",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 21,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 12,
+      "designName": "Cave Bat",
+      "source": {
+        "id": "enemy.cave-bat",
+        "name": "Cave Bat",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 21,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 13,
+      "designName": "Iron Golem",
+      "source": {
+        "id": "enemy.iron-golem",
+        "name": "Iron Golem",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 26,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 14,
+      "designName": "Ironroot Sentinel",
+      "source": {
+        "id": "boss.floor-030",
+        "name": "Ironroot Sentinel",
+        "kind": "mini-boss",
+        "biome": "Ironroot Mines",
+        "firstFloor": 30,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 15,
+      "designName": "Crystal Wisp",
+      "source": {
+        "id": "enemy.crystal-wisp",
+        "name": "Crystal Wisp",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 31,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 16,
+      "designName": "Crystal Excavator",
+      "source": {
+        "id": "boss.floor-040",
+        "name": "Crystal Colossus",
+        "kind": "major-boss",
+        "biome": "Ironroot Mines",
+        "firstFloor": 40,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 17,
+      "designName": "Ash Hound",
+      "source": {
+        "id": "enemy.ash-hound",
+        "name": "Ash Hound",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 18,
+      "designName": "Cinder Kiln",
+      "source": {
+        "id": "enemy.cinder-golem",
+        "name": "Cinder Golem",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 19,
+      "designName": "Cinderborn",
+      "source": {
+        "id": "enemy.ember-shade",
+        "name": "Ember Shade",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 20,
+      "designName": "Ashen Ravager",
+      "source": {
+        "id": "boss.floor-050",
+        "name": "Ashen Ravager",
+        "kind": "mini-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 50,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 21,
+      "designName": "Cinder Tyrant",
+      "source": {
+        "id": "boss.floor-060",
+        "name": "Cinder Tyrant",
+        "kind": "major-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 60,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 22,
+      "designName": "Rimehorn",
+      "source": {
+        "id": "enemy.frost-wolf",
+        "name": "Frost Wolf",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 23,
+      "designName": "Glacier Sentinel",
+      "source": {
+        "id": "enemy.glacier-sentinel",
+        "name": "Glacier Sentinel",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 24,
+      "designName": "Frostbound Remnant",
+      "source": {
+        "id": "enemy.rime-wraith",
+        "name": "Rime Wraith",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 25,
+      "designName": "Walking Bastion",
+      "source": {
+        "id": "boss.floor-070",
+        "name": "Glacier Sentinel Prime",
+        "kind": "mini-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 70,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 26,
+      "designName": "Frostveil Sovereign",
+      "source": {
+        "id": "boss.floor-080",
+        "name": "Frostveil Sovereign",
+        "kind": "major-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 80,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Frost",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 27,
+      "designName": "Citadel Stalker",
+      "source": {
+        "id": "enemy.citadel-stalker",
+        "name": "Citadel Stalker",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 28,
+      "designName": "Obsidian Knight",
+      "source": {
+        "id": "enemy.obsidian-knight",
+        "name": "Obsidian Knight",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 29,
+      "designName": "Hollow Toll",
+      "source": {
+        "id": "enemy.void-herald",
+        "name": "Void Herald",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 30,
+      "designName": "Obsidian Warden",
+      "source": {
+        "id": "boss.floor-090",
+        "name": "Obsidian Warden",
+        "kind": "mini-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 90,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 31,
+      "designName": "Hollow Monarch",
+      "source": {
+        "id": "boss.floor-100",
+        "name": "Hollow Monarch",
+        "kind": "major-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 100,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 32,
+      "designName": "Glass Jackal",
+      "source": {
+        "id": "enemy.glass-jackal",
+        "name": "Glass Jackal",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 33,
+      "designName": "Prismback",
+      "source": {
+        "id": "enemy.prism-colossus",
+        "name": "Prism Colossus",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 34,
+      "designName": "Shatterecho",
+      "source": {
+        "id": "enemy.mirage-specter",
+        "name": "Mirage Specter",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 35,
+      "designName": "Prism Maw",
+      "source": {
+        "id": "boss.floor-110",
+        "name": "Prism Maw",
+        "kind": "mini-boss",
+        "biome": "Glasswaste",
+        "firstFloor": 110,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 36,
+      "designName": "Mirror Sovereign",
+      "source": {
+        "id": "boss.floor-120",
+        "name": "Mirror Sovereign",
+        "kind": "major-boss",
+        "biome": "Glasswaste",
+        "firstFloor": 120,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 37,
+      "designName": "Tempest Drake",
+      "source": {
+        "id": "enemy.tempest-drake",
+        "name": "Tempest Drake",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Wind",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 38,
+      "designName": "Volt Crawler",
+      "source": {
+        "id": "enemy.thunder-construct",
+        "name": "Thunder Construct",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 39,
+      "designName": "Storm Oracle",
+      "source": {
+        "id": "enemy.storm-oracle",
+        "name": "Storm Oracle",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 40,
+      "designName": "Thunder Crown",
+      "source": {
+        "id": "boss.floor-130",
+        "name": "Thunder Crown",
+        "kind": "mini-boss",
+        "biome": "Stormvault",
+        "firstFloor": 130,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 41,
+      "designName": "Eye of the Tempest",
+      "source": {
+        "id": "boss.floor-140",
+        "name": "Eye of the Tempest",
+        "kind": "major-boss",
+        "biome": "Stormvault",
+        "firstFloor": 140,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 42,
+      "designName": "Mire Chimera",
+      "source": {
+        "id": "enemy.mire-chimera",
+        "name": "Mire Chimera",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 43,
+      "designName": "Bog Behemoth",
+      "source": {
+        "id": "enemy.bog-behemoth",
+        "name": "Bog Behemoth",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 44,
+      "designName": "Mirebone",
+      "source": {
+        "id": "enemy.dusk-revenant",
+        "name": "Dusk Revenant",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 45,
+      "designName": "Mireheart",
+      "source": {
+        "id": "boss.floor-150",
+        "name": "Mireheart",
+        "kind": "mini-boss",
+        "biome": "Umbral Fens",
+        "firstFloor": 150,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 46,
+      "designName": "Dusk Regent",
+      "source": {
+        "id": "boss.floor-160",
+        "name": "Dusk Regent",
+        "kind": "major-boss",
+        "biome": "Umbral Fens",
+        "firstFloor": 160,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 47,
+      "designName": "Astral Ray",
+      "source": {
+        "id": "enemy.astral-hound",
+        "name": "Astral Hound",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ember",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 48,
+      "designName": "Starforged Juggernaut",
+      "source": {
+        "id": "enemy.starforged-juggernaut",
+        "name": "Starforged Juggernaut",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 49,
+      "designName": "Nebula Seraph",
+      "source": {
+        "id": "enemy.nebula-seraph",
+        "name": "Nebula Seraph",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 50,
+      "designName": "Astral Crucible",
+      "source": {
+        "id": "boss.floor-170",
+        "name": "Starforged Tyrant",
+        "kind": "mini-boss",
+        "biome": "Astral Foundry",
+        "firstFloor": 170,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 51,
+      "designName": "Celestial Warden",
+      "source": {
+        "id": "boss.floor-180",
+        "name": "Celestial Warden",
+        "kind": "major-boss",
+        "biome": "Astral Foundry",
+        "firstFloor": 180,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 52,
+      "designName": "Rift Ravager",
+      "source": {
+        "id": "enemy.rift-ravager",
+        "name": "Rift Ravager",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 53,
+      "designName": "Null Monolith",
+      "source": {
+        "id": "enemy.null-titan",
+        "name": "Null Titan",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 54,
+      "designName": "Void Cantor",
+      "source": {
+        "id": "enemy.void-cantor",
+        "name": "Void Cantor",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 55,
+      "designName": "Rift Leviathan",
+      "source": {
+        "id": "boss.floor-190",
+        "name": "Rift Leviathan",
+        "kind": "mini-boss",
+        "biome": "Shattered Expanse",
+        "firstFloor": 190,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    },
+    {
+      "archiveNumber": 56,
+      "designName": "The Fractured Crown",
+      "source": {
+        "id": "boss.floor-200",
+        "name": "The Fractured Crown",
+        "kind": "major-boss",
+        "biome": "Shattered Expanse",
+        "firstFloor": 200,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending"
+      },
+      "status": "existing encounter; design name does not change runtime"
+    }
+  ],
+  "expansion": [
+    {
+      "archiveNumber": 57,
+      "designName": "Mossback Scarab",
+      "biome": "Verdant Hollow",
+      "proposedFirstFloor": 4,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 58,
+      "designName": "Gravecap",
+      "biome": "Verdant Hollow",
+      "proposedFirstFloor": 8,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 59,
+      "designName": "Hollow Stag",
+      "biome": "Verdant Hollow",
+      "proposedFirstFloor": 14,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 60,
+      "designName": "Stone Crab",
+      "biome": "Ironroot Mines",
+      "proposedFirstFloor": 23,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 61,
+      "designName": "Copper Centipede",
+      "biome": "Ironroot Mines",
+      "proposedFirstFloor": 25,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 62,
+      "designName": "Hollow Miner",
+      "biome": "Ironroot Mines",
+      "proposedFirstFloor": 28,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 63,
+      "designName": "The Canary's Bones",
+      "biome": "Ironroot Mines",
+      "proposedFirstFloor": 33,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 64,
+      "designName": "Quartzbone Salamander",
+      "biome": "Ironroot Mines",
+      "proposedFirstFloor": 36,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 65,
+      "designName": "Obsidian Scorpion",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 42,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 66,
+      "designName": "Ashwing Vulture",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 44,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 67,
+      "designName": "Cinder Vessel",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 46,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 68,
+      "designName": "Sulfur Basilisk",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 48,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 69,
+      "designName": "Ashborn Phoenix",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 52,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 70,
+      "designName": "Clinker Roller",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 55,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 71,
+      "designName": "Ashen Mummy",
+      "biome": "Ashen Barrens",
+      "proposedFirstFloor": 58,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 72,
+      "designName": "Glacier Rhinoceros",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 62,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 73,
+      "designName": "Snowveil Owl",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 64,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 74,
+      "designName": "Frosttusk Remains",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 66,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 75,
+      "designName": "Pale Sabertooth",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 68,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 76,
+      "designName": "Aurora Hare",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 72,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 77,
+      "designName": "Chronolith Construct",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 75,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 78,
+      "designName": "Icebound Pilgrim",
+      "biome": "Frostveil Ruins",
+      "proposedFirstFloor": 78,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 79,
+      "designName": "Gargoyle",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 82,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 80,
+      "designName": "Court Peacock",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 84,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 81,
+      "designName": "Soulbound Marionette",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 86,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 82,
+      "designName": "Crypt Gecko",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 88,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 83,
+      "designName": "Iron Portcullis",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 91,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 84,
+      "designName": "Royal Chimera",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 93,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 85,
+      "designName": "Veiled Aristocrat",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 95,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 86,
+      "designName": "Sarcophagus Mimic",
+      "biome": "Hollow Citadel",
+      "proposedFirstFloor": 98,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 87,
+      "designName": "Glasshide Armadillo",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 102,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 88,
+      "designName": "Silica Serpent",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 104,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 89,
+      "designName": "Mirrorbound",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 106,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 90,
+      "designName": "Mirage Antelope",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 108,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 91,
+      "designName": "Glasswheel",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 111,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 92,
+      "designName": "Shard Mantis",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 113,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 93,
+      "designName": "False Reflection",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 115,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 94,
+      "designName": "Opalwing",
+      "biome": "Glasswaste",
+      "proposedFirstFloor": 118,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 95,
+      "designName": "Ironfin Skyshark",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 122,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 96,
+      "designName": "Cloudpiercer",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 124,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 97,
+      "designName": "Possessed Gyroscope",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 126,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 98,
+      "designName": "Nimbus Sail",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 128,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 99,
+      "designName": "Turbine Walker",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 131,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 100,
+      "designName": "Thunderclap Pangolin",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 133,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 101,
+      "designName": "Gale Revenant",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 135,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 102,
+      "designName": "Choir Kites",
+      "biome": "Stormvault",
+      "proposedFirstFloor": 138,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 103,
+      "designName": "Graveback Snail",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 142,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 104,
+      "designName": "Sporetoad",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 144,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 105,
+      "designName": "Ossuary Crawler",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 146,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 106,
+      "designName": "Mourning Spoonbill",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 148,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 107,
+      "designName": "Umbral Leech",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 149,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 108,
+      "designName": "Mycelial Bastion",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 152,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 109,
+      "designName": "Bonehide Crocodile",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 154,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 110,
+      "designName": "Spore Apparition",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 156,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 111,
+      "designName": "Knotted Eel",
+      "biome": "Umbral Fens",
+      "proposedFirstFloor": 158,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 112,
+      "designName": "Meteorhide Trilobite",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 162,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 113,
+      "designName": "Comet Tapir",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 164,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 114,
+      "designName": "Soulforge Anvil",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 166,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 115,
+      "designName": "Nebula Calf",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 168,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 116,
+      "designName": "Orbital Weaver",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 169,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 117,
+      "designName": "Astral Nautilus",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 172,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 118,
+      "designName": "Starseed Polyp",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 174,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 119,
+      "designName": "Celestial Lotus",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 176,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 120,
+      "designName": "Orbit Comb Jelly",
+      "biome": "Astral Foundry",
+      "proposedFirstFloor": 178,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 121,
+      "designName": "Rift Barnacle",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 182,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 122,
+      "designName": "Eyeless Wanderer",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 184,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 123,
+      "designName": "Paradox Engine",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 186,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 124,
+      "designName": "Veil Siphonophore",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 188,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 125,
+      "designName": "Entropy Hourglass",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 189,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 126,
+      "designName": "Fracture Wyrm",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 192,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 127,
+      "designName": "The Empty Name",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 194,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 128,
+      "designName": "Hollow Geometry",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 196,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    },
+    {
+      "archiveNumber": 129,
+      "designName": "Eclipse Lanternfish",
+      "biome": "Shattered Expanse",
+      "proposedFirstFloor": 198,
+      "kind": "normal",
+      "status": "experimental expansion; mechanical fields pending original draft reconciliation"
+    }
+  ],
+  "held": [
+    {
+      "name": "The Amalgamation",
+      "reason": "triple affinity not approved"
+    }
+  ],
+  "limitations": "Expansion original draft IDs, affinities, lore, body types and combat fields not recovered in this batch. No invented mechanical values. Source registry copied verbatim per entry; not independently audited against runtime."
+}

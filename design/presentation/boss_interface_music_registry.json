@@ -1,0 +1,289 @@
+{
+  "status": "proposed composition specifications, no audio assets",
+  "idPolicy": "Boss IDs assigned sequentially for archive; verify original IDs. Interface IDs retained.",
+  "tracks": [
+    {
+      "id": "MUS-011",
+      "type": "miniboss",
+      "floor": 10,
+      "subject": "Thornback Behemoth",
+      "title": "Beneath the Briars",
+      "bpm": 108,
+      "meter": "6/8",
+      "key": "E minor",
+      "duration": "2:30"
+    },
+    {
+      "id": "MUS-012",
+      "type": "miniboss",
+      "floor": 30,
+      "subject": "Ironroot Sentinel",
+      "title": "The Iron Watch",
+      "bpm": 110,
+      "meter": "4/4",
+      "key": "E minor",
+      "duration": "2:30"
+    },
+    {
+      "id": "MUS-013",
+      "type": "miniboss",
+      "floor": 50,
+      "subject": "Ashen Ravager",
+      "title": "Fangs Among the Embers",
+      "bpm": 124,
+      "meter": "4/4",
+      "key": "D minor",
+      "duration": "2:30"
+    },
+    {
+      "id": "MUS-014",
+      "type": "miniboss",
+      "floor": 70,
+      "subject": "Walking Bastion",
+      "title": "When the Fortress Walks",
+      "bpm": 88,
+      "meter": "4/4",
+      "key": "B minor",
+      "duration": "2:45"
+    },
+    {
+      "id": "MUS-015",
+      "type": "miniboss",
+      "floor": 90,
+      "subject": "Obsidian Warden",
+      "title": "The Last Oath",
+      "bpm": 104,
+      "meter": "4/4",
+      "key": "C minor",
+      "duration": "2:30"
+    },
+    {
+      "id": "MUS-016",
+      "type": "miniboss",
+      "floor": 110,
+      "subject": "Prism Maw",
+      "title": "Refraction Predator",
+      "bpm": 120,
+      "meter": "7/8",
+      "key": "A minor",
+      "duration": "2:45"
+    },
+    {
+      "id": "MUS-017",
+      "type": "miniboss",
+      "floor": 130,
+      "subject": "Thunder Crown",
+      "title": "The Conducting Ring",
+      "bpm": 132,
+      "meter": "7/8",
+      "key": "E Dorian",
+      "duration": "2:45"
+    },
+    {
+      "id": "MUS-018",
+      "type": "miniboss",
+      "floor": 150,
+      "subject": "Mireheart",
+      "title": "The Hunger Beneath",
+      "bpm": 92,
+      "meter": "5/4",
+      "key": "G minor",
+      "duration": "2:30"
+    },
+    {
+      "id": "MUS-019",
+      "type": "miniboss",
+      "floor": 170,
+      "subject": "Astral Crucible",
+      "title": "Forging the First Star",
+      "bpm": 116,
+      "meter": "5/4",
+      "key": "C Lydian",
+      "duration": "3:00"
+    },
+    {
+      "id": "MUS-020",
+      "type": "miniboss",
+      "floor": 190,
+      "subject": "Rift Leviathan",
+      "title": "The Serpent Between Worlds",
+      "bpm": 96,
+      "meter": "7/8",
+      "key": "D Phrygian",
+      "duration": "3:00"
+    },
+    {
+      "id": "MUS-21",
+      "type": "major boss",
+      "floor": 20,
+      "subject": "Heartwood Guardian",
+      "title": "The Heart of the Ancient Grove",
+      "bpm": 96,
+      "meter": "6/8",
+      "key": "D Dorian",
+      "duration": "3:30"
+    },
+    {
+      "id": "MUS-22",
+      "type": "major boss",
+      "floor": 40,
+      "subject": "Crystal Excavator",
+      "title": "Machinery Beneath the Mountain",
+      "bpm": 116,
+      "meter": "5/4",
+      "key": "E Dorian",
+      "duration": "3:30"
+    },
+    {
+      "id": "MUS-23",
+      "type": "major boss",
+      "floor": 60,
+      "subject": "Cinder Tyrant",
+      "title": "The Furnace King",
+      "bpm": 100,
+      "meter": "4/4",
+      "key": "D Phrygian",
+      "duration": "3:45"
+    },
+    {
+      "id": "MUS-24",
+      "type": "major boss",
+      "floor": 80,
+      "subject": "Frostveil Sovereign",
+      "title": "Elegy of the Frozen Crown",
+      "bpm": 90,
+      "meter": "3/4",
+      "key": "B minor",
+      "duration": "3:45"
+    },
+    {
+      "id": "MUS-25",
+      "type": "major boss",
+      "floor": 100,
+      "subject": "Hollow Monarch",
+      "title": "A Throne Without a Soul",
+      "bpm": 108,
+      "meter": "3/4",
+      "key": "C minor",
+      "duration": "4:00"
+    },
+    {
+      "id": "MUS-26",
+      "type": "major boss",
+      "floor": 120,
+      "subject": "Mirror Sovereign",
+      "title": "The Other Side of Reflection",
+      "bpm": 104,
+      "meter": "5/4",
+      "key": "A minor",
+      "duration": "3:45"
+    },
+    {
+      "id": "MUS-27",
+      "type": "major boss",
+      "floor": 140,
+      "subject": "Eye of the Tempest",
+      "title": "Where the Heavens Break",
+      "bpm": 126,
+      "meter": "6/8",
+      "key": "E minor",
+      "duration": "4:00"
+    },
+    {
+      "id": "MUS-28",
+      "type": "major boss",
+      "floor": 160,
+      "subject": "Dusk Regent",
+      "title": "Cathedral of Decay",
+      "bpm": 84,
+      "meter": "6/8",
+      "key": "G Dorian",
+      "duration": "3:45"
+    },
+    {
+      "id": "MUS-29",
+      "type": "major boss",
+      "floor": 180,
+      "subject": "Celestial Warden",
+      "title": "The Celestial Equation",
+      "bpm": 108,
+      "meter": "7/8",
+      "key": "C Lydian",
+      "duration": "4:00"
+    },
+    {
+      "id": "MUS-30",
+      "type": "major boss",
+      "floor": 200,
+      "subject": "The Fractured Crown",
+      "title": "A Kingdom Beyond Reality",
+      "bpm": 84,
+      "meter": "alternating 4/4 and 5/4",
+      "key": "D minor",
+      "duration": "4:00"
+    },
+    {
+      "id": "MUS-31",
+      "type": "interface",
+      "subject": "Main menu",
+      "title": "The Ember Within",
+      "bpm": 76,
+      "meter": "6/8",
+      "key": "D major",
+      "duration": "3:30"
+    },
+    {
+      "id": "MUS-32",
+      "type": "interface",
+      "subject": "Forge",
+      "title": "Between Hammer and Hearth",
+      "bpm": 84,
+      "meter": "4/4",
+      "key": "G major",
+      "duration": "5:00"
+    },
+    {
+      "id": "MUS-33",
+      "type": "interface",
+      "subject": "Merchant",
+      "title": "A Coin and a Conversation",
+      "bpm": 102,
+      "meter": "4/4 swing",
+      "key": "F major",
+      "duration": "3:30"
+    },
+    {
+      "id": "MUS-34",
+      "type": "interface",
+      "subject": "Milestone",
+      "title": "What We Have Become",
+      "bpm": 92,
+      "meter": "6/8",
+      "key": "D major",
+      "duration": "3:00"
+    }
+  ],
+  "trackCount": 24,
+  "durationSeconds": 4785,
+  "playbackDesign": {
+    "motif": [
+      "D4",
+      "G4",
+      "C5",
+      "B4"
+    ],
+    "firstBoss": "dedicated arrangement",
+    "repeatBoss": "continuous reduced arrangement; rapid threshold 15s proposed",
+    "interface": "forge/merchant after 12s proposed; inventory/bestiary continue biome music",
+    "transition": "bar-aligned where supported; 2–4s crossfade proposed",
+    "offline": "silent",
+    "pilot": [
+      "Main menu",
+      "Woodland Reverie",
+      "Heartwood Guardian",
+      "Forge",
+      "Glasswaste"
+    ]
+  },
+  "limitations": "Condensed metadata only; instrumentation, harmony, arrangement and exact loop measures require archival or composition. No mechanics, tests or deployment."
+}

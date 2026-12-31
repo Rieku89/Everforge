@@ -1,0 +1,1343 @@
+{
+  "status": "partial recovery; not complete original assignment archive",
+  "families": [
+    "Humanoid",
+    "Quadruped",
+    "Multi-legged",
+    "Avian",
+    "Membrane-winged",
+    "Aerial aquatic",
+    "Serpentine",
+    "Segmented armored",
+    "Amorphous",
+    "Botanical",
+    "Walking mechanical",
+    "Rolling mechanical",
+    "Possessed object",
+    "Orbital",
+    "Spectral",
+    "Spatial aberration"
+  ],
+  "tiers": {
+    "A": "regular",
+    "B": "miniboss",
+    "C": "major boss"
+  },
+  "architecture": {
+    "layers": [
+      "base sprite",
+      "body",
+      "action",
+      "creature effect",
+      "environment"
+    ],
+    "qualityFPS": [
+      0,
+      15,
+      30,
+      60
+    ],
+    "pilot": [
+      1,
+      4,
+      3,
+      5,
+      8,
+      10
+    ],
+    "simulationIndependent": true
+  },
+  "entries": [
+    {
+      "archiveNumber": 1,
+      "name": "Slime",
+      "tier": "A",
+      "primary": "Amorphous",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 2,
+      "name": "Rat",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 3,
+      "name": "Spider",
+      "tier": "A",
+      "primary": "Multi-legged",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 4,
+      "name": "Wolf",
+      "tier": "A",
+      "primary": "Quadruped",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 5,
+      "name": "Goblin",
+      "tier": "A",
+      "primary": "Humanoid",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 6,
+      "name": "Thornback Behemoth",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 7,
+      "name": "Crawler",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 8,
+      "name": "Spirit",
+      "tier": "A",
+      "primary": "Spectral",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 9,
+      "name": "Treant",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 10,
+      "name": "Heartwood Guardian",
+      "tier": "C",
+      "primary": "Botanical",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 11,
+      "name": "Oreclaw Mole",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 12,
+      "name": "Cave Bat",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 13,
+      "name": "Iron Golem",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 14,
+      "name": "Ironroot Sentinel",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 15,
+      "name": "Crystal Wisp",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 16,
+      "name": "Crystal Excavator",
+      "tier": "C",
+      "primary": "Walking mechanical",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 17,
+      "name": "Ash Hound",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 18,
+      "name": "Cinder Kiln",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 19,
+      "name": "Cinderborn",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 20,
+      "name": "Ashen Ravager",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 21,
+      "name": "Cinder Tyrant",
+      "tier": "C",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 22,
+      "name": "Rimehorn",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 23,
+      "name": "Glacier Sentinel",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 24,
+      "name": "Frostbound Remnant",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 25,
+      "name": "Walking Bastion",
+      "tier": "B",
+      "primary": "Walking mechanical",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 26,
+      "name": "Frostveil Sovereign",
+      "tier": "C",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 27,
+      "name": "Citadel Stalker",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 28,
+      "name": "Obsidian Knight",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 29,
+      "name": "Hollow Toll",
+      "tier": "A",
+      "primary": "Possessed object",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 30,
+      "name": "Obsidian Warden",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 31,
+      "name": "Hollow Monarch",
+      "tier": "C",
+      "primary": "Possessed object",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 32,
+      "name": "Glass Jackal",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 33,
+      "name": "Prismback",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 34,
+      "name": "Shatterecho",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 35,
+      "name": "Prism Maw",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 36,
+      "name": "Mirror Sovereign",
+      "tier": "C",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 37,
+      "name": "Tempest Drake",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 38,
+      "name": "Volt Crawler",
+      "tier": "A",
+      "primary": "Segmented armored",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 39,
+      "name": "Storm Oracle",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 40,
+      "name": "Thunder Crown",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 41,
+      "name": "Eye of the Tempest",
+      "tier": "C",
+      "primary": "Aerial aquatic",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 42,
+      "name": "Mire Chimera",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 43,
+      "name": "Bog Behemoth",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 44,
+      "name": "Mirebone",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 45,
+      "name": "Mireheart",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 46,
+      "name": "Dusk Regent",
+      "tier": "C",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 47,
+      "name": "Astral Ray",
+      "tier": "A",
+      "primary": "Aerial aquatic",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 48,
+      "name": "Starforged Juggernaut",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 49,
+      "name": "Nebula Seraph",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 50,
+      "name": "Astral Crucible",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 51,
+      "name": "Celestial Warden",
+      "tier": "C",
+      "primary": "Orbital",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 52,
+      "name": "Rift Ravager",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 53,
+      "name": "Null Monolith",
+      "tier": "A",
+      "primary": "Spatial aberration",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 54,
+      "name": "Void Cantor",
+      "tier": "A",
+      "primary": "Spectral",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 55,
+      "name": "Rift Leviathan",
+      "tier": "B",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 56,
+      "name": "The Fractured Crown",
+      "tier": "C",
+      "primary": "Spatial aberration",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 57,
+      "name": "Mossback Scarab",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 58,
+      "name": "Gravecap",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 59,
+      "name": "Hollow Stag",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 60,
+      "name": "Stone Crab",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 61,
+      "name": "Copper Centipede",
+      "tier": "A",
+      "primary": "Segmented armored",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 62,
+      "name": "Hollow Miner",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 63,
+      "name": "The Canary's Bones",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 64,
+      "name": "Quartzbone Salamander",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 65,
+      "name": "Obsidian Scorpion",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 66,
+      "name": "Ashwing Vulture",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 67,
+      "name": "Cinder Vessel",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 68,
+      "name": "Sulfur Basilisk",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 69,
+      "name": "Ashborn Phoenix",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 70,
+      "name": "Clinker Roller",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 71,
+      "name": "Ashen Mummy",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 72,
+      "name": "Glacier Rhinoceros",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 73,
+      "name": "Snowveil Owl",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 74,
+      "name": "Frosttusk Remains",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 75,
+      "name": "Pale Sabertooth",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 76,
+      "name": "Aurora Hare",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 77,
+      "name": "Chronolith Construct",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 78,
+      "name": "Icebound Pilgrim",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 79,
+      "name": "Gargoyle",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 80,
+      "name": "Court Peacock",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 81,
+      "name": "Soulbound Marionette",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 82,
+      "name": "Crypt Gecko",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 83,
+      "name": "Iron Portcullis",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 84,
+      "name": "Royal Chimera",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 85,
+      "name": "Veiled Aristocrat",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 86,
+      "name": "Sarcophagus Mimic",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 87,
+      "name": "Glasshide Armadillo",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 88,
+      "name": "Silica Serpent",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 89,
+      "name": "Mirrorbound",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 90,
+      "name": "Mirage Antelope",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 91,
+      "name": "Glasswheel",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 92,
+      "name": "Shard Mantis",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 93,
+      "name": "False Reflection",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 94,
+      "name": "Opalwing",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 95,
+      "name": "Ironfin Skyshark",
+      "tier": "A",
+      "primary": "Aerial aquatic",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 96,
+      "name": "Cloudpiercer",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 97,
+      "name": "Possessed Gyroscope",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 98,
+      "name": "Nimbus Sail",
+      "tier": "A",
+      "primary": "Aerial aquatic",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 99,
+      "name": "Turbine Walker",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 100,
+      "name": "Thunderclap Pangolin",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 101,
+      "name": "Gale Revenant",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 102,
+      "name": "Choir Kites",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 103,
+      "name": "Graveback Snail",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 104,
+      "name": "Sporetoad",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 105,
+      "name": "Ossuary Crawler",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 106,
+      "name": "Mourning Spoonbill",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 107,
+      "name": "Umbral Leech",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 108,
+      "name": "Mycelial Bastion",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 109,
+      "name": "Bonehide Crocodile",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 110,
+      "name": "Spore Apparition",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 111,
+      "name": "Knotted Eel",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 112,
+      "name": "Meteorhide Trilobite",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 113,
+      "name": "Comet Tapir",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 114,
+      "name": "Soulforge Anvil",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 115,
+      "name": "Nebula Calf",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 116,
+      "name": "Orbital Weaver",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 117,
+      "name": "Astral Nautilus",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 118,
+      "name": "Starseed Polyp",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 119,
+      "name": "Celestial Lotus",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 120,
+      "name": "Orbit Comb Jelly",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 121,
+      "name": "Rift Barnacle",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 122,
+      "name": "Eyeless Wanderer",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 123,
+      "name": "Paradox Engine",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 124,
+      "name": "Veil Siphonophore",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 125,
+      "name": "Entropy Hourglass",
+      "tier": "A",
+      "primary": "Possessed object",
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "provisional reconstruction from known anatomy; original assignment not verified"
+    },
+    {
+      "archiveNumber": 126,
+      "name": "Fracture Wyrm",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 127,
+      "name": "The Empty Name",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 128,
+      "name": "Hollow Geometry",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    },
+    {
+      "archiveNumber": 129,
+      "name": "Eclipse Lanternfish",
+      "tier": "A",
+      "primary": null,
+      "secondary": null,
+      "signature": null,
+      "components": null,
+      "status": "individual original assignment not recovered"
+    }
+  ],
+  "limitations": "Original individual assignment text unavailable in current context. Null fields intentionally preserved; populated primary families are provisional reconstructions, not recovered exact assignments. No code or assets."
+}

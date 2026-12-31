@@ -1,0 +1,475 @@
+{
+  "status": "design only",
+  "standard": "Modern Adventure Fantasy; three-quarter RPG combat view, entire creature visible, clean extraction background, transparent PNG final, consistent lighting, distinguish moving parts, unique boss silhouettes.",
+  "briefs": [
+    {
+      "archiveNumber": 10,
+      "name": "Heartwood Guardian",
+      "brief": "Living woodland shrine, exposed amber heart, articulated roots; avoid humanoid silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 11,
+      "name": "Oreclaw Mole",
+      "brief": "Burrowing mole with mineral digging claws; avoid rat anatomy.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 16,
+      "name": "Crystal Excavator",
+      "brief": "Asymmetric abandoned mining machine overtaken by crystal; separate machinery and crystal growth.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 61,
+      "name": "Copper Centipede",
+      "brief": "Organic segmented copper-colored chitin, no rivets; articulated legs.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 29,
+      "name": "Hollow Toll",
+      "brief": "Possessed ceremonial bell; suspended body and moving clapper.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 31,
+      "name": "Hollow Monarch",
+      "brief": "Walking skeletal-legged throne, spectral ruler emerging; separate throne and apparition.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 22,
+      "name": "Rimehorn",
+      "brief": "Mountain ibex with frost-covered horns; avoid wolf silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 24,
+      "name": "Frostbound Remnant",
+      "brief": "Undead elk with icy skeletal anatomy; separate spectral effects.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 25,
+      "name": "Walking Bastion",
+      "brief": "Mobile ice fortress on four articulated legs, no sled runners.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 33,
+      "name": "Prismback",
+      "brief": "Crystal tortoise construct; distinguish shell and limbs.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 34,
+      "name": "Shatterecho",
+      "brief": "Floating mirror fragments reflecting an absent creature; independent shards.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 87,
+      "name": "Glasshide Armadillo",
+      "brief": "Glass-armored armadillo; rolling and unfolding silhouette, distinct from Prismback.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 19,
+      "name": "Cinderborn",
+      "brief": "Charred skeletal humanoid with ember glow; avoid generic shadow.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 65,
+      "name": "Obsidian Scorpion",
+      "brief": "Obsidian scorpion; articulated pincers and tail.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 66,
+      "name": "Ashwing Vulture",
+      "brief": "Ashwing vulture; broad feathered wings, distinct avian silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 67,
+      "name": "Cinder Vessel",
+      "brief": "Cinder vessel; vessel body and contained fire.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 68,
+      "name": "Sulfur Basilisk",
+      "brief": "Sulfur basilisk; reptilian silhouette, sulfur accents.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 69,
+      "name": "Ashborn Phoenix",
+      "brief": "Ashborn phoenix; avian flame silhouette, distinguish from vulture.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 70,
+      "name": "Clinker Roller",
+      "brief": "Clinker roller; rolling mineral body.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 71,
+      "name": "Ashen Mummy",
+      "brief": "Ashen mummy; wrapped humanoid with ash accents.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 42,
+      "name": "Mire Chimera",
+      "brief": "Composite amphibious reptile; anatomy pending approval.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 43,
+      "name": "Bog Behemoth",
+      "brief": "Amorphous peat and mud mass; anatomy pending approval.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 44,
+      "name": "Mirebone",
+      "brief": "Reanimated amphibian skeleton bound by swamp vegetation and luminous fungi.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 45,
+      "name": "Mireheart",
+      "brief": "Carnivorous plant; anatomy pending approval, island amphibian alternative not selected.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 46,
+      "name": "Dusk Regent",
+      "brief": "Fungal humanoid undead; anatomy pending approval, colony alternative not selected.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 37,
+      "name": "Tempest Drake",
+      "brief": "Winged reptilian drake; distinct storm silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 38,
+      "name": "Volt Crawler",
+      "brief": "Mechanical centipede with conductive segmented armor; distinguish organic Copper Centipede.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 39,
+      "name": "Storm Oracle",
+      "brief": "Cloud elemental humanoid spirit; anatomy pending approval.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 40,
+      "name": "Thunder Crown",
+      "brief": "Annular mechanical construct; anatomy pending approval.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": true
+    },
+    {
+      "archiveNumber": 41,
+      "name": "Eye of the Tempest",
+      "brief": "Colossal airborne jellyfish, translucent storm-filled mantle and electrical tendrils.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 95,
+      "name": "Ironfin Skyshark",
+      "brief": "Armored hammerhead skyshark; distinguish from manta ray.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 98,
+      "name": "Nimbus Sail",
+      "brief": "Portuguese man-of-war inspired floating colony; sail and trailing tendrils.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 47,
+      "name": "Astral Ray",
+      "brief": "Airborne celestial manta ray with constellation fins.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 50,
+      "name": "Astral Crucible",
+      "brief": "Mobile celestial forge with rotating arms, anvils and stellar furnace.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 51,
+      "name": "Celestial Warden",
+      "brief": "Nonhumanoid orbital astronomical mechanism, spirit-bound.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 112,
+      "name": "Meteorhide Trilobite",
+      "brief": "Meteor-armored trilobite; segmented low body.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 113,
+      "name": "Comet Tapir",
+      "brief": "Comet tapir; distinctive mammalian silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 114,
+      "name": "Soulforge Anvil",
+      "brief": "Possessed forge anvil; separate spirit and metal.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 115,
+      "name": "Nebula Calf",
+      "brief": "Spectral juvenile whale; airborne aquatic silhouette.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 116,
+      "name": "Orbital Weaver",
+      "brief": "Radial textile machinery; independent weaving arms.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 117,
+      "name": "Astral Nautilus",
+      "brief": "Astral nautilus; spiral shell and tentacles.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 118,
+      "name": "Starseed Polyp",
+      "brief": "Starseed polyp; radial organic form.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 119,
+      "name": "Celestial Lotus",
+      "brief": "Possessed mechanical lotus; articulated petals.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 120,
+      "name": "Orbit Comb Jelly",
+      "brief": "Orbital comb jelly; translucent body and comb rows.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 52,
+      "name": "Rift Ravager",
+      "brief": "Six-limbed aberrant predator; preserve six limbs.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": true,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 53,
+      "name": "Null Monolith",
+      "brief": "Disconnected geometric stone structures; independent floating components.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 54,
+      "name": "Void Cantor",
+      "brief": "Bodiless suspended mouths and vibrating rings.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 56,
+      "name": "The Fractured Crown",
+      "brief": "Shattered crown surrounded by impossible floating architecture.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 121,
+      "name": "Rift Barnacle",
+      "brief": "Rift barnacle; clustered attached forms.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 122,
+      "name": "Eyeless Wanderer",
+      "brief": "Radial blind flesh with sensory crown; origin unresolved.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 123,
+      "name": "Paradox Engine",
+      "brief": "Impossible interlocking mechanical frame with haunted core.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 124,
+      "name": "Veil Siphonophore",
+      "brief": "Long chain of ghostly colonial sacs.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 125,
+      "name": "Entropy Hourglass",
+      "brief": "Fractured hourglass with offset chambers and upward-flowing black sand.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 126,
+      "name": "Fracture Wyrm",
+      "brief": "Discontinuous ring burrower with radial mouth.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 127,
+      "name": "The Empty Name",
+      "brief": "Animated torn labels and negative-space footprints.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 128,
+      "name": "Hollow Geometry",
+      "brief": "Cursed folding doorway on hinges.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    },
+    {
+      "archiveNumber": 129,
+      "name": "Eclipse Lanternfish",
+      "brief": "Eclipse lanternfish; distinct aquatic silhouette and luminous lure.",
+      "status": "condensed recovered design; production pending",
+      "reviewRevision": false,
+      "anatomyApprovalPending": false
+    }
+  ],
+  "retained": [
+    {
+      "archiveNumber": 26,
+      "name": "Frostveil Sovereign",
+      "decision": "retain original spectral ice monarch"
+    },
+    {
+      "archiveNumber": 35,
+      "name": "Prism Maw",
+      "decision": "retain existing quadruped anatomy"
+    }
+  ],
+  "limitations": "Condensed reconstruction from prior discussion; full palette, idle/attack instructions and original replacement versus missing classification not recovered. No new sprites or approval inferred."
+}

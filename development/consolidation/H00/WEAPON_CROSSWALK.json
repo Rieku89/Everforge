@@ -1,0 +1,4724 @@
+{
+  "purpose": "H00 recovery crosswalk, not a catalog activation, save migration, or approved renaming. DraftCrosswalkKey is bookkeeping only, not a stable runtime ID. Candidate stored names and original stable IDs unchanged. Draft descriptions/names only alternatives until global naming audit; exact-name collisions are NOT resolved by overwriting IDs. Original stored labels may intentionally recur by grade.",
+  "counts": {
+    "candidateImplemented": 189,
+    "inCandidateWithLaterDraftAlternatives": 114,
+    "futureDraftOnly": 111,
+    "totalStructuralSlots": 300,
+    "crossNodeLabelCollisions": 2,
+    "buzzwordFlaggedSlots": 53
+  },
+  "rows": [
+    {
+      "catalogId": "weapon.sword.base.g00",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Rusty Sword",
+      "existingCatalogLabel": "Rusty Sword",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.base.g00",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Wooden Mallet",
+      "existingCatalogLabel": "Wooden Mallet",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.base.g00",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Copper Bracelet",
+      "existingCatalogLabel": "Copper Bracelet",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g01",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Smash",
+      "candidateStoredName": "Ironblade",
+      "existingCatalogLabel": "Ironblade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g02",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Siegebreaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g03",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Titan Cleaver",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g04",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Worldsplitter",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g05",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Faultline",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g06",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Mountain's Bane",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g07",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "Continental Scar",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.smash.g08",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironblade",
+      "existingCatalogLabel": "The Last Divide",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g01",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Beast",
+      "candidateStoredName": "Fangblade",
+      "existingCatalogLabel": "Fangblade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g02",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "Predator",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g03",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "Dreadfang",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g04",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "Apex Reaver",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g05",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "Wildroot Fang",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g06",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "The Pale Hunt",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g07",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "Sovereign Talon",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.beast.g08",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Fangblade",
+      "existingCatalogLabel": "First Predator",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g01",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Exorcism",
+      "candidateStoredName": "Spiritblade",
+      "existingCatalogLabel": "Spiritblade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g02",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Soulrender",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g03",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Phantom Edge",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g04",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Eclipse Blade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g05",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Veilpiercer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g06",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Liminal Oath",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g07",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Starless Vigil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.sword.exorcism.g08",
+      "family": "Sword",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spiritblade",
+      "existingCatalogLabel": "Soul Meridian",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g01",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Smash",
+      "candidateStoredName": "Ironbreaker",
+      "existingCatalogLabel": "Ironbreaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g02",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Bastion Breaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g03",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Rampart Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g04",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Citadel Crusher",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g05",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Seismic Anvil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g06",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Mountain's Verdict",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g07",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Earthshatter Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.smash.g08",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ironbreaker",
+      "existingCatalogLabel": "Prime Anvil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g01",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Beast",
+      "candidateStoredName": "Bonecrusher",
+      "existingCatalogLabel": "Bonecrusher",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g02",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Tuskmaul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g03",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Ravager's Club",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g04",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Apex Bonebreaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g05",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Ghostjaw Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g06",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Ancient Herdbreaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g07",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "Leviathan Knuckle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.beast.g08",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Bonecrusher",
+      "existingCatalogLabel": "The First Fangfall",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g01",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Exorcism",
+      "candidateStoredName": "Soulbreaker",
+      "existingCatalogLabel": "Soulbreaker",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g02",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Bell of Ash",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g03",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Sanctum Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g04",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Sepulcher's Oath",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g05",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Veilbell",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g06",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Silent Litany",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g07",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Eventide Reliquary",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.hammer.exorcism.g08",
+      "family": "Hammer",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Soulbreaker",
+      "existingCatalogLabel": "Final Toll",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g01",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Smash",
+      "candidateStoredName": "Ruin Bracelet",
+      "existingCatalogLabel": "Ruin Bracelet",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g02",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Fracture Cuff",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g03",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Siege Bracer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g04",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Ruinheart Bracer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g05",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Faultseal Cuff",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g06",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Atlas Bind",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g07",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Continental Clasp",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.smash.g08",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Smash",
+      "candidateStoredName": "Greater Ruin Bracelet",
+      "existingCatalogLabel": "Axis of Ruin",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g01",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Beast",
+      "candidateStoredName": "Wild Bangle",
+      "existingCatalogLabel": "Wild Bangle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g02",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Fangwoven Bangle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g03",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Primal Coil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g04",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Apex Covenant",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g05",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Wildseed Loop",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g06",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Verdant Ancestry",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g07",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Sovereign Coil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.beast.g08",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Beast",
+      "candidateStoredName": "Greater Wild Bangle",
+      "existingCatalogLabel": "Firstheart Bangle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g01",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 1,
+      "branch": "Exorcism",
+      "candidateStoredName": "Spirit Bangle",
+      "existingCatalogLabel": "Spirit Bangle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g02",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 2,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Veilthread Cuff",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g03",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 3,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Wraithbound Halo",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g04",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 4,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Eclipse Covenant",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g05",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 5,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Liminal Halo",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g06",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 6,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Pale Oracle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g07",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 7,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Starless Orbit",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.bracelet.exorcism.g08",
+      "family": "Bracelet",
+      "generation": 1,
+      "grade": 8,
+      "branch": "Exorcism",
+      "candidateStoredName": "Greater Spirit Bangle",
+      "existingCatalogLabel": "Crown of the Veil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-03c/weapon-registry.json"
+    },
+    {
+      "catalogId": "weapon.t2.sword.base.g00",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Resonant Blade",
+      "existingCatalogLabel": "Resonant Blade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Reforged Longsword",
+        "construction": "Three aligned steel sections, brass crossguard, leather grip",
+        "lore": "Reconstructing broken weapons without melting original metal.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.smash.g01",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 1,
+      "branch": "smash",
+      "candidateStoredName": "Strata Edge",
+      "existingCatalogLabel": "Strata Edge",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Rivetblade",
+        "construction": "Three reinforced steel sections, copper fasteners, squared guard",
+        "lore": "Alternatives to welded joints.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.smash.g02",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 2,
+      "branch": "smash",
+      "candidateStoredName": "Keystone Cleaver",
+      "existingCatalogLabel": "Keystone Cleaver",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Billet Sword",
+        "construction": "Layered steel, exposed forging patterns, brass pommel",
+        "lore": "Industrial tool workshops.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.smash.g03",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 3,
+      "branch": "smash",
+      "candidateStoredName": "Gravestone Edge",
+      "existingCatalogLabel": "Gravestone Edge",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Quarryman",
+        "construction": "Chisel tip, suspended mineral inserts, asymmetric guard",
+        "lore": "Mineral cutting equipment.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.smash.g04",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 4,
+      "branch": "smash",
+      "candidateStoredName": "Pillar of Sundering",
+      "existingCatalogLabel": "Pillar of Sundering",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Foundry King",
+        "construction": "Black industrial alloy, pressure-bearing core",
+        "lore": "Named for a master furnace.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.beast.g01",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 1,
+      "branch": "beast",
+      "candidateStoredName": "Marrowblade",
+      "existingCatalogLabel": "Marrowblade",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Sawtooth",
+        "construction": "Curved blade, suspended enamel sections",
+        "lore": "Replaceable fish teeth.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.beast.g02",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 2,
+      "branch": "beast",
+      "candidateStoredName": "Chitin Reaver",
+      "existingCatalogLabel": "Chitin Reaver",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Hornback",
+        "construction": "Dark edge, reconstructed ridged horn spine",
+        "lore": "Horn impact resistance.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.beast.g03",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 3,
+      "branch": "beast",
+      "candidateStoredName": "Thornblood Saber",
+      "existingCatalogLabel": "Thornblood Saber",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Mantis Cutter",
+        "construction": "Forward curve, articulated insect-inspired segments",
+        "lore": "Woodland insect hunting anatomy.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.beast.g04",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 4,
+      "branch": "beast",
+      "candidateStoredName": "Heart of the Hunt",
+      "existingCatalogLabel": "Heart of the Hunt",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Sharkjaw",
+        "construction": "Hooked blade, suspended serrations, cartilage-like frame",
+        "lore": "Marine fossils found inland.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.exorcism.g01",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 1,
+      "branch": "exorcism",
+      "candidateStoredName": "Echofoil",
+      "existingCatalogLabel": "Echofoil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Silver Needle",
+        "construction": "Separated silver cutting sections, circular guard",
+        "lore": "Delicate spiritual separation tools.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.exorcism.g02",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 2,
+      "branch": "exorcism",
+      "candidateStoredName": "Vesper Needle",
+      "existingCatalogLabel": "Vesper Needle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Bellmetal",
+        "construction": "Suspended bronze-silver strips",
+        "lore": "Recovered ceremonial bells.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.exorcism.g03",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 3,
+      "branch": "exorcism",
+      "candidateStoredName": "Dirgeglass",
+      "existingCatalogLabel": "Dirgeglass",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Gravekeeper",
+        "construction": "Pale blade, dark wood, inscribed rectangular guard",
+        "lore": "Burial ground custodians.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.sword.exorcism.g04",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 4,
+      "branch": "exorcism",
+      "candidateStoredName": "Oath of Silence",
+      "existingCatalogLabel": "Oath of Silence",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "The Confessor",
+        "construction": "Suspended polished silver, porcelain guard",
+        "lore": "Recording accounts before spiritual cleansing.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.base.g00",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Resonant Mallet",
+      "existingCatalogLabel": "Resonant Mallet",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Mill Hammer",
+        "construction": "Separate steel striking faces, brass housing, reinforced wood",
+        "lore": "Ancient metalworking mills.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.smash.g01",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 1,
+      "branch": "smash",
+      "candidateStoredName": "Pressure Maul",
+      "existingCatalogLabel": "Pressure Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Rammer",
+        "construction": "Compact steel blocks, reinforced housing",
+        "lore": "Compacting foundations.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.smash.g02",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 2,
+      "branch": "smash",
+      "candidateStoredName": "Keystone Ram",
+      "existingCatalogLabel": "Keystone Ram",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Dropforge",
+        "construction": "Suspended rectangular plates, cylindrical core",
+        "lore": "Early automated smithing.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.smash.g03",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 3,
+      "branch": "smash",
+      "candidateStoredName": "Mantle Hammer",
+      "existingCatalogLabel": "Mantle Hammer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Pile Driver",
+        "construction": "Elongated mechanical head, compression chambers",
+        "lore": "Foundations in unstable ground.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.smash.g04",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 4,
+      "branch": "smash",
+      "candidateStoredName": "The Deep Foundation",
+      "existingCatalogLabel": "The Deep Foundation",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Kilnheart",
+        "construction": "Ceramic-steel faces, copper core",
+        "lore": "Old ceramic district furnaces.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.beast.g01",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 1,
+      "branch": "beast",
+      "candidateStoredName": "Marrowknock",
+      "existingCatalogLabel": "Marrowknock",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Knucklebone",
+        "construction": "Rounded bone faces, mineralized joint",
+        "lore": "Weight-bearing joints.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.beast.g02",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 2,
+      "branch": "beast",
+      "candidateStoredName": "Carapace Maul",
+      "existingCatalogLabel": "Carapace Maul",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Ram's Crown",
+        "construction": "Curved horn, reinforced head",
+        "lore": "Mountain animal horns.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.beast.g03",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 3,
+      "branch": "beast",
+      "candidateStoredName": "Briarback Crusher",
+      "existingCatalogLabel": "Briarback Crusher",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Shellback",
+        "construction": "Overlapping shell plates, skeletal framework",
+        "lore": "Armored reptiles.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.beast.g04",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 4,
+      "branch": "beast",
+      "candidateStoredName": "Heart of the Herd",
+      "existingCatalogLabel": "Heart of the Herd",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Stag Beetle",
+        "construction": "Split head, mandible geometry, chitin",
+        "lore": "Insect leverage.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.exorcism.g01",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 1,
+      "branch": "exorcism",
+      "candidateStoredName": "Echo Bell",
+      "existingCatalogLabel": "Echo Bell",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Silver Mallet",
+        "construction": "Suspended silver faces, ceremonial handle",
+        "lore": "Ward maintenance.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.exorcism.g02",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 2,
+      "branch": "exorcism",
+      "candidateStoredName": "Vesper Mace",
+      "existingCatalogLabel": "Vesper Mace",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Bellringer",
+        "construction": "Bronze bell head, suspended weight",
+        "lore": "Announcing protective rites.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.exorcism.g03",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 3,
+      "branch": "exorcism",
+      "candidateStoredName": "Dirge Reliquary",
+      "existingCatalogLabel": "Dirge Reliquary",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Sealbreaker",
+        "construction": "Inscribed porcelain-steel faces",
+        "lore": "Removing damaged inscriptions.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.hammer.exorcism.g04",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 4,
+      "branch": "exorcism",
+      "candidateStoredName": "The Quiet Chime",
+      "existingCatalogLabel": "The Quiet Chime",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "The Sexton",
+        "construction": "Dark wood, pale stone, silver bindings",
+        "lore": "Burial custodians.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.base.g00",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Resonant Cuff",
+      "existingCatalogLabel": "Resonant Cuff",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Jointed Bangle",
+        "construction": "Six separated bronze segments, steel fittings",
+        "lore": "Wearable objects retaining shape without conventional joints.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.smash.g01",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 1,
+      "branch": "smash",
+      "candidateStoredName": "Pressure Loop",
+      "existingCatalogLabel": "Pressure Loop",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Riveted Cuff",
+        "construction": "Bronze plates, iron rivets, separated joints",
+        "lore": "Reinforced wrist tools.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.smash.g02",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 2,
+      "branch": "smash",
+      "candidateStoredName": "Keystone Bind",
+      "existingCatalogLabel": "Keystone Bind",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Chainlink",
+        "construction": "Interlocking separated rectangular steel segments",
+        "lore": "High-tension chain experiments.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.smash.g03",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 3,
+      "branch": "smash",
+      "candidateStoredName": "Mantle Circuit",
+      "existingCatalogLabel": "Mantle Circuit",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Lockjaw",
+        "construction": "Two curved industrial clamp-like sections",
+        "lore": "Ancient metal clamps.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.smash.g04",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 4,
+      "branch": "smash",
+      "candidateStoredName": "Foundation Seal",
+      "existingCatalogLabel": "Foundation Seal",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Black Porcelain",
+        "construction": "Black ceramic plates, brass framework",
+        "lore": "Lost durable ceramic technique.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.beast.g01",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 1,
+      "branch": "beast",
+      "candidateStoredName": "Marrow Loop",
+      "existingCatalogLabel": "Marrow Loop",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Briar Cuff",
+        "construction": "Curved hardwood, thorns, reconstructed roots",
+        "lore": "Woodland woven wristbands.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.beast.g02",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 2,
+      "branch": "beast",
+      "candidateStoredName": "Carapace Weave",
+      "existingCatalogLabel": "Carapace Weave",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Amber Beads",
+        "construction": "Suspended amber, braided organic band",
+        "lore": "Fossil tree resin.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.beast.g03",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 3,
+      "branch": "beast",
+      "candidateStoredName": "Briarheart Coil",
+      "existingCatalogLabel": "Briarheart Coil",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Cicada Shell",
+        "construction": "Overlapping translucent ribbed chitin",
+        "lore": "Lightweight insect exoskeletons.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.beast.g04",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 4,
+      "branch": "beast",
+      "candidateStoredName": "Heart of the Wild",
+      "existingCatalogLabel": "Heart of the Wild",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Coiled Adder",
+        "construction": "Interlocking curved serpent-inspired bands",
+        "lore": "Serpentine flexibility.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.exorcism.g01",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 1,
+      "branch": "exorcism",
+      "candidateStoredName": "Echo Thread",
+      "existingCatalogLabel": "Echo Thread",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Prayer Band",
+        "construction": "Engraved separated silver sections",
+        "lore": "Traveling artisans' protective jewelry.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.exorcism.g02",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 2,
+      "branch": "exorcism",
+      "candidateStoredName": "Vesper Loop",
+      "existingCatalogLabel": "Vesper Loop",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Rosary Cuff",
+        "construction": "Suspended ceramic beads, silver supports",
+        "lore": "Ceremonial counting beads.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.exorcism.g03",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 3,
+      "branch": "exorcism",
+      "candidateStoredName": "Dirge Prism",
+      "existingCatalogLabel": "Dirge Prism",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "Cloisonné",
+        "construction": "Segmented gold framework, suspended enamel panels",
+        "lore": "Ancient enamel technique.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.t2.bracelet.exorcism.g04",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 4,
+      "branch": "exorcism",
+      "candidateStoredName": "Seal of Silence",
+      "existingCatalogLabel": "Seal of Silence",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-04f/config.json",
+      "laterDraft": {
+        "name": "The Mourner",
+        "construction": "Dark stone, silver links, funerary inscriptions",
+        "lore": "Commemorative jewelry.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.base.g00",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Pilgrim Lance",
+      "existingCatalogLabel": "Pilgrim Lance",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ironwood Lance",
+        "construction": "Iron point, durable wood, leather, metal heel",
+        "lore": "Frontier wardens protected trade routes from creatures and constructs.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g01",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 1,
+      "branch": "smash-lead",
+      "candidateStoredName": "Rampike",
+      "existingCatalogLabel": "Rampike",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ironpiercer",
+        "construction": "Reinforced steel point, weighted shaft",
+        "lore": "Developed by wardens to penetrate hard shells.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g02",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 2,
+      "branch": "smash-lead",
+      "candidateStoredName": "Bastion Pike",
+      "existingCatalogLabel": "Bastion Pike",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Cragbreaker",
+        "construction": "Faceted mineral head, bronze reinforcement",
+        "lore": "Quarry artisans adapted pressure tools for defense.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g03",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 3,
+      "branch": "smash-lead",
+      "candidateStoredName": "Riven Standard",
+      "existingCatalogLabel": "Riven Standard",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Bastion Fang",
+        "construction": "Armored head, fossil horn braces",
+        "lore": "Combines structural craft with ancient living memory.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g04",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 4,
+      "branch": "smash-lead",
+      "candidateStoredName": "Faultpiercer",
+      "existingCatalogLabel": "Faultpiercer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Riftspike",
+        "construction": "Segmented head, pressure crystal",
+        "lore": "Forged to focus Resonance along a single fracture.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g05",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 5,
+      "branch": "smash-lead",
+      "candidateStoredName": "Iron Horizon",
+      "existingCatalogLabel": "Iron Horizon",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Gravemantle",
+        "construction": "Suspended mineral plates held by Resonance",
+        "lore": "Remembers the pressure of buried strata.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g06",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 6,
+      "branch": "smash-lead",
+      "candidateStoredName": "Siege Meridian",
+      "existingCatalogLabel": "Siege Meridian",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Titan's Verdict",
+        "construction": "Ancient alloy, interlocking stone jaws",
+        "lore": "Inspired by the load-bearing joints of ancient constructs.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g07",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 7,
+      "branch": "smash-lead",
+      "candidateStoredName": "Cathedral Thorn",
+      "existingCatalogLabel": "Cathedral Thorn",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Continental Spine",
+        "construction": "Living mineral lattice, compressed core",
+        "lore": "Preserves memories of stone slowly shaped by living roots.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.smash-lead.g08",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 8,
+      "branch": "smash-lead",
+      "candidateStoredName": "The Unyielding Point",
+      "existingCatalogLabel": "The Unyielding Point",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Pillar of Sundering",
+        "construction": "Monumental point, seemingly weightless singular core",
+        "lore": "Embodies the tension between enduring matter and living adaptation.",
+        "source": "design/future/weapons/W01-A_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g01",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 1,
+      "branch": "balanced",
+      "candidateStoredName": "Crosswind Lance",
+      "existingCatalogLabel": "Crosswind Lance",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Twincrest",
+        "construction": "Steel point, twin horn braces, reinforced wood",
+        "lore": "Hunters and structural artisans unite techniques.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g02",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 2,
+      "branch": "balanced",
+      "candidateStoredName": "Accord Pike",
+      "existingCatalogLabel": "Accord Pike",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ironbloom",
+        "construction": "Metal and living roots, leaf blade",
+        "lore": "Forests growing around abandoned tools.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g03",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 3,
+      "branch": "balanced",
+      "candidateStoredName": "Twinward Spear",
+      "existingCatalogLabel": "Twinward Spear",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Marrowsteel",
+        "construction": "Layered alloy, fossil bone core",
+        "lore": "Ancient bones resistant to pressure.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g04",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 4,
+      "branch": "balanced",
+      "candidateStoredName": "Horizon Standard",
+      "existingCatalogLabel": "Horizon Standard",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Chimera's Accord",
+        "construction": "Mineral and horn blades, amber crystal",
+        "lore": "Cooperation of two forging traditions.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g05",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 5,
+      "branch": "balanced",
+      "candidateStoredName": "Pillarwind",
+      "existingCatalogLabel": "Pillarwind",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Verdant Alloy",
+        "construction": "Metallic branches and translucent fibers",
+        "lore": "Organic and metallic growth coexist.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g06",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 6,
+      "branch": "balanced",
+      "candidateStoredName": "Concordant Spire",
+      "existingCatalogLabel": "Concordant Spire",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Concordant Heart",
+        "construction": "Articulated plates, crystalline seed",
+        "lore": "Life adapting to mineral landscapes.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g07",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 7,
+      "branch": "balanced",
+      "candidateStoredName": "Meridian Lance",
+      "existingCatalogLabel": "Meridian Lance",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Worldroot Spear",
+        "construction": "Metallic lattice, primordial root",
+        "lore": "Roots holding fractured mountains together.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.balanced.g08",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 8,
+      "branch": "balanced",
+      "candidateStoredName": "The Twofold Oath",
+      "existingCatalogLabel": "The Twofold Oath",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Genesis Covenant",
+        "construction": "Living ivory and celestial alloy",
+        "lore": "Creation through cooperation.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g01",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 1,
+      "branch": "beast-lead",
+      "candidateStoredName": "Huntpiercer",
+      "existingCatalogLabel": "Huntpiercer",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Tuskpoint",
+        "construction": "Curved horn, reinforced shaft",
+        "lore": "Hunters preserve shed horns.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g02",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 2,
+      "branch": "beast-lead",
+      "candidateStoredName": "Talon Pike",
+      "existingCatalogLabel": "Talon Pike",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Razorhide",
+        "construction": "Serrated bone, scales, iron bands",
+        "lore": "Protective scales and sharpened bone.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g03",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 3,
+      "branch": "beast-lead",
+      "candidateStoredName": "Ridgehunter",
+      "existingCatalogLabel": "Ridgehunter",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Raptor's Reach",
+        "construction": "Hooked fang, tendon fibers, flexible alloy",
+        "lore": "Memories of precision and agility.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g04",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 4,
+      "branch": "beast-lead",
+      "candidateStoredName": "Antler Spear",
+      "existingCatalogLabel": "Antler Spear",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Dreadhorn",
+        "construction": "Hollow horn, internal metal support",
+        "lore": "Strength of naturally evolved structures.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g05",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 5,
+      "branch": "beast-lead",
+      "candidateStoredName": "Sable Hunt",
+      "existingCatalogLabel": "Sable Hunt",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Wildpulse",
+        "construction": "Translucent organic blade, luminous veins",
+        "lore": "Fibers respond to wielder Resonance.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g06",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 6,
+      "branch": "beast-lead",
+      "candidateStoredName": "Wild Meridian",
+      "existingCatalogLabel": "Wild Meridian",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Leviathan's Tooth",
+        "construction": "Ivory fang, mineralized cartilage",
+        "lore": "Inspired by ancient sea creatures.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g07",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 7,
+      "branch": "beast-lead",
+      "candidateStoredName": "Sovereign Spur",
+      "existingCatalogLabel": "Sovereign Spur",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Primordial Talon",
+        "construction": "Layered claw, crystalline skeleton",
+        "lore": "Predatory memories of forgotten ecosystems.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.lance.beast-lead.g08",
+      "family": "Lance",
+      "generation": 1,
+      "grade": 8,
+      "branch": "beast-lead",
+      "candidateStoredName": "The Last Pursuit",
+      "existingCatalogLabel": "The Last Pursuit",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Apex Incarnate",
+        "construction": "Interlocking ivory, jade scales, Resonant core",
+        "lore": "Adaptation as an enduring principle.",
+        "source": "design/future/weapons/W01-B_MORTAL_LANCE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.base.g00",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Harvest Scythe",
+      "existingCatalogLabel": "Harvest Scythe",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Fieldreaper",
+        "construction": "Reinforced iron agricultural blade, curved wood, leather",
+        "lore": "Harvest tool adapted to corrupted growth and Resonant disturbances.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g01",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 1,
+      "branch": "smash-lead",
+      "candidateStoredName": "Slate Reaper",
+      "existingCatalogLabel": "Slate Reaper",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ironharrow",
+        "construction": "Thick steel, reinforced neck",
+        "lore": "Dismantles corrupted agricultural machinery.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g02",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 2,
+      "branch": "smash-lead",
+      "candidateStoredName": "Rift Scythe",
+      "existingCatalogLabel": "Rift Scythe",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Slatecleaver",
+        "construction": "Mineral edge, bronze braces",
+        "lore": "Ancient stone-cutting instruments.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g03",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 3,
+      "branch": "smash-lead",
+      "candidateStoredName": "Boulder Crescent",
+      "existingCatalogLabel": "Boulder Crescent",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Obsidian Crescent",
+        "construction": "Jagged black glass, armored frame",
+        "lore": "Volcanic glass shaped under pressure.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g04",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 4,
+      "branch": "smash-lead",
+      "candidateStoredName": "Fault Harvester",
+      "existingCatalogLabel": "Fault Harvester",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ruinmower",
+        "construction": "Segmented heavy blade, violet channel",
+        "lore": "Reclaiming abandoned settlements.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g05",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 5,
+      "branch": "smash-lead",
+      "candidateStoredName": "Mountain Crescent",
+      "existingCatalogLabel": "Mountain Crescent",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Grave Anvil",
+        "construction": "Dense metal crescent, suspended fragments",
+        "lore": "Fragments remember shattered blade.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g06",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 6,
+      "branch": "smash-lead",
+      "candidateStoredName": "Gravemantle",
+      "existingCatalogLabel": "Gravemantle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Cataclysm's Edge",
+        "construction": "Mineral plates, spectral core",
+        "lore": "Structural patterns recorded during Fracture.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g07",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 7,
+      "branch": "smash-lead",
+      "candidateStoredName": "Stonefall Scythe",
+      "existingCatalogLabel": "Stonefall Scythe",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Duskbreaker",
+        "construction": "Alloy crescent, luminous fractures",
+        "lore": "Craftsmanship persists through collapse.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.smash-lead.g08",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 8,
+      "branch": "smash-lead",
+      "candidateStoredName": "The Final Harvest",
+      "existingCatalogLabel": "The Final Harvest",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Final Fault",
+        "construction": "Angular separated edges forming arc",
+        "lore": "Enduring structure yields to change.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g01",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 1,
+      "branch": "balanced",
+      "candidateStoredName": "Twilight Reaper",
+      "existingCatalogLabel": "Twilight Reaper",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Veilhook",
+        "construction": "Curved steel, separation channels",
+        "lore": "Separating corrupted memories from objects.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g02",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 2,
+      "branch": "balanced",
+      "candidateStoredName": "Accord Crescent",
+      "existingCatalogLabel": "Accord Crescent",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ashen Divide",
+        "construction": "Obsidian, silver alloy ribs",
+        "lore": "Objects recovered from ruins.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g03",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 3,
+      "branch": "balanced",
+      "candidateStoredName": "Hollow Harvester",
+      "existingCatalogLabel": "Hollow Harvester",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Duskwrought",
+        "construction": "Double crescent, violet crystal",
+        "lore": "Structural and spiritual artisans cooperate.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g04",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 4,
+      "branch": "balanced",
+      "candidateStoredName": "Dusk Meridian",
+      "existingCatalogLabel": "Dusk Meridian",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Silent Sundering",
+        "construction": "Metal outer, translucent inner edge",
+        "lore": "Separation need not destroy.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g05",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 5,
+      "branch": "balanced",
+      "candidateStoredName": "Silverslate Scythe",
+      "existingCatalogLabel": "Silverslate Scythe",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Twilight Seam",
+        "construction": "Physical and spectral sections, luminous threads",
+        "lore": "Overlapping states of existence.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g06",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 6,
+      "branch": "balanced",
+      "candidateStoredName": "Veilbound Crescent",
+      "existingCatalogLabel": "Veilbound Crescent",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Threshold Reaper",
+        "construction": "Overlapping crescents, crystal frame",
+        "lore": "Boundaries of consciousness and matter.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g07",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 7,
+      "branch": "balanced",
+      "candidateStoredName": "Rift of Accord",
+      "existingCatalogLabel": "Rift of Accord",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Equinox Crescent",
+        "construction": "Dark alloy and spectral structures",
+        "lore": "Preservation and release in equilibrium.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.balanced.g08",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 8,
+      "branch": "balanced",
+      "candidateStoredName": "The Twofold Reaping",
+      "existingCatalogLabel": "The Twofold Reaping",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Covenant of Endings",
+        "construction": "Solid matter and spiritual memory",
+        "lore": "Endings enable renewal.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g01",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 1,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Mourning Scythe",
+      "existingCatalogLabel": "Mourning Scythe",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Wispcleaver",
+        "construction": "Thin silver, spectral crystal",
+        "lore": "Dispersing unstable disturbances.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g02",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 2,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Wisp Reaper",
+      "existingCatalogLabel": "Wisp Reaper",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Mourning Arc",
+        "construction": "Pale alloy, translucent inlays",
+        "lore": "Artisans helping restless Echoes stabilize.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g03",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 3,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Ashen Dirge",
+      "existingCatalogLabel": "Ashen Dirge",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Spiritwake",
+        "construction": "Narrow crescent, floating fragments",
+        "lore": "Remembered movement of original blade.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g04",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 4,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Moonlit Harvester",
+      "existingCatalogLabel": "Moonlit Harvester",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Elegy",
+        "construction": "Luminous blade, obsidian frame",
+        "lore": "Honors unreconstructable memories.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g05",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 5,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Vesper Crescent",
+      "existingCatalogLabel": "Vesper Crescent",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Hollow Serenade",
+        "construction": "Transparent crescent, silver lattice",
+        "lore": "Melody whose source vanished.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g06",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 6,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Quiet Reaping",
+      "existingCatalogLabel": "Quiet Reaping",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Requiem of Echoes",
+        "construction": "Spectral arcs, solid spine",
+        "lore": "Coexistence of independent memories.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g07",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 7,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Liminal Sickle",
+      "existingCatalogLabel": "Liminal Sickle",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Last Lantern",
+        "construction": "Pearl core, suspended crescent",
+        "lore": "Guidance through fractured realities.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.scythe.exorcism-lead.g08",
+      "family": "Scythe",
+      "generation": 1,
+      "grade": 8,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "The Last Elegy",
+      "existingCatalogLabel": "The Last Elegy",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Mercy of Silence",
+        "construction": "Spectral arc, ivory-colored alloy",
+        "lore": "Release without cruelty.",
+        "source": "design/future/weapons/W02_MORTAL_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.base.g00",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 0,
+      "branch": "base",
+      "candidateStoredName": "Ashwood Bow",
+      "existingCatalogLabel": "Ashwood Bow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Wayfarer's Bow",
+        "construction": "Wooden recurve, leather, horn tips, woven fiber",
+        "lore": "Hunters and travelers crossing wilderness between settlements.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g01",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 1,
+      "branch": "beast-lead",
+      "candidateStoredName": "Thornbow",
+      "existingCatalogLabel": "Thornbow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Briarshot",
+        "construction": "Hardwood, thorn-shaped horn tips",
+        "lore": "Hunters navigating thorn forests.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g02",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 2,
+      "branch": "beast-lead",
+      "candidateStoredName": "Talon Arc",
+      "existingCatalogLabel": "Talon Arc",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Stagstring",
+        "construction": "Antler, wood, sinew",
+        "lore": "Strength and flexibility of shed antlers.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g03",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 3,
+      "branch": "beast-lead",
+      "candidateStoredName": "Wildwood Longbow",
+      "existingCatalogLabel": "Wildwood Longbow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Raptorwing",
+        "construction": "Swept bone limbs, flexible fibers",
+        "lore": "Ancient flying predator skeletons.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g04",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 4,
+      "branch": "beast-lead",
+      "candidateStoredName": "Huntstring",
+      "existingCatalogLabel": "Huntstring",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Wildheart",
+        "construction": "Living wood, amber seed core",
+        "lore": "Forest recovering after devastation.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g05",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 5,
+      "branch": "beast-lead",
+      "candidateStoredName": "Briar Horizon",
+      "existingCatalogLabel": "Briar Horizon",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Fangwind",
+        "construction": "Translucent horn, luminous biological channels",
+        "lore": "Creatures adapted to swift pursuit.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g06",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 6,
+      "branch": "beast-lead",
+      "candidateStoredName": "Marrow Arc",
+      "existingCatalogLabel": "Marrow Arc",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Ancient Pursuit",
+        "construction": "Scales and mineralized cartilage",
+        "lore": "Vanished ecosystem adaptations.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g07",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 7,
+      "branch": "beast-lead",
+      "candidateStoredName": "Sovereign Draw",
+      "existingCatalogLabel": "Sovereign Draw",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Elderwood Talon",
+        "construction": "Primordial wood, fossil claws",
+        "lore": "Tree endurance and predatory precision.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.beast-lead.g08",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 8,
+      "branch": "beast-lead",
+      "candidateStoredName": "The Last Arrow",
+      "existingCatalogLabel": "The Last Arrow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Instinct Eternal",
+        "construction": "Ivory, jade scales, organic fibers",
+        "lore": "Life persists through generations of change.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g01",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 1,
+      "branch": "balanced",
+      "candidateStoredName": "Twilight Bow",
+      "existingCatalogLabel": "Twilight Bow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Veilwood",
+        "construction": "Hardwood, silver inlays, luminous string",
+        "lore": "Hunters studying wildlife and Echoes.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g02",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 2,
+      "branch": "balanced",
+      "candidateStoredName": "Twinstring Arc",
+      "existingCatalogLabel": "Twinstring Arc",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Moonbriar",
+        "construction": "Pale living wood, violet crystal thorns",
+        "lore": "Nocturnal forests and Resonant phenomena.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g03",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 3,
+      "branch": "balanced",
+      "candidateStoredName": "Accord Longbow",
+      "existingCatalogLabel": "Accord Longbow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Echoantler",
+        "construction": "Symmetrical horn limbs, spiritual channels",
+        "lore": "Living forms and spiritual craftsmanship.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g04",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 4,
+      "branch": "balanced",
+      "candidateStoredName": "Silverbriar",
+      "existingCatalogLabel": "Silverbriar",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Spiritgrove",
+        "construction": "Interwoven roots, translucent crystal",
+        "lore": "Sanctuaries of life and independent Echoes.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g05",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 5,
+      "branch": "balanced",
+      "candidateStoredName": "Meridian Draw",
+      "existingCatalogLabel": "Meridian Draw",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Dreambranch",
+        "construction": "Ivory-colored limbs, spectral fibers",
+        "lore": "Forgotten woodland memories.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g06",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 6,
+      "branch": "balanced",
+      "candidateStoredName": "Veilwood Bow",
+      "existingCatalogLabel": "Veilwood Bow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Twilight Canopy",
+        "construction": "Living branches, floating spiritual fragments",
+        "lore": "Physical and spiritual ecosystems coexist.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g07",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 7,
+      "branch": "balanced",
+      "candidateStoredName": "Horizon String",
+      "existingCatalogLabel": "Horizon String",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Sylvan Covenant",
+        "construction": "Ancient wood, horn, luminous crystal",
+        "lore": "Harmony between forms of existence.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.balanced.g08",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 8,
+      "branch": "balanced",
+      "candidateStoredName": "The Twofold Flight",
+      "existingCatalogLabel": "The Twofold Flight",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Song of the Living Veil",
+        "construction": "Organic frame, spectral string",
+        "lore": "Continuity of experience and memory.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g01",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 1,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Spiritstring",
+      "existingCatalogLabel": "Spiritstring",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Wispstring",
+        "construction": "Silver-reinforced wood, spectral fiber",
+        "lore": "Dispersing unstable Echoes at distance.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g02",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 2,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Wisp Arc",
+      "existingCatalogLabel": "Wisp Arc",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Pale Horizon",
+        "construction": "Translucent crystal limbs, alloy frame",
+        "lore": "Travelers following unfamiliar wilderness lights.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g03",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 3,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Moonveil Bow",
+      "existingCatalogLabel": "Moonveil Bow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Soulfeather",
+        "construction": "Feather spectral inlays, ivory limbs",
+        "lore": "Vanished migratory creatures.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g04",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 4,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Silent Draw",
+      "existingCatalogLabel": "Silent Draw",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Moonlit Vigil",
+        "construction": "Crescent silver frame, pearl core",
+        "lore": "Protection during uncertain nights.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g05",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 5,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Vesper Longbow",
+      "existingCatalogLabel": "Vesper Longbow",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Whisperflight",
+        "construction": "Transparent limbs, luminous thread",
+        "lore": "Sounds whose sources vanished.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g06",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 6,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Starlit Fletching",
+      "existingCatalogLabel": "Starlit Fletching",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Astral Canticle",
+        "construction": "Overlapping spectral curves, crystal grip",
+        "lore": "Ancient night-sky songs.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g07",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 7,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "Quiet Meridian",
+      "existingCatalogLabel": "Quiet Meridian",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Far Lantern",
+        "construction": "Suspended pearl crystals",
+        "lore": "Guidance through fractured landscapes.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": "weapon.hybrid.bow.exorcism-lead.g08",
+      "family": "Bow",
+      "generation": 1,
+      "grade": 8,
+      "branch": "exorcism-lead",
+      "candidateStoredName": "The Last Whisper",
+      "existingCatalogLabel": "The Last Whisper",
+      "state": "candidate_implemented",
+      "source": "development/gameplay-first/phase-05b/hybrid-config.json",
+      "laterDraft": {
+        "name": "Prayer Beyond the Stars",
+        "construction": "Luminous filaments, ancient silver frame",
+        "lore": "Hope beyond lost worlds.",
+        "source": "design/future/weapons/W03-A_MORTAL_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.base.g00",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Echohaft Lance",
+        "construction": "Composite shaft, three suspended metal fragments",
+        "lore": "Ancient tool components remember alignment.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g01",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 1,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Sharddriver",
+        "construction": "Floating steel wedges, mineral point",
+        "lore": "Shattered tool fragments remember alignment.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g02",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 2,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Strata Lance",
+        "construction": "Suspended compressed geological layers",
+        "lore": "Geological memories of pressure.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g03",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 3,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Obsidian Piston",
+        "construction": "Dark plates, telescoping Resonant core",
+        "lore": "Ancient subterranean forging motion.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g04",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 4,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Massweaver",
+        "construction": "Articulated alloy, pressure chamber",
+        "lore": "Structural memory craft.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g05",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 5,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Horizon Fracture",
+        "construction": "Disconnected shards, invisible blade outline",
+        "lore": "Fragments remember lost shape.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g06",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 6,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Colossus Engine",
+        "construction": "Mechanical frame, fossil structural fibers",
+        "lore": "Ancient load-bearing machinery.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g07",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 7,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Atlas Meridian",
+        "construction": "Suspended interlocking mineral arches",
+        "lore": "Structures built to endure Fracture.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.smash-lead.g08",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 8,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Law of Collapse",
+        "construction": "Floating plates, luminous point",
+        "lore": "Endurance and inevitable transformation.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g01",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 1,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Echohorn",
+        "construction": "Suspended horns, alloy blade",
+        "lore": "Horn and metal joined by artisan.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g02",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 2,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Graftspire",
+        "construction": "Metal branches, translucent fibers",
+        "lore": "Forests adapting to machinery.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g03",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 3,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Symbiont Lance",
+        "construction": "Alloy ribs, crystalline seed",
+        "lore": "Cooperative material memories.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g04",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 4,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Chorus of Stone",
+        "construction": "Mineral petals, organic channels",
+        "lore": "Roots once surrounding minerals.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g05",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 5,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Everweave",
+        "construction": "Rearranging metal fibers, ivory",
+        "lore": "Remembered component relationships.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g06",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 6,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Heart of Concord",
+        "construction": "Dual core, living plates",
+        "lore": "Different forms strengthen each other.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g07",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 7,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Arbor Meridian",
+        "construction": "Branching metal skeleton, organic crystals",
+        "lore": "Ecosystems within ruins.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.balanced.g08",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 8,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Living Continuum",
+        "construction": "Flowing alloy, translucent ivory",
+        "lore": "Endurance through mutual adaptation.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g01",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 1,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Fangwake",
+        "construction": "Suspended ivory, mineral fibers",
+        "lore": "Remembered fang shape.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g02",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 2,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Ghostscale",
+        "construction": "Translucent scales, crystalline fang",
+        "lore": "Preserved protective biological structures.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g03",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 3,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Marrowflight",
+        "construction": "Hollow bone lattice, Resonant tendons",
+        "lore": "Ancient flying creature skeletons.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g04",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 4,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Predator's Echo",
+        "construction": "Articulated organic point, suspended talons",
+        "lore": "Vanished ecosystem adaptations.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g05",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 5,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Wyrm Current",
+        "construction": "Serpentine ivory, luminous channel",
+        "lore": "Ancient serpentine architecture.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g06",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 6,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Ancient Instinct",
+        "construction": "Biological layers, mineral skeleton",
+        "lore": "Generations of adaptation.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g07",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 7,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Eden's Fang",
+        "construction": "Translucent blade, evolutionary structures",
+        "lore": "Diversity in shared environment.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.lance.beast-lead.g08",
+      "family": "Lance",
+      "generation": 2,
+      "grade": 8,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Sovereign of Becoming",
+        "construction": "Self-aligning ivory, jade scales, crystalline fibers",
+        "lore": "Life as continuous transformation.",
+        "source": "design/future/weapons/W01-CD_RESONANT_LANCE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.base.g00",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Veilwrought Scythe",
+        "construction": "Composite shaft, two disconnected crescents, spectral channel",
+        "lore": "Ancient harvesting instrument remembered its shape.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g01",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 1,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Riftcleaver",
+        "construction": "Three suspended steel segments",
+        "lore": "Blade broken during Fracture remembers shape.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g02",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 2,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Basalt Reaver",
+        "construction": "Volcanic plates, angular alloy",
+        "lore": "Geological memories of volcanic landscapes.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g03",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 3,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Fracturewheel",
+        "construction": "Interlocking curved segments, pressure core",
+        "lore": "Ancient machinery distributing force.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g04",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 4,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Gravestone Arc",
+        "construction": "Mineral blade, obsidian counterweights",
+        "lore": "Patterns from forgotten monuments.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g05",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 5,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Horizon Shear",
+        "construction": "Disconnected plates, invisible cutting surface",
+        "lore": "Remembered boundary of lost surface.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g06",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 6,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Monolith Reaper",
+        "construction": "Reconstructed structural machinery",
+        "lore": "Principles of colossal machines.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g07",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 7,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Architect's Undoing",
+        "construction": "Suspended architectural fragments",
+        "lore": "Knowledge of dismantling earlier constructions.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.smash-lead.g08",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 8,
+      "branch": "smash-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "End of Foundations",
+        "construction": "Mineral framework, brilliant cutting arc",
+        "lore": "Change even for enduring structures.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g01",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 1,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Seamcutter",
+        "construction": "Steel fragments, spectral edge",
+        "lore": "Physical form and remembered shape.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g02",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 2,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Silver Parallax",
+        "construction": "Offset crescents, luminous channels",
+        "lore": "Observations of overlapping realities.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g03",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 3,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Echo Partition",
+        "construction": "Articulated frame, translucent inner blade",
+        "lore": "Separating incompatible material memories.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g04",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 4,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Veil Meridian",
+        "construction": "Physical/spectral crescents, dual core",
+        "lore": "Cooperation of structural and spiritual artisans.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g05",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 5,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Between Worlds",
+        "construction": "Two incomplete overlapping blades",
+        "lore": "Different remembered versions of one object.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g06",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 6,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Memory Loom",
+        "construction": "Woven metal fibers, spiritual layers",
+        "lore": "Weaving compatible memories.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g07",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 7,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Eventide Concord",
+        "construction": "Solid alloy and spectral architecture",
+        "lore": "Preservation and necessary release.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.balanced.g08",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 8,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Final Threshold",
+        "construction": "Intersecting physical and spiritual structures",
+        "lore": "Boundary of existence and remembrance.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g01",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 1,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Wraiththread",
+        "construction": "Silver framework, suspended spectral crescent",
+        "lore": "Stabilizing fragile spiritual memories.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g02",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 2,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Pale Canticle",
+        "construction": "Pearl-colored translucent layers",
+        "lore": "Ancient ceremonial melody.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g03",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 3,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Echo Shepherd",
+        "construction": "Crystalline frame, spiritual fragments",
+        "lore": "Guidance for independent Echoes.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g04",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 4,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Lament of Stars",
+        "construction": "Luminous crescent, suspended lights",
+        "lore": "Memories of forgotten night sky.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g05",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 5,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Unspoken Farewell",
+        "construction": "Nearly invisible blade, spectral threads",
+        "lore": "Memories whose meaning is lost.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g06",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 6,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Choir of the Departed",
+        "construction": "Translucent crescents, silver spine",
+        "lore": "Independent memories coexist.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g07",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 7,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Lantern Beyond Dawn",
+        "construction": "Pearl core, partially immaterial blade",
+        "lore": "Hope beyond familiar worlds.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g08",
+      "family": "Scythe",
+      "generation": 2,
+      "grade": 8,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Where Silence Blooms",
+        "construction": "Luminous filaments, ancient alloy",
+        "lore": "Renewal after loss.",
+        "source": "design/future/weapons/W02-B_RESONANT_SCYTHE.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.base.g00",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 0,
+      "branch": "base",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Echoarc Bow",
+        "construction": "Four separated composite limbs, luminous tension field, central grip",
+        "lore": "Fragmented hunting bow remembers being drawn.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g01",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 1,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Thornwake",
+        "construction": "Suspended hardwood, translucent root fibers",
+        "lore": "Flexible branches surviving harsh environments.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g02",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 2,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Marrowcurve",
+        "construction": "Skeletal limbs, mineralized tendons",
+        "lore": "Creatures adapted to rapid movement.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g03",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 3,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Raptor's Memory",
+        "construction": "Feather plates, lightweight bone frame",
+        "lore": "Vanished aerial predators.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g04",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 4,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Wildform",
+        "construction": "Reconstructed rearranging branches",
+        "lore": "Ecosystems reorganize after disruption.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g05",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 5,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Verdant Current",
+        "construction": "Floating organic segments, biological channels",
+        "lore": "Remembered pathways sustaining organisms.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g06",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 6,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Chitinwing",
+        "construction": "Crystalline exoskeleton, insect-inspired limbs",
+        "lore": "Diversity of ancient arthropods.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g07",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 7,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Inheritance of the Wild",
+        "construction": "Interlocking horn, root and scale",
+        "lore": "Biological memories of forgotten ecosystems.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.beast-lead.g08",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 8,
+      "branch": "beast-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The First Instinct",
+        "construction": "Ivory constellation, jade core",
+        "lore": "Life survives and adapts.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g01",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 1,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Glimmerbough",
+        "construction": "Suspended wood, spiritual channels",
+        "lore": "Trees surrounded by wandering Echoes.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g02",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 2,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Ivory Reverie",
+        "construction": "Ivory segments, violet crystals",
+        "lore": "Biological forms and spiritual memories.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g03",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 3,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Liminal Grove",
+        "construction": "Metallic roots, floating organic fragments",
+        "lore": "Forests across fractured realities.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g04",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 4,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Twin Reverberation",
+        "construction": "Overlapping frames, shared crystal grip",
+        "lore": "Different memories of one bow.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g05",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 5,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Dreamweft",
+        "construction": "Organic fibers, spectral threads",
+        "lore": "Weaving compatible memories.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g06",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 6,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Sanctuary of Echoes",
+        "construction": "Biological limbs, independent spiritual lights",
+        "lore": "Life and Echoes coexist peacefully.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g07",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 7,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Evergreen Parallax",
+        "construction": "Offset organic frameworks, spectral tension",
+        "lore": "Life persists across overlapping realities.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.balanced.g08",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 8,
+      "branch": "balanced",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Unbroken Song",
+        "construction": "Living ivory, luminous harmonic threads",
+        "lore": "Experience, remembrance and renewal.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g01",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 1,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Thread of Dusk",
+        "construction": "Silver fragments, spectral string",
+        "lore": "Stabilizing distant spiritual disturbances.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g02",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 2,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Pale Trajectory",
+        "construction": "Suspended translucent crystals",
+        "lore": "Remembered projectile alignment.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g03",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 3,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Wraithpinion",
+        "construction": "Feather spectral plates, ivory-colored spine",
+        "lore": "Vanished migratory creatures.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g04",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 4,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Starlight Witness",
+        "construction": "Luminous crystal constellation, pearl grip",
+        "lore": "Observations of a lost night sky.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g05",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 5,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Quiet Distance",
+        "construction": "Nearly invisible limbs, spectral filaments",
+        "lore": "Separation of memory and source.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g06",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 6,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Celestial Harp",
+        "construction": "Multiple tension channels, silver frame",
+        "lore": "Harmonics of ceremonial instruments.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g07",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 7,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Beacon of the Lost",
+        "construction": "Suspended pearl cores, spiritual light",
+        "lore": "Guidance through unfamiliar realities.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "draft.weapon.t2.hybrid.bow.exorcism-lead.g08",
+      "family": "Bow",
+      "generation": 2,
+      "grade": 8,
+      "branch": "exorcism-lead",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Light That Remembers",
+        "construction": "Luminous arc, ancient alloy grip",
+        "lore": "Remembrance persists after familiar worlds disappear.",
+        "source": "design/future/weapons/W03-B_RESONANT_BOW.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.smash.g05",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 5,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "White Temper",
+        "construction": "Pale ceramic-steel plates, gaps, central channel",
+        "lore": "Lost heat-treatment process.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.smash.g06",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 6,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Bedrock",
+        "construction": "Compressed mineral layers, reconstructed steel framework",
+        "lore": "Durable subterranean material.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.smash.g07",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 7,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Great Wedge",
+        "construction": "Tapered aligned architectural metal plates",
+        "lore": "Ancient foundation cutting tools.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.smash.g08",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 8,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Godsmith's Hammermark",
+        "construction": "Straight suspended steel sections with maker's mark",
+        "lore": "Unknown master artisan.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.beast.g05",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 5,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Mother of Pearl",
+        "construction": "Iridescent shell layers, flexible cutting channel",
+        "lore": "Mollusk shell structure.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.beast.g06",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 6,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Old Ivory",
+        "construction": "Fossil ivory plates, reconstructed tendon fibers",
+        "lore": "Extinct species tusks.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.beast.g07",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 7,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Kingfisher",
+        "construction": "Slender tapered blade, diving bird anatomy",
+        "lore": "Low-resistance water entry.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.beast.g08",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 8,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Nature's Knife",
+        "construction": "Enamel, shell and mineralized biological structures",
+        "lore": "Research into natural cutting structures.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.exorcism.g05",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 5,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Milkglass",
+        "construction": "Translucent white surfaces, delicate silver spine",
+        "lore": "Lost specialist glasswork.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.exorcism.g06",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 6,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Saint's Thorn",
+        "construction": "Tapered suspended silver points, engraved gold bindings",
+        "lore": "Wandering healer protecting settlements.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.exorcism.g07",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 7,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Ninth Bell",
+        "construction": "Segmented sword, hollow bell pommel",
+        "lore": "Final bell of funerary ceremony.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.sword.exorcism.g08",
+      "family": "Sword",
+      "generation": 2,
+      "grade": 8,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Last Rite",
+        "construction": "Nearly immaterial edge, ceramic grip, gold seal",
+        "lore": "Peaceful release rather than destruction.",
+        "source": "design/future/weapons/W04_TIER_II_SWORD.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.smash.g05",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 5,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Cold Iron Maul",
+        "construction": "Pale separated plates, binding field",
+        "lore": "Forging without conventional reheating.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.smash.g06",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 6,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Press",
+        "construction": "Independently aligned pressure plates",
+        "lore": "Compressing minerals.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.smash.g07",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 7,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Old Foundry",
+        "construction": "Reassembled forging machinery, reinforced shaft",
+        "lore": "Abandoned manufacturing town.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.smash.g08",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 8,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The First Anvil",
+        "construction": "Refined striking faces, balanced core",
+        "lore": "Legendary early smithing tool.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.beast.g05",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 5,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Pachyderm",
+        "construction": "Ivory-colored plates, biological core",
+        "lore": "Prehistoric mammals.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.beast.g06",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 6,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Mantis Shrimp",
+        "construction": "Mineralized club-like striking faces",
+        "lore": "Marine crustacean fossils.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.beast.g07",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 7,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Thunder Lizard",
+        "construction": "Fossil tail club, reconstructed tendons",
+        "lore": "Extinct giant reptile defense.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.beast.g08",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 8,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Great Knuckle",
+        "construction": "Enamel, mineralized bone, flexible joints",
+        "lore": "Natural impact resistance research.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.exorcism.g05",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 5,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Chalkstone",
+        "construction": "White mineral plates, translucent joint",
+        "lore": "Marking protected spaces.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.exorcism.g06",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 6,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Abbot",
+        "construction": "Carved silver faces, gold fasteners",
+        "lore": "Ceremonial artisans.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.exorcism.g07",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 7,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Funeral Chime",
+        "construction": "Suspended bellmetal sections",
+        "lore": "Remembrance instruments.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.hammer.exorcism.g08",
+      "family": "Hammer",
+      "generation": 2,
+      "grade": 8,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Quiet Hand",
+        "construction": "Nearly immaterial faces, ivory-colored grip, gold fitting",
+        "lore": "Resolving disturbances with restraint.",
+        "source": "design/future/weapons/W05_TIER_II_HAMMER.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.smash.g05",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 5,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Pumice Band",
+        "construction": "Volcanic mineral segments, suspended metal lining",
+        "lore": "Lightweight volcanic materials.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.smash.g06",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 6,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Loadstone",
+        "construction": "Dense magnetic mineral blocks aligned around wrist",
+        "lore": "Natural mineral attraction.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.smash.g07",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 7,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Mason's Measure",
+        "construction": "Articulated stone and bronze, construction markings",
+        "lore": "Ancient measuring instruments.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.smash.g08",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 8,
+      "branch": "smash",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Perfect Circle",
+        "construction": "Eight precisely aligned separated metal sections",
+        "lore": "Masterwork of structural precision.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.beast.g05",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 5,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Abalone",
+        "construction": "Iridescent layered shell plates",
+        "lore": "Marine shell architecture.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.beast.g06",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 6,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Seedkeeper",
+        "construction": "Suspended petrified seed pods and botanical fibers",
+        "lore": "Rare plant preservation communities.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.beast.g07",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 7,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Coral Crown",
+        "construction": "Branching coral wearable cuff",
+        "lore": "Inland fossil reefs.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.beast.g08",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 8,
+      "branch": "beast",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Living Braid",
+        "construction": "Interwoven root, shell and mineralized fibers",
+        "lore": "Biological crafting tradition.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.exorcism.g05",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 5,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Opaline",
+        "construction": "Translucent milky glass, delicate metal frame",
+        "lore": "Ceremonial glasswork.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.exorcism.g06",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 6,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Seven Seals",
+        "construction": "Seven separated engraved silver tablets",
+        "lore": "Protective inscriptions.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.exorcism.g07",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 7,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "The Reliquary",
+        "construction": "Gold and porcelain cuff, sealed compartments",
+        "lore": "Wearable personal-object containers.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    },
+    {
+      "catalogId": null,
+      "draftCrosswalkKey": "weapon.t2.bracelet.exorcism.g08",
+      "family": "Bracelet",
+      "generation": 2,
+      "grade": 8,
+      "branch": "exorcism",
+      "state": "future_draft_not_runtime",
+      "laterDraft": {
+        "name": "Absolution",
+        "construction": "Nearly immaterial pale band, three gold fittings",
+        "lore": "Spiritual release rather than punishment.",
+        "source": "design/future/weapons/W06_TIER_II_BRACELET.md"
+      }
+    }
+  ],
+  "labelCollisions": [
+    {
+      "normalizedLabel": "gravemantle",
+      "keys": [
+        "weapon.hybrid.lance.smash-lead.g05",
+        "weapon.hybrid.scythe.smash-lead.g06"
+      ]
+    },
+    {
+      "normalizedLabel": "pillar of sundering",
+      "keys": [
+        "weapon.hybrid.lance.smash-lead.g08",
+        "weapon.t2.sword.smash.g04"
+      ]
+    }
+  ],
+  "buzzwordFlags": [
+    {
+      "key": "weapon.sword.beast.g07",
+      "candidateCatalogLabel": "Sovereign Talon",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.sword.exorcism.g05",
+      "candidateCatalogLabel": "Veilpiercer",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.sword.exorcism.g06",
+      "candidateCatalogLabel": "Liminal Oath",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.sword.exorcism.g08",
+      "candidateCatalogLabel": "Soul Meridian",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.hammer.exorcism.g05",
+      "candidateCatalogLabel": "Veilbell",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.beast.g04",
+      "candidateCatalogLabel": "Apex Covenant",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.beast.g07",
+      "candidateCatalogLabel": "Sovereign Coil",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.exorcism.g02",
+      "candidateCatalogLabel": "Veilthread Cuff",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.exorcism.g04",
+      "candidateCatalogLabel": "Eclipse Covenant",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.exorcism.g05",
+      "candidateCatalogLabel": "Liminal Halo",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.bracelet.exorcism.g08",
+      "candidateCatalogLabel": "Crown of the Veil",
+      "laterDraftName": null
+    },
+    {
+      "key": "weapon.t2.sword.base.g00",
+      "candidateCatalogLabel": "Resonant Blade",
+      "laterDraftName": "Reforged Longsword"
+    },
+    {
+      "key": "weapon.t2.sword.exorcism.g01",
+      "candidateCatalogLabel": "Echofoil",
+      "laterDraftName": "Silver Needle"
+    },
+    {
+      "key": "weapon.t2.hammer.base.g00",
+      "candidateCatalogLabel": "Resonant Mallet",
+      "laterDraftName": "Mill Hammer"
+    },
+    {
+      "key": "weapon.t2.hammer.exorcism.g01",
+      "candidateCatalogLabel": "Echo Bell",
+      "laterDraftName": "Silver Mallet"
+    },
+    {
+      "key": "weapon.t2.bracelet.base.g00",
+      "candidateCatalogLabel": "Resonant Cuff",
+      "laterDraftName": "Jointed Bangle"
+    },
+    {
+      "key": "weapon.t2.bracelet.exorcism.g01",
+      "candidateCatalogLabel": "Echo Thread",
+      "laterDraftName": "Prayer Band"
+    },
+    {
+      "key": "weapon.hybrid.lance.smash-lead.g06",
+      "candidateCatalogLabel": "Siege Meridian",
+      "laterDraftName": "Titan's Verdict"
+    },
+    {
+      "key": "weapon.hybrid.lance.balanced.g07",
+      "candidateCatalogLabel": "Meridian Lance",
+      "laterDraftName": "Worldroot Spear"
+    },
+    {
+      "key": "weapon.hybrid.lance.balanced.g08",
+      "candidateCatalogLabel": "The Twofold Oath",
+      "laterDraftName": "Genesis Covenant"
+    },
+    {
+      "key": "weapon.hybrid.lance.beast-lead.g06",
+      "candidateCatalogLabel": "Wild Meridian",
+      "laterDraftName": "Leviathan's Tooth"
+    },
+    {
+      "key": "weapon.hybrid.lance.beast-lead.g07",
+      "candidateCatalogLabel": "Sovereign Spur",
+      "laterDraftName": "Primordial Talon"
+    },
+    {
+      "key": "weapon.hybrid.scythe.balanced.g01",
+      "candidateCatalogLabel": "Twilight Reaper",
+      "laterDraftName": "Veilhook"
+    },
+    {
+      "key": "weapon.hybrid.scythe.balanced.g04",
+      "candidateCatalogLabel": "Dusk Meridian",
+      "laterDraftName": "Silent Sundering"
+    },
+    {
+      "key": "weapon.hybrid.scythe.balanced.g06",
+      "candidateCatalogLabel": "Veilbound Crescent",
+      "laterDraftName": "Threshold Reaper"
+    },
+    {
+      "key": "weapon.hybrid.scythe.balanced.g08",
+      "candidateCatalogLabel": "The Twofold Reaping",
+      "laterDraftName": "Covenant of Endings"
+    },
+    {
+      "key": "weapon.hybrid.scythe.exorcism-lead.g06",
+      "candidateCatalogLabel": "Quiet Reaping",
+      "laterDraftName": "Requiem of Echoes"
+    },
+    {
+      "key": "weapon.hybrid.scythe.exorcism-lead.g07",
+      "candidateCatalogLabel": "Liminal Sickle",
+      "laterDraftName": "Last Lantern"
+    },
+    {
+      "key": "weapon.hybrid.bow.beast-lead.g07",
+      "candidateCatalogLabel": "Sovereign Draw",
+      "laterDraftName": "Elderwood Talon"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g01",
+      "candidateCatalogLabel": "Twilight Bow",
+      "laterDraftName": "Veilwood"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g03",
+      "candidateCatalogLabel": "Accord Longbow",
+      "laterDraftName": "Echoantler"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g05",
+      "candidateCatalogLabel": "Meridian Draw",
+      "laterDraftName": "Dreambranch"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g06",
+      "candidateCatalogLabel": "Veilwood Bow",
+      "laterDraftName": "Twilight Canopy"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g07",
+      "candidateCatalogLabel": "Horizon String",
+      "laterDraftName": "Sylvan Covenant"
+    },
+    {
+      "key": "weapon.hybrid.bow.balanced.g08",
+      "candidateCatalogLabel": "The Twofold Flight",
+      "laterDraftName": "Song of the Living Veil"
+    },
+    {
+      "key": "weapon.hybrid.bow.exorcism-lead.g03",
+      "candidateCatalogLabel": "Moonveil Bow",
+      "laterDraftName": "Soulfeather"
+    },
+    {
+      "key": "weapon.hybrid.bow.exorcism-lead.g06",
+      "candidateCatalogLabel": "Starlit Fletching",
+      "laterDraftName": "Astral Canticle"
+    },
+    {
+      "key": "weapon.hybrid.bow.exorcism-lead.g07",
+      "candidateCatalogLabel": "Quiet Meridian",
+      "laterDraftName": "Far Lantern"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.base.g00",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Echohaft Lance"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.smash-lead.g07",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Atlas Meridian"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.balanced.g01",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Echohorn"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.balanced.g07",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Arbor Meridian"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.beast-lead.g04",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Predator's Echo"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.lance.beast-lead.g08",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Sovereign of Becoming"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.scythe.base.g00",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Veilwrought Scythe"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.scythe.balanced.g02",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Silver Parallax"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.scythe.balanced.g03",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Echo Partition"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.scythe.balanced.g04",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Veil Meridian"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.scythe.exorcism-lead.g03",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Echo Shepherd"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.bow.base.g00",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Echoarc Bow"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.bow.balanced.g03",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Liminal Grove"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.bow.balanced.g06",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Sanctuary of Echoes"
+    },
+    {
+      "key": "draft.weapon.t2.hybrid.bow.balanced.g07",
+      "candidateCatalogLabel": null,
+      "laterDraftName": "Evergreen Parallax"
+    }
+  ]
+}

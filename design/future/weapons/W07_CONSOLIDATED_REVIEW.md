@@ -1,0 +1,10 @@
+# W07 — Preliminary consolidated weapon review
+2026-12-30. START_HERE retrieved. Design-only checkpoint; no runtime or release changes.
+
+Re-read 11 catalog documents: original atlas 75; Lance Mortal A 9/B 16 and Tier II 25; Scythe 25+25; Bow 25+25; Tier II Sword/Hammer/Bracelet 25 each. Parsed 300 names, 300 case-insensitive unique, zero exact duplicate names. Intended structure 6 families x 2 generations x (1 Common + 3 x 8 grades), 12 roots and 36 lineages. Counts verified; full graph/ID validation remains pending. Original 39 implemented-grade forms, 36 future-grade atlas forms, 225 new provisional designs.
+
+Naming screen (echo|resonan|covenant|meridian|sovereign|eternal|primordial|liminal|parallax|astral|veil): 37 flagged names, 12.3%; none in latest 75 provisional forms. Not an exhaustive literary audit; preserve names until High review. Cross-entity collisions and near-duplicates pending. Generation labels provisional.
+
+Preserve pure Sword/Hammer/Bracelet and paired Lance Smash/Beast, Scythe Smash/Exorcism, Bow Beast/Exorcism; no finalized hybrid weights. Visual review gates: distinguish Tier I load-bearing physical cores from Tier II supernatural structural alignment; avoid repetitive floating segments, preserve family silhouettes, wearable Bracelet, grip anchors, grayscale readability, consistent framing. No new sprites. Original Tier II catalogs not recovered; reconcile before implementation, preserve existing IDs/custom names. No claim of full source or art recovery.
+
+High gates: stable generation-aware IDs and migration; rarity caps/evolution requirements; family damage and interval normalization; hybrid weights; inheritance/spectrum atomicity; signatures and online/offline parity; actual device testing. No gameplay tests run because no runtime changes. No balance values altered. Next M01 floors 201–300 design, then monster roster, bosses, materials. Tier III deferred. Production and saves untouched.

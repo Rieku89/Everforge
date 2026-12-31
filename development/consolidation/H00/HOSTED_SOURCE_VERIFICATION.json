@@ -1,0 +1,595 @@
+{
+  "method": "Fresh Vercel deployment list source UIDs compared with raw SHA-1 of actual downloaded Git file bytes. Git blob SHA recomputed independently. All files matched; deploy file-content API returns a truncated preview for larger files, therefore fresh full hosted byte-by-byte SHA-256 comparison not claimed. Both production aliases resolved via get_deployment. This is source parity evidence, not browser smoke.",
+  "files": [
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/CHANGELOG.md",
+      "uid": "240220f8ad328084e9a286d760d748dca14a9ffb",
+      "git": "d172bb1098479ac6d2bbf5389d8e49fde44dd83a",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "240220f8ad328084e9a286d760d748dca14a9ffb",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/assets/icon-180.png",
+      "uid": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "git": "f9782b0719baf54301ed10b315f9c0da448dea36",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/assets/icon-192.png",
+      "uid": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "git": "f40499e994233154218f5adebca838aa9df39d39",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/assets/icon-512.png",
+      "uid": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "git": "94e9c3053ddf3d96c67f155cf06bb14c63e04d64",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/index.html",
+      "uid": "717e8cc56defd3ad48459e9bde9d4234dc1c0781",
+      "git": "91e3e25909c2760597fab563370988ea9dc6015b",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "717e8cc56defd3ad48459e9bde9d4234dc1c0781",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/manifest.json",
+      "uid": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "git": "59addecf3ff8ad32141f02c11d818f6cff755cb3",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.3",
+      "path": "releases/v0.4.3/version.json",
+      "uid": "fb49b9faba8d5714a04bdfd7d7424ace2ff58fef",
+      "git": "12b91420021e605bf7614d79258ac3eb98130fe7",
+      "id": "dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS",
+      "sha1": "fb49b9faba8d5714a04bdfd7d7424ace2ff58fef",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/CHANGELOG.md",
+      "uid": "f138c61ab7195ac11d1bc44480d15ea6842c9fca",
+      "git": "55021d4cf7ae58b88ede6c1b7de4594ef2f0cefd",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "f138c61ab7195ac11d1bc44480d15ea6842c9fca",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/assets/icon-180.png",
+      "uid": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "git": "f9782b0719baf54301ed10b315f9c0da448dea36",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/assets/icon-192.png",
+      "uid": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "git": "f40499e994233154218f5adebca838aa9df39d39",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/assets/icon-512.png",
+      "uid": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "git": "94e9c3053ddf3d96c67f155cf06bb14c63e04d64",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/index.html",
+      "uid": "122ae800faf13922e8dc6350b56fd2cc5bfbd1c6",
+      "git": "053a3c7d19aacac26b2343281eba1534acce102f",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "122ae800faf13922e8dc6350b56fd2cc5bfbd1c6",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/manifest.json",
+      "uid": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "git": "59addecf3ff8ad32141f02c11d818f6cff755cb3",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.2",
+      "path": "releases/v0.4.2/version.json",
+      "uid": "f64731b5c04942e47cb2b22a1e22bda1a321b11c",
+      "git": "48793040a57d241a1fb0d984f4eced023ba3c9db",
+      "id": "dpl_F15DoRV39gLfiNELQ6pwv3t5bRSC",
+      "sha1": "f64731b5c04942e47cb2b22a1e22bda1a321b11c",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/icon-180.png",
+      "uid": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "git": "f9782b0719baf54301ed10b315f9c0da448dea36",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "5cfedcc672b975140d1836d57905b1b602e4c71f",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/icon-192.png",
+      "uid": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "git": "f40499e994233154218f5adebca838aa9df39d39",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "de88728a83d3ec6883a24f72850015387bf3b043",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/icon-512.png",
+      "uid": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "git": "94e9c3053ddf3d96c67f155cf06bb14c63e04d64",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "31e939c3c311f224ded040284cb0d98e7c01109e",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/base/g00.webp",
+      "uid": "2806a7f1bbb63b7962f4c54989b238bc7064f961",
+      "git": "c6454bd1faa7fb829330dbcc8c79533f0bf81774",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "2806a7f1bbb63b7962f4c54989b238bc7064f961",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/beast/g01.webp",
+      "uid": "cb99f12c55e48dda209c6f8d7f8710edf2e58cef",
+      "git": "d905d2d4dea9291b64bbcb9965f53dedbb4e289f",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "cb99f12c55e48dda209c6f8d7f8710edf2e58cef",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/beast/g02.webp",
+      "uid": "9b2b4f2e447eea2402d4089c451434c85e01389c",
+      "git": "f34b9422528c4a857342f35caa54501414103ac7",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "9b2b4f2e447eea2402d4089c451434c85e01389c",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/beast/g03.webp",
+      "uid": "2d37f19699a8bd9b87c3e6ceff6adb54e8db2338",
+      "git": "e0d2f42f5f6949f529e330d6d5c36c2c5eb114dd",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "2d37f19699a8bd9b87c3e6ceff6adb54e8db2338",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/beast/g04.webp",
+      "uid": "90bab54921f9065f9e43f7f55f07821a2d627fc8",
+      "git": "22b260fff682c43e3e92410988dac655d8b61b9d",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "90bab54921f9065f9e43f7f55f07821a2d627fc8",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/exorcism/g01.webp",
+      "uid": "b1346e9ee1ea61bc3cad8bcf0ebab2c4360e9d20",
+      "git": "3289770ae5487b8d70c28e3a50d2d59778dea2bb",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "b1346e9ee1ea61bc3cad8bcf0ebab2c4360e9d20",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/exorcism/g02.webp",
+      "uid": "856a7e9048132d1ea1606ea8f02201ebcbc1f47b",
+      "git": "e3cfa24ca6a30a069bf95c4b2bae4afa5ed04df3",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "856a7e9048132d1ea1606ea8f02201ebcbc1f47b",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/exorcism/g03.webp",
+      "uid": "3a134bbc1dcfede51336d7fe8684c96a6d9ecebd",
+      "git": "118ad1c1a7cd82ca48356e58b0359b4394ea6830",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "3a134bbc1dcfede51336d7fe8684c96a6d9ecebd",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/exorcism/g04.webp",
+      "uid": "185364696feb6f2f481df923e8c5868d022fcd8c",
+      "git": "08152b44858e33cb80469728aa096d5a1ebf4cd0",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "185364696feb6f2f481df923e8c5868d022fcd8c",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/smash/g01.webp",
+      "uid": "924e022156185bd6fe3c8b661707ea8f159589b0",
+      "git": "46ccdb73889d826c70ea2943d7a573500eb24d7b",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "924e022156185bd6fe3c8b661707ea8f159589b0",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/smash/g02.webp",
+      "uid": "96e7fedab73c89859f3a3dde4305e5cb187fc3b3",
+      "git": "1b0b92eb4fd3939ea1584fe1a259fc2b0dd78e7d",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "96e7fedab73c89859f3a3dde4305e5cb187fc3b3",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/smash/g03.webp",
+      "uid": "9c363e868247a1e78e9f822976cd97d288283e92",
+      "git": "6ab16c9b6d7674bb7e856614fb1dfebfc2cf7f0c",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "9c363e868247a1e78e9f822976cd97d288283e92",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/bracelet/smash/g04.webp",
+      "uid": "478d49b71021900c9f671fcfcea6ad11d4d83760",
+      "git": "c44eebc70678d87fcc0740c6546866b8ee2c52c2",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "478d49b71021900c9f671fcfcea6ad11d4d83760",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/base/g00.webp",
+      "uid": "86a7f7a4e0cf0a25678f197f20f553f4c4848e7d",
+      "git": "ca1b9be0afdbe5d107f0d7cff34d6c7f95bebed4",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "86a7f7a4e0cf0a25678f197f20f553f4c4848e7d",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/beast/g01.webp",
+      "uid": "ba9fe88127e50a8517ce874e10a15fd80fa131cd",
+      "git": "3c7ebb3dcc8aee29c7a30c7e7cc78978cdaef3dc",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "ba9fe88127e50a8517ce874e10a15fd80fa131cd",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/beast/g02.webp",
+      "uid": "3eb32f2ff078781d343b0353979f6fdff172fc66",
+      "git": "c69c20cd55013a92c685b75a9003fb1b231c490a",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "3eb32f2ff078781d343b0353979f6fdff172fc66",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/beast/g03.webp",
+      "uid": "e8be919b9bd3a82da66bbb3ac69b3a0814db74b5",
+      "git": "0beaff3b5b91c3f62b7fd413a81b97acaaa66365",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "e8be919b9bd3a82da66bbb3ac69b3a0814db74b5",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/beast/g04.webp",
+      "uid": "115b74e5ac0c8bb44e8eb11c68a06713c1c4b8f7",
+      "git": "066f13a8490c41b437c64af286cc48fc32c18018",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "115b74e5ac0c8bb44e8eb11c68a06713c1c4b8f7",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/exorcism/g01.webp",
+      "uid": "2037350165d93fb4c2b141a934ec156f180de578",
+      "git": "4fac90b1b63ed0d5b0c740265996256be0c593f2",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "2037350165d93fb4c2b141a934ec156f180de578",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/exorcism/g02.webp",
+      "uid": "04691497e00592b48ff3cd1f4fd4285655d9916b",
+      "git": "a2035d7b436fcdaf094a899b13d99eb120ca33c5",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "04691497e00592b48ff3cd1f4fd4285655d9916b",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/exorcism/g03.webp",
+      "uid": "bfec306c13fce05b5aa40ef5ef97b3126e1a963f",
+      "git": "81fb31c93dd7a5c93c7d4bdce344f09d31237685",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "bfec306c13fce05b5aa40ef5ef97b3126e1a963f",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/exorcism/g04.webp",
+      "uid": "00b7b673a579ed37d8673ceb6e3cf90da679ea7d",
+      "git": "25333474bb597168f5519612a30d3104aff5d19b",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "00b7b673a579ed37d8673ceb6e3cf90da679ea7d",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/smash/g01.webp",
+      "uid": "df70254e05bc8b0504ad3ed97e776ce2b904dfc2",
+      "git": "17669a834e0e7f06377b24a8a4ff6953d6364e20",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "df70254e05bc8b0504ad3ed97e776ce2b904dfc2",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/smash/g02.webp",
+      "uid": "76e421f501c588f811811fcfb4ea1aa2b60615ff",
+      "git": "e717ef3cd26227ea13dbd4ace2fa82e2980efd62",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "76e421f501c588f811811fcfb4ea1aa2b60615ff",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/smash/g03.webp",
+      "uid": "511416b477b21083447313256a115cff5710db78",
+      "git": "b79611da0b5f4ba43068af02856a96178ae8f8da",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "511416b477b21083447313256a115cff5710db78",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/hammer/smash/g04.webp",
+      "uid": "a763b580309f70a09cc8282a1041514964807132",
+      "git": "5c2c6418d1175465a021e0fb41c244fc2f68e3af",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "a763b580309f70a09cc8282a1041514964807132",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/base/g00.webp",
+      "uid": "c890d23a53252f5f8b1d2eb15ad01bb7d859961d",
+      "git": "6cebdbb086bb8a80e0888afbf273aeff92c17bb9",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "c890d23a53252f5f8b1d2eb15ad01bb7d859961d",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/beast/g01.webp",
+      "uid": "df1944367eaa3bb7c8e329eaf7620f356814a334",
+      "git": "9fdd5cfddae9c182a4c465c5cd7a43be8d2a594f",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "df1944367eaa3bb7c8e329eaf7620f356814a334",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/beast/g02.webp",
+      "uid": "afe59151089157c8100a2973309908fbfe8f5ed3",
+      "git": "403aa352e8d1eb360d0e962fda208b96f261f040",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "afe59151089157c8100a2973309908fbfe8f5ed3",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/beast/g03.webp",
+      "uid": "e6cdaaeb576ba135801111c11917ab8f57cd4579",
+      "git": "e3a1860a2d63b9ae58a8d85c60e9ee264332b942",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "e6cdaaeb576ba135801111c11917ab8f57cd4579",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/beast/g04.webp",
+      "uid": "dc4d041060be2fde37f541d25188033f34fea4ac",
+      "git": "fa6bd6ebbc24929bee1a7b1f8f70202c608bc160",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "dc4d041060be2fde37f541d25188033f34fea4ac",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/exorcism/g01.webp",
+      "uid": "566fbd32466ec2fe4cd1035aeb8d1d80d2b836c5",
+      "git": "a33065855d11bd733464cea7d2a7d80d75bfa573",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "566fbd32466ec2fe4cd1035aeb8d1d80d2b836c5",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/exorcism/g02.webp",
+      "uid": "6e52e798aead95d4f162818afe48d3dfe3bb0004",
+      "git": "712c54b037a449b7e9f84df1bda9669a512bd07e",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "6e52e798aead95d4f162818afe48d3dfe3bb0004",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/exorcism/g03.webp",
+      "uid": "fcf9c7ed7608463b66818aa2c3c22569463ecbf7",
+      "git": "0f0cd722dc220ee539a2fb9e92ebcf4dfed1a80e",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "fcf9c7ed7608463b66818aa2c3c22569463ecbf7",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/exorcism/g04.webp",
+      "uid": "10b6e497ed1e50d228e16a5bc2579fe912d0633e",
+      "git": "a39268459f3ffda7abd84dbbdcec34a809c452a3",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "10b6e497ed1e50d228e16a5bc2579fe912d0633e",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/smash/g01.webp",
+      "uid": "b6aa637b6691f0162880bcec6b489a8499b337bd",
+      "git": "5bc6ea249827e90e7ff616016d160fc8c60d1ec1",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "b6aa637b6691f0162880bcec6b489a8499b337bd",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/smash/g02.webp",
+      "uid": "ba9b9366e7171c1b29149360992cff5dd1a6a3bc",
+      "git": "958b08963245e6acbdb6692310bb8aecf2952b7d",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "ba9b9366e7171c1b29149360992cff5dd1a6a3bc",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/smash/g03.webp",
+      "uid": "d9819b036e28c9269a214ee8bb85bd218f997580",
+      "git": "666f9b50002ad2984c12db0ef456cb872eb9ef9e",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "d9819b036e28c9269a214ee8bb85bd218f997580",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/assets/weapons/sword/smash/g04.webp",
+      "uid": "e69fec28628e61d64e24d95513497accaa901bbf",
+      "git": "4009ffd5d0cb1d86d9262c54c8951cf36a5885f0",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "e69fec28628e61d64e24d95513497accaa901bbf",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/index.html",
+      "uid": "595560dfe66aff90b295a3071f0c826175de3c6c",
+      "git": "238daad648ef6997f6ea3a1ddc135109bff3cb25",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "595560dfe66aff90b295a3071f0c826175de3c6c",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/manifest.json",
+      "uid": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "git": "59addecf3ff8ad32141f02c11d818f6cff755cb3",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "52bce2861e70793d8085e142c974ace7fd9532ce",
+      "verifiedGitBlob": true,
+      "match": true
+    },
+    {
+      "ver": "v0.4.4",
+      "path": "releases/v0.4.4/version.json",
+      "uid": "83de828792e95e86b5d6464752b377d17f8e3d37",
+      "git": "7d0edc89c8df953f4b694ae369fb95c66f896781",
+      "id": "dpl_s1zFT27pBKqPyXxBF8ydQz2B9P2m",
+      "sha1": "83de828792e95e86b5d6464752b377d17f8e3d37",
+      "verifiedGitBlob": true,
+      "match": true
+    }
+  ]
+}

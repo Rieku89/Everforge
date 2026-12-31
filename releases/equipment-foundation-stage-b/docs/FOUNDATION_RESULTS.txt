@@ -1,0 +1,119 @@
+PASS archive v0.1 Sword migrate, preserve, idempotent
+PASS archive v0.1 Hammer migrate, preserve, idempotent
+PASS archive v0.1 Bracelet migrate, preserve, idempotent
+PASS archive v0.1.1 Sword migrate, preserve, idempotent
+PASS archive v0.1.1 Hammer migrate, preserve, idempotent
+PASS archive v0.1.1 Bracelet migrate, preserve, idempotent
+PASS archive v0.2 Sword migrate, preserve, idempotent
+PASS archive v0.2 Hammer migrate, preserve, idempotent
+PASS archive v0.2 Bracelet migrate, preserve, idempotent
+PASS archive v0.2.1_reconstructed Sword migrate, preserve, idempotent
+PASS archive v0.2.1_reconstructed Hammer migrate, preserve, idempotent
+PASS archive v0.2.1_reconstructed Bracelet migrate, preserve, idempotent
+PASS archive v0.2.4 Sword migrate, preserve, idempotent
+PASS archive v0.2.4 Hammer migrate, preserve, idempotent
+PASS archive v0.2.4 Bracelet migrate, preserve, idempotent
+PASS archive v0.3.0 Sword migrate, preserve, idempotent
+PASS archive v0.3.0 Hammer migrate, preserve, idempotent
+PASS archive v0.3.0 Bracelet migrate, preserve, idempotent
+PASS archive v0.3.3 Sword migrate, preserve, idempotent
+PASS archive v0.3.3 Hammer migrate, preserve, idempotent
+PASS archive v0.3.3 Bracelet migrate, preserve, idempotent
+PASS archive v0.3.5 Sword migrate, preserve, idempotent
+PASS archive v0.3.5 Hammer migrate, preserve, idempotent
+PASS archive v0.3.5 Bracelet migrate, preserve, idempotent
+PASS archive v0.3.6 Sword migrate, preserve, idempotent
+PASS archive v0.3.6 Hammer migrate, preserve, idempotent
+PASS archive v0.3.6 Bracelet migrate, preserve, idempotent
+PASS archive v0.4.0 Sword migrate, preserve, idempotent
+PASS archive v0.4.0 Hammer migrate, preserve, idempotent
+PASS archive v0.4.0 Bracelet migrate, preserve, idempotent
+PASS archive v0.4.0-ui1 Sword migrate, preserve, idempotent
+PASS archive v0.4.0-ui1 Hammer migrate, preserve, idempotent
+PASS archive v0.4.0-ui1 Bracelet migrate, preserve, idempotent
+PASS archive v0.4.1 Sword migrate, preserve, idempotent
+PASS archive v0.4.1 Hammer migrate, preserve, idempotent
+PASS archive v0.4.1 Bracelet migrate, preserve, idempotent
+PASS archive v0.4.2 Sword migrate, preserve, idempotent
+PASS archive v0.4.2 Hammer migrate, preserve, idempotent
+PASS archive v0.4.2 Bracelet migrate, preserve, idempotent
+PASS archive baseline Sword migrate, preserve, idempotent
+PASS archive baseline Hammer migrate, preserve, idempotent
+PASS archive baseline Bracelet migrate, preserve, idempotent
+PASS empty storage not initialized until deliberate family choice
+PASS duplicate physical copies distinct, reorder and selection by permanent ID
+PASS spectrum retires only target, carry and independent presets preserved
+PASS stale UI epoch blocks repeat destructive action across deletion
+PASS numeric destruction refused; running guard and locked donor preserved
+PASS transfer partial crystal retains ID, depleted crystal removes exactly once
+PASS evolution and prestige retain physical IDs
+PASS two sessions: unsupported/no lock and second tab refuse writes
+PASS unknown root, unknown equipment schema, parse error, empty and null raw untouched
+PASS corrupt duplicate slot rejected without overwrite
+PASS corrupt dangling slot rejected without overwrite
+PASS corrupt no weapon rejected without overwrite
+PASS corrupt duplicate preset rejected without overwrite
+PASS corrupt invalid select rejected without overwrite
+PASS corrupt missing select rejected without overwrite
+PASS corrupt unknown chosen state rejected without overwrite
+PASS corrupt unchosen progressed account rejected without overwrite
+PASS corrupt invalid carry rejected without overwrite
+PASS corrupt invalid resource rejected without overwrite
+PASS corrupt invalid nested mastery rejected without overwrite
+PASS corrupt invalid crystal count rejected without overwrite
+PASS corrupt duplicate item ID rejected without overwrite
+PASS backup write fault prevents migration and preserves exact raw
+PASS main write fault prevents migration and preserves exact raw + backup
+PASS failed main commit atomic spectrum
+PASS failed main commit atomic sell
+PASS failed main commit atomic buy
+PASS failed main commit atomic material
+PASS failed main commit atomic powder
+PASS failed main commit atomic prestige
+PASS failed main commit atomic equip
+PASS unknown commit result freezes and retains candidate export
+PASS unexpected external write stops stale writer
+PASS reject bad import without changing current state; export rejected data
+PASS explicit valid import backs up prior and replaces entirety, not merges
+PASS explicit recovery import from corrupt raw keeps exact raw backup
+PASS offline checkpoint prevents repeat catchup and matches baseline seeded replay
+PASS offline commit write fault leaves last persisted reward batch absent
+PASS v2 downgrade/re-upgrade surviving IDs & new acquisition stable after deletion
+PASS 10 minute seeded combat parity 1 Sword
+PASS 10 minute seeded combat parity 1 Hammer
+PASS 10 minute seeded combat parity 1 Bracelet
+PASS 10 minute seeded combat parity 42 Sword
+PASS 10 minute seeded combat parity 42 Hammer
+PASS 10 minute seeded combat parity 42 Bracelet
+PASS 10 minute seeded combat parity 20261229 Sword
+PASS 10 minute seeded combat parity 20261229 Hammer
+PASS 10 minute seeded combat parity 20261229 Bracelet
+PASS archived spectrum crystal from v0.2.4 preserves missing provenance
+PASS archived spectrum crystal from v0.3.0 preserves missing provenance
+PASS archived spectrum crystal from v0.3.3 preserves missing provenance
+PASS archived spectrum crystal from v0.3.6 preserves missing provenance
+PASS v1 floor20 migration and lifetime ring entitlement exactly once
+PASS legacy v2 at floor100 special-case parity
+PASS unsupported subsystem marker blocks downgrade-destructive boot
+PASS active encounter secondary identity survives reorder and reload
+PASS import failure after valid preview does not overwrite existing state
+PASS import snapshot preserves pending unsaved live progression separately
+PASS main write failure atomic fusion
+PASS main write failure atomic attribute transfer
+PASS main write failure atomic ability transfer
+PASS main write failure atomic synthesis
+PASS main write failure atomic refinement
+PASS main write failure atomic evolution
+PASS main write failure atomic lock
+PASS main write failure atomic preset
+PASS main write failure atomic artifact
+PASS main write failure atomic merchant coins
+MEASURE synthetic VM migrate+render 100 copies 28 ms
+PASS stress bag 100 copies retain identity and order
+MEASURE synthetic VM migrate+render 1000 copies 125 ms
+PASS stress bag 1000 copies retain identity and order
+MEASURE synthetic VM migrate+render 5000 copies 636 ms
+PASS stress bag 5000 copies retain identity and order
+PASS offline exactly 6h cap consumed once (long capped interval)
+PASS rendered controls captured for separate markup audit
+TOTAL 115 passed; 0 failed
