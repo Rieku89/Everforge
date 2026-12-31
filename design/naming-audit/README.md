@@ -112,3 +112,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N27 Tier II accessories — 10 renames and eight retains](N27_DECISIONS.md). 36/54 accessories reviewed; 697 combined decisions. Future design labels, preserved signature ingredients and IDs. Next: Tier III accessories.
 
 - [N28 Tier III accessories — 16 renames and two retains](N28_DECISIONS.md). All 54/54 accessories and all 516 primary equipment entries reviewed; 715 combined decisions. No source IDs or activation changed. Next: N29 signature ingredients and Tier II components in a larger batch.
+
+- [N29 signature ingredients and Tier II weapon components — 41 renames and 25 retains](N29_DECISIONS.md). All 54 ingredients and 12 components approved; 781 combined decisions. Display labels only, fixed IDs, source/acquisition and recipes retained; existing development components not migrated. [Original proposal](N29_PROPOSALS.md) retained as history. Next: N30 cosmetics and legacy equipment labels.
