@@ -94,3 +94,9 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Fossil Club, Jawhammer, Amber Jaw, Tusk Crown, The Ivory Fist: fossil bulb, blunt jawbone, translucent amber jaw, tusk arc around jade stone, ivory knuckle. Preserve blunt silhouettes; no weapon family changes.
 - Seal Hammer, Chapel Bell, Cage Maul, Talisman Hammer, Ghost Bell, Triple Ring, Star Cage: maintain ritual hammer solid hafts and striking cores; verify seals, bell silhouette, cage geometry, talismans, translucency, three rings and star-like details respectively.
 - Check all mapped individual assets and advanced concept art against original grade/branch IDs. No exact sprite inspection or modification in this name audit.
+
+## N13 — Tier I bracelet visual checks
+- Iron Cuff, Bronze Lock, Amber Core Bracer, Splitstone Cuff, Basalt Band, Contour Clasp, Bronze Orbit: verify hinge, locking clasp, pressure core, split sections, basalt, contour marks and orbiting plates. Preserve wrist aperture; no gauntlet silhouette.
+- Bone Braid, Horn Coil, Tusk Bangle, Amber Loop, Jade Horn, Obsidian Bangle, Emerald Seed: verify bone/bronze arcs, spiral horn, tusks, amber loop, jade inlay, scale construction and emerald seed. No changes to materials implied.
+- Twin Arc Cuff, Pearl Ringlet, Crescent Cuff, Shadow Seam, Opal Lens, Silver Satellites, White Halo: verify suspended core, arc counts, translucency, dark seam, opal and orbiting fragments. Retain wearable inner band; White Halo is not headgear.
+- All 25 existing descriptions reviewed; confirm actual mapped sprites and any advanced masters later. No artwork changed.
