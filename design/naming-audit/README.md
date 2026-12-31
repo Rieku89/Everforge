@@ -102,3 +102,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N22 Tier II Bows — 18 renames and seven retains](N22_DECISIONS.md). All 300/300 weapon slots reviewed; 499 combined decisions. Future-only labels; no activation. Next: Tier I armor sets and pieces.
 
 - [N23 Tier I armor — nine sets and 45 pieces](N23_DECISIONS.md). Five set and 15 piece renames; four set and 30 piece retains; 553 combined decisions. 9/27 sets, 45/135 pieces reviewed. Approved display aliases only; existing pilot labels/IDs and saves intact. Next: Tier II armor.
+
+- [N24 Tier II armor — nine sets and 45 pieces](N24_DECISIONS.md). Eight set and 25 piece renames; one set and 20 piece retains; 607 combined decisions. 18/27 sets, 90/135 pieces reviewed. Future design labels only; historical aliases intact. Next: Tier III armor.
