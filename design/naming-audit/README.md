@@ -106,3 +106,5 @@ Accept/retain/revise each name; then separate sprite decision: keep existing art
 - [N24 Tier II armor — nine sets and 45 pieces](N24_DECISIONS.md). Eight set and 25 piece renames; one set and 20 piece retains; 607 combined decisions. 18/27 sets, 90/135 pieces reviewed. Future design labels only; historical aliases intact. Next: Tier III armor.
 
 - [N25 Tier III armor — nine sets and 45 pieces](N25_DECISIONS.md). Seven set and 20 piece renames; two set and 25 piece retains; 661 combined decisions. All 27/27 sets and 135/135 pieces reviewed. Future design labels; legacy and synergy terminology deferred. Next: Tier I accessories.
+
+- [N26 Tier I accessories — 10 renames and eight retains](N26_DECISIONS.md). 18/54 accessories reviewed; 679 combined decisions. Future design labels, preserved signature ingredients and IDs. Next: Tier II accessories.
