@@ -107,3 +107,10 @@ No verified official sprites; no visual changes. Biome artwork/label review will
 - Marrowblade, Chitin Edge, Briar Saber, Horn Arc: candidate marrow channel, chitin plates, crimson veining/thorn guard, horn arcs/seed core respectively. Later Sawtooth, Hornback, Mantis Cutter, Sharkjaw concepts differ; hold for visual review.
 - Silver Tracer, Crescent Foil, Dirgeglass, The Confessor: candidate pale channel, crescent guard, smoky translucent edges and pearl blade/ritual arcs. Do not assume W04 alternate silver segmentation, bellmetal strips, wooden burial sword or porcelain guard are approved.
 - Grade 5–8 are future-only construction concepts; confirm visual coverage before claiming missing or completed sprites. No exact sprite inspection or edits.
+
+## N15 — Tier II hammer construction reconciliation
+- Compare 13 candidate I05 designs against W05 replacements separately. Mill Hammer, Rammer, Dropforge, Knucklebone, Bellringer and The Sexton use later labels only; no alternate geometry, materials or history approved by name choice.
+- Mantle Hammer retains layered basalt/copper core, not automatically elongated Pile Driver. Foundation Block retains enclosed low wide striking block rather than alternate ceramic-steel Kilnheart.
+- Carapace Maul, Thorn Club, Ivory Cradle retain candidate shell, horn-ridged thorn accents and ivory rib-cage designs; later Ram's Crown, Shellback and Stag Beetle are materially distinct alternatives.
+- Handbell, Smoke Cage and The Sexton: confirm bell-shaped head, smoky cage with silver impact block, and dark bell core respectively; alternative Silver Mallet, Sealbreaker and dark-wood/pale-stone Sexton differ. Preserve blunt weapon identity.
+- Grades 5–8 future-only concepts; verify actual art coverage. No direct pixel inspection or edits.
