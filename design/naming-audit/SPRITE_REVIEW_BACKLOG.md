@@ -40,3 +40,12 @@ Owner instruction, 2026-12-31: keep a running list of discrepancies; no sprite c
 | Realm III–IV | Future art coverage; check actual masters before labeling missing | Coverage check |
 
 No exact latest sprite files inspected for this backlog, and previous revisions may already have resolved listed questions. Entries describe checks, not confirmed defects. Equipment and biome entries are added when their name batches reach owner review. No image generation or edits performed.
+
+## N06 — Realm III future visual checks
+No verified sprites for these provisional concepts. These are art brief continuity checks, not confirmed defects or instructions to create sprites now.
+- Shingle Lizard: mineralized roof-tile scales and webbed marine reptile limbs.
+- Wicker Snail: woven shell and gastropod anatomy, not a turtle.
+- Pilfering Nest: animated nest without visible occupant; Runaway Planter: overgrown gardening machinery.
+- Funeral Carriage: six-legged walking vehicle, distinguish from the linked rolling Procession boss.
+- Wandering Mosaic: suspended ceramic sculpture fragments, not a flat mosaic tile panel.
+- Burgundy Octopus: burgundy body and pale suckers.
