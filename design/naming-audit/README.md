@@ -1,0 +1,58 @@
+# Everforge naming audit — decision checkpoint, 2026-12-31
+Design review only. Latest verified pre-audit branch head a793dd185f3351126e6170da66ad050f27d46f64. Runtime still 06B.2 gloves, 06B.3 boots next technical task; production v0.4.3 unchanged. Art concept batches on hold for naming decisions. No names or IDs changed in source catalogs. 
+
+## Scope and results
+913 review rows, not all unique playable objects: 785 in the five priority groups including sets + pieces separately, remaining rows related historical labels, components, costumes, ingredients and held concept. 510 draft label variations (includes optional style alternatives, set-piece propagation and stored/display differences). 23 review labels hit explicit blacklist and 25 rows hit it when saved/catalog aliases are included. 0 exact normalized collisions across primary draft proposals excluding legacy generated aliases and held creature; semantic/linguistic checks still required. 48 of 249 current monster labels start with The; 16 proposed. Article itself is not prohibited; major bosses and deliberate names are exceptions. 
+
+| Category | Rows | Proposed different review label | Optional retain alternatives | Blacklist incl. aliases |
+|---|---:|---:|---:|---:|
+| Monster | 249 | 109 | 17 | 3 |
+| Held monster | 1 | 0 | 1 | 0 |
+| Weapon | 300 | 196 | 11 | 16 |
+| Armor set | 27 | 19 | 1 | 0 |
+| Armor piece | 135 | 65 | 5 | 0 |
+| Accessory | 54 | 31 | 2 | 2 |
+| Signature ingredient | 54 | 30 | 0 | 1 |
+| Cosmetic | 38 | 25 | 1 | 0 |
+| Weapon component | 12 | 11 | 0 | 3 |
+| Legacy armor label | 16 | 14 | 0 | 0 |
+| Legacy accessory label | 7 | 3 | 0 | 0 |
+| Biome | 20 | 7 | 10 | 0 |
+
+## Review files
+- [Monster names and art impact](MONSTERS.md)
+- [Weapon names, legacy aliases and art impact](WEAPONS.md)
+- [Armor, accessories and related labels](EQUIPMENT.md)
+- [Biome names and additional terminology](BIOMES_AND_TERMS.md)
+
+## Naming style, provisional for owner decision
+1. Confirmed blacklist: resonance/resonant, echo derivatives, ward/warden/warding, ether/aether/ethereal. Detect compounds too. Mechanical internal identifiers are immutable until compatibility is proven; propose display aliases only. Ward as a string in save schema remains unchanged.
+2. Watchlist: liminal, concord/concordant, meridian, covenant, sovereign, aegis, celestial, astral, abyssal, primordial, eternal, paradox, void, hollow, veil, soul, rift, shard, keeper, guardian, sentinel, bastion, behemoth, monarch, regent, ravager, nebula, eclipse, vigil, reliquary, canticle, everlasting, harmonic, reverie, firmament, sundering, dominion, regalia, raiment. Context-dependent real terms can be exceptions. Ordinary regional words (iron, stone, silk, salt, frost, glass) do not become banned just because repeated. Set prefixes repeated across members are intentional.
+3. Flag repeating constructions: The Last/First/Final/Empty/Un___, abstract of-title, possessive Oath/Covenant/Verdict, suffixes -bound/-woven/-born/-heart/-weaver/-keeper/-breaker/-piercer, repeated grade label Greater + previous name. Favor specific anatomical detail, craft, place, trade and personal nickname. Don't make every rare item a cosmic prophecy. Reserve major titles for major bosses. Don't convert every noun into a compound string. Avoid replacing one favored token with another repeated preferred token. Use a hand-edited name registry and review cadence.
+4. Word stems found by simple substring counts in current nonlegacy review labels, including set members; not independent names or exact word frequency. Editorial review needed when roots are ordinary words or intentionally set-specific.
+
+| Stem | Current review labels containing stem |
+|---|---:|
+| veil | 22 |
+| bound | 21 |
+| iron | 17 |
+| heart | 15 |
+| sovereign | 13 |
+| echo | 12 |
+| ash | 12 |
+| glass | 12 |
+| meridian | 11 |
+| hollow | 10 |
+| bastion | 10 |
+| fang | 10 |
+| root | 10 |
+| celestial | 9 |
+| forge | 9 |
+| weaver | 9 |
+| pilgrim | 9 |
+| born | 9 |
+| thorn | 8 |
+| wild | 8 |
+
+## Owner decision workflow
+Accept/retain/revise each name; then separate sprite decision: keep existing art, minor edit, redesign, or no sprite exists. An alternate that changes biology/material/construction (Ironfin ray vs shark, Frosttusk, alternate weapon draft construction) must get explicit visual review. Preserve exact earlier masters. No mass rename or use of new names to look up saved items. Keep stable IDs and old aliases for old saves and collection history. Require collision scan, source mapping, save compatibility and UI/mobile checks before runtime implementation. No gameplay tests run for this audit. This audit is comprehensive for named records in the enumerated catalogs; original draft assets, unrecovered species/families and later terminology require reconciliation. No new balance math. No release.
