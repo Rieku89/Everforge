@@ -56,3 +56,6 @@ Design review only. Latest verified pre-audit branch head a793dd185f3351126e6170
 
 ## Owner decision workflow
 Accept/retain/revise each name; then separate sprite decision: keep existing art, minor edit, redesign, or no sprite exists. An alternate that changes biology/material/construction (Ironfin ray vs shark, Frosttusk, alternate weapon draft construction) must get explicit visual review. Preserve exact earlier masters. No mass rename or use of new names to look up saved items. Keep stable IDs and old aliases for old saves and collection history. Require collision scan, source mapping, save compatibility and UI/mobile checks before runtime implementation. No gameplay tests run for this audit. This audit is comprehensive for named records in the enumerated catalogs; original draft assets, unrecovered species/families and later terminology require reconciliation. No new balance math. No release.
+
+## Owner decisions after initial audit
+- [N02 monster names — 15 accepted, floor 10 pending; additional -back naming guardrail](N02_DECISIONS.md). Initial proposal tables are preserved as historical review baselines; this decision overlay supersedes them for accepted labels only. No runtime or asset changes.
