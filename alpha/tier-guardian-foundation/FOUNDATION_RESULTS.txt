@@ -1,0 +1,8 @@
+PASS 750 nodes, 30 roots, 90 branches, all 720 evolution edges have exact root, family, grade and generation
+PASS branch switch and skipped grades rejected; Deity is grade 8, not a Tier
+PASS 20 guardians and source known Realm I identities; no fabricated Realm II–IV names, floors or special gear drops
+PASS legacy permit is not a guardian clear; actual clear and retroactive evidence independent of route
+PASS sandbox only: retroactive common root of selected family; persistence by deterministic replay
+PASS sandbox only: duplicate, wrong family, insufficient and cross-root fragments refuse without mutation
+PASS sandbox fails closed for absent policy, unavailable guardian, legacy permit, untrusted repeat and higher-rarity root
+TOTAL 7 structural/fixture suites passed; no live guardian reward policy or acquisition enabled

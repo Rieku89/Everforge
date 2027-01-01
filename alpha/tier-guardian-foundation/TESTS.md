@@ -1,0 +1,7 @@
+# A3c/d checks
+- Build pinned exact A3a/b HTML, reproducible output. A3a/b 11 integration suites rerun. Previous 168 baseline verified at A3a/b; live v0.4.3 remains unchanged.
+- 7 structural/guardian fixture suites: 750 nodes/720 edges, 90 branches, no grade skip/branch or cross-generation evolution, 20 guardian endpoints, actual clears vs legacy permits, choice/repeat/restore/replay and policy refusal.
+- 7 actual-runtime VM rarity suites: first five grades exact comparator incl. all existing profiles; 18 variants × 4 advances; Deity level cap/mastery/refinement, finite damage/donor output, prior/current save import/reload, invalid schema, failed save rollback, no high-grade armor/rings, actual synthetic offline Hollow Monarch win/reward and replay guard. Read-only guardian status reflects actual clear. 4 mocked boot checks pass.
+- 90 DPS fixtures, monotonic per-variant grade progression; see BALANCE.md. No natural progression or final balance claim.
+- Browser attempt blocked before website launch: Chromium missing executable. Actual mobile/Safari, real Web Locks, real save and production migration not tested. No deployment.
+- Full synthetic Realm I stress on the same gameplay code immediately before the read-only guardian status addition: see STRESS_SIM_RESULTS.txt. This is an overpowered grade-4 fixture, not a natural completion proof. Final candidate reran all 7 actual-runtime rarity suites including guardian status and offline clear.

@@ -1,0 +1,7 @@
+# Source audit
+Based on verified A3a/b commit cdea90c5fd7f4e4365833e5cc47aee4711801f84.
+- design/v0.4.4a/weapon_catalog.json and prior normalized Tier I–IV sources establish Common, Uncommon, Rare, Superior, Unique, Ethereal, Mythical, Legendary, Deity. Tier and rarity separate. 26 higher-generation root and 648 evolution original descriptions remain missing; no replacement text.
+- design/concepts/2026-12-31/CHAT_DESIGN_ARCHIVE.md blob e2d2c62ee5bccdd389aee1c0071f0a0ca0031d89; WORLD_ARCHITECTURE.md d1f6499c185f4a0d3b84f1b704b89984f6171f5e; GUARDIAN_WEAPONS.md ee54bea681f551dd4c95c9179b2f46bf751275a3. Guardian reward proposals other than the three weapons remain deferred and exact challenge mode, upgrade/refinement effects and regions not invented.
+- design/recovery/2026-12-31/COMBINED_CHECKPOINT.md blob 4705cf7b935c3f94ee5a5876252ab90be075a2f2 records prior guardian-exclusive higher tier, first Common family choice, repeat drops/fragments, challenge, retroactive first clears/persistent unlocks; exact acquisition matrix and formulas explicitly unverified. First-choice/fragment ledger is a fixture, not actual combat rewards.
+- Reused verified actual A2e/f Realm I guardian names/endpoints, not historic floor numbers or later guardian names. WorldTopology/WorldProgress determine actual clears; migrated portal permits do not count.
+- User authorized temporary high rarity balance fixtures in chat 2027-01-01; no final grade stats/requirements, additional traits, named weapon designs or final acquisition policy authorized.
