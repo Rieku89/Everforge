@@ -1,0 +1,10 @@
+# A2b — verification
+
+All files are generated from pinned production v0.4.3 index and verified A1/A2 dependencies, unchanged hashes. `build.cjs --check` passed. Production baseline 168/168 assertions pass (BASELINE_RESULTS.txt); A1 topology/preflight, 9 progression, 9 migration and 5 mock bundle suites pass (A1_RESULTS.txt); unchanged Verdant A2 10 suites pass (A2_RESULTS.txt).
+
+12 integration suites execute generated classic script in a Node VM with mocked DOM/storage/time. Covers exact 200 Verdant rows + 200 Ironroot rows, fresh gate, legacy export import and exact rollback, grandfather permit/shared account and separate analytics, real bosses 200/210/250/300/350/400, reward idempotence, already-progressed Ironroot resume, legacy boss/optional prestige, quota/stale-write guards, offline active-route-only/replay/reload, previous pilot import, malformed checksum and lock guard, historical floor-one defeat state. Tests use synthetic legacy exports and deliberately high-end fixture for boundary tests. Four mocked browser bootstrap checks pass (first simulated tab, second tab exclusion, absent lock, tampered source digest) in BOOT_RESULTS.txt. No claims of actual browser lock semantics from mocks.
+
+Full synthetic stress: 400 cleared, 40 cores, 17126 kills, 353257 ticks, 19.625 simulated hours, no defeats. Four-hour and twelve-hour fresh scripted progression samples per three starter types with actual existing UI actions; furthest 149. See SIM_RESULTS.txt, EXTENDED_SIM_RESULTS.txt. Actual reachable full new-account progression not established.
+
+Real Chromium test script supplied for 390×844, actual controls, lock/second tab, file import, route travel, reload, production-key isolation. Attempt blocked before page launch: /usr/bin/chromium wrapper cannot execute /usr/lib/chromium/chromium (missing binary). See BROWSER_RESULTS.txt. No actual layout or interaction pass, no real multiple-tab Web Locks behavior, physical Safari, true device offline lifecycle, real user export, or live save migration. No deployment. 
+
