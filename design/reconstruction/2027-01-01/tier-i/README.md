@@ -6,36 +6,17 @@ Base repository revision: `e9b97e8d1608e988a4127dbcbce579bbd2f6849d`. Sources: c
 
 ## Coverage
 
-- 150/150 weapon design names and structural catalog IDs (37 names from retrieved summaries, remainder from direct approvals). Original full lore/visual descriptions not recovered; one lore summary retained.
+- 150/150 weapon design names and structural catalog IDs (original registry included 37 names from retrieved summaries; the later explicit label corrections are recorded separately). Original full lore/visual descriptions not recovered; one lore summary retained in the original catalog; additional retrieved design summaries in NAMING_DECISIONS.md, not full verbatim prose.
 - 18/18 accessory names with catalog IDs, functions and signature ingredients (original and N29-approved labels); 16 recovered visual summaries, 2 missing, no verbatim original individual lore; ring ability names not recovered. Existing named abilities are retained.
 - 405 intended armor visual forms, 45 base piece identities, nine sets. 360 exact short physical briefs from the approved saved batch; 45 Drover grade/slot records with original individual names, lore and descriptions absent. Set direction saved for eight sets; not grade lore. Catalog piece IDs crosswalked by verified historical set and slot; these are NOT verified grade-specific runtime IDs.
-- 573 intended design forms; not 573 separately obtainable items. No missing text fabricated.
+- 573 intended design forms; not 573 separately obtainable items. No missing text fabricated. All twelve Jan 1 naming revisions are design aliases only.
 
-## Quick naming scan
+## Quick naming scan — owner-approved corrections
 
-- Explicit blacklist flags: 0. Watchlist flags: 9. Cross-identity reused labels/prefixes: 3. Approved labels retained for owner review; existing Ethereal rarity, mechanical names and historic aliases excluded. Intentional set prefix repetition collapsed.
-
-### Blacklist
-
-- None.
-
-### Contextual watchlist
-
-- The Iron Regent — T1-SW-S08
-- Bellkeeper — T1-SW-E03
-- Oakheart — T1-HM-B04
-- Bastion Pike — T1-LN-S04
-- The Last Harvest — T1-SC-E08
-- Vigil Bow — T1-BW-E01
-- The Sovereign — EF-ACC-R-T1-01
-- The First Drover — EF-ARM-L-T1-01/Deity
-- The First Firing — EF-ARM-L-T1-03/Deity
-
-### Cross-identity repeated names/prefixes
-
-- hawthorn — T1-BR-B04, EF-ARM-L-T1-01
-- heartgrain — T1-LN-B06, EF-ARM-M-T1-01
-- bloodstone — EF-ACC-R-T1-04, EF-ARM-H-T1-02
+- Explicit blacklist flags: 0. Contextual watchlist flags: 0. Cross-identity repeated labels/prefixes: 0, after 12 approved label decisions.
+- Scope: currently approved Tier I weapon names, accessory names, armor set and grade prefixes, using the same preliminary scan as the original review. Historical aliases, existing rarity/mechanical terms and intentional repeated set prefixes excluded. The wider Tier I–IV audit remains pending.
+- Previous results: 0 explicit blacklist flags, 9 contextual flags, 3 cross-identity reused names/prefixes. The prior scan and old labels are retained in CATALOG.json.
+- See [NAMING_DECISIONS.md](NAMING_DECISIONS.md) for the approved alias ledger and recovered descriptive notes. No underlying designs or gameplay records were altered.
 
 Additional visual check for High: Ironwood saved redesign uses goggles; historical direction specifies mask. Bloodstone earlier concept requested liquid-crimson details, while saved redesign uses lacquer/mineral fittings. Neither approved design nor old references changed.
 
@@ -61,10 +42,10 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-SW-S05 | Ethereal | Porcelain | weapon.sword.smash.g05 |
 | T1-SW-S06 | Mythical | Maker's Mark | weapon.sword.smash.g06 |
 | T1-SW-S07 | Legendary | Keystone | weapon.sword.smash.g07 |
-| T1-SW-S08 | Deity | The Iron Regent | weapon.sword.smash.g08 |
+| T1-SW-S08 | Deity | Tribute | weapon.sword.smash.g08 |
 | T1-SW-E01 | Uncommon | Votive Sword | weapon.sword.exorcism.g01 |
 | T1-SW-E02 | Rare | Silver Needle | weapon.sword.exorcism.g02 |
-| T1-SW-E03 | Superior | Bellkeeper | weapon.sword.exorcism.g03 |
+| T1-SW-E03 | Superior | Bellmetal | weapon.sword.exorcism.g03 |
 | T1-SW-E04 | Unique | Pallbearer | weapon.sword.exorcism.g04 |
 | T1-SW-E05 | Ethereal | Alabaster | weapon.sword.exorcism.g05 |
 | T1-SW-E06 | Mythical | Scripture | weapon.sword.exorcism.g06 |
@@ -79,7 +60,7 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-HM-B01 | Uncommon | Root Maul | weapon.hammer.beast.g01 |
 | T1-HM-B02 | Rare | Ram's Head | weapon.hammer.beast.g02 |
 | T1-HM-B03 | Superior | Knucklebone | weapon.hammer.beast.g03 |
-| T1-HM-B04 | Unique | Oakheart | weapon.hammer.beast.g04 |
+| T1-HM-B04 | Unique | Woodwright | weapon.hammer.beast.g04 |
 | T1-HM-B05 | Ethereal | Bullhorn | weapon.hammer.beast.g05 |
 | T1-HM-B06 | Mythical | Burlwood | weapon.hammer.beast.g06 |
 | T1-HM-B07 | Legendary | Iron Ox | weapon.hammer.beast.g07 |
@@ -109,7 +90,7 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-BR-B01 | Uncommon | Willow Bangle | weapon.bracelet.beast.g01 |
 | T1-BR-B02 | Rare | Antler Beads | weapon.bracelet.beast.g02 |
 | T1-BR-B03 | Superior | Tortoiseshell | weapon.bracelet.beast.g03 |
-| T1-BR-B04 | Unique | Hawthorn | weapon.bracelet.beast.g04 |
+| T1-BR-B04 | Unique | Hedgerow | weapon.bracelet.beast.g04 |
 | T1-BR-B05 | Ethereal | Ivory Coil | weapon.bracelet.beast.g05 |
 | T1-BR-B06 | Mythical | Marquetry | weapon.bracelet.beast.g06 |
 | T1-BR-B07 | Legendary | Amberwood | weapon.bracelet.beast.g07 |
@@ -147,7 +128,7 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-LN-S01 | Uncommon | Iron Pike | weapon.hybrid.lance.smash-lead.g01 |
 | T1-LN-S02 | Rare | Gusset | weapon.hybrid.lance.smash-lead.g02 |
 | T1-LN-S03 | Superior | Auger | weapon.hybrid.lance.smash-lead.g03 |
-| T1-LN-S04 | Unique | Bastion Pike | weapon.hybrid.lance.smash-lead.g04 |
+| T1-LN-S04 | Unique | Portcullis | weapon.hybrid.lance.smash-lead.g04 |
 | T1-LN-S05 | Ethereal | Fireclay | weapon.hybrid.lance.smash-lead.g05 |
 | T1-LN-S06 | Mythical | Kingpin | weapon.hybrid.lance.smash-lead.g06 |
 | T1-LN-S07 | Legendary | The Plumbline | weapon.hybrid.lance.smash-lead.g07 |
@@ -173,7 +154,7 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-SC-E05 | Ethereal | Moonstone | weapon.hybrid.scythe.exorcism-lead.g05 |
 | T1-SC-E06 | Mythical | Filigree | weapon.hybrid.scythe.exorcism-lead.g06 |
 | T1-SC-E07 | Legendary | The Mourner | weapon.hybrid.scythe.exorcism-lead.g07 |
-| T1-SC-E08 | Deity | The Last Harvest | weapon.hybrid.scythe.exorcism-lead.g08 |
+| T1-SC-E08 | Deity | Harvest's End | weapon.hybrid.scythe.exorcism-lead.g08 |
 | T1-SC-S01 | Uncommon | Brush Hook | weapon.hybrid.scythe.smash-lead.g01 |
 | T1-SC-S02 | Rare | Billhook | weapon.hybrid.scythe.smash-lead.g02 |
 | T1-SC-S03 | Superior | Drawknife | weapon.hybrid.scythe.smash-lead.g03 |
@@ -204,7 +185,7 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 | T1-BW-B06 | Mythical | Heartwood | weapon.hybrid.bow.beast-lead.g06 |
 | T1-BW-B07 | Legendary | The Old Stag | weapon.hybrid.bow.beast-lead.g07 |
 | T1-BW-B08 | Deity | The Forester | weapon.hybrid.bow.beast-lead.g08 |
-| T1-BW-E01 | Uncommon | Vigil Bow | weapon.hybrid.bow.exorcism-lead.g01 |
+| T1-BW-E01 | Uncommon | Wayside Bow | weapon.hybrid.bow.exorcism-lead.g01 |
 | T1-BW-E02 | Rare | Silver Willow | weapon.hybrid.bow.exorcism-lead.g02 |
 | T1-BW-E03 | Superior | Harp | weapon.hybrid.bow.exorcism-lead.g03 |
 | T1-BW-E04 | Unique | Tracery | weapon.hybrid.bow.exorcism-lead.g04 |
@@ -225,10 +206,10 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 
 | ID | Approved name | Ability / function | Signature ingredient (N29 label; historical if different) |
 |---|---|---|---|
-| EF-ACC-R-T1-01 | The Sovereign | Gold earned | Guild Bronze |
+| EF-ACC-R-T1-01 | Ducat | Gold earned | Guild Bronze |
 | EF-ACC-R-T1-02 | Honeycomb | Ordinary material quantity | Harvest Amber |
 | EF-ACC-R-T1-03 | The Hallmark | General weapon EXP | Apprentice's Insignia |
-| EF-ACC-R-T1-04 | Bloodstone | General offense | Crimson Jasper |
+| EF-ACC-R-T1-04 | Red Jasper | General offense | Crimson Jasper |
 | EF-ACC-R-T1-05 | The Hearth | Between-encounter recovery | Warmstone |
 | EF-ACC-R-T1-06 | The Nightjar | Offline capacity | Dark Quartz (historical Dusk Quartz) |
 | EF-ACC-A-T1-01 | The Lodestone | Quiet Ward — Magical resistance | Greenstone Pebble (historical Warding Pebble) |
@@ -248,10 +229,10 @@ Additional visual check for High: Ironwood saved redesign uses goggles; historic
 
 | Set | Class | Grade names (Common → Deity) |
 |---|---|---|
-| The Drover | light | The Drover; Field; Pathfinder; Fellwalker; Hawthorn; Gossamer; The Green Road; The Longstride; The First Drover |
-| The Kilnman | light | Kilnman; Stoker; Firebrick; Bellows; Terracotta; Porcelain Glaze; The Pottery; The Kilnmaster; The First Firing |
+| The Drover | light | The Drover; Field; Pathfinder; Fellwalker; Hawthorn; Gossamer; The Green Road; The Longstride; The Crossroads |
+| The Kilnman | light | Kilnman; Stoker; Firebrick; Bellows; Terracotta; Porcelain Glaze; The Pottery; The Kilnmaster; Giltware |
 | Silverstitch | light | Silverstitch; Hemstitch; Samite; Damask; Needlelace; Mooncloth; The Tapestry; The Silversmith’s Thread; The Great Loom |
-| Ironwood | medium | Ironwood; Sapwood; Heartgrain; Mortise; Burr Oak; Whitewood; The Coppicer; The Joiner; The Old Oak |
+| Ironwood | medium | Ironwood; Sapwood; Joinery; Mortise; Burr Oak; Whitewood; The Coppicer; The Joiner; The Old Oak |
 | Freeguard | medium | Freeguard; Watchman; Pikeman; Garrison; The Contract; Pale Steel; The Company; The Captain; The Free Company |
 | The Saltmarsh | medium | Saltmarsh; Reedbed; Mudflat; Shingle; Verdigris; Sea Glass; The Tidemark; The Harbour; The Breakwater Road |
 | Deepdelver | heavy | Deepdelver; Pithead; Bedrock; The Shaft; Orebody; Quartz Seam; The Quarryman; The Deep Works; The Foundation |
