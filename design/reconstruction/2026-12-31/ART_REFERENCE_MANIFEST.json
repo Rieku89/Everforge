@@ -1,0 +1,304 @@
+{
+  "archive": "Everforge_Visual_Concept_Archive_2026-12-31.zip",
+  "storage": "Private Library; byte archive not committed to GitHub",
+  "count": 27,
+  "files": [
+    {
+      "original_filename": "IMG_3909.webp",
+      "archive_path": "reference/IMG_3909.webp",
+      "sha256": "b1875a9b3cef21b51afaf6044b87d54c169ddd5389814cefc7c6c9e50800c36f",
+      "bytes": 71336,
+      "dimensions": [
+        706,
+        1536
+      ],
+      "status": "Design standards screenshot"
+    },
+    {
+      "original_filename": "IMG_3908.webp",
+      "archive_path": "reference/IMG_3908.webp",
+      "sha256": "2378c22c00d5291346e3eca21ee70d73223b0efbede39722b4b4348298d9a8f2",
+      "bytes": 87146,
+      "dimensions": [
+        706,
+        1536
+      ],
+      "status": "Design standards screenshot"
+    },
+    {
+      "original_filename": "IMG_3907.webp",
+      "archive_path": "reference/IMG_3907.webp",
+      "sha256": "ccba58ab54db13f43fa08395ec6318fbe7bcd8a3c9c8201b0b69608225984425",
+      "bytes": 65862,
+      "dimensions": [
+        706,
+        1536
+      ],
+      "status": "Design standards screenshot"
+    },
+    {
+      "original_filename": "Everforge Deepdelver Armor Progression.png",
+      "archive_path": "armor-concepts/current-reference/Everforge Deepdelver Armor Progression.png",
+      "sha256": "3f867c0df7ebdeeb8a3e44e5d84fc9ec524a5f7f493ed4bcccf64012659cf72c",
+      "bytes": 2868750,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Deepdelver torso/legs — latest candidate; approval not recorded in repository"
+    },
+    {
+      "original_filename": "Bloodstone Warplate Progression Sheet.png",
+      "archive_path": "armor-concepts/current-reference/Bloodstone Warplate Progression Sheet.png",
+      "sha256": "4619784f3b70345f214f970e1bf05e6b529b5476b120fa912af5d466ba709160",
+      "bytes": 2770230,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Bloodstone head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Everforge Bloodstone Warplate Progression(1).png",
+      "archive_path": "armor-concepts/current-reference/Everforge Bloodstone Warplate Progression(1).png",
+      "sha256": "5c6159d2391b34a681b49a372b07437c29c3a2e52674cf53dec0489974e3f4e7",
+      "bytes": 3120678,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Bloodstone revised torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Everforge Bloodstone Warplate Progression.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Bloodstone Warplate Progression.png",
+      "sha256": "2c55c2835240b1675dd7151a63485f603b51b3ec91e5b67119a4c31666f6a213",
+      "bytes": 3101231,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Riveted Plate Tier I Armor Set.png",
+      "archive_path": "armor-concepts/current-reference/Riveted Plate Tier I Armor Set.png",
+      "sha256": "269079298edc8de08229cecf608c37ccdd0f4ded71d96876a303232975db255f",
+      "bytes": 2789633,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Riveted head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Rivetwork Bastion Armor Progression.png",
+      "archive_path": "armor-concepts/current-reference/Rivetwork Bastion Armor Progression.png",
+      "sha256": "b98c5c2b0b0ca636ebadca5a18361239209133212ec26e9e6575ac7881a8ee12",
+      "bytes": 2927211,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Riveted revised torso/legs — approved prior concept; wrong title on sheet"
+    },
+    {
+      "original_filename": "Everforge Riveted Plate Armor Progression.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Riveted Plate Armor Progression.png",
+      "sha256": "bd4a7ce4c7e1f1d0bb841379ad7eacbe11ffcd5be5833c1bd6c2ee02f2979190",
+      "bytes": 3017715,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Saltmarsh Scales Armor Progression(1).png",
+      "archive_path": "armor-concepts/current-reference/Saltmarsh Scales Armor Progression(1).png",
+      "sha256": "d2ea6d1440e6807c5f8e467267f9baaf6722812ab473a57a8230eb748bd84bfa",
+      "bytes": 2812987,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Saltmarsh head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Saltmarsh Scales Armor Progression.png",
+      "archive_path": "armor-concepts/current-reference/Saltmarsh Scales Armor Progression.png",
+      "sha256": "fa719851931db873a089a7974e550529b7a39e81c013e1f551ee761fb3a5b6bc",
+      "bytes": 2834174,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Saltmarsh torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Freeguard Harness Rarity Progression.png",
+      "archive_path": "armor-concepts/current-reference/Freeguard Harness Rarity Progression.png",
+      "sha256": "b5733d33f904de5848e4caf0b45357075973dc5dee106ce672ba6f105da3e9c3",
+      "bytes": 2802783,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Freeguard head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Freeguard Harness Tier I Progression.png",
+      "archive_path": "armor-concepts/current-reference/Freeguard Harness Tier I Progression.png",
+      "sha256": "17e70f5359fb88843bc80d478478619ccfa48dd58fd15c90c6785758bd41ebc5",
+      "bytes": 2826862,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Freeguard torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Everforge Ironwood Armor Progression.png",
+      "archive_path": "armor-concepts/current-reference/Everforge Ironwood Armor Progression.png",
+      "sha256": "0373037b5d60b05fc07a8581e0bab1b8d18f708d2daf77861a31c35f279353c1",
+      "bytes": 2875309,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Ironwood head/hands/feet — approved prior concept; mask/bracers review"
+    },
+    {
+      "original_filename": "Ironwood Armor Tier I Progression.png",
+      "archive_path": "armor-concepts/current-reference/Ironwood Armor Tier I Progression.png",
+      "sha256": "33952d60b82b144c76074443e711bdd95e6303c37070e9649f7f7ac6e8a04e0b",
+      "bytes": 3004871,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Ironwood torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Everforge Kilnworker’s Outfit Progression.png",
+      "archive_path": "armor-concepts/current-reference/Everforge Kilnworker’s Outfit Progression.png",
+      "sha256": "e008a443c2187a0046e2507ce147cb87351d8484a96b5d5ef6364be2e96c6bea",
+      "bytes": 2677340,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Kilnworker head/hands/feet — approved prior concept; goggles"
+    },
+    {
+      "original_filename": "Kilnworker’s Outfit Progression Sheet(1).png",
+      "archive_path": "armor-concepts/current-reference/Kilnworker’s Outfit Progression Sheet(1).png",
+      "sha256": "a3d262e4fe6faf0ce61cfff4f9692bd1fc208316bef8dfb0c50a3acbc32833b0",
+      "bytes": 2707821,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Kilnworker revised torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Kilnworker’s Outfit Progression Sheet.png",
+      "archive_path": "armor-concepts/earlier-reference/Kilnworker’s Outfit Progression Sheet.png",
+      "sha256": "42fa25ce211c4c0a98bf25aae7676265554ec504f9c2b6fc0501a89effe1a728",
+      "bytes": 2804632,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Silverstitch Attire: Tier I Progression.png",
+      "archive_path": "armor-concepts/current-reference/Silverstitch Attire - Tier I Progression.png",
+      "sha256": "357501ed83734ca61c5a4ed4afa6cf05d05258b2ba08d37c7ceab1b79e83ce93",
+      "bytes": 2957067,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Silverstitch head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Silverstitch Attire Rarity Progression.png",
+      "archive_path": "armor-concepts/current-reference/Silverstitch Attire Rarity Progression.png",
+      "sha256": "641408e2197d710218e3890636ee101ebf11db4e7b517cecdd048b7fa1b01fe6",
+      "bytes": 2893360,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Silverstitch torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Wayfarer Outfit Tier I Progression Sheet.png",
+      "archive_path": "armor-concepts/current-reference/Wayfarer Outfit Tier I Progression Sheet.png",
+      "sha256": "1448aec7db7a6edc1df741ad4d4ccfff0bbcd7850fd23c0b8825201d63853c8e",
+      "bytes": 2877956,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Wayfarer head/hands/feet — approved prior concept"
+    },
+    {
+      "original_filename": "Wayfarer Armor Tier Progression.png",
+      "archive_path": "armor-concepts/current-reference/Wayfarer Armor Tier Progression.png",
+      "sha256": "dc25b4ecc8ced33cbe39d012ae5c4de68484b4f021b457631807e271c4775153",
+      "bytes": 2760840,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Wayfarer revised torso/legs — approved prior concept"
+    },
+    {
+      "original_filename": "Everforge Wayfarer Outfit Progression.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Wayfarer Outfit Progression.png",
+      "sha256": "d530358f48938931a5c06858ae1eac8cac65f4fcca2437edd9338d4e5d9b7a5b",
+      "bytes": 3230491,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Everforge Light Armor Progression.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Light Armor Progression.png",
+      "sha256": "0ec55a2779cd72849b849cef427050764e0dfd9dc90496da76ee230aed9e3a22",
+      "bytes": 2767567,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Everforge Wayfarer Armor Set.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Wayfarer Armor Set.png",
+      "sha256": "61320c83dba0729778082a6f94544cf228438e317da79392bdea5940266ccc7b",
+      "bytes": 3305021,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    },
+    {
+      "original_filename": "Everforge Wayfarer Attire Concept Sheet.png",
+      "archive_path": "armor-concepts/earlier-reference/Everforge Wayfarer Attire Concept Sheet.png",
+      "sha256": "4aa88b44241b2560d702f0487be2e8a87d6120c22bed5285e20d4c8dc584cd31",
+      "bytes": 2836040,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "status": "Earlier or superseded concept; archive only"
+    }
+  ]
+}
