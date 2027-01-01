@@ -1,0 +1,1 @@
+PASS three-generation fixture chain, 18 awakening endpoints, event replay; no live effects
