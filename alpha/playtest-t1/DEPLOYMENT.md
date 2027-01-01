@@ -1,0 +1,4 @@
+# Production deployment
+Version 0.5.0-alpha.1, 30010 save schema. Release source commit fe12dd8b8013b668922a85cb43df5afb72f1e2ec.
+Staging dpl_ENogQcepAYn3aCkgGRaywZKX6Kro, production redeploy from staging dpl_CB7Q6goqvs5T6w8tuzJBQJk8hPn2 (READY). All seven source-file hashes exactly match. Both permanent aliases resolve to the same deployment. Short alias actual fresh start verified, long alias asked Vercel login in cloud browser; no protection settings changed. Static game has no server function logs; actual game-origin browser console clean in preview. Physical iPhone/Safari not tested.
+Rollback old deployment dpl_HLVLuNBZTTg9DpvbgG9gMRK2WQyS retains prior save key; export alpha save before any rollback. Future development stays on this branch until full alpha is accepted. Retain stable alpha key and test migration before updating schema.
