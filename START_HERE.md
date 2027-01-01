@@ -41,3 +41,5 @@ User approves implementation and production deployment of agreed changes without
 
 ## 2026-12-31 gameplay-first alpha resumption
 Production remains v0.4.3; both aliases verified again. 168/168 baseline tests rerun. Recovered chat concepts and project source checkpoints archived under design/concepts/2026-12-31/, design/recovery/2026-12-31/ and history/concepts/. See roadmap/PLAYABLE_ALPHA.md for gameplay-first sequencing, history/concepts/2026-12-31-reconciliation.md for source audit, and alpha/world/ for standalone topology and exhaustive tests. No live runtime changes; v0.4.4 candidate and v0.4.5 artwork retained but graphical work deferred. Next: backward-compatible legacy world-state adapter and migration strategy before integrating new floors. Preserve old progress and optional prestige; no live deployment until release gates pass.
+
+A1 follow-up: read-only legacy save preflight implemented and tested (alpha/world/legacy-preflight.cjs), preserves original export exactly; runtime migration policy still pending. Additional weapon-recovery ZIP confirms no verbatim individual descriptions; see history/concepts/2026-12-31-followup.md.

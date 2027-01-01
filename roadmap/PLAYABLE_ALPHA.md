@@ -13,7 +13,7 @@ Status: incremental work, no deployment. Gameplay-first supersedes the earlier o
 | Stage | Scope | State |
 |---|---|---|
 | A0 | Verify exact current source and production; reconcile concepts and classify gaps; rerun baseline tests | Done for available source materials; art binaries and missing original descriptions tracked |
-| A1 | World topology + stable IDs; migration adapter, floor/boss schedule and first-clears, durable portal state | Topology module passes exhaustive checks; runtime adapter next |
+| A1 | World topology + stable IDs; migration adapter, floor/boss schedule and first-clears, durable portal state | Topology and read-only legacy preflight pass tests; migration policy and runtime adapter next |
 | A2 | Tier I world content implementation and a complete bounded playable Realm I slice: combat encounter tables, progression tests, farm/travel, save/load/offline | Pending; balance and bestiary mapping |
 | A3 | Equipment foundation: six families, original identity triangle/hybrid disciplines, actual rarity/branch rules; tier acquisition/fragment restoration; distinct equipment trees | Pending; reconcile Tier I atlas and proposed Tier II–IV trees |
 | A4 | Natural growth, spectrumization, inheritance/reserve, legacy ability slots, refinement/mastery interaction; adjustable allocation and safe donor automation | Pending; exact math and compatibility audit first |
@@ -30,3 +30,5 @@ Implement the world-state migration adapter on a candidate branch and tests for 
 
 ## Stop conditions
 No mass rename or missing-description reconstruction in this import. No automatic item or floor loss, hidden stat rebalancing, altered relic costs, new mandatory currency, guessed drop matrix, or production deployment. No release until verified source, save migration, gameplay tests, mobile review, current and fallback source/archive and changelog are complete.
+
+Follow-up: read-only legacy preflight finished; no destination mapping selected and no real save touched. The additional weapon recovery archive contains no verbatim designs. See history/concepts/2026-12-31-followup.md.
