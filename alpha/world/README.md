@@ -1,15 +1,29 @@
-# Alpha A1 — world topology foundation
+# Alpha A1 — world topology, progression and migration foundation
 
-A playable-alpha development component, NOT a release and NOT connected to the live game.
-Run `node alpha/world/test_world.cjs` from the repository root.
+A playable-alpha development component, **not a release and not connected to the live game**.
 
-The approved direction recorded in the recovered design is four realms, five biomes per realm, 200 floors per biome, two 100-floor regions and exactly one encounter classification per floor (highest milestone wins). This module supplies stable coordinate IDs and bounds, not combat stats or reward schedules. Region names remain preliminary. A realm guardian is also the biome endpoint; it does not create a second encounter. Regular means no milestone boss, not one enemy per floor.
+Four realms, five biomes per realm, 200 floors per biome, two 100-floor regions and exactly one encounter classification per floor (highest milestone wins). Stable IDs, bounds and preliminary region names; no combat stats or reward schedules. A realm guardian is also the biome endpoint. Regular means no milestone boss, not one enemy per floor.
+
+## Implemented in this candidate
+- `world.cjs` / `registry.json`: topology and independent legacy coordinate lookup.
+- `progression.cjs`: per-biome contiguous progress, actual first-clear events, portal access, farm/push and explicit playable content boundary.
+- `legacy-core.cjs` / `legacy-preflight.cjs`: lossless schema-specific legacy inspection.
+- `migration-core.cjs` / `migration.cjs`: lossless isolated envelope, revision checks, idempotent storage adapter, original rollback export.
+- `browser-bridge.cjs` / generated `world-browser.js`: shared rules with browser Web Crypto and exclusive Web Locks; no UI or gameplay integration.
+- [Policy](MIGRATION_POLICY.md), [save schema](SAVE_SCHEMA.md), [balance note](BALANCE.md), [tests](TESTS.md) and [changelog](CHANGELOG.md).
+
+The 200-floor original expedition and full account snapshot are preserved; independent new biome entry access is grandfathered based on legacy lifetime, never by multiplying floors or fabricating kills/rewards. Candidate initializes on the legacy route. No mandatory reset, no new reward, no existing save key overwritten. The provisional alpha key is used only by the isolated tested adapter.
+
+## Run tests
+```sh
+node alpha/world/test_world.cjs
+node alpha/world/test_legacy_preflight.cjs
+node alpha/world/test_progression.cjs
+node alpha/world/test_migration.cjs
+node alpha/world/build-browser.cjs --check
+node alpha/world/test_bundle.cjs
+```
+Actual browser harness: `node alpha/world/test_browser.cjs` with Playwright and Chromium installed. Blocked in current environment before launch. See TESTS.md and A1_TEST_RESULTS.txt.
 
 ## Next integration gate
-The current production runtime maps floors 1–200 across ten biomes with 20 floors each, and its optional prestige restarts the run at an advanced floor. A direct change from 200 to 4000 would silently move existing players and break runtime arrays and numeric economy curves. Example: old floor 200 is Shattered Expanse; proposed floor 200 is Verdant Hollow. The legacy lookup is therefore separate and no migration is performed here.
-
-Implement a backward-compatible world-state adapter in an isolated alpha candidate: preserve full old save and legacy locations/gear/telemetry; design a deterministic, reversible mapping with the user before enabling traversal. Keep prior legacy cleared achievements and optional prestige behavior independent of permanent realm unlocks; no automatic realm reset. Ensure migration idempotence, failure atomicity, original save export, and rollback instructions. Combat enemy/reward/encounter data, portal unlock and boss first-clear policy then need dedicated data and validation; never generate unapproved power curves. See roadmap/PLAYABLE_ALPHA.md.
-
-No code in releases/ is modified. No new save keys, rewards, enemy implementations or runtime features are shipped.
-
-The next adapter substep is started: `legacy-preflight.cjs` safely inspects a current legacy JSON export without modifying it or assigning an alpha destination. `node alpha/world/test_legacy_preflight.cjs` exercises synthetic migration edge cases. A final migration policy, runtime integration, and full compatibility validation remain required.
+Build the bounded playable Realm I slice, beginning with Verdant Hollow. Connect actual encounter tables, power/reward formulas, combat completion, portals, mobile controls, account transactions and old/new route-specific offline lifecycle. The isolated account snapshot is deliberately read-only; no live migration until one canonical player account and atomic gameplay reward persistence are implemented. Review grandfathered navigation and legacy guardian-reward equivalence, test the real browser and iPhone/Safari, and retain verified rollback source. No releases/ changes or deployments in A1.
