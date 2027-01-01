@@ -1,0 +1,6 @@
+{"family":"Sword","trial":false,"minutes":60,"cleared":13,"floor":14,"kills":707,"grade":1,"level":7,"attack":60,"identity":"Beast","gold":5840,"cores":1,"defeats":11,"blocked":false}
+{"family":"Hammer","trial":false,"minutes":60,"cleared":13,"floor":14,"kills":543,"grade":1,"level":6,"attack":60,"identity":"Smash","gold":4144,"cores":1,"defeats":11,"blocked":false}
+{"family":"Bracelet","trial":false,"minutes":60,"cleared":13,"floor":14,"kills":622,"grade":1,"level":6,"attack":60,"identity":"Exorcism","gold":4509,"cores":1,"defeats":12,"blocked":false}
+{"family":"Lance","trial":true,"minutes":60,"cleared":13,"floor":14,"kills":615,"grade":1,"level":6,"attack":60,"identity":"Balanced Smash/Beast","gold":4681,"cores":1,"defeats":12,"blocked":false}
+{"family":"Scythe","trial":true,"minutes":60,"cleared":14,"floor":15,"kills":601,"grade":1,"level":6,"attack":60,"identity":"Balanced Smash/Exorcism","gold":4705,"cores":1,"defeats":12,"blocked":false}
+{"family":"Bow","trial":true,"minutes":60,"cleared":14,"floor":15,"kills":651,"grade":1,"level":7,"attack":60,"identity":"Balanced Beast/Exorcism","gold":5571,"cores":1,"defeats":11,"blocked":false}

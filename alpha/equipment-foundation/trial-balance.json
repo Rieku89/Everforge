@@ -1,0 +1,15 @@
+{
+  "status": "temporary-playtest-only-user-authorized-2027-01-01",
+  "purpose": "quick comparative balance checks; no finalized weapon names, gear acquisition, final stat profiles, or lore",
+  "families": {
+    "Lance": {"baseAttack": 16, "attackIntervalSeconds": 1.6},
+    "Scythe": {"baseAttack": 17, "attackIntervalSeconds": 1.7},
+    "Bow": {"baseAttack": 13, "attackIntervalSeconds": 1.3}
+  },
+  "weights": {"firstLean": [0.65, 0.35], "balanced": [0.5, 0.5], "secondLean": [0.35, 0.65]},
+  "baseMatchup": "weighted existing family matchup (Smash=Hammer, Beast=Sword, Exorcism=Bracelet); never stack two full family bonuses",
+  "identityContribution": "grade*0.1 * discipline weight; no third-discipline identity bonus",
+  "requirements": "split existing 12/60/100 specialization thresholds across both variant affinities (round first share, second gets remainder); retain existing costs, level/trait/lifetime/Attack requirements",
+  "acquisition": "temporary explicit test starter or 100g existing test shop; not guardian or final acquisition matrix",
+  "rarityLimit": 4
+}

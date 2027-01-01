@@ -1,0 +1,36 @@
+'use strict';
+// Reproducibly normalize verified original atlas and recovered name-only registry.
+// No missing descriptions, prices, combat stats, acquisition floors or approvals inferred.
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=__dirname,repo=path.resolve(root,'../..');
+const atlasPath='design/v0.4.4a/weapon_catalog.json',proposalPath='design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md',decisionPath='design/concepts/2026-12-31/DECISIONS.md';
+function source(p){const bytes=fs.readFileSync(path.join(repo,p));return {path:p,gitBlob:crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex'),text:bytes.toString('utf8')}}
+const a=source(atlasPath),b=source(proposalPath),d=source(decisionPath),atlas=JSON.parse(a.text);
+const grades=atlas.grades,disciplines=['Smash','Beast','Exorcism'];
+const families=Object.fromEntries(Object.entries(atlas.families).map(([name,val])=>[name,{name,kind:'original',disciplines,variants:disciplines.map(k=>({id:k.toLowerCase(),label:k,disciplines:[k],focus:k})),combatStatus:'implemented',baseline:{baseAttack:val.base_attack,attackIntervalSeconds:val.attack_interval_s,role:val.role}}]));
+for(const [name,pair] of [['Lance',['Smash','Beast']],['Scythe',['Smash','Exorcism']],['Bow',['Beast','Exorcism']]]){
+ const [x,y]=pair;assert(d.text.includes(name+': '+x+'/'+y));
+ families[name]={name,kind:'hybrid',disciplines:pair,variants:[{id:x.toLowerCase()+'-lean',label:x+' dominant',disciplines:pair,focus:x},{id:'balanced',label:'Balanced '+x+'/'+y,disciplines:pair,focus:null},{id:y.toLowerCase()+'-lean',label:y+' dominant',disciplines:pair,focus:y}],combatStatus:'design-only-unverified-numbers',baseline:null,weights:null};
+}
+const nodes=atlas.nodes.map(x=>({...x,generation:1,registryStatus:x.grade<=atlas.implemented_max_grade?'implemented-grade-proposed-display':'future-grade-design-only',displayNameStatus:x.grade<=1?'verified-runtime-name':'proposed-not-runtime-name',descriptionStatus:'atlas-design-not-original-chat-description',source:atlasPath}));assert.equal(nodes.length,75);assert.equal(nodes.filter(x=>x.grade<=4).length,39);
+const byTier={2:[],3:[],4:[]},roots=[],counts={},lines=b.text.split(/\r?\n/);let current=null,branch=null;
+const key=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+for(const line of lines){
+ let h=line.match(/^## Tier (II|III|IV) — (.+) \((Sword|Hammer|Bracelet|Lance|Scythe|Bow)\)$/);
+ if(h){const generation={II:2,III:3,IV:4}[h[1]],family=h[3],bucket=generation+'-'+family,idx=(counts[bucket]||0)+1;counts[bucket]=idx;const id='weapon.t0'+generation+'.'+family.toLowerCase()+'.root'+String(idx).padStart(2,'0');current={id,generation,family,name:h[2],region:null,rootDescription:null,descriptionStatus:null,source:proposalPath,status:'recovered-summary-proposal',branches:[]};roots.push(current);byTier[generation].push(current);branch=null;continue}
+ if(line.startsWith('## ')){current=null;branch=null;continue}
+ if(!current)continue;
+ h=line.match(/^Region: (.+?)\. Root description: (.+)$/);if(h){current.region=h[1];current.rootDescription=h[2]==='Original individual text not recovered.'?null:h[2];current.descriptionStatus=current.rootDescription?'recovered-summary-not-verbatim':'missing-original';continue}
+ h=line.match(/^### (.+)$/);if(h){const v=families[current.family].variants.find(x=>x.label===h[1]);assert(v,'Unexpected branch '+h[1]+' of '+current.name);branch={variantId:v.id,label:h[1],forms:[]};current.branches.push(branch);continue}
+ h=line.match(/^\| (\d+) \| (.+?) \| Missing \|$/);if(h){assert(branch);const grade=Number(h[1]);branch.forms.push({id:current.id+'.'+branch.variantId+'.g0'+grade,parentId:grade===1?current.id+'.base.g00':current.id+'.'+branch.variantId+'.g0'+(grade-1),grade,rarity:grades[grade],name:h[2],originalDescription:null,descriptionStatus:'missing-original',status:'recovered-name-only'});}
+}
+assert.equal(roots.length,27);let forms=0;for(const r of roots){assert(r.region&&r.descriptionStatus&&r.branches.length===3);r.common={id:r.id+'.base.g00',parentId:null,grade:0,rarity:grades[0],name:r.name};for(const br of r.branches){assert.deepEqual(br.forms.map(f=>f.grade),[1,2,3,4,5,6,7,8]);forms+=br.forms.length}}
+assert.equal(forms,648);
+const all=[...nodes.map(n=>({id:n.id,name:n.display_name_proposed,source:'tier-1-atlas'})),...roots.flatMap(r=>[{id:r.common.id,name:r.name,source:'recovered-proposal'},...r.branches.flatMap(br=>br.forms.map(f=>({id:f.id,name:f.name,source:'recovered-proposal'})))])];assert.equal(new Set(all.map(n=>n.id)).size,750);
+const lookup=new Map;for(const n of all){const k=key(n.name);if(!lookup.has(k))lookup.set(k,[]);lookup.get(k).push(n)}
+const collisions=[...lookup.entries()].filter(([,v])=>v.length>1).map(([normalized,entries])=>({normalized,entries})).sort((a,b)=>a.normalized.localeCompare(b.normalized));
+const manifest={schema:1,generationTerminology:'Tier in UI, generation in technical metadata',experienceTerminology:'Weapon EXP in UI; underlying ABS keys retained',sources:[a,b,d].map(({path,gitBlob})=>({path,gitBlob})),grades,implementedMaxGrade:4,implementedGeneration:1,families,counts:{tier1AtlasNodes:nodes.length,tier1RuntimeGradeNodes:39,tier1FutureGradeNodes:36,higherTierCommonRoots:roots.length,higherTierNamedEvolutions:forms,higherTierNamedForms:roots.length+forms,missingOriginalHigherTierEvolutions:forms,allNamedNodes:all.length,normalizedNameCollisionGroups:collisions.length},files:{tier1:'tier-1.json',tiers:['tier-2.json','tier-3.json','tier-4.json'],collisions:'name-collisions.json'},constraints:{higherTiers:'design-only; guardian acquisition, fragment/restore, inheritance and numerical progression deferred',higherGradeStats:'unverified for grades 5–8',hybridTier1Roots:'not recovered; do not invent',hybridCombat:'numeric coefficients, base attack, interval, requirements and traits not verified; no defaults'}};
+const compact={schema:1,grades,implementedMaxGrade:4,families,nodes:nodes.map(x=>({id:x.id,parentId:x.parent_id,family:x.family,identity:x.identity,grade:x.grade,rarity:x.rarity,proposedName:x.display_name_proposed,legacyRuntimeName:x.legacy_runtime_name,status:x.registryStatus}))};
+const output={'catalog-manifest.json':manifest,'tier-1.json':{generation:1,source:atlasPath,status:'atlas-design-only; grades 0–4 already implemented by runtime; no inherited display rename',nodes},'tier-2.json':{generation:2,source:proposalPath,roots:byTier[2]},'tier-3.json':{generation:3,source:proposalPath,roots:byTier[3]},'tier-4.json':{generation:4,source:proposalPath,roots:byTier[4]},'name-collisions.json':{status:'review-only; no renames',groups:collisions},'runtime-registry.json':compact};
+for(const [f,v] of Object.entries(output)){const data=JSON.stringify(v,null,2)+'\n',target=path.join(root,f);if(process.argv.includes('--check'))assert.equal(fs.readFileSync(target,'utf8'),data,'Stale '+f);else fs.writeFileSync(target,data)}
+console.log('PASS registry: 75 Tier I atlas nodes, 39 current grade nodes, 27 recovered higher-tier roots, 648 named evolutions, '+collisions.length+' name collision groups; no missing descriptions invented');

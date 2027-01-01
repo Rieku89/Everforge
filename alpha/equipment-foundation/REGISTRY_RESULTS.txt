@@ -1,0 +1,1 @@
+PASS registry: 75 Tier I atlas nodes, 39 current grade nodes, 27 recovered higher-tier roots, 648 named evolutions, 3 name collision groups; no missing descriptions invented
