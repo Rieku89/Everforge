@@ -1,0 +1,21 @@
+{
+  "status": "provisional-pilot-not-release",
+  "cap": 800,
+  "segments": [
+    {
+      "first": 1,
+      "last": 400,
+      "path": "../world-integration/floors.json"
+    },
+    {
+      "first": 401,
+      "last": 600,
+      "path": "ashen-floors.json"
+    },
+    {
+      "first": 601,
+      "last": 800,
+      "path": "frostveil-floors.json"
+    }
+  ]
+}

@@ -1,0 +1,2698 @@
+{
+  "status": "design draft; not runtime data",
+  "source": "https://github.com/Rieku89/Everforge/blob/main/design/v0.4.5/bestiary/bestiary.json",
+  "biomes": [
+    "Verdant Hollow",
+    "Ironroot Mines",
+    "Ashen Barrens",
+    "Frostveil Ruins",
+    "Hollow Citadel",
+    "Glasswaste",
+    "Stormvault",
+    "Umbral Fens",
+    "Astral Foundry",
+    "Shattered Expanse"
+  ],
+  "entries": [
+    {
+      "id": "enemy.slime",
+      "name": "Slime",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 1,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "first-board-concept",
+      "visualDraft": "Translucent green slime with leaves",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.rat",
+      "name": "Rat",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 2,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept",
+      "visualDraft": "Coarse fur and dirty claws",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.spider",
+      "name": "Spider",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 4,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "first-board-concept",
+      "visualDraft": "Bark pattern and amber markings",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.mossback-scarab",
+      "name": "Mossback Scarab",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 5,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": null,
+      "magic": null,
+      "material": null,
+      "status": "experimental-proposal",
+      "visualDraft": "Armored mineral shell beetle",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.wolf",
+      "name": "Wolf",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 6,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept",
+      "visualDraft": "Lean gray wolf with green markings",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.lantern-wisp",
+      "name": "Lantern Wisp",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 7,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": null,
+      "magic": null,
+      "material": null,
+      "status": "experimental-proposal",
+      "visualDraft": "Luminous seed spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.goblin",
+      "name": "Goblin",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 8,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept",
+      "visualDraft": "Root and bone tools",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-010",
+      "name": "Thornback Behemoth",
+      "kind": "mini-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 10,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept",
+      "visualDraft": "Massive woodland beast with stone and thorn roots",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.crawler",
+      "name": "Crawler",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 11,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Stone",
+      "status": "first-board-concept",
+      "visualDraft": "Low body with mineral plates and bark",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.spirit",
+      "name": "Spirit",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 12,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "first-board-concept",
+      "visualDraft": "Translucent form and suspended leaves",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.treant",
+      "name": "Treant",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 16,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ember",
+      "status": "first-board-concept",
+      "visualDraft": "Thick bark and glowing heartwood",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.hollow-stag",
+      "name": "Hollow Stag",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 18,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": null,
+      "magic": null,
+      "material": null,
+      "status": "experimental-proposal",
+      "visualDraft": "Ancestral spectral deer",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-020",
+      "name": "Heartwood Guardian",
+      "kind": "major-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 20,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "first-board-concept",
+      "visualDraft": "Roots, stone monuments and spiritual energy",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.cave-bat",
+      "name": "Cave Bat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Cave bat",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.mine-rat",
+      "name": "Mine Rat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending",
+      "visualDraft": "Mine-adapted rat",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.stone-crab",
+      "name": "Stone Crab",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 23,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "experimental-proposal",
+      "visualDraft": "Granite shell in flooded tunnels",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.copper-centipede",
+      "name": "Copper Centipede",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 24,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Copper chitin burrower",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.iron-golem",
+      "name": "Iron Golem",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 26,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending",
+      "visualDraft": "Iron construct",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.hollow-miner",
+      "name": "Hollow Miner",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 27,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Possessed mining armor",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.lantern-revenant",
+      "name": "Lantern Revenant",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 29,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Lantern-bound spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-030",
+      "name": "Ironroot Sentinel",
+      "kind": "mini-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 30,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending",
+      "visualDraft": "Mining guardian",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.crystal-wisp",
+      "name": "Crystal Wisp",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 31,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Crystal spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.spectral-salamander",
+      "name": "Spectral Salamander",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 34,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Translucent quartz amphibian",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-040",
+      "name": "Crystal Colossus",
+      "kind": "major-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 40,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Massive crystal construct",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.ash-hound",
+      "name": "Ash Hound",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending",
+      "visualDraft": "Volcanic hound",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.cinder-golem",
+      "name": "Cinder Golem",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending",
+      "visualDraft": "Cinder construct",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.ember-shade",
+      "name": "Ember Shade",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "concept-pending",
+      "visualDraft": "Ember spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.obsidian-scorpion",
+      "name": "Obsidian Scorpion",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 43,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Volcanic glass exoskeleton",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.ashwing-vulture",
+      "name": "Ashwing Vulture",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 44,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Ash-covered scavenger",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.cinder-vessel",
+      "name": "Cinder Vessel",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 46,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Possessed funerary urn",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.sulfur-basilisk",
+      "name": "Sulfur Basilisk",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 48,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Pale thermal-pool reptile",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-050",
+      "name": "Ashen Ravager",
+      "kind": "mini-boss",
+      "biome": "Ashen Barrens",
+      "firstFloor": 50,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending",
+      "visualDraft": "Volcanic predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.ashborn-phoenix",
+      "name": "Ashborn Phoenix",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 52,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "experimental-proposal",
+      "visualDraft": "Spiritual bird disintegrating and reforming",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.furnace-walker",
+      "name": "Furnace Walker",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 54,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Abandoned forge automaton",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.pale-cinder",
+      "name": "Pale Cinder",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "firstFloor": 57,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Cold ash spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-060",
+      "name": "Cinder Tyrant",
+      "kind": "major-boss",
+      "biome": "Ashen Barrens",
+      "firstFloor": 60,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "concept-pending",
+      "visualDraft": "Possessed volcanic guardian",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.frost-wolf",
+      "name": "Frost Wolf",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "concept-pending",
+      "visualDraft": "Frozen woodland predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.glacier-sentinel",
+      "name": "Glacier Sentinel",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending",
+      "visualDraft": "Ice guardian",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.rime-wraith",
+      "name": "Rime Wraith",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Frozen spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.glacier-rhinoceros",
+      "name": "Glacier Rhinoceros",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 63,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Prehistoric rhino with mineral ice armor",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.snowveil-owl",
+      "name": "Snowveil Owl",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 64,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Nocturnal snow predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.entombed-knight",
+      "name": "Entombed Knight",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 66,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Spirit in frozen ceremonial statue",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.pale-sabertooth",
+      "name": "Pale Sabertooth",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 68,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Awakened prehistoric predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-070",
+      "name": "Glacier Sentinel Prime",
+      "kind": "mini-boss",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 70,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending",
+      "visualDraft": "Massive ice guardian",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.aurora-fox",
+      "name": "Aurora Fox",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 72,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Translucent fur and aurora tails",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.chronolith-construct",
+      "name": "Chronolith Construct",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 74,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Bronze clockwork automaton",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.the-forgotten",
+      "name": "The Forgotten",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 77,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Faceless spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-080",
+      "name": "Frostveil Sovereign",
+      "kind": "major-boss",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 80,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Frost",
+      "status": "concept-pending",
+      "visualDraft": "Frozen sovereign spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.citadel-stalker",
+      "name": "Citadel Stalker",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "concept-pending",
+      "visualDraft": "Nocturnal royal hunting predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.obsidian-knight",
+      "name": "Obsidian Knight",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending",
+      "visualDraft": "Animated black ceremonial armor",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.void-herald",
+      "name": "Void Herald",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Apparition of royal messenger",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.gargoyle",
+      "name": "Gargoyle",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 83,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "experimental-proposal",
+      "visualDraft": "Living winged stone-skinned creature",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.bloodhound",
+      "name": "Bloodhound",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 84,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Royal hunting animal",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.soulbound-marionette",
+      "name": "Soulbound Marionette",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 86,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Articulated body with imprisoned servant",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.omen-raven",
+      "name": "Omen Raven",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 88,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Partially immaterial messenger bird",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-090",
+      "name": "Obsidian Warden",
+      "kind": "mini-boss",
+      "biome": "Hollow Citadel",
+      "firstFloor": 90,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending",
+      "visualDraft": "Gatekeeper with enormous shield",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.iron-executioner",
+      "name": "Iron Executioner",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 92,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Mechanical executioner",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.royal-chimera",
+      "name": "Royal Chimera",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 94,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Alchemical predator with mineral tissue",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.veiled-aristocrat",
+      "name": "Veiled Aristocrat",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 96,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Immortal faceless court spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.sepulchral-vessel",
+      "name": "Sepulchral Vessel",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "firstFloor": 98,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Ceremonial container of spirits",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-100",
+      "name": "Hollow Monarch",
+      "kind": "major-boss",
+      "biome": "Hollow Citadel",
+      "firstFloor": 100,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Spiritual monarch in royal armor",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.glass-jackal",
+      "name": "Glass Jackal",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending",
+      "visualDraft": "Desert predator with translucent scales",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.mirage-specter",
+      "name": "Mirage Specter",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Distorted traveler reflection",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.prism-colossus",
+      "name": "Prism Colossus",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Geometric crystalline construct",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.prismback-tortoise",
+      "name": "Prismback Tortoise",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 103,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Dense crystalline shell",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.silica-serpent",
+      "name": "Silica Serpent",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 104,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Reflective burrowing snake",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.mirrorbound",
+      "name": "Mirrorbound",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 106,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Spirit in ceremonial mirror",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.mirage-antelope",
+      "name": "Mirage Antelope",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 108,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Overlapping translucent reflections",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-110",
+      "name": "Prism Maw",
+      "kind": "mini-boss",
+      "biome": "Glasswaste",
+      "firstFloor": 110,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Subterranean armored glass predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.silicate-automaton",
+      "name": "Silicate Automaton",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 112,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Glass panels and metallic skeleton",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.shard-mantis",
+      "name": "Shard Mantis",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 114,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Stone",
+      "status": "experimental-proposal",
+      "visualDraft": "Mineral-reinforced glass limbs",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.false-reflection",
+      "name": "False Reflection",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 116,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Independent reflection",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.opalwing",
+      "name": "Opalwing",
+      "kind": "normal",
+      "biome": "Glasswaste",
+      "firstFloor": 118,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning",
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Spiritual moth with crystalline wings",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-120",
+      "name": "Mirror Sovereign",
+      "kind": "major-boss",
+      "biome": "Glasswaste",
+      "firstFloor": 120,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Royal imitation made of reflections",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.storm-oracle",
+      "name": "Storm Oracle",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Weather scholar spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.tempest-drake",
+      "name": "Tempest Drake",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Wind",
+      "status": "concept-pending",
+      "visualDraft": "Lightweight aerial dragon",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.thunder-construct",
+      "name": "Thunder Construct",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending",
+      "visualDraft": "Electrical maintenance automaton",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.ironfin-sky-ray",
+      "name": "Ironfin Sky Ray",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 123,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Mineral-reinforced airborne ray",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.cloudpiercer",
+      "name": "Cloudpiercer",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 124,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Slender diving bird",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.possessed-gyroscope",
+      "name": "Possessed Gyroscope",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 126,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Spirit in atmospheric instrument",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.nimbus-jelly",
+      "name": "Nimbus Jelly",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 128,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Floating spiritual jellyfish",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-130",
+      "name": "Thunder Crown",
+      "kind": "mini-boss",
+      "biome": "Stormvault",
+      "firstFloor": 130,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending",
+      "visualDraft": "Suspended armored electrical rings",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.turbine-walker",
+      "name": "Turbine Walker",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 132,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Wind-powered bronze machinery",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.voltcarapace-beetle",
+      "name": "Voltcarapace Beetle",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 134,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Conductive armored insect",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.gale-revenant",
+      "name": "Gale Revenant",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 136,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Living atmospheric vortex",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.astral-windsnake",
+      "name": "Astral Windsnake",
+      "kind": "normal",
+      "biome": "Stormvault",
+      "firstFloor": 138,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Chill"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Frost",
+      "status": "experimental-proposal",
+      "visualDraft": "Serpent dissolving into spiritual energy",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-140",
+      "name": "Eye of the Tempest",
+      "kind": "major-boss",
+      "biome": "Stormvault",
+      "firstFloor": 140,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "concept-pending",
+      "visualDraft": "Spiritual storm leviathan",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.bog-behemoth",
+      "name": "Bog Behemoth",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending",
+      "visualDraft": "Hardened sediment and roots",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.dusk-revenant",
+      "name": "Dusk Revenant",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Wandering wetland spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.mire-chimera",
+      "name": "Mire Chimera",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "concept-pending",
+      "visualDraft": "Amphibious chimera",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.graveback-snail",
+      "name": "Graveback Snail",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 143,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Mineral and skeletal shell",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.sporetoad",
+      "name": "Sporetoad",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 144,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Frost",
+      "status": "experimental-proposal",
+      "visualDraft": "Symbiotic fungal amphibian",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.ossuary-crawler",
+      "name": "Ossuary Crawler",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 146,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Flame"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Stone",
+      "status": "experimental-proposal",
+      "visualDraft": "Animated skeletal structure",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.mourning-hart",
+      "name": "Mourning Hart",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 148,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Deer with ancestral spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-150",
+      "name": "Mireheart",
+      "kind": "mini-boss",
+      "biome": "Umbral Fens",
+      "firstFloor": 150,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending",
+      "visualDraft": "Living island amphibian",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.umbral-leech",
+      "name": "Umbral Leech",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 151,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Magical-energy parasite",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.mycelial-bastion",
+      "name": "Mycelial Bastion",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 153,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Mobile armored fungal colony",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.bonehide-crocodile",
+      "name": "Bonehide Crocodile",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 155,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Overlapping skeletal plates",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.spore-apparition",
+      "name": "Spore Apparition",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 157,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame",
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Conscious cloud of spores",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.soulthread-centipede",
+      "name": "Soulthread Centipede",
+      "kind": "normal",
+      "biome": "Umbral Fens",
+      "firstFloor": 158,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Partially immaterial arthropod",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-160",
+      "name": "Dusk Regent",
+      "kind": "major-boss",
+      "biome": "Umbral Fens",
+      "firstFloor": 160,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Collective wetland consciousness",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.astral-hound",
+      "name": "Astral Hound",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ember",
+      "status": "concept-pending",
+      "visualDraft": "Stellar tissue predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.nebula-seraph",
+      "name": "Nebula Seraph",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "concept-pending",
+      "visualDraft": "Winged celestial spirit",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.starforged-juggernaut",
+      "name": "Starforged Juggernaut",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending",
+      "visualDraft": "Dense celestial alloy construct",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.meteorhide",
+      "name": "Meteorhide",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 163,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Celestial alloy armadillo",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.constellation-lynx",
+      "name": "Constellation Lynx",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 164,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Constellation markings",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.soulforge-anvil",
+      "name": "Soulforge Anvil",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 166,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame",
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Conscious forging apparatus",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.nebula-calf",
+      "name": "Nebula Calf",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 168,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Translucent spiritual whale",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-170",
+      "name": "Starforged Tyrant",
+      "kind": "mini-boss",
+      "biome": "Astral Foundry",
+      "firstFloor": 170,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending",
+      "visualDraft": "Industrial titan with forging chamber",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.orbital-weaver",
+      "name": "Orbital Weaver",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 171,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning",
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Multi-legged manufacturing machine",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.astral-nautilus",
+      "name": "Astral Nautilus",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 173,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Geometric spiral shell",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.starseed-eidolon",
+      "name": "Starseed Eidolon",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 175,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Incomplete spiritual consciousness",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.celestial-lotus",
+      "name": "Celestial Lotus",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 177,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Metal petals and spiritual core",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.astral-lacewing",
+      "name": "Astral Lacewing",
+      "kind": "normal",
+      "biome": "Astral Foundry",
+      "firstFloor": 178,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Celestial map wings",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-180",
+      "name": "Celestial Warden",
+      "kind": "major-boss",
+      "biome": "Astral Foundry",
+      "firstFloor": 180,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending",
+      "visualDraft": "Living astronomical monument",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.null-titan",
+      "name": "Null Titan",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending",
+      "visualDraft": "Dense fragments around empty core",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.rift-ravager",
+      "name": "Rift Ravager",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending",
+      "visualDraft": "Distorted predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "enemy.void-cantor",
+      "name": "Void Cantor",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Spiritual resonance entity",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.riftcarapace",
+      "name": "Riftcarapace",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 183,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Compressed matter crustacean",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.eyeless-wanderer",
+      "name": "Eyeless Wanderer",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 184,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "experimental-proposal",
+      "visualDraft": "Eyeless spatial predator",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.paradox-engine",
+      "name": "Paradox Engine",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 186,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill",
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Possessed impossible geometry",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.veilfin",
+      "name": "Veilfin",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 188,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Partially immaterial ray",
+      "encounterDraft": null
+    },
+    {
+      "id": "boss.floor-190",
+      "name": "Rift Leviathan",
+      "kind": "mini-boss",
+      "biome": "Shattered Expanse",
+      "firstFloor": 190,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Fang",
+      "status": "concept-pending",
+      "visualDraft": "Fragmented armored leviathan",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.entropy-monolith",
+      "name": "Entropy Monolith",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 191,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill",
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "experimental-proposal",
+      "visualDraft": "Reconstructing mineral fragments",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.fracture-wyrm",
+      "name": "Fracture Wyrm",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 193,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "experimental-proposal",
+      "visualDraft": "Disconnected mineral vertebrae",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.the-unremembered",
+      "name": "The Unremembered",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 195,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "experimental-proposal",
+      "visualDraft": "Spirit with erased identity",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.hollow-geometry",
+      "name": "Hollow Geometry",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 196,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ore",
+      "status": "experimental-proposal",
+      "visualDraft": "Animated architectural fragments",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.eclipse-moth",
+      "name": "Eclipse Moth",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 198,
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame",
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Wind",
+      "status": "experimental-proposal",
+      "visualDraft": "Wings with eclipse distortions",
+      "encounterDraft": null
+    },
+    {
+      "id": "draft.enemy.the-amalgamation",
+      "name": "The Amalgamation",
+      "kind": "normal",
+      "biome": "Shattered Expanse",
+      "firstFloor": 199,
+      "classes": [
+        "Beast",
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [],
+      "resist": [],
+      "magic": true,
+      "material": "Quartz",
+      "status": "experimental-proposal",
+      "visualDraft": "Living tissue mineral armor and immaterial appendages",
+      "encounterDraft": "rare normal"
+    },
+    {
+      "id": "boss.floor-200",
+      "name": "The Fractured Crown",
+      "kind": "major-boss",
+      "biome": "Shattered Expanse",
+      "firstFloor": 200,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Dust",
+      "status": "concept-pending",
+      "visualDraft": "Spiritual artifact fragments",
+      "encounterDraft": null
+    }
+  ]
+}

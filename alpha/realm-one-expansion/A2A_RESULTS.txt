@@ -1,0 +1,15 @@
+PASS reproducible pilot HTML and floor registry
+PASS 200 complete encounter tables, 11 normal source species, 20 distinct milestone IDs, valid profiles
+PASS fresh pilot boot and source-save isolation; distinct root schema refuses legacy imports
+  Sword: 10 min, floor 1, frontier 3, kills 94
+  Hammer: 10 min, floor 2, frontier 4, kills 83
+  Bracelet: 10 min, floor 1, frontier 3, kills 88
+PASS real initial combat with Sword, Hammer, Bracelet; actual gold, materials, XP and telemetry
+PASS real boss encounters at 10, 50, 100, 150, 200; persisted clear+core+gold exactly once
+PASS farm/travel back to actual cleared floor; push resumes correct frontier, cannot skip
+PASS failed boss checkpoint restores world/account; no core or clear persisted; old keys untouched
+PASS offline batch persists once, no replay, reload exact world state and account, import pilot only
+PASS offline storage failure rolls back entire batch and refuses automatic overwrite
+PASS malformed pilot storage fails closed, no overwrites
+PASS real starter development actions still function: synthesis and evolution
+TOTAL 10 pilot suites passed

@@ -1,0 +1,9 @@
+# A2c/d verification — 2026-12-31
+
+Pinned baseline and 60 unchanged dependency files match prior repository Git blobs. Reproducible HTML and segmented floors check passes (BUILD_RESULTS.txt). 168/168 original regressions; unchanged A1 topology/preflight, progression, migration and mocked bundle suites; unchanged A2a 10 pilot suites and A2b 12 integration suites and 4 mocked boot checks pass. See raw result files.
+
+13 new expansion suites (TEST_RESULTS.txt) exercise all 800 data rows, precise parity for first 400, unique milestone IDs, initial/portal gating, previous cap migration and legacy rollback digest, genuine combat and milestone crossing at 400/410/450/500/550/600/610/650/700/750/800, regular enemy loot and kill counts, grandfathered entry without fabricated clear, cross-biome both-route travel, numeric farm validation, offline 600 boundary and terminal cap with failed persistence/replay guards, original optional prestige, previous/current save compatibility and corrupt data rejection. Four mocked browser boot checks pass. These are Node VM with mocked DOM/storage/time, not actual browser.
+
+Stress driver uses synthetic high-power equipment: all 800 floors, exactly 80 cores, 741845 actual combat ticks, zero defeats, stops at 800 in farm. Fresh scripted samples using standard development actions reach 201–205 in ~24 active hours. See STRESS_SIM_RESULTS.txt and EXTENDED_SIM_RESULTS.txt. No natural completion or balance pass.
+
+Real Chromium test updated for mobile viewport 390×844, combat, second-tab exclusion, import, travel to new regions, reload and production key isolation. Attempt fails before page opens: Chromium wrapper executable cannot find /usr/lib/chromium/chromium. No actual browser/Safari or mobile layout, real simultaneous Web Locks, device offline behavior or user's real save verified. No deployment. No production changes.

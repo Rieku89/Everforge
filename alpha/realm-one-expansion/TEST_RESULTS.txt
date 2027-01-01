@@ -1,0 +1,14 @@
+PASS 800 tables, exact previous 400 floor records and formula parity, 39 regular species and 80 unique milestone IDs
+PASS fresh account has only Verdant access; 5 portals shown, no false farming or legacy access
+PASS explicit 400-floor candidate cap import preserves gear, resources, progress and exact old key; Ashen unlocked without extra reward
+PASS previous candidate import with hidden legacy route retains exact digest, inactive position and analytics, shared inventory
+PASS genuine combat at 400, 410, 450, 500, 550, 600, 610, 650, 700, 750, 800; one milestone core and correct auto boundary
+PASS normal combat uses new species and actual count/loot in both regions
+PASS grandfathered Ashen and Frostveil entries do not create old-prefix clears; farm only actual cleared floors
+PASS grandfathered later progress resumes from actual next biome frontier after earlier guardian
+PASS numeric cross-biome farm field rejects noninteger, future or inaccessible positions and preserves typed target
+PASS offline crossing at 600 commits once to new region; replay and failed quota cannot duplicate core/position
+PASS terminal offline at floor 800 holds cleared cap and stale/failed checkpoints preserve prior save
+PASS legacy route still has original names and actual boss/optional prestige, expanded records remain unchanged
+PASS prior Verdant-only pilot and current candidate export/reload remain supported, corrupt storage fails closed
+TOTAL 13 800-floor expansion suites passed
