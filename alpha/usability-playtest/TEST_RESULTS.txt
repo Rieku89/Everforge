@@ -1,0 +1,72 @@
+PASS 54 historic designs, 54 unique signatures, exact aliases; inspect is read-only and locked by design
+PASS actual F20 clear grants existing Copper Ring once; F19 gate blocks, farming F20 does not duplicate
+PASS 100-gold price and insufficient funds; replace only Ring I; invalid indices and reserved slots cannot equip
+PASS all five existing rarities and three identities retain exact bonus and combat EXP against parent
+PASS donor queue protects Ring I equip and preserves fallback; purchases do not equip
+PASS failed purchase and equip do not charge, lose gear, or overwrite last good save
+PASS explicit v30009 import retains armor slot and training state, item data, gold, equipped indices; duplicate slot and fake catalog gear rejected
+TOTAL 7 accessory suites passed
+PASS recovered 13-slot registry, 27 sets / 135 stable piece IDs, five unique slots per set, nine available and exact approved display aliases; no active set bonus
+PASS actual lifetime gate F15/F25/F35, reserved accessory slots locked, no portal or displayed floor shortcut, existing ring and starter slots unchanged
+PASS all nine exact cost/material debits, fresh IDs, repeated purchases, same-slot replacement, independent slots, user-controlled unequip, no purchase while running
+PASS all 128 combined head/hands/feet states at +0/+10: exact bounded defense, Ward, offline minutes, recovery and speed; no extra HP or trait modifiers
+PASS actual tick damage uses bounded physical and magic effects; real reward HP recovery applies once with HP cap
+PASS real EXP, cap overflow discarded, no mastery/SP/refinement/abilities/evolution/transfer/donor use, powder max bounded; old gear preserved
+PASS active donor queue protects slot transitions, preserves exact loadout and pilot progress; presets valid and unequipped item can be restored
+PASS online/offline seeded actual combat reward path parity with all three pilot slots, no duplicated catchup
+PASS exact v30008 prior import with active donor queue and fallback preserved; current reload; malformed IDs/slot/gate/preset/stats refused; legacy original bytes unchanged
+PASS failed acquisition/equip/unequip/powder checkpoint preserves prior committed inventory, costs, levels and slot state
+TOTAL 10 armor/slot integration suites passed
+PASS boot lock granted only to first simulated tab; second tab and unavailable lock fail closed; tampered original backup rejected before gameplay
+TOTAL 4 mocked browser boot checks passed; actual Web Locks behavior still requires Chromium/Safari
+PASS six weapon families × three branches × eight transitions; 144 live evolution actions and one-below every numeric gate
+PASS normal torso, legs and Ring I × three identities × four grades; 36 exact actions and missing requirement boundaries
+PASS missing legacy identity and trait show actionable blockers; non-base bonuses cannot satisfy discipline
+PASS hybrid split shows two exact base attributes with synthesis names and rounded usage; common armor has no imaginary requirement
+PASS all nine bounded pilots do not claim rarity evolution; actual levels and shop acquisition rules visible
+PASS new selector operations reflect exact costs, max quantities, synthesis, allocation and preserve same live save schema
+PASS same-schema current save reload preserves progression and six-family ten-minute live combat matches parent
+TOTAL 7 clarity suites passed
+PASS all 150 approved Tier I weapon labels resolved by mechanical family, identity and grade without reading saved name
+PASS six starter choices, seeded ten-minute actual combat/save parity, untouched production sentinel
+PASS real evolution retains legacy stored name while exposing approved branch path and later names
+PASS 405 armor grade/slot titles incl 45 prefix+slot fallback, 18 accessory labels; catalog does not grant inventory
+PASS actual bounded-pilot label and v30010 migration to v30011, item records unchanged
+PASS equal 80 point budget every focus, all families/common/identity variants; precise split, valid deterministic sequence
+PASS all 18 actual weapon variants and three temporary focuses; one natural point/earned level, unchanged SP and history
+PASS default untouched: exact old stats, XP, SP, natural history, mastery across all six families and all nine grades
+PASS cap redirection only to profile; no banked points or cap overflow; paused focus and rollback
+PASS compatibility all 16 generation pairs; directed lower fractions and down caps; integer source debits cannot create points
+PASS extraction parity, natural half-discount, inherited/dormant/refined/mastery/legacy excluded; real same-tier donor crystal tagged and transfer exact
+PASS v30006 prior import retains high rarity and all account fields, current focus persistence, invalid older/tagged import fails closed
+TOTAL 7 A4 growth/spectrum integration suites passed
+PASS exact previous grade formulas for all families and all encounter profiles; no previous armor/accessory change
+PASS all six families, all 18 variants: four genuine sequential trial advances, exact finite requirements and permanent identity
+PASS Deity trial XP and stat cap, mastery, ability/refinement retention, existing donor yield finite
+PASS explicit A3 v30005 import preserves all account items and progress; high-grade current export reload; invalid old or untagged trial rejected
+PASS transactional trial evolution rolls back costs and grade when persistence fails
+PASS armor and accessories cannot advance past current Unique and unsupported tag/identity refuses import
+PASS actual trial combat at Realm I end: finite damage, kills and offline progress, unchanged world and one guardian reward
+TOTAL 7 rarity integration suites passed
+PASS prior live v30010 migrates on boot under same key; items, training, route, gold retained
+PASS legacy/permitted/skipped floors cannot claim; real F1000 completion unlocks first flexible signature
+PASS normal eligible bands each have 40 kill first guarantee and 150 kill repeat, no bosses or legacy rewards
+PASS actual isolated guardian rematch, three/six guarantees, no regular XP/gold/materials or floor changes, cancellation safe
+PASS all nine roots, matching branch IDs and all 27 branches through Unique using recovered hybrid weights and costs
+PASS inheritance consumes only valid donor once, excludes refinement/mastery, dormant awakening survives grade reset and spectrum
+PASS actual reward/checkpoint advances component pity, failed forge rollback, invalid Tier II export rejected
+PASS Tier II combat, capped level and SP, inherited effective stat; losing/hidden challenge cannot change ledger
+PASS same-seeded actual cleared-floor farming yields identical component ledger online and in offline catchup
+TOTAL 9 Tier II/guardian playtest suites passed
+PASS preserved default 80/20 combat-role, explicit 80/20 slot mode, all shares and single 100%; modifiers and nonweapon EXP unchanged
+PASS actual EXP carried per item, normal vs mastery boundaries, armor and ring separate
+PASS unlock requires actual clear; no push queue, no zero-donor EXP, locked/equipped refused
+PASS actual reward loop trains and rotates standby donors, restores exact fallback, preserves equipment and completion
+PASS queue reorder/remove and stable item IDs survive unrelated item removal; protection from sale/spectrum/fusion
+PASS rarity/attribute/yield objectives preview actual values, stop at cap for manual progression, no automatic usage of resources
+PASS stop on defeat and fallback restored; paused/blocked manual rotation never consumes items
+PASS offline enabled uses same reward path, exact queue analytics, completion and restart guard
+PASS offline disabled restores fallback, normal farm can continue but donor earns no offline EXP
+PASS v30007 import preserves actual prior growth and grade data, current active save reload preserves fallback, invalid schema rejected
+PASS failed queue start and failed rotation checkpoint leave last committed state intact
+TOTAL 11 allocation/donor training integration suites passed
