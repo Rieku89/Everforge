@@ -72,3 +72,5 @@ A4e/f checkpoint: history/concepts/2027-01-01-a4ef-donor-training.md. No product
 A5a/b checkpoint: history/concepts/2027-01-01-a5ab-armor-slots.md; older consolidated branch explicitly reconciled for armor only, remaining earlier runtime differences tracked. No production changes.
 
 A5c checkpoint: history/concepts/2027-01-01-a5c-accessories.md. No production changes.
+
+Owner requested playable alpha releases incrementally at original URL. 0.5.0-alpha.1 release candidate uses A5c and approved Tier I labels and read-only catalog; stable alpha save key. Future sections should be tested and released without resetting progress. Next A5d; no premature higher-tier activation.
