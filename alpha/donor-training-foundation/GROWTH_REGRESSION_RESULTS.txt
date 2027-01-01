@@ -1,0 +1,8 @@
+PASS equal 80 point budget every focus, all families/common/identity variants; precise split, valid deterministic sequence
+PASS all 18 actual weapon variants and three temporary focuses; one natural point/earned level, unchanged SP and history
+PASS default untouched: exact old stats, XP, SP, natural history, mastery across all six families and all nine grades
+PASS cap redirection only to profile; no banked points or cap overflow; paused focus and rollback
+PASS compatibility all 16 generation pairs; directed lower fractions and down caps; integer source debits cannot create points
+PASS extraction parity, natural half-discount, inherited/dormant/refined/mastery/legacy excluded; real same-tier donor crystal tagged and transfer exact
+PASS v30006 prior import retains high rarity and all account fields, current focus persistence, invalid older/tagged import fails closed
+TOTAL 7 A4 growth/spectrum integration suites passed

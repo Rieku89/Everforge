@@ -1,0 +1,8 @@
+PASS exact previous grade formulas for all families and all encounter profiles; no previous armor/accessory change
+PASS all six families, all 18 variants: four genuine sequential trial advances, exact finite requirements and permanent identity
+PASS Deity trial XP and stat cap, mastery, ability/refinement retention, existing donor yield finite
+PASS explicit A3 v30005 import preserves all account items and progress; high-grade current export reload; invalid old or untagged trial rejected
+PASS transactional trial evolution rolls back costs and grade when persistence fails
+PASS armor and accessories cannot advance past current Unique and unsupported tag/identity refuses import
+PASS actual trial combat at Realm I end: finite damage, kills and offline progress, unchanged world and one guardian reward
+TOTAL 7 rarity integration suites passed
