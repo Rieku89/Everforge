@@ -1,0 +1,5 @@
+PASS all 150 approved Tier I weapon labels resolved by mechanical family, identity and grade without reading saved name
+PASS six starter choices, seeded ten-minute actual combat/save parity, untouched production sentinel
+PASS real evolution retains legacy stored name while exposing approved branch path and later names
+PASS 405 armor grade/slot titles incl 45 prefix+slot fallback, 18 accessory labels; catalog does not grant inventory
+PASS actual bounded-pilot label and v30010 reload, no save-schema changes

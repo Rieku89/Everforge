@@ -1,0 +1,13 @@
+PASS 400 table rows, exact Verdant rows, 8 Ironroot normal species, 20 added ranked milestones, valid profiles
+PASS fresh account cannot skip to Ironroot, farm uncleared or open historical route; isolated storage
+PASS explicit legacy import preserves exact original bytes, field values, economy, gear, telemetry and unknown fields; no new clears
+PASS legacy permit permits Ironroot entry but no false earlier clears or rewards; shared account, independent XP analytics and route resume
+PASS real expanded bosses at 200, 210, 250, 300, 350, 400; exact-once reward and automatic boundary transition
+PASS clearing Verdant after grandfathered Ironroot progress resumes actual Ironroot frontier instead of re-awarding floor 201
+PASS legacy real boss first clear and old prestige maintain original frontier/permit/relic semantics without touching expanded clears
+PASS failed save at boundary rolls back both world and reward, stale revision refuses overwrite
+PASS offline accrues only active route once, persists atomically, reload resumes same account, quota failure rolls back
+PASS Verdant A2 pilot import retains actual expanded clears and gear, does not grant legacy route
+PASS corrupt checksum and malformed import refuse to replace candidate; unsupported browser lock guard disables writes
+PASS historical floor-one defeat farm state remains importable, and new route first-floor defeat cannot fabricate clears
+TOTAL 12 integration suites passed

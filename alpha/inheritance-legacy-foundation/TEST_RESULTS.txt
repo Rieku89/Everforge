@@ -1,0 +1,12 @@
+PASS confirmed 65% ordinary / 40% inherited, floor separately; natural already included once; no refinement, mastery or abilities transferred
+PASS first transfer consumes only lower Tier donor, preserves ordinary recipient stats and dedicated slot; no change to raw input
+PASS all 16 Tier pairs: strictly lower only, same/higher/self refused, recipient can develop before absorption
+PASS donor protection, one-time absorption, stale preview, running state, duplicate receipts, invalid slot selection all fail without mutation
+PASS awakening conserves ordinary/reserve and monotonic availability over all nine rarities, levels, reset and prestige
+PASS ancestral 40% includes fully dormant portion, cross-family carry vs new signature; separate slot, no potency escalation and lineage persists
+PASS all 18 family identity signatures unique, donor grade determines symbolic potency, normal ability namespace blocked
+PASS only fighting weapon contributes; inactive equipped legacy does not stack, no effect if no active weapon
+PASS serialize/replay original fixture events; altered preview, receipt, source data and unapproved policy fail closed
+PASS prior spectrum extraction and ordinary fusion exclude separate inherited and legacy data; real save cannot be sandboxed
+PASS exact integer math at safe boundaries and malformed fixture data fail closed
+TOTAL 11 inheritance/legacy fixture suites passed; no actual player item modified

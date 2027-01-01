@@ -1,0 +1,3739 @@
+{
+  "schema": 1,
+  "sourceRegistryGitBlob": "548c6e9d3888f6bbe815e36fefb3708f7f6edc67",
+  "catalogPurpose": "Approved future content; neither runtime definitions nor released/obtainable collection denominator. Numerical effects and source assignments require individual implementation tests.",
+  "armorSets": [
+    {
+      "id": "EF-ARM-L-T1-01",
+      "name": "Wayfarer Vestments",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "light",
+      "purpose": "Expedition/offline",
+      "synergy": "Long Road",
+      "visual": "Linen, leather, bronze, sage",
+      "members": [
+        "EF-ARM-L-T1-01-HEAD",
+        "EF-ARM-L-T1-01-TORSO",
+        "EF-ARM-L-T1-01-LEGS",
+        "EF-ARM-L-T1-01-HANDS",
+        "EF-ARM-L-T1-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T1-02",
+      "name": "Veilweaver Attire",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "light",
+      "purpose": "Magic defense",
+      "synergy": "Woven Sanctuary",
+      "visual": "Silver embroidery, smoky violet",
+      "members": [
+        "EF-ARM-L-T1-02-HEAD",
+        "EF-ARM-L-T1-02-TORSO",
+        "EF-ARM-L-T1-02-LEGS",
+        "EF-ARM-L-T1-02-HANDS",
+        "EF-ARM-L-T1-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T1-03",
+      "name": "Emberthread Raiment",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "light",
+      "purpose": "Training",
+      "synergy": "Artisan's Rhythm",
+      "visual": "Heat-resistant cloth, copper, rust",
+      "members": [
+        "EF-ARM-L-T1-03-HEAD",
+        "EF-ARM-L-T1-03-TORSO",
+        "EF-ARM-L-T1-03-LEGS",
+        "EF-ARM-L-T1-03-HANDS",
+        "EF-ARM-L-T1-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T2-01",
+      "name": "Vespercourt Vestments",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "light",
+      "purpose": "Magic sustain",
+      "synergy": "Evening Sanctuary",
+      "visual": "Funerary silk, tarnished silver",
+      "members": [
+        "EF-ARM-L-T2-01-HEAD",
+        "EF-ARM-L-T2-01-TORSO",
+        "EF-ARM-L-T2-01-LEGS",
+        "EF-ARM-L-T2-01-HANDS",
+        "EF-ARM-L-T2-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T2-02",
+      "name": "Sirocco Regalia",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "light",
+      "purpose": "Speed/offense",
+      "synergy": "Desert Wind",
+      "visual": "Gilded thin plates, turquoise",
+      "members": [
+        "EF-ARM-L-T2-02-HEAD",
+        "EF-ARM-L-T2-02-TORSO",
+        "EF-ARM-L-T2-02-LEGS",
+        "EF-ARM-L-T2-02-HANDS",
+        "EF-ARM-L-T2-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T2-03",
+      "name": "Pale Archive Regalia",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "light",
+      "purpose": "Mastery/abilities",
+      "synergy": "Preserved Knowledge",
+      "visual": "Ivory, jade seals, bronze",
+      "members": [
+        "EF-ARM-L-T2-03-HEAD",
+        "EF-ARM-L-T2-03-TORSO",
+        "EF-ARM-L-T2-03-LEGS",
+        "EF-ARM-L-T2-03-HANDS",
+        "EF-ARM-L-T2-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T3-01",
+      "name": "Celestial Weave",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "light",
+      "purpose": "Magic protection",
+      "synergy": "Astral Aegis",
+      "visual": "Pearl, astronomical silver",
+      "members": [
+        "EF-ARM-L-T3-01-HEAD",
+        "EF-ARM-L-T3-01-TORSO",
+        "EF-ARM-L-T3-01-LEGS",
+        "EF-ARM-L-T3-01-HANDS",
+        "EF-ARM-L-T3-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T3-02",
+      "name": "Silken Sovereignty",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "light",
+      "purpose": "Critical/abilities",
+      "synergy": "Royal Precision",
+      "visual": "Burgundy silk, dark filigree",
+      "members": [
+        "EF-ARM-L-T3-02-HEAD",
+        "EF-ARM-L-T3-02-TORSO",
+        "EF-ARM-L-T3-02-LEGS",
+        "EF-ARM-L-T3-02-HANDS",
+        "EF-ARM-L-T3-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-L-T3-03",
+      "name": "Everlasting Pilgrim",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "light",
+      "purpose": "Idle/expedition",
+      "synergy": "Endless Journey",
+      "visual": "Jade, pale stone, durable weave",
+      "members": [
+        "EF-ARM-L-T3-03-HEAD",
+        "EF-ARM-L-T3-03-TORSO",
+        "EF-ARM-L-T3-03-LEGS",
+        "EF-ARM-L-T3-03-HANDS",
+        "EF-ARM-L-T3-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T1-01",
+      "name": "Ironwood Regalia",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "medium",
+      "purpose": "Hunting/gathering",
+      "synergy": "Woodland Instinct",
+      "visual": "Hardwood scales, leather, forest cloth",
+      "members": [
+        "EF-ARM-M-T1-01-HEAD",
+        "EF-ARM-M-T1-01-TORSO",
+        "EF-ARM-M-T1-01-LEGS",
+        "EF-ARM-M-T1-01-HANDS",
+        "EF-ARM-M-T1-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T1-02",
+      "name": "Freeguard Harness",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "medium",
+      "purpose": "Adaptability",
+      "synergy": "Mercenary's Resolve",
+      "visual": "Chainmail, leather, red cloth",
+      "members": [
+        "EF-ARM-M-T1-02-HEAD",
+        "EF-ARM-M-T1-02-TORSO",
+        "EF-ARM-M-T1-02-LEGS",
+        "EF-ARM-M-T1-02-HANDS",
+        "EF-ARM-M-T1-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T1-03",
+      "name": "Saltmarsh Scales",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "medium",
+      "purpose": "Recovery/attrition",
+      "synergy": "Marshborn Resilience",
+      "visual": "Amphibian hide, scales, reeds, shell",
+      "members": [
+        "EF-ARM-M-T1-03-HEAD",
+        "EF-ARM-M-T1-03-TORSO",
+        "EF-ARM-M-T1-03-LEGS",
+        "EF-ARM-M-T1-03-HANDS",
+        "EF-ARM-M-T1-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T2-01",
+      "name": "Gilded Pursuer",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "medium",
+      "purpose": "Precision",
+      "synergy": "Royal Quarry",
+      "visual": "Bronze-gold scales, ivory, crimson",
+      "members": [
+        "EF-ARM-M-T2-01-HEAD",
+        "EF-ARM-M-T2-01-TORSO",
+        "EF-ARM-M-T2-01-LEGS",
+        "EF-ARM-M-T2-01-HANDS",
+        "EF-ARM-M-T2-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T2-02",
+      "name": "Chitin Aegis",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "medium",
+      "purpose": "Reactive defense",
+      "synergy": "Living Carapace",
+      "visual": "Insectoid shell, flexible bindings",
+      "members": [
+        "EF-ARM-M-T2-02-HEAD",
+        "EF-ARM-M-T2-02-TORSO",
+        "EF-ARM-M-T2-02-LEGS",
+        "EF-ARM-M-T2-02-HANDS",
+        "EF-ARM-M-T2-02-FEET"
+      ],
+      "historicalName": "Chitin Covenant"
+    },
+    {
+      "id": "EF-ARM-M-T2-03",
+      "name": "Mirrorbound Panoply",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "medium",
+      "purpose": "Weapon switching",
+      "synergy": "Reflected Technique",
+      "visual": "Reflective plates, glass, blue cloth",
+      "members": [
+        "EF-ARM-M-T2-03-HEAD",
+        "EF-ARM-M-T2-03-TORSO",
+        "EF-ARM-M-T2-03-LEGS",
+        "EF-ARM-M-T2-03-HANDS",
+        "EF-ARM-M-T2-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T3-01",
+      "name": "Sunforged Mantle",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "medium",
+      "purpose": "Sustained offense",
+      "synergy": "Unsetting Sun",
+      "visual": "Gold segments, indigo, solar ornament",
+      "members": [
+        "EF-ARM-M-T3-01-HEAD",
+        "EF-ARM-M-T3-01-TORSO",
+        "EF-ARM-M-T3-01-LEGS",
+        "EF-ARM-M-T3-01-HANDS",
+        "EF-ARM-M-T3-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T3-02",
+      "name": "Leviathan's Oath",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "medium",
+      "purpose": "Advanced sustain",
+      "synergy": "Undying Current",
+      "visual": "Iridescent scales, pale minerals",
+      "members": [
+        "EF-ARM-M-T3-02-HEAD",
+        "EF-ARM-M-T3-02-TORSO",
+        "EF-ARM-M-T3-02-LEGS",
+        "EF-ARM-M-T3-02-HANDS",
+        "EF-ARM-M-T3-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-M-T3-03",
+      "name": "Verdigris Dominion",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "medium",
+      "purpose": "Resource acquisition",
+      "synergy": "Bountiful Dominion",
+      "visual": "Oxidized copper, jade, botanical weave",
+      "members": [
+        "EF-ARM-M-T3-03-HEAD",
+        "EF-ARM-M-T3-03-TORSO",
+        "EF-ARM-M-T3-03-LEGS",
+        "EF-ARM-M-T3-03-HANDS",
+        "EF-ARM-M-T3-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T1-01",
+      "name": "Bastion Plate",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "heavy",
+      "purpose": "Physical defense",
+      "synergy": "Hold the Line",
+      "visual": "Forged steel, rivets, padding",
+      "members": [
+        "EF-ARM-H-T1-01-HEAD",
+        "EF-ARM-H-T1-01-TORSO",
+        "EF-ARM-H-T1-01-LEGS",
+        "EF-ARM-H-T1-01-HANDS",
+        "EF-ARM-H-T1-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T1-02",
+      "name": "Bloodstone Warplate",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "heavy",
+      "purpose": "Aggression",
+      "synergy": "Warborn Fury",
+      "visual": "Hammered iron, red mineral, hide",
+      "members": [
+        "EF-ARM-H-T1-02-HEAD",
+        "EF-ARM-H-T1-02-TORSO",
+        "EF-ARM-H-T1-02-LEGS",
+        "EF-ARM-H-T1-02-HANDS",
+        "EF-ARM-H-T1-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T1-03",
+      "name": "Deepdelver Armor",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "weight": "heavy",
+      "purpose": "Resource farming",
+      "synergy": "Beneath the Mountain",
+      "visual": "Industrial plates, brass",
+      "members": [
+        "EF-ARM-H-T1-03-HEAD",
+        "EF-ARM-H-T1-03-TORSO",
+        "EF-ARM-H-T1-03-LEGS",
+        "EF-ARM-H-T1-03-HANDS",
+        "EF-ARM-H-T1-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T2-01",
+      "name": "Gravebound Plate",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "heavy",
+      "purpose": "Attrition",
+      "synergy": "Deathless Vigil",
+      "visual": "Black iron, bronze, funerary cloth",
+      "members": [
+        "EF-ARM-H-T2-01-HEAD",
+        "EF-ARM-H-T2-01-TORSO",
+        "EF-ARM-H-T2-01-LEGS",
+        "EF-ARM-H-T2-01-HANDS",
+        "EF-ARM-H-T2-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T2-02",
+      "name": "Siegeborn Harness",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "heavy",
+      "purpose": "Boss offense",
+      "synergy": "Breach the Gate",
+      "visual": "Layered plates, architectural metal",
+      "members": [
+        "EF-ARM-H-T2-02-HEAD",
+        "EF-ARM-H-T2-02-TORSO",
+        "EF-ARM-H-T2-02-LEGS",
+        "EF-ARM-H-T2-02-HANDS",
+        "EF-ARM-H-T2-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T2-03",
+      "name": "Cathedral Bulwark",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "weight": "heavy",
+      "purpose": "Mixed protection",
+      "synergy": "Sacred Foundation",
+      "visual": "Pale steel, gilding, blue fabric",
+      "members": [
+        "EF-ARM-H-T2-03-HEAD",
+        "EF-ARM-H-T2-03-TORSO",
+        "EF-ARM-H-T2-03-LEGS",
+        "EF-ARM-H-T2-03-HANDS",
+        "EF-ARM-H-T2-03-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T3-01",
+      "name": "Imperial Obsidian",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "heavy",
+      "purpose": "Elite offense",
+      "synergy": "Imperial Authority",
+      "visual": "Black alloy, silver, imperial plates",
+      "members": [
+        "EF-ARM-H-T3-01-HEAD",
+        "EF-ARM-H-T3-01-TORSO",
+        "EF-ARM-H-T3-01-LEGS",
+        "EF-ARM-H-T3-01-HANDS",
+        "EF-ARM-H-T3-01-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T3-02",
+      "name": "Worldroot Colossus",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "heavy",
+      "purpose": "Maximum defense",
+      "synergy": "Unbroken Earth",
+      "visual": "Mineral plates, petrified roots, stone",
+      "members": [
+        "EF-ARM-H-T3-02-HEAD",
+        "EF-ARM-H-T3-02-TORSO",
+        "EF-ARM-H-T3-02-LEGS",
+        "EF-ARM-H-T3-02-HANDS",
+        "EF-ARM-H-T3-02-FEET"
+      ]
+    },
+    {
+      "id": "EF-ARM-H-T3-03",
+      "name": "Violet Crucible",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "weight": "heavy",
+      "purpose": "Ability combat",
+      "synergy": "Convergent Flame",
+      "visual": "Heat-treated alloy, violet mineral, copper",
+      "members": [
+        "EF-ARM-H-T3-03-HEAD",
+        "EF-ARM-H-T3-03-TORSO",
+        "EF-ARM-H-T3-03-LEGS",
+        "EF-ARM-H-T3-03-HANDS",
+        "EF-ARM-H-T3-03-FEET"
+      ],
+      "historicalName": "Eclipse Crucible"
+    }
+  ],
+  "armorPieces": [
+    {
+      "id": "EF-ARM-L-T1-01-HEAD",
+      "name": "Wayfarer Hood",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-01",
+      "generation": 1,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-01-TORSO",
+      "name": "Wayfarer Jacket",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-01",
+      "generation": 1,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "offline capacity",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-01-LEGS",
+      "name": "Wayfarer Trousers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-01",
+      "generation": 1,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "recovery",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-01-HANDS",
+      "name": "Wayfarer Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-01",
+      "generation": 1,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "gathering",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-01-FEET",
+      "name": "Wayfarer Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-01",
+      "generation": 1,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "mobility",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-02-HEAD",
+      "name": "Veilweaver Cowl",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-02",
+      "generation": 1,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "Ward",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-02-TORSO",
+      "name": "Veilweaver Jacket",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-02",
+      "generation": 1,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "magic protection",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T1-02-LEGS",
+      "name": "Veilweaver Leggings",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-02",
+      "generation": 1,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "magic endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-02-HANDS",
+      "name": "Veilweaver Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-02",
+      "generation": 1,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "defensive ability support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-02-FEET",
+      "name": "Veilweaver Slippers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-02",
+      "generation": 1,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "magic damage recovery",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T1-03-HEAD",
+      "name": "Emberthread Cap",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-03",
+      "generation": 1,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "equipment EXP",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-03-TORSO",
+      "name": "Emberthread Coat",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-03",
+      "generation": 1,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "weapon training",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-03-LEGS",
+      "name": "Emberthread Trousers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-03",
+      "generation": 1,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "standby training",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-03-HANDS",
+      "name": "Emberthread Handwraps",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-03",
+      "generation": 1,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "crafting efficiency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T1-03-FEET",
+      "name": "Emberthread Shoes",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T1-03",
+      "generation": 1,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "training endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-01-HEAD",
+      "name": "Vespercourt Veil",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-01",
+      "generation": 2,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "Ward",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T2-01-TORSO",
+      "name": "Vespercourt Robe",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-01",
+      "generation": 2,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "magic mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T2-01-LEGS",
+      "name": "Vespercourt Skirt",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-01",
+      "generation": 2,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "health recovery",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T2-01-HANDS",
+      "name": "Vespercourt Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-01",
+      "generation": 2,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "healing ability support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-01-FEET",
+      "name": "Vespercourt Sandals",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-01",
+      "generation": 2,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "recovery endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T2-02-HEAD",
+      "name": "Sirocco Headdress",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-02",
+      "generation": 2,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "awareness",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T2-02-TORSO",
+      "name": "Sirocco Tunic",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-02",
+      "generation": 2,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "attack efficiency",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T2-02-LEGS",
+      "name": "Sirocco Legwraps",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-02",
+      "generation": 2,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T2-02-HANDS",
+      "name": "Sirocco Bracers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-02",
+      "generation": 2,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "offensive ability support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-02-FEET",
+      "name": "Sirocco Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-02",
+      "generation": 2,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "attack speed",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-03-HEAD",
+      "name": "Pale Archive Circlet",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-03",
+      "generation": 2,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "mastery EXP",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-03-TORSO",
+      "name": "Pale Archive Robe",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-03",
+      "generation": 2,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "equipment development",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T2-03-LEGS",
+      "name": "Pale Archive Trousers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-03",
+      "generation": 2,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "training endurance",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T2-03-HANDS",
+      "name": "Pale Archive Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-03",
+      "generation": 2,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "ability potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T2-03-FEET",
+      "name": "Pale Archive Shoes",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T2-03",
+      "generation": 2,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "equipment EXP",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T3-01-HEAD",
+      "name": "Celestial Diadem",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-01",
+      "generation": 3,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "Ward",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T3-01-TORSO",
+      "name": "Celestial Robe",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-01",
+      "generation": 3,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "magic protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T3-01-LEGS",
+      "name": "Celestial Leggings",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-01",
+      "generation": 3,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T3-01-HANDS",
+      "name": "Celestial Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-01",
+      "generation": 3,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "defensive ability potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T3-01-FEET",
+      "name": "Celestial Shoes",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-01",
+      "generation": 3,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "magic sustain",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-L-T3-02-HEAD",
+      "name": "Sovereign Crown",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-02",
+      "generation": 3,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "critical",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T3-02-TORSO",
+      "name": "Sovereign Coat",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-02",
+      "generation": 3,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "offensive ability potency",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T3-02-LEGS",
+      "name": "Sovereign Trousers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-02",
+      "generation": 3,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "combat endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T3-02-HANDS",
+      "name": "Sovereign Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-02",
+      "generation": 3,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "critical support",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T3-02-FEET",
+      "name": "Sovereign Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-02",
+      "generation": 3,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "attack efficiency",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T3-03-HEAD",
+      "name": "Pilgrim's Halo",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-03",
+      "generation": 3,
+      "weight": "light",
+      "slot": "head",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T3-03-TORSO",
+      "name": "Pilgrim's Mantle",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-03",
+      "generation": 3,
+      "weight": "light",
+      "slot": "torso",
+      "purpose": "offline capacity",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-L-T3-03-LEGS",
+      "name": "Pilgrim's Legwraps",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-03",
+      "generation": 3,
+      "weight": "light",
+      "slot": "legs",
+      "purpose": "sustain",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-L-T3-03-HANDS",
+      "name": "Pilgrim's Gloves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-03",
+      "generation": 3,
+      "weight": "light",
+      "slot": "hands",
+      "purpose": "gathering",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-L-T3-03-FEET",
+      "name": "Pilgrim's Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-L-T3-03",
+      "generation": 3,
+      "weight": "light",
+      "slot": "feet",
+      "purpose": "expedition efficiency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-01-HEAD",
+      "name": "Ironwood Mask",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-01",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Material acquisition",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T1-01-TORSO",
+      "name": "Ironwood Hauberk",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-01",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "balanced protection",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-01-LEGS",
+      "name": "Ironwood Legguards",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-01",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T1-01-HANDS",
+      "name": "Ironwood Bracers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-01",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "gathering",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-01-FEET",
+      "name": "Ironwood Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-01",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "mobility",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-02-HEAD",
+      "name": "Freeguard Helm",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-02",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Balanced defense",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T1-02-TORSO",
+      "name": "Freeguard Hauberk",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-02",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "vitality",
+      "acquisition": "Intact",
+      "historicalName": "Freeguard Harness"
+    },
+    {
+      "id": "EF-ARM-M-T1-02-LEGS",
+      "name": "Freeguard Chausses",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-02",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-02-HANDS",
+      "name": "Freeguard Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-02",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "offense",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-02-FEET",
+      "name": "Freeguard Sabatons",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-02",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "recovery",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T1-03-HEAD",
+      "name": "Saltmarsh Hood",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-03",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Recovery",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-03-TORSO",
+      "name": "Saltmarsh Scalemail",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-03",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "vitality",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-03-LEGS",
+      "name": "Saltmarsh Leggings",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-03",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "sustained protection",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T1-03-HANDS",
+      "name": "Saltmarsh Grips",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-03",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "healing support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T1-03-FEET",
+      "name": "Saltmarsh Treads",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T1-03",
+      "generation": 1,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-01-HEAD",
+      "name": "Pursuer's Visor",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-01",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Critical specialization",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-M-T2-01-TORSO",
+      "name": "Pursuer's Carapace",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-01",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "offensive protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T2-01-LEGS",
+      "name": "Pursuer's Legplates",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-01",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-M-T2-01-HANDS",
+      "name": "Pursuer's Vambraces",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-01",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "critical damage",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T2-01-FEET",
+      "name": "Pursuer's Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-01",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "attack efficiency",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T2-02-HEAD",
+      "name": "Chitin Crest",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-02",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Physical protection",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-02-TORSO",
+      "name": "Chitin Shell",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-02",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T2-02-LEGS",
+      "name": "Chitin Tassets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-02",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-02-HANDS",
+      "name": "Chitin Claws",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-02",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "defensive abilities",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-02-FEET",
+      "name": "Chitin Striders",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-02",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "recovery",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-03-HEAD",
+      "name": "Mirrorbound Mask",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-03",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Magical awareness",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-M-T2-03-TORSO",
+      "name": "Mirrorbound Cuirass",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-03",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "mixed protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T2-03-LEGS",
+      "name": "Mirrorbound Legguards",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-03",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-M-T2-03-HANDS",
+      "name": "Mirrorbound Bracers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-03",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "secondary weapon support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T2-03-FEET",
+      "name": "Mirrorbound Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T2-03",
+      "generation": 2,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "adaptability",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T3-01-HEAD",
+      "name": "Sunforged Crest",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-01",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Offensive abilities",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-M-T3-01-TORSO",
+      "name": "Sunforged Breastplate",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-01",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "balanced protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T3-01-LEGS",
+      "name": "Sunforged Legplates",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-01",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T3-01-HANDS",
+      "name": "Sunforged Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-01",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "attack efficiency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-01-FEET",
+      "name": "Sunforged Greaves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-01",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "speed",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-M-T3-02-HEAD",
+      "name": "Leviathan's Crown",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-02",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Recovery",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-02-TORSO",
+      "name": "Leviathan's Carapace",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-02",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "vitality",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T3-02-LEGS",
+      "name": "Leviathan's Tassets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-02",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T3-02-HANDS",
+      "name": "Leviathan's Grips",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-02",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "healing potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-02-FEET",
+      "name": "Leviathan's Striders",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-02",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-03-HEAD",
+      "name": "Verdigris Circlet",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-03",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "head",
+      "purpose": "Discovery",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-03-TORSO",
+      "name": "Verdigris Brigandine",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-03",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "torso",
+      "purpose": "sustainable protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-M-T3-03-LEGS",
+      "name": "Verdigris Legguards",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-03",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-03-HANDS",
+      "name": "Verdigris Bracers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-03",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "hands",
+      "purpose": "yield",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-M-T3-03-FEET",
+      "name": "Verdigris Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-M-T3-03",
+      "generation": 3,
+      "weight": "medium",
+      "slot": "feet",
+      "purpose": "farming efficiency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-01-HEAD",
+      "name": "Bastion Helm",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-01",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Defense",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-01-TORSO",
+      "name": "Bastion Cuirass",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-01",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "mitigation",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-01-LEGS",
+      "name": "Bastion Legguards",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-01",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-01-HANDS",
+      "name": "Bastion Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-01",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "defensive abilities",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-01-FEET",
+      "name": "Bastion Sabatons",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-01",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-02-HEAD",
+      "name": "Bloodstone Warhelm",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-02",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Strength",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T1-02-TORSO",
+      "name": "Bloodstone Chestplate",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-02",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "protection",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T1-02-LEGS",
+      "name": "Bloodstone Tassets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-02",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T1-02-HANDS",
+      "name": "Bloodstone Fists",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-02",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "heavy attacks",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T1-02-FEET",
+      "name": "Bloodstone Stompers",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-02",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "offensive endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T1-03-HEAD",
+      "name": "Deepdelver Helmet",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-03",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Discovery",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T1-03-TORSO",
+      "name": "Deepdelver Breastplate",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-03",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "sustained protection",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-03-LEGS",
+      "name": "Deepdelver Legplates",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-03",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T1-03-HANDS",
+      "name": "Deepdelver Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-03",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "minerals",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T1-03-FEET",
+      "name": "Deepdelver Boots",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T1-03",
+      "generation": 1,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "farming sustain",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T2-01-HEAD",
+      "name": "Gravebound Helm",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-01",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Recovery",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-01-TORSO",
+      "name": "Gravebound Cuirass",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-01",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T2-01-LEGS",
+      "name": "Gravebound Tassets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-01",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-01-HANDS",
+      "name": "Gravebound Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-01",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "healing support",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T2-01-FEET",
+      "name": "Gravebound Greaves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-01",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "sustained combat",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T2-02-HEAD",
+      "name": "Siegeborn Visor",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-02",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Boss support",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-02-TORSO",
+      "name": "Siegeborn Breastplate",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-02",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "offensive protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T2-02-LEGS",
+      "name": "Siegeborn Legplates",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-02",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-02-HANDS",
+      "name": "Siegeborn Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-02",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "attack potency",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-02-FEET",
+      "name": "Siegeborn Sabatons",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-02",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "endurance",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T2-03-HEAD",
+      "name": "Cathedral Greathelm",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-03",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Ward",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T2-03-TORSO",
+      "name": "Cathedral Cuirass",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-03",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "mixed mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T2-03-LEGS",
+      "name": "Cathedral Legguards",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-03",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "defense",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T2-03-HANDS",
+      "name": "Cathedral Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-03",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "defensive potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T2-03-FEET",
+      "name": "Cathedral Sabatons",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T2-03",
+      "generation": 2,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "endurance",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T3-01-HEAD",
+      "name": "Imperial Warcrest",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-01",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Strength",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T3-01-TORSO",
+      "name": "Imperial Breastplate",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-01",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "protection",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-01-LEGS",
+      "name": "Imperial Tassets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-01",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-01-HANDS",
+      "name": "Imperial Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-01",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "critical support",
+      "acquisition": "Damaged"
+    },
+    {
+      "id": "EF-ARM-H-T3-01-FEET",
+      "name": "Imperial Sabatons",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-01",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "attack efficiency",
+      "acquisition": "Intact"
+    },
+    {
+      "id": "EF-ARM-H-T3-02-HEAD",
+      "name": "Worldroot Crown",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-02",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Defense",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-02-TORSO",
+      "name": "Worldroot Shell",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-02",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-02-LEGS",
+      "name": "Worldroot Pillars",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-02",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "vitality",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-02-HANDS",
+      "name": "Worldroot Grips",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-02",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "defensive potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T3-02-FEET",
+      "name": "Worldroot Anchors",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-02",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "stability",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T3-03-HEAD",
+      "name": "Crucible Visor",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-03",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "head",
+      "purpose": "Ward",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T3-03-TORSO",
+      "name": "Crucible Cuirass",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-03",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "torso",
+      "purpose": "mixed mitigation",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-03-LEGS",
+      "name": "Crucible Legplates",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-03",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "legs",
+      "purpose": "endurance",
+      "acquisition": "Fragmented"
+    },
+    {
+      "id": "EF-ARM-H-T3-03-HANDS",
+      "name": "Crucible Gauntlets",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-03",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "hands",
+      "purpose": "ability potency",
+      "acquisition": "Crafted"
+    },
+    {
+      "id": "EF-ARM-H-T3-03-FEET",
+      "name": "Crucible Greaves",
+      "status": "approved_future_unreleased",
+      "parentSet": "EF-ARM-H-T3-03",
+      "generation": 3,
+      "weight": "heavy",
+      "slot": "feet",
+      "purpose": "sustain",
+      "acquisition": "Crafted"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "EF-ACC-R-T1-01",
+      "name": "Merchant's Seal",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Gold earned",
+      "designDetails": [
+        "Bronze guild signet"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-01"
+    },
+    {
+      "id": "EF-ACC-R-T1-02",
+      "name": "Gatherer's Band",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Ordinary material quantity",
+      "designDetails": [
+        "Copper harvest engraving"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-02"
+    },
+    {
+      "id": "EF-ACC-R-T1-03",
+      "name": "Apprentice's Loop",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "General weapon EXP",
+      "designDetails": [
+        "Iron and copper engraving"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-03"
+    },
+    {
+      "id": "EF-ACC-R-T1-04",
+      "name": "Vanguard Ring",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "General offense",
+      "designDetails": [
+        "Steel and red jasper"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-04"
+    },
+    {
+      "id": "EF-ACC-R-T1-05",
+      "name": "Hearthstone Band",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Between-encounter recovery",
+      "designDetails": [
+        "Bronze and amber"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-05"
+    },
+    {
+      "id": "EF-ACC-R-T1-06",
+      "name": "Nightwatch Loop",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Offline capacity",
+      "designDetails": [
+        "Dark silver, crescent, blue stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-06"
+    },
+    {
+      "id": "EF-ACC-R-T2-01",
+      "name": "Prospector's Signet",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Rare material discovery",
+      "designDetails": [
+        "Guild signet, faceted mineral"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-01"
+    },
+    {
+      "id": "EF-ACC-R-T2-02",
+      "name": "Echo of Apprenticeship",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Secondary weapon training",
+      "designDetails": [
+        "Interwoven bands, violet stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-02"
+    },
+    {
+      "id": "EF-ACC-R-T2-03",
+      "name": "Widow's Thorn",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Critical damage",
+      "designDetails": [
+        "Black metal thorns, garnet"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-03"
+    },
+    {
+      "id": "EF-ACC-R-T2-04",
+      "name": "Oathkeeper's Knot",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Encounter defense",
+      "designDetails": [
+        "Silver bronze knot"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-04"
+    },
+    {
+      "id": "EF-ACC-R-T2-05",
+      "name": "Factor's Ledger",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Merchant cost efficiency",
+      "designDetails": [
+        "Rectangular gold trade signet"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-05"
+    },
+    {
+      "id": "EF-ACC-R-T2-06",
+      "name": "Twin Meridian",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Dual weapon combat",
+      "designDetails": [
+        "Split silver, opposing stones"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-06"
+    },
+    {
+      "id": "EF-ACC-R-T3-01",
+      "name": "Crown of Abundance",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Diverse resource farming",
+      "designDetails": [
+        "Interlocking metals, gemstones"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-01"
+    },
+    {
+      "id": "EF-ACC-R-T3-02",
+      "name": "The Unfinished Circle",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Capped equipment mastery",
+      "designDetails": [
+        "Open metal band"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-02"
+    },
+    {
+      "id": "EF-ACC-R-T3-03",
+      "name": "Monarch's Ruin",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Boss combat",
+      "designDetails": [
+        "Broken crown, crimson stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-03"
+    },
+    {
+      "id": "EF-ACC-R-T3-04",
+      "name": "Last Ember",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Bounded emergency survival",
+      "designDetails": [
+        "Dark mineral, ember stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-04"
+    },
+    {
+      "id": "EF-ACC-R-T3-05",
+      "name": "Prismatic Concord",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Complementary ability synergy",
+      "designDetails": [
+        "Faceted crystal, silver frame"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-05"
+    },
+    {
+      "id": "EF-ACC-R-T3-06",
+      "name": "Hourglass of the Exile",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Offline productivity",
+      "designDetails": [
+        "Silver enclosed mineral dust"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-06"
+    },
+    {
+      "id": "EF-ACC-A-T1-01",
+      "name": "Wardstone Pendant",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Magical resistance",
+      "designDetails": [
+        "Quiet Ward",
+        "Blue-green stone, iron frame, braided cord"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-01"
+    },
+    {
+      "id": "EF-ACC-A-T1-02",
+      "name": "Lionheart Medallion",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Maximum health",
+      "designDetails": [
+        "Steadfast Heart",
+        "Hammered bronze lion medallion"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-02"
+    },
+    {
+      "id": "EF-ACC-A-T1-03",
+      "name": "Needlepoint Charm",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Critical frequency",
+      "designDetails": [
+        "Keen Instinct",
+        "Silver arrowhead pendant"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-03"
+    },
+    {
+      "id": "EF-ACC-A-T2-01",
+      "name": "Sanguine Reliquary",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Damage-linked healing",
+      "designDetails": [
+        "Crimson Renewal",
+        "Silver lattice, crimson mineral"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-01"
+    },
+    {
+      "id": "EF-ACC-A-T2-02",
+      "name": "Sentinel's Vigil",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Opening encounter protection",
+      "designDetails": [
+        "First Vigil",
+        "Miniature hourglass, bronze cage"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-02",
+      "historicalName": "Sentinel's Hourglass"
+    },
+    {
+      "id": "EF-ACC-A-T2-03",
+      "name": "Glassfang Torque",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Existing elemental weakness exploitation",
+      "designDetails": [
+        "Fractured Resistance",
+        "Open collar, translucent crystal fangs"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-03"
+    },
+    {
+      "id": "EF-ACC-A-T3-01",
+      "name": "The Hollow Sun",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Bounded sustained encounter offense",
+      "designDetails": [
+        "Rising Radiance",
+        "Golden disk, empty center"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-01"
+    },
+    {
+      "id": "EF-ACC-A-T3-02",
+      "name": "Pearl of the Stillwater",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Large-hit mitigation",
+      "designDetails": [
+        "Stillwater Barrier",
+        "Iridescent pearl, wave framework"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-02"
+    },
+    {
+      "id": "EF-ACC-A-T3-03",
+      "name": "The Forfeit",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Defense-for-offense tradeoff",
+      "designDetails": [
+        "Forbidden Bargain",
+        "Fractured seals, dark metal threads"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-03",
+      "historicalName": "The Broken Covenant"
+    },
+    {
+      "id": "EF-ACC-C-T1-01",
+      "name": "Wayfarer's Mantle",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Offline duration",
+      "designDetails": [
+        "Road Without End",
+        "Weathered cloth, bronze",
+        "Early expedition or merchant"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-01"
+    },
+    {
+      "id": "EF-ACC-C-T1-02",
+      "name": "Trailkeeper's Drape",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Cleared-floor farming consistency",
+      "designDetails": [
+        "Familiar Ground",
+        "Woodland panels, leather",
+        "Cleared-floor farming"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-02"
+    },
+    {
+      "id": "EF-ACC-C-T1-03",
+      "name": "Banner of the First Forge",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Armor EXP",
+      "designDetails": [
+        "Forged Through Practice",
+        "Crimson forge banner",
+        "Armor development milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-03"
+    },
+    {
+      "id": "EF-ACC-C-T2-01",
+      "name": "Cartographer's Shroud",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Uncleared frontier combat",
+      "designDetails": [
+        "Beyond the Known",
+        "Parchment cloth, embroidered maps",
+        "Exploration milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-01"
+    },
+    {
+      "id": "EF-ACC-C-T2-02",
+      "name": "Mothsilk Veil",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Between-encounter recovery",
+      "designDetails": [
+        "Gentle Passage",
+        "Pale moth-wing textile",
+        "Creature materials or workshop"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-02"
+    },
+    {
+      "id": "EF-ACC-C-T2-03",
+      "name": "Standard of the Fallen",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Post-prestige rebuilding",
+      "designDetails": [
+        "Rise Again",
+        "Torn military standard",
+        "Prestige milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-03"
+    },
+    {
+      "id": "EF-ACC-C-T3-01",
+      "name": "Mantle of the Unending Sky",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Extended expedition sustain",
+      "designDetails": [
+        "Distant Horizon",
+        "Midnight cloth, constellations",
+        "Advanced expedition milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-01"
+    },
+    {
+      "id": "EF-ACC-C-T3-02",
+      "name": "The Thousandfold Tapestry",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Accessory EXP",
+      "designDetails": [
+        "Interwoven Knowledge",
+        "Multicolor craft panels",
+        "Accessory collection development"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-02"
+    },
+    {
+      "id": "EF-ACC-C-T3-03",
+      "name": "Witness of Ages",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Bounded achievement utility",
+      "designDetails": [
+        "Living Chronicle",
+        "Ivory, milestone embroidery",
+        "Broad late-game achievements"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-03"
+    },
+    {
+      "id": "EF-ACC-T-T1-01",
+      "name": "Runeknot Effigy",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Chance-based ability reliability",
+      "designDetails": [
+        "Steady Invocation",
+        "Carved wood, green thread",
+        "Only eligible chance-based effects; no magnitude increase"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-01",
+      "historicalName": "Runeknot Fetish"
+    },
+    {
+      "id": "EF-ACC-T-T1-02",
+      "name": "Flintheart Totem",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Opening attack",
+      "designDetails": [
+        "First Spark",
+        "Flint, copper cage",
+        "Once per new enemy; no switch retrigger"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-02"
+    },
+    {
+      "id": "EF-ACC-T-T1-03",
+      "name": "Threefold Token",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Weaker discipline contributions",
+      "designDetails": [
+        "Common Ground",
+        "Three mineral fragments, metal frame",
+        "No missing discipline grant or specialist displacement"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-03"
+    },
+    {
+      "id": "EF-ACC-T-T2-01",
+      "name": "Chalice of Ash",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Excess healing protection",
+      "designDetails": [
+        "Preserved Grace",
+        "Miniature chalice, preserved ash",
+        "Bounded protection; no healing feedback"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-01"
+    },
+    {
+      "id": "EF-ACC-T-T2-02",
+      "name": "Janus Fragment",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Weapon transitions",
+      "designDetails": [
+        "Changing Faces",
+        "Two-faced mask fragment",
+        "Meaningful between-encounter changes only; no switch spam"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-02"
+    },
+    {
+      "id": "EF-ACC-T-T2-03",
+      "name": "Obsidian Rosette",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Resistance adaptation",
+      "designDetails": [
+        "Unyielding Petals",
+        "Volcanic glass flower",
+        "Cannot erase resistance or invert matchup"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-03"
+    },
+    {
+      "id": "EF-ACC-T-T3-01",
+      "name": "The Ninth Verse",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Focused ability loadout",
+      "designDetails": [
+        "Singular Invocation",
+        "Nine ivory tablets",
+        "No rank or slot cap bypass; meaningful opportunity cost"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-01"
+    },
+    {
+      "id": "EF-ACC-T-T3-02",
+      "name": "The Pendulum of Accord",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Complementary weapon disciplines",
+      "designDetails": [
+        "Balanced Resonance",
+        "Crystal pendulum, opposing arcs",
+        "No permanent transfer or simultaneous full strengths"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-02"
+    },
+    {
+      "id": "EF-ACC-T-T3-03",
+      "name": "Heart of the Labyrinth",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Repeated damage adaptation",
+      "designDetails": [
+        "Learned Resistance",
+        "Interlocking metal passages, luminous mineral",
+        "Capped; resets per encounter; no immunity"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-03"
+    },
+    {
+      "id": "EF-ACC-B-T1-01",
+      "name": "Artisan's Token",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Ordinary refinement material conservation",
+      "designDetails": [
+        "Careful Craft",
+        "Bronze hammer/anvil",
+        "No evolution discount or increased refunds"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-01"
+    },
+    {
+      "id": "EF-ACC-B-T1-02",
+      "name": "Seedling Clasp",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Early donor development",
+      "designDetails": [
+        "First Growth",
+        "Copper leaves, green stone",
+        "No +5 bypass or free SP"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-02"
+    },
+    {
+      "id": "EF-ACC-B-T1-03",
+      "name": "Silversmith's Pin",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Accessory refinement",
+      "designDetails": [
+        "Delicate Work",
+        "Silver wirework",
+        "Accessory only"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-03"
+    },
+    {
+      "id": "EF-ACC-B-T2-01",
+      "name": "Prismwright's Emblem",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Spectrumization rounding conservation",
+      "designDetails": [
+        "Refined Spectrum",
+        "Triangular crystal, geometric frame",
+        "No retention/cap/tier bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-01"
+    },
+    {
+      "id": "EF-ACC-B-T2-02",
+      "name": "Mender's Rivet",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Armor refinement",
+      "designDetails": [
+        "Patient Restoration",
+        "Bronze miniature plates",
+        "No armor EXP or cap increase"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-02",
+      "historicalName": "Mender's Rosette"
+    },
+    {
+      "id": "EF-ACC-B-T2-03",
+      "name": "Scriptkeeper's Fibula",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Ability fusion overflow conservation",
+      "designDetails": [
+        "Preserved Lessons",
+        "Inscribed fastening",
+        "No duplication, free ranks or cap bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-03"
+    },
+    {
+      "id": "EF-ACC-B-T3-01",
+      "name": "The Ancestral Key",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Inheritance preparation costs",
+      "designDetails": [
+        "Honored Lineage",
+        "Gold key, inscriptions",
+        "No inheritance rate or eligibility change"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-01"
+    },
+    {
+      "id": "EF-ACC-B-T3-02",
+      "name": "The Crucible's Eye",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Late refinement/tempering",
+      "designDetails": [
+        "Final Temper",
+        "Dark metal, amber mineral",
+        "No cap or requirement bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-02"
+    },
+    {
+      "id": "EF-ACC-B-T3-03",
+      "name": "The Endless Loom",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Cross-category development",
+      "designDetails": [
+        "Interlaced Craft",
+        "Silver, jade, gold threads",
+        "No equip spam or disposable-item reward loops"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-03"
+    }
+  ],
+  "signatureIngredients": [
+    {
+      "id": "EF-ING-R-T1-01",
+      "name": "Guild Bronze",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-01",
+      "historicalAccessoryName": "Merchant's Seal",
+      "sourceClass": "Merchant"
+    },
+    {
+      "id": "EF-ING-R-T1-02",
+      "name": "Harvest Amber",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-02",
+      "historicalAccessoryName": "Gatherer's Band",
+      "sourceClass": "Regional creatures"
+    },
+    {
+      "id": "EF-ING-R-T1-03",
+      "name": "Apprentice's Insignia",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-03",
+      "historicalAccessoryName": "Apprentice's Loop",
+      "sourceClass": "Training milestone"
+    },
+    {
+      "id": "EF-ING-R-T1-04",
+      "name": "Crimson Jasper",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-04",
+      "historicalAccessoryName": "Vanguard Ring",
+      "sourceClass": "Merchant"
+    },
+    {
+      "id": "EF-ING-R-T1-05",
+      "name": "Warmstone",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-05",
+      "historicalAccessoryName": "Hearthstone Band",
+      "sourceClass": "Mineral gathering"
+    },
+    {
+      "id": "EF-ING-R-T1-06",
+      "name": "Dusk Quartz",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T1-06",
+      "historicalAccessoryName": "Nightwatch Loop",
+      "sourceClass": "Expedition milestone"
+    },
+    {
+      "id": "EF-ING-R-T2-01",
+      "name": "Auric Geode",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-01",
+      "historicalAccessoryName": "Prospector's Signet",
+      "sourceClass": "Mining elites"
+    },
+    {
+      "id": "EF-ING-R-T2-02",
+      "name": "Mnemonic Shard",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-02",
+      "historicalAccessoryName": "Echo of Apprenticeship",
+      "sourceClass": "Donor training"
+    },
+    {
+      "id": "EF-ING-R-T2-03",
+      "name": "Widowfang",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-03",
+      "historicalAccessoryName": "Widow's Thorn",
+      "sourceClass": "Venomous creature"
+    },
+    {
+      "id": "EF-ING-R-T2-04",
+      "name": "Sentinel Filament",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-04",
+      "historicalAccessoryName": "Oathkeeper's Knot",
+      "sourceClass": "Ancient guardian"
+    },
+    {
+      "id": "EF-ING-R-T2-05",
+      "name": "Chartered Bullion",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-05",
+      "historicalAccessoryName": "Factor's Ledger",
+      "sourceClass": "Merchant progression"
+    },
+    {
+      "id": "EF-ING-R-T2-06",
+      "name": "Paired Lodestones",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T2-06",
+      "historicalAccessoryName": "Twin Meridian",
+      "sourceClass": "Dual-weapon challenge"
+    },
+    {
+      "id": "EF-ING-R-T3-01",
+      "name": "Cornucopian Crystal",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-01",
+      "historicalAccessoryName": "Crown of Abundance",
+      "sourceClass": "Advanced resource crafting"
+    },
+    {
+      "id": "EF-ING-R-T3-02",
+      "name": "Unspent Rune",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-02",
+      "historicalAccessoryName": "The Unfinished Circle",
+      "sourceClass": "Mastery milestone"
+    },
+    {
+      "id": "EF-ING-R-T3-03",
+      "name": "Fallen Regalia Fragment",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-03",
+      "historicalAccessoryName": "Monarch's Ruin",
+      "sourceClass": "Major boss"
+    },
+    {
+      "id": "EF-ING-R-T3-04",
+      "name": "Undying Coal",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-04",
+      "historicalAccessoryName": "Last Ember",
+      "sourceClass": "Ancient guardian"
+    },
+    {
+      "id": "EF-ING-R-T3-05",
+      "name": "Polyphonic Prism",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-05",
+      "historicalAccessoryName": "Prismatic Concord",
+      "sourceClass": "Advanced ability crafting"
+    },
+    {
+      "id": "EF-ING-R-T3-06",
+      "name": "Timeless Sand",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-R-T3-06",
+      "historicalAccessoryName": "Hourglass of the Exile",
+      "sourceClass": "Expedition milestone"
+    },
+    {
+      "id": "EF-ING-A-T1-01",
+      "name": "Warding Pebble",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T1-01",
+      "historicalAccessoryName": "Wardstone Pendant",
+      "sourceClass": "Mineral crafting"
+    },
+    {
+      "id": "EF-ING-A-T1-02",
+      "name": "Heraldic Bronze",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T1-02",
+      "historicalAccessoryName": "Lionheart Medallion",
+      "sourceClass": "Merchant"
+    },
+    {
+      "id": "EF-ING-A-T1-03",
+      "name": "Needle Crystal",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T1-03",
+      "historicalAccessoryName": "Needlepoint Charm",
+      "sourceClass": "Ordinary enemy"
+    },
+    {
+      "id": "EF-ING-A-T2-01",
+      "name": "Bloodglass Droplet",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T2-01",
+      "historicalAccessoryName": "Sanguine Reliquary",
+      "sourceClass": "Rare creature"
+    },
+    {
+      "id": "EF-ING-A-T2-02",
+      "name": "Vigil Mechanism",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T2-02",
+      "historicalAccessoryName": "Sentinel's Hourglass",
+      "sourceClass": "Ancient guardian"
+    },
+    {
+      "id": "EF-ING-A-T2-03",
+      "name": "Faceted Fang",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T2-03",
+      "historicalAccessoryName": "Glassfang Torque",
+      "sourceClass": "Crystalline creature"
+    },
+    {
+      "id": "EF-ING-A-T3-01",
+      "name": "Eclipsed Sunstone",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T3-01",
+      "historicalAccessoryName": "The Hollow Sun",
+      "sourceClass": "Major boss"
+    },
+    {
+      "id": "EF-ING-A-T3-02",
+      "name": "Abyssal Pearl",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T3-02",
+      "historicalAccessoryName": "Pearl of the Stillwater",
+      "sourceClass": "Aquatic guardian"
+    },
+    {
+      "id": "EF-ING-A-T3-03",
+      "name": "Severed Pact Seal",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-A-T3-03",
+      "historicalAccessoryName": "The Broken Covenant",
+      "sourceClass": "Ancient relic crafting"
+    },
+    {
+      "id": "EF-ING-C-T1-01",
+      "name": "Trailcloth",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T1-01",
+      "historicalAccessoryName": "Wayfarer's Mantle",
+      "sourceClass": "Merchant"
+    },
+    {
+      "id": "EF-ING-C-T1-02",
+      "name": "Bramblefiber",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T1-02",
+      "historicalAccessoryName": "Trailkeeper's Drape",
+      "sourceClass": "Regional farming"
+    },
+    {
+      "id": "EF-ING-C-T1-03",
+      "name": "Anvilwoven Cloth",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T1-03",
+      "historicalAccessoryName": "Banner of the First Forge",
+      "sourceClass": "Armor milestone"
+    },
+    {
+      "id": "EF-ING-C-T2-01",
+      "name": "Living Parchment",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T2-01",
+      "historicalAccessoryName": "Cartographer's Shroud",
+      "sourceClass": "Exploration milestone"
+    },
+    {
+      "id": "EF-ING-C-T2-02",
+      "name": "Moonmoth Silk",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T2-02",
+      "historicalAccessoryName": "Mothsilk Veil",
+      "sourceClass": "Rare creature"
+    },
+    {
+      "id": "EF-ING-C-T2-03",
+      "name": "Remnant Standard",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T2-03",
+      "historicalAccessoryName": "Standard of the Fallen",
+      "sourceClass": "Prestige milestone"
+    },
+    {
+      "id": "EF-ING-C-T3-01",
+      "name": "Firmament Thread",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T3-01",
+      "historicalAccessoryName": "Mantle of the Unending Sky",
+      "sourceClass": "Advanced expedition"
+    },
+    {
+      "id": "EF-ING-C-T3-02",
+      "name": "Polychrome Skein",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T3-02",
+      "historicalAccessoryName": "The Thousandfold Tapestry",
+      "sourceClass": "Accessory development"
+    },
+    {
+      "id": "EF-ING-C-T3-03",
+      "name": "Chronicle Fabric",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-C-T3-03",
+      "historicalAccessoryName": "Witness of Ages",
+      "sourceClass": "Achievement milestone"
+    },
+    {
+      "id": "EF-ING-T-T1-01",
+      "name": "Knotted Runewood",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T1-01",
+      "historicalAccessoryName": "Runeknot Fetish",
+      "sourceClass": "Crafting"
+    },
+    {
+      "id": "EF-ING-T-T1-02",
+      "name": "Spark Flint",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T1-02",
+      "historicalAccessoryName": "Flintheart Totem",
+      "sourceClass": "Ordinary enemy"
+    },
+    {
+      "id": "EF-ING-T-T1-03",
+      "name": "Trifold Mineral",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T1-03",
+      "historicalAccessoryName": "Threefold Token",
+      "sourceClass": "Introductory challenge"
+    },
+    {
+      "id": "EF-ING-T-T2-01",
+      "name": "Ashen Chalice Shard",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T2-01",
+      "historicalAccessoryName": "Chalice of Ash",
+      "sourceClass": "Guardian"
+    },
+    {
+      "id": "EF-ING-T-T2-02",
+      "name": "Bifacial Relic",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T2-02",
+      "historicalAccessoryName": "Janus Fragment",
+      "sourceClass": "Exploration"
+    },
+    {
+      "id": "EF-ING-T-T2-03",
+      "name": "Volcanic Bloom",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T2-03",
+      "historicalAccessoryName": "Obsidian Rosette",
+      "sourceClass": "Rare enemy"
+    },
+    {
+      "id": "EF-ING-T-T3-01",
+      "name": "Ivory Canticle",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T3-01",
+      "historicalAccessoryName": "The Ninth Verse",
+      "sourceClass": "Ability challenge"
+    },
+    {
+      "id": "EF-ING-T-T3-02",
+      "name": "Accord Crystal",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T3-02",
+      "historicalAccessoryName": "The Pendulum of Accord",
+      "sourceClass": "Dual-weapon challenge"
+    },
+    {
+      "id": "EF-ING-T-T3-03",
+      "name": "Labyrinth Nucleus",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-T-T3-03",
+      "historicalAccessoryName": "Heart of the Labyrinth",
+      "sourceClass": "Guardian"
+    },
+    {
+      "id": "EF-ING-B-T1-01",
+      "name": "Stamped Copper",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T1-01",
+      "historicalAccessoryName": "Artisan's Token",
+      "sourceClass": "Merchant"
+    },
+    {
+      "id": "EF-ING-B-T1-02",
+      "name": "Germinal Seed",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T1-02",
+      "historicalAccessoryName": "Seedling Clasp",
+      "sourceClass": "Donor milestone"
+    },
+    {
+      "id": "EF-ING-B-T1-03",
+      "name": "Filigree Wire",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T1-03",
+      "historicalAccessoryName": "Silversmith's Pin",
+      "sourceClass": "Crafting"
+    },
+    {
+      "id": "EF-ING-B-T2-01",
+      "name": "Spectrum Sliver",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T2-01",
+      "historicalAccessoryName": "Prismwright's Emblem",
+      "sourceClass": "Synthesis milestone"
+    },
+    {
+      "id": "EF-ING-B-T2-02",
+      "name": "Restorer's Alloy",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T2-02",
+      "historicalAccessoryName": "Mender's Rosette",
+      "sourceClass": "Armor crafting"
+    },
+    {
+      "id": "EF-ING-B-T2-03",
+      "name": "Palimpsest Leaf",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T2-03",
+      "historicalAccessoryName": "Scriptkeeper's Fibula",
+      "sourceClass": "Ability fusion milestone"
+    },
+    {
+      "id": "EF-ING-B-T3-01",
+      "name": "Lineage Cipher",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T3-01",
+      "historicalAccessoryName": "The Ancestral Key",
+      "sourceClass": "Inheritance challenge"
+    },
+    {
+      "id": "EF-ING-B-T3-02",
+      "name": "Tempering Pearl",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T3-02",
+      "historicalAccessoryName": "The Crucible's Eye",
+      "sourceClass": "Advanced forge challenge"
+    },
+    {
+      "id": "EF-ING-B-T3-03",
+      "name": "Interlaced Spindle",
+      "status": "approved_future_unreleased",
+      "accessory": "EF-ACC-B-T3-03",
+      "historicalAccessoryName": "The Endless Loom",
+      "sourceClass": "Cross-category milestone"
+    }
+  ],
+  "cosmetics": [
+    {
+      "id": "EF-COS-01-01",
+      "name": "Hearthside Attire",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Civilian/artisan",
+        "Linen, embroidery, leather; village clothing"
+      ]
+    },
+    {
+      "id": "EF-COS-01-02",
+      "name": "The Gilded Artisan",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Civilian/artisan",
+        "Workshop coat, apron, brass"
+      ]
+    },
+    {
+      "id": "EF-COS-01-03",
+      "name": "Midnight Merchant",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Civilian/artisan",
+        "Travel robes, patterned fabrics, jewelry"
+      ]
+    },
+    {
+      "id": "EF-COS-01-04",
+      "name": "Inkbound Scholar",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Civilian/artisan",
+        "Academic robes, asymmetrical panels, script"
+      ]
+    },
+    {
+      "id": "EF-COS-02-01",
+      "name": "Velvet Mourning",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Gothic romantic",
+        "Burgundy velvet, black lace, silver"
+      ]
+    },
+    {
+      "id": "EF-COS-02-02",
+      "name": "Nocturne Masquerade",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Gothic romantic",
+        "Mask, formal clothing, asymmetrical cloak"
+      ]
+    },
+    {
+      "id": "EF-COS-02-03",
+      "name": "The Withered Rose",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Gothic romantic",
+        "Dusty rose, thorns, weathered silk"
+      ]
+    },
+    {
+      "id": "EF-COS-02-04",
+      "name": "Ivory Requiem",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Gothic romantic",
+        "Pale ceremonial clothing, veils, silver"
+      ]
+    },
+    {
+      "id": "EF-COS-03-01",
+      "name": "Crimson Heron",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Eastern-inspired",
+        "Wrap garments, pleats, heron embroidery"
+      ]
+    },
+    {
+      "id": "EF-COS-03-02",
+      "name": "Moonlit Pavilion",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Eastern-inspired",
+        "Translucent layers, silver clouds"
+      ]
+    },
+    {
+      "id": "EF-COS-03-03",
+      "name": "Jade Chrysanthemum",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Eastern-inspired",
+        "Formal robes, floral embroidery, jade"
+      ]
+    },
+    {
+      "id": "EF-COS-03-04",
+      "name": "Autumn Paper Lantern",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Eastern-inspired",
+        "Festival clothing, geometric textiles, cords"
+      ]
+    },
+    {
+      "id": "EF-COS-04-01",
+      "name": "Mirage Court",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Desert/ancient",
+        "Light textiles, turquoise, gold thread"
+      ]
+    },
+    {
+      "id": "EF-COS-04-02",
+      "name": "The Lapis Dynasty",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Desert/ancient",
+        "Blue ceremonial clothing, geometric collars"
+      ]
+    },
+    {
+      "id": "EF-COS-04-03",
+      "name": "Saffron Caravan",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Desert/ancient",
+        "Travel clothing, scarves, woven patterns"
+      ]
+    },
+    {
+      "id": "EF-COS-04-04",
+      "name": "Oasis in Bloom",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Desert/ancient",
+        "Green ivory fabric, botanical motifs"
+      ],
+      "historicalName": "Oasis Reverie"
+    },
+    {
+      "id": "EF-COS-05-01",
+      "name": "Astral Reverie",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Cosmic/surreal",
+        "Midnight fabric, constellations, translucent panels"
+      ]
+    },
+    {
+      "id": "EF-COS-05-02",
+      "name": "The Sleeping Cosmos",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Cosmic/surreal",
+        "Asymmetry, solar motifs, gold"
+      ],
+      "historicalName": "The Dreaming Eclipse"
+    },
+    {
+      "id": "EF-COS-05-03",
+      "name": "Porcelain Nebula",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Cosmic/surreal",
+        "Pearlescent clothing, ceramic ornaments"
+      ]
+    },
+    {
+      "id": "EF-COS-05-04",
+      "name": "Beyond the Firmament",
+      "status": "approved_future_unreleased",
+      "category": "outfit",
+      "designDetails": [
+        "Cosmic/surreal",
+        "Geometric embroidery, flowing panels, metal"
+      ]
+    },
+    {
+      "id": "EF-ACH-01",
+      "name": "Mantle of the Severed Mountain",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Weapon",
+        "Mastery",
+        "Smash lineage mastery",
+        "Fractured mountain cloak"
+      ]
+    },
+    {
+      "id": "EF-ACH-02",
+      "name": "Vestments of the First Hunt",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Weapon",
+        "Mastery",
+        "Beast lineage mastery",
+        "Forest textiles, bone ornaments"
+      ]
+    },
+    {
+      "id": "EF-ACH-03",
+      "name": "Raiment of the Silent Choir",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Weapon",
+        "Mastery",
+        "Exorcism lineage mastery",
+        "Pale spectral garments"
+      ]
+    },
+    {
+      "id": "EF-ACH-04",
+      "name": "The Ninefold Regalia",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Weapon",
+        "Legacy",
+        "Nine original lineages mastery",
+        "Nine engraved symbols"
+      ]
+    },
+    {
+      "id": "EF-ACH-05",
+      "name": "Ashmarked Apron",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Forge",
+        "Milestone",
+        "Introductory spectrumization",
+        "Copper-stitched apron"
+      ]
+    },
+    {
+      "id": "EF-ACH-06",
+      "name": "Prismkeeper's Coat",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Forge",
+        "Mastery",
+        "Advanced synthesis",
+        "Crystal buttons, geometric embroidery"
+      ]
+    },
+    {
+      "id": "EF-ACH-07",
+      "name": "Vestments of the Eternal Anvil",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Forge",
+        "Legacy",
+        "Cross-category equipment development",
+        "Molten metal motifs"
+      ]
+    },
+    {
+      "id": "EF-ACH-08",
+      "name": "Naturalist's Fieldcoat",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Bestiary",
+        "Milestone",
+        "Regional bestiary completion",
+        "Research coat, creature illustrations"
+      ]
+    },
+    {
+      "id": "EF-ACH-09",
+      "name": "The Trophyless Hunter",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Bestiary",
+        "Mastery",
+        "Advanced enemy discovery",
+        "Abstract creature silhouettes"
+      ]
+    },
+    {
+      "id": "EF-ACH-10",
+      "name": "Shroud of the Hollow Throne",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Boss",
+        "Mastery",
+        "Hollow Monarch defeat",
+        "Broken-crown cloak"
+      ]
+    },
+    {
+      "id": "EF-ACH-11",
+      "name": "The Unconquered Standard",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Boss",
+        "Legacy",
+        "Designated major bosses",
+        "Guardian symbols"
+      ]
+    },
+    {
+      "id": "EF-ACH-12",
+      "name": "Hem of the Horizon",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Exploration",
+        "Milestone",
+        "Early realm exploration",
+        "Landscape embroidery"
+      ]
+    },
+    {
+      "id": "EF-ACH-13",
+      "name": "The Atlas Procession",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Exploration",
+        "Mastery",
+        "Designated realm regions",
+        "Map garments"
+      ]
+    },
+    {
+      "id": "EF-ACH-14",
+      "name": "Phoenixwake Raiment",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Prestige",
+        "Mastery",
+        "Significant prestige milestone",
+        "Crimson gold layers"
+      ]
+    },
+    {
+      "id": "EF-ACH-15",
+      "name": "Vestige of Eternity",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Prestige",
+        "Legacy",
+        "Advanced prestige and exploration",
+        "Circular motifs, silver fabric"
+      ]
+    },
+    {
+      "id": "EF-ACH-16",
+      "name": "The Curator's Ensemble",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Collection",
+        "Mastery",
+        "Designated functional collection",
+        "Formal antique jewelry"
+      ]
+    },
+    {
+      "id": "EF-ACH-17",
+      "name": "The Silken Gallery",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Collection",
+        "Mastery",
+        "Designated wardrobe collection",
+        "Textile patchwork"
+      ]
+    },
+    {
+      "id": "EF-ACH-18",
+      "name": "The Living Archive",
+      "status": "approved_future_unreleased",
+      "category": "achievement",
+      "designDetails": [
+        "Collection",
+        "Legacy",
+        "Cross-system collections",
+        "Combined collection motifs"
+      ]
+    }
+  ],
+  "existingTierIIComponents": [
+    {
+      "id": "EF-CMP-T2-S-01",
+      "root": "Resonant Blade",
+      "name": "Aethersteel Point",
+      "historicalSourceClass": "ordinary regional enemies",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-S-02",
+      "root": "Resonant Blade",
+      "name": "Aethersteel Spine",
+      "historicalSourceClass": "separate farming floor",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-S-03",
+      "root": "Resonant Blade",
+      "name": "Aethersteel Heel",
+      "historicalSourceClass": "regional elite",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-S-04",
+      "root": "Resonant Blade",
+      "name": "Harmonic Hilt",
+      "historicalSourceClass": "boss signature",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-H-01",
+      "root": "Resonant Mallet",
+      "name": "Gravimetal Striking Face",
+      "historicalSourceClass": "ordinary constructs",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-H-02",
+      "root": "Resonant Mallet",
+      "name": "Gravimetal Counterweight",
+      "historicalSourceClass": "separate farming floor",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-H-03",
+      "root": "Resonant Mallet",
+      "name": "Shockbound Haft",
+      "historicalSourceClass": "regional elite",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-H-04",
+      "root": "Resonant Mallet",
+      "name": "Harmonic Keystone",
+      "historicalSourceClass": "boss signature",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-B-01",
+      "root": "Resonant Cuff",
+      "name": "Auralith Outer Arc",
+      "historicalSourceClass": "ordinary magical enemies",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-B-02",
+      "root": "Resonant Cuff",
+      "name": "Auralith Inner Arc",
+      "historicalSourceClass": "separate farming floor",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-B-03",
+      "root": "Resonant Cuff",
+      "name": "Inscribed Conduit",
+      "historicalSourceClass": "regional elite",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    },
+    {
+      "id": "EF-CMP-T2-B-04",
+      "root": "Resonant Cuff",
+      "name": "Harmonic Core",
+      "historicalSourceClass": "boss signature",
+      "status": "implemented_development_phase_04f",
+      "note": "Runtime source and actual acquisition governed by Phase 04F/05B, not this historic source-class description."
+    }
+  ],
+  "displayAliases": [
+    {
+      "id": "EF-ARM-M-T1-02-TORSO",
+      "old": "Freeguard Harness",
+      "new": "Freeguard Hauberk"
+    },
+    {
+      "id": "EF-ARM-M-T2-02",
+      "old": "Chitin Covenant",
+      "new": "Chitin Aegis"
+    },
+    {
+      "id": "EF-ARM-H-T3-03",
+      "old": "Eclipse Crucible",
+      "new": "Violet Crucible"
+    },
+    {
+      "id": "EF-ACC-A-T2-02",
+      "old": "Sentinel's Hourglass",
+      "new": "Sentinel's Vigil"
+    },
+    {
+      "id": "EF-ACC-A-T3-03",
+      "old": "The Broken Covenant",
+      "new": "The Forfeit"
+    },
+    {
+      "id": "EF-ACC-T-T1-01",
+      "old": "Runeknot Fetish",
+      "new": "Runeknot Effigy"
+    },
+    {
+      "id": "EF-ACC-B-T2-02",
+      "old": "Mender's Rosette",
+      "new": "Mender's Rivet"
+    },
+    {
+      "id": "EF-COS-04-04",
+      "old": "Oasis Reverie",
+      "new": "Oasis in Bloom"
+    },
+    {
+      "id": "EF-COS-05-02",
+      "old": "The Dreaming Eclipse",
+      "new": "The Sleeping Cosmos"
+    }
+  ],
+  "slotPlan": [
+    {
+      "id": "weapon-primary",
+      "status": "existing_category",
+      "unlockOrder": 0
+    },
+    {
+      "id": "weapon-secondary",
+      "status": "existing_category",
+      "unlockOrder": 1
+    },
+    {
+      "id": "armor-torso",
+      "status": "existing_category",
+      "unlockOrder": 2
+    },
+    {
+      "id": "armor-legs",
+      "status": "existing_category",
+      "unlockOrder": 3
+    },
+    {
+      "id": "accessory-ring-1",
+      "status": "existing_category",
+      "unlockOrder": 4
+    },
+    {
+      "id": "armor-head",
+      "status": "approved_future",
+      "unlockOrder": 5
+    },
+    {
+      "id": "armor-hands",
+      "status": "approved_future",
+      "unlockOrder": 6
+    },
+    {
+      "id": "armor-feet",
+      "status": "approved_future",
+      "unlockOrder": 7
+    },
+    {
+      "id": "accessory-ring-2",
+      "status": "approved_future",
+      "unlockOrder": 8
+    },
+    {
+      "id": "accessory-amulet",
+      "status": "approved_future",
+      "unlockOrder": 9
+    },
+    {
+      "id": "accessory-cloak",
+      "status": "approved_future",
+      "unlockOrder": 10
+    },
+    {
+      "id": "accessory-talisman",
+      "status": "approved_future",
+      "unlockOrder": 11
+    },
+    {
+      "id": "accessory-brooch",
+      "status": "approved_future",
+      "unlockOrder": 12
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+PASS verified registry counts, three originals and three exact hybrid pairs, no invented designs or descriptions
+PASS resolve real item node by grade/identity/family not saved name; future grades/tiers and missing identity fail closed
+PASS original combat formula, attack interval, base matchup and EXP identical across grades and every prior creature profile
+PASS hybrid trial split weights, discipline-only identity contribution, no doubled matchup bonuses and no third branch
+PASS all 6 starters use real combat, isolated key, explicit test UI, original names and Weapon EXP
+PASS nine live trial evolution variants: real requirements, one-time identity, exact gold/cores and rank transitions to Unique
+PASS old 1000-floor candidate import same account, exact previous save key, legacy route and world completion retained
+PASS original custom names, explicit unresolved identity selection, no silent name inference or valid-identity replacement
+PASS current tagged trial export import and reload works; old schema with trial item, unsupported family/grade or untagged hybrid refuses atomically
+PASS trial secondary weapon assignment, real donor spectrum compatibility and legacy ABS stat key retained
+PASS actual trial realm guardian combat and offline terminal checkpoint preserve 1000-floor route and no duplicate core
+TOTAL 11 equipment foundation suites passed

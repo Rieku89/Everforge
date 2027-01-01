@@ -1,0 +1,5 @@
+REAL BROWSER TEST — BLOCKED BEFORE PAGE LAUNCH
+Command: NODE_PATH=/opt/codex/cua_node/lib/node_modules node alpha/world-integration/test_browser.cjs
+Playwright browserType.launch failed: Target page, context or browser has been closed.
+Chromium wrapper: /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+Actual UI, lock concurrency, reload and mobile-width checks were not executed. No real-device Safari check. No deployment.

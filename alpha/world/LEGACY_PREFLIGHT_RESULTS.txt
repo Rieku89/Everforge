@@ -1,0 +1,1 @@
+PASS: early, mid, cap, post-prestige and prior-floor farm save preflight; byte preservation, hash, deterministic read-only results, unsupported/invalid input rejected.

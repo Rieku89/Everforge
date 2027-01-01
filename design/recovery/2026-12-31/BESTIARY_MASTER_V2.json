@@ -1,0 +1,5602 @@
+{
+  "version": "2.0-design",
+  "date": "2026-12-30",
+  "scope": "Floors 1–200; 56 registered, 73 approved additions, one reserved. Design only. Current art retained. Existing IDs/fields unchanged; new draft IDs remain stable for traceability. Boss designs are approved visual direction, not rendered art. Family and nature tags are curatorial estimates, separate from mechanics.",
+  "source": "https://github.com/Rieku89/Everforge/blob/main/design/v0.4.5/bestiary/bestiary.json",
+  "entries": [
+    {
+      "id": "enemy.slime",
+      "originalName": "Slime",
+      "plannedName": "Slime",
+      "biome": "Verdant Hollow",
+      "firstFloor": 1,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Translucent green slime with leaves",
+      "family": "Slime",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Formless blob",
+      "nature": "living",
+      "registeredBodyFamily": "Slime",
+      "registeredBodyType": "Formless blob",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.slime",
+        "name": "Slime",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 1,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "first-board-concept",
+        "visualDraft": "Translucent green slime with leaves",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.rat",
+      "originalName": "Rat",
+      "plannedName": "Rat",
+      "biome": "Verdant Hollow",
+      "firstFloor": 2,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Coarse fur and dirty claws",
+      "family": "Rat",
+      "familyGroup": "Other mammals",
+      "bodyType": "Small quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Rat",
+      "registeredBodyType": "Small quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.rat",
+        "name": "Rat",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 2,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "first-board-concept",
+        "visualDraft": "Coarse fur and dirty claws",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.spider",
+      "originalName": "Spider",
+      "plannedName": "Spider",
+      "biome": "Verdant Hollow",
+      "firstFloor": 4,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Bark pattern and amber markings",
+      "family": "Spider",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Eight-legged crawler",
+      "nature": "living",
+      "registeredBodyFamily": "Spider",
+      "registeredBodyType": "Eight-legged crawler",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.spider",
+        "name": "Spider",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 4,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "first-board-concept",
+        "visualDraft": "Bark pattern and amber markings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.mossback-scarab",
+      "originalName": "Mossback Scarab",
+      "plannedName": "Mossback Scarab",
+      "biome": "Verdant Hollow",
+      "firstFloor": 5,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Low beetle with a living moss and bark shield, no stone humanoid limbs.",
+      "family": "Scarab/beetle",
+      "familyGroup": "Insects",
+      "bodyType": "Six-legged shelled insect",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.mossback-scarab",
+        "name": "Mossback Scarab",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 5,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": null,
+        "magic": null,
+        "material": null,
+        "status": "experimental-proposal",
+        "visualDraft": "Armored mineral shell beetle",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "enemy.wolf",
+      "originalName": "Wolf",
+      "plannedName": "Wolf",
+      "biome": "Verdant Hollow",
+      "firstFloor": 6,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Lean gray wolf with green markings",
+      "family": "Wolf",
+      "familyGroup": "Canids",
+      "bodyType": "Canid quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Wolf",
+      "registeredBodyType": "Canid quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.wolf",
+        "name": "Wolf",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 6,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "first-board-concept",
+        "visualDraft": "Lean gray wolf with green markings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.lantern-wisp",
+      "originalName": "Lantern Wisp",
+      "plannedName": "Gravecap",
+      "biome": "Verdant Hollow",
+      "firstFloor": 7,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Walking decayed forest fungus animated by a burial curse; hunched cap and root legs, not floating cloth.",
+      "family": "Fungus",
+      "familyGroup": "Fungi and plants",
+      "bodyType": "Walking rooted cap",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.lantern-wisp",
+        "name": "Lantern Wisp",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 7,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": null,
+        "magic": null,
+        "material": null,
+        "status": "experimental-proposal",
+        "visualDraft": "Luminous seed spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "enemy.goblin",
+      "originalName": "Goblin",
+      "plannedName": "Goblin",
+      "biome": "Verdant Hollow",
+      "firstFloor": 8,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Root and bone tools",
+      "family": "Goblin",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Small humanoid",
+      "nature": "living",
+      "registeredBodyFamily": "Goblin",
+      "registeredBodyType": "Small humanoid",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.goblin",
+        "name": "Goblin",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 8,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "first-board-concept",
+        "visualDraft": "Root and bone tools",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "boss.floor-010",
+      "originalName": "Thornback Behemoth",
+      "plannedName": "Thornback Behemoth",
+      "biome": "Verdant Hollow",
+      "firstFloor": 10,
+      "kind": "mini-boss",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "a low charging thorn-covered quadruped with a wide shoulder silhouette.",
+      "family": "Armored quadruped",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Heavy quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Armored quadruped",
+      "registeredBodyType": "Heavy quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "boss.floor-010",
+        "name": "Thornback Behemoth",
+        "kind": "mini-boss",
+        "biome": "Verdant Hollow",
+        "firstFloor": 10,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "first-board-concept",
+        "visualDraft": "Massive woodland beast with stone and thorn roots",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.crawler",
+      "originalName": "Crawler",
+      "plannedName": "Crawler",
+      "biome": "Verdant Hollow",
+      "firstFloor": 11,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Low body with mineral plates and bark",
+      "family": "Armored crawler",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Low plated crawler",
+      "nature": "uncertain",
+      "registeredBodyFamily": "Armored crawler",
+      "registeredBodyType": "Low plated crawler",
+      "registeredNature": "uncertain",
+      "originalDraft": {
+        "id": "enemy.crawler",
+        "name": "Crawler",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 11,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Stone",
+        "status": "first-board-concept",
+        "visualDraft": "Low body with mineral plates and bark",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.spirit",
+      "originalName": "Spirit",
+      "plannedName": "Spirit",
+      "biome": "Verdant Hollow",
+      "firstFloor": 12,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Translucent form and suspended leaves",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.spirit",
+        "name": "Spirit",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 12,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "first-board-concept",
+        "visualDraft": "Translucent form and suspended leaves",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.treant",
+      "originalName": "Treant",
+      "plannedName": "Treant",
+      "biome": "Verdant Hollow",
+      "firstFloor": 16,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Thick bark and glowing heartwood",
+      "family": "Treant",
+      "familyGroup": "Fungi and plants",
+      "bodyType": "Rooted tree humanoid",
+      "nature": "living",
+      "registeredBodyFamily": "Treant",
+      "registeredBodyType": "Rooted tree humanoid",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.treant",
+        "name": "Treant",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 16,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ember",
+        "status": "first-board-concept",
+        "visualDraft": "Thick bark and glowing heartwood",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.hollow-stag",
+      "originalName": "Hollow Stag",
+      "plannedName": "Hollow Stag",
+      "biome": "Verdant Hollow",
+      "firstFloor": 18,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Antlered ancestral deer, bony antlers, leafy mane; reserve spectral deer for Verdant.",
+      "family": "Deer",
+      "familyGroup": "Other mammals",
+      "bodyType": "Antlered quadruped",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.hollow-stag",
+        "name": "Hollow Stag",
+        "kind": "normal",
+        "biome": "Verdant Hollow",
+        "firstFloor": 18,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": null,
+        "magic": null,
+        "material": null,
+        "status": "experimental-proposal",
+        "visualDraft": "Ancestral spectral deer",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-020",
+      "originalName": "Heartwood Guardian",
+      "plannedName": "Heartwood Guardian",
+      "biome": "Verdant Hollow",
+      "firstFloor": 20,
+      "kind": "major-boss",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "rooted ancient tree shrine, arched root legs and shrine cavity; not a bigger beast.",
+      "family": "Tree shrine",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Rooted architectural walker",
+      "nature": "enchanted",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid root/stone guardian",
+      "registeredNature": "enchanted",
+      "originalDraft": {
+        "id": "boss.floor-020",
+        "name": "Heartwood Guardian",
+        "kind": "major-boss",
+        "biome": "Verdant Hollow",
+        "firstFloor": 20,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "first-board-concept",
+        "visualDraft": "Roots, stone monuments and spiritual energy",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.cave-bat",
+      "originalName": "Cave Bat",
+      "plannedName": "Cave Bat",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Cave bat",
+      "family": "Bat",
+      "familyGroup": "Other mammals",
+      "bodyType": "Winged mammal",
+      "nature": "living",
+      "registeredBodyFamily": "Bat",
+      "registeredBodyType": "Winged mammal",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.cave-bat",
+        "name": "Cave Bat",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 21,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Cave bat",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.mine-rat",
+      "originalName": "Mine Rat",
+      "plannedName": "Mine Rat",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Mine-adapted rat",
+      "family": "Rat",
+      "familyGroup": "Other mammals",
+      "bodyType": "Small quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Rat",
+      "registeredBodyType": "Small quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.mine-rat",
+        "name": "Mine Rat",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 21,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Mine-adapted rat",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.stone-crab",
+      "originalName": "Stone Crab",
+      "plannedName": "Stone Crab",
+      "biome": "Ironroot Mines",
+      "firstFloor": 23,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Broad sideways crab with granite claw shields and segmented legs; flagship dual affinity.",
+      "family": "Crab",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Wide ten-legged shell",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.stone-crab",
+        "name": "Stone Crab",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 23,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Granite shell in flooded tunnels",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.copper-centipede",
+      "originalName": "Copper Centipede",
+      "plannedName": "Copper Centipede",
+      "biome": "Ironroot Mines",
+      "firstFloor": 24,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Long segmented copper-red burrower; mobile arched body not a centipede humanoid.",
+      "family": "Centipede",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Long many-legged crawler",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.copper-centipede",
+        "name": "Copper Centipede",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 24,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Copper chitin burrower",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "enemy.iron-golem",
+      "originalName": "Iron Golem",
+      "plannedName": "Iron Golem",
+      "biome": "Ironroot Mines",
+      "firstFloor": 26,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Iron construct",
+      "family": "Golem",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid construct",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.iron-golem",
+        "name": "Iron Golem",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 26,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Iron construct",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.hollow-miner",
+      "originalName": "Hollow Miner",
+      "plannedName": "Hollow Miner",
+      "biome": "Ironroot Mines",
+      "firstFloor": 27,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Reanimated skeletal miner in a heavy ore cart shell, visible bones and pick-like forelimb rather than possessed knight.",
+      "family": "Skeletal humanoid",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Ore-cart skeletal humanoid",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.hollow-miner",
+        "name": "Hollow Miner",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 27,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Possessed mining armor",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.lantern-revenant",
+      "originalName": "Lantern Revenant",
+      "plannedName": "The Canary's Bones",
+      "biome": "Ironroot Mines",
+      "firstFloor": 29,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Tiny reanimated bird skeleton inside an open battered cage; grounded/cage-bound, not another lantern ghost.",
+      "family": "Canary",
+      "familyGroup": "Birds",
+      "bodyType": "Caged bird skeleton",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.lantern-revenant",
+        "name": "Lantern Revenant",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 29,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Lantern-bound spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-030",
+      "originalName": "Ironroot Sentinel",
+      "plannedName": "Ironroot Sentinel",
+      "biome": "Ironroot Mines",
+      "firstFloor": 30,
+      "kind": "mini-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "a compact wheeled/track-mounted drill guardian, visually unlike Iron Golem.",
+      "family": "Drill machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Tracked machine",
+      "nature": "construct",
+      "registeredBodyFamily": "Automaton",
+      "registeredBodyType": "Humanoid drill machine",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-030",
+        "name": "Ironroot Sentinel",
+        "kind": "mini-boss",
+        "biome": "Ironroot Mines",
+        "firstFloor": 30,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Mining guardian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.crystal-wisp",
+      "originalName": "Crystal Wisp",
+      "plannedName": "Crystal Wisp",
+      "biome": "Ironroot Mines",
+      "firstFloor": 31,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Crystal spirit",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.crystal-wisp",
+        "name": "Crystal Wisp",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 31,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Crystal spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.spectral-salamander",
+      "originalName": "Spectral Salamander",
+      "plannedName": "Quartzbone Salamander",
+      "biome": "Ironroot Mines",
+      "firstFloor": 34,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Dead translucent salamander with a visible skeletal spine and broad amphibian head.",
+      "family": "Salamander",
+      "familyGroup": "Amphibians",
+      "bodyType": "Low amphibian",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.spectral-salamander",
+        "name": "Spectral Salamander",
+        "kind": "normal",
+        "biome": "Ironroot Mines",
+        "firstFloor": 34,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Translucent quartz amphibian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-040",
+      "originalName": "Crystal Colossus",
+      "plannedName": "Crystal Colossus",
+      "biome": "Ironroot Mines",
+      "firstFloor": 40,
+      "kind": "major-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "non-humanoid vaulted crystal formation with four buttress supports and a central geode core.",
+      "family": "Crystal formation",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Four-support geode",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid crystal construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-040",
+        "name": "Crystal Colossus",
+        "kind": "major-boss",
+        "biome": "Ironroot Mines",
+        "firstFloor": 40,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Massive crystal construct",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.ash-hound",
+      "originalName": "Ash Hound",
+      "plannedName": "Ash Hound",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Volcanic hound",
+      "family": "Hound",
+      "familyGroup": "Canids",
+      "bodyType": "Canid quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Hound",
+      "registeredBodyType": "Canid quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.ash-hound",
+        "name": "Ash Hound",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Volcanic hound",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.cinder-golem",
+      "originalName": "Cinder Golem",
+      "plannedName": "Cinder Golem",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Cinder construct",
+      "family": "Golem",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid construct",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.cinder-golem",
+        "name": "Cinder Golem",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Cinder construct",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.ember-shade",
+      "originalName": "Ember Shade",
+      "plannedName": "Ember Shade",
+      "biome": "Ashen Barrens",
+      "firstFloor": 41,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Ember spirit",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.ember-shade",
+        "name": "Ember Shade",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending",
+        "visualDraft": "Ember spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.obsidian-scorpion",
+      "originalName": "Obsidian Scorpion",
+      "plannedName": "Obsidian Scorpion",
+      "biome": "Ashen Barrens",
+      "firstFloor": 43,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Pincer silhouette and distinctive curled stinger; obsidian plating local to the barrens.",
+      "family": "Scorpion",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Pincered stinger crawler",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.obsidian-scorpion",
+        "name": "Obsidian Scorpion",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 43,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Volcanic glass exoskeleton",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.ashwing-vulture",
+      "originalName": "Ashwing Vulture",
+      "plannedName": "Ashwing Vulture",
+      "biome": "Ashen Barrens",
+      "firstFloor": 44,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Bald-headed scavenger, ragged wide wings and hooked beak.",
+      "family": "Vulture",
+      "familyGroup": "Birds",
+      "bodyType": "Broad-winged bird",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.ashwing-vulture",
+        "name": "Ashwing Vulture",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 44,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Ash-covered scavenger",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.cinder-vessel",
+      "originalName": "Cinder Vessel",
+      "plannedName": "Cinder Vessel",
+      "biome": "Ashen Barrens",
+      "firstFloor": 46,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Low funerary urn that opens like a hinged jaw, with ceramic feet; avoid a human-shaped fire spirit.",
+      "family": "Urn",
+      "familyGroup": "Animated objects",
+      "bodyType": "Walking vessel",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.cinder-vessel",
+        "name": "Cinder Vessel",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 46,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Possessed funerary urn",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.sulfur-basilisk",
+      "originalName": "Sulfur Basilisk",
+      "plannedName": "Sulfur Basilisk",
+      "biome": "Ashen Barrens",
+      "firstFloor": 48,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Squat frilled reptile with pale sulfur crest and almost no armor.",
+      "family": "Lizard",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Frilled quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.sulfur-basilisk",
+        "name": "Sulfur Basilisk",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 48,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Pale thermal-pool reptile",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-050",
+      "originalName": "Ashen Ravager",
+      "plannedName": "Ashen Ravager",
+      "biome": "Ashen Barrens",
+      "firstFloor": 50,
+      "kind": "mini-boss",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "fast low volcanic predator, preserve recognizable animal outline.",
+      "family": "Volcanic predator",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Low predatory quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Volcanic predator",
+      "registeredBodyType": "Low predatory quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "boss.floor-050",
+        "name": "Ashen Ravager",
+        "kind": "mini-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 50,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Volcanic predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.ashborn-phoenix",
+      "originalName": "Ashborn Phoenix",
+      "plannedName": "Ashborn Phoenix",
+      "biome": "Ashen Barrens",
+      "firstFloor": 52,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Reanimated burning skeleton of a grand crested bird, long trailing cinders; different from vulture.",
+      "family": "Phoenix",
+      "familyGroup": "Birds",
+      "bodyType": "Long-tailed bird skeleton",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.ashborn-phoenix",
+        "name": "Ashborn Phoenix",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 52,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "experimental-proposal",
+        "visualDraft": "Spiritual bird disintegrating and reforming",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.furnace-walker",
+      "originalName": "Furnace Walker",
+      "plannedName": "Clinker Roller",
+      "biome": "Ashen Barrens",
+      "firstFloor": 54,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Horizontal wheeled slag-compactor with thick iron drum and asymmetric crushing jaw, not upright robot.",
+      "family": "Roller machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Wheeled crushing machine",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.furnace-walker",
+        "name": "Furnace Walker",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 54,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Abandoned forge automaton",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.pale-cinder",
+      "originalName": "Pale Cinder",
+      "plannedName": "Ashen Mummy",
+      "biome": "Ashen Barrens",
+      "firstFloor": 57,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Corporeal desiccated figure wrapped in ash-gray funerary linen, charred mask and uneven gait.",
+      "family": "Mummy",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Corporeal humanoid",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.pale-cinder",
+        "name": "Pale Cinder",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 57,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Cold ash spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-060",
+      "originalName": "Cinder Tyrant",
+      "plannedName": "Cinder Tyrant",
+      "biome": "Ashen Barrens",
+      "firstFloor": 60,
+      "kind": "major-boss",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "possessed kiln-throne on multiple ceramic supports with open furnace mouth; no humanoid titan.",
+      "family": "Kiln/throne",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Multi-support furnace",
+      "nature": "possessed",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid volcanic guardian",
+      "registeredNature": "possessed",
+      "originalDraft": {
+        "id": "boss.floor-060",
+        "name": "Cinder Tyrant",
+        "kind": "major-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 60,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending",
+        "visualDraft": "Possessed volcanic guardian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.frost-wolf",
+      "originalName": "Frost Wolf",
+      "plannedName": "Frost Wolf",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Frozen woodland predator",
+      "family": "Wolf",
+      "familyGroup": "Canids",
+      "bodyType": "Canid quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Wolf",
+      "registeredBodyType": "Canid quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.frost-wolf",
+        "name": "Frost Wolf",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "concept-pending",
+        "visualDraft": "Frozen woodland predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.glacier-sentinel",
+      "originalName": "Glacier Sentinel",
+      "plannedName": "Glacier Sentinel",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Ice guardian",
+      "family": "Golem",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid construct",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.glacier-sentinel",
+        "name": "Glacier Sentinel",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Ice guardian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.rime-wraith",
+      "originalName": "Rime Wraith",
+      "plannedName": "Rime Wraith",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 61,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Frozen spirit",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.rime-wraith",
+        "name": "Rime Wraith",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Frozen spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.glacier-rhinoceros",
+      "originalName": "Glacier Rhinoceros",
+      "plannedName": "Glacier Rhinoceros",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 63,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Heavy prehistoric woolly rhino with layered glacial horn plates; not a walking ice boulder.",
+      "family": "Rhinoceros",
+      "familyGroup": "Other mammals",
+      "bodyType": "Heavy horned quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.glacier-rhinoceros",
+        "name": "Glacier Rhinoceros",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 63,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Prehistoric rhino with mineral ice armor",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.snowveil-owl",
+      "originalName": "Snowveil Owl",
+      "plannedName": "Snowveil Owl",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 64,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Round silent snow owl with facial disc and compact wing silhouette.",
+      "family": "Owl",
+      "familyGroup": "Birds",
+      "bodyType": "Compact winged bird",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.snowveil-owl",
+        "name": "Snowveil Owl",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 64,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Nocturnal snow predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.entombed-knight",
+      "originalName": "Entombed Knight",
+      "plannedName": "Permafrost Mammoth Bones",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 66,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Ribcage and tusks of an extinct mammoth reanimated under a hard ice shell; nonhumanoid undead/armor.",
+      "family": "Mammoth",
+      "familyGroup": "Other mammals",
+      "bodyType": "Tusked skeletal quadruped",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.entombed-knight",
+        "name": "Entombed Knight",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 66,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Spirit in frozen ceremonial statue",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.pale-sabertooth",
+      "originalName": "Pale Sabertooth",
+      "plannedName": "Pale Sabertooth",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 68,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Low muscular prehistoric cat, oversized canines and short tail; differs from Citadel Stalker.",
+      "family": "Sabertooth cat",
+      "familyGroup": "Felids",
+      "bodyType": "Feline quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.pale-sabertooth",
+        "name": "Pale Sabertooth",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 68,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Awakened prehistoric predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-070",
+      "originalName": "Glacier Sentinel Prime",
+      "plannedName": "Glacier Sentinel Prime",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 70,
+      "kind": "mini-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "mobile ice barricade with rotating slab shield, no humanoid limbs.",
+      "family": "Barricade",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Mobile shield wall",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid ice construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-070",
+        "name": "Glacier Sentinel Prime",
+        "kind": "mini-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 70,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Massive ice guardian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.aurora-fox",
+      "originalName": "Aurora Fox",
+      "plannedName": "Aurora Hare",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 72,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Spectral long-eared snow hare with luminous branching ears and elongated jumping legs; avoid another canine.",
+      "family": "Hare",
+      "familyGroup": "Other mammals",
+      "bodyType": "Long-eared quadruped",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.aurora-fox",
+        "name": "Aurora Fox",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 72,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Translucent fur and aurora tails",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.chronolith-construct",
+      "originalName": "Chronolith Construct",
+      "plannedName": "Chronolith Construct",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 74,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "A grounded rolling astronomical timepiece with concentric bronze gears, frozen pendulum and no limbs.",
+      "family": "Clockwork machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Rolling concentric wheel",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.chronolith-construct",
+        "name": "Chronolith Construct",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 74,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Bronze clockwork automaton",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.the-forgotten",
+      "originalName": "The Forgotten",
+      "plannedName": "Icebound Pilgrim",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 77,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Mummified frozen traveler with bent walking posture, intact frost-crusted pack and snowshoes instead of faceless wraith.",
+      "family": "Mummy",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Corporeal humanoid",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.the-forgotten",
+        "name": "The Forgotten",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 77,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Faceless spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-080",
+      "originalName": "Frostveil Sovereign",
+      "plannedName": "Frostveil Sovereign",
+      "biome": "Frostveil Ruins",
+      "firstFloor": 80,
+      "kind": "major-boss",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "skeletal monarch seated in a frozen funerary sleigh or throne; corporeal regal silhouette, no floating hood.",
+      "family": "Skeletal humanoid",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Seated skeleton on throne",
+      "nature": "undead",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating royal apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "boss.floor-080",
+        "name": "Frostveil Sovereign",
+        "kind": "major-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 80,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Frost",
+        "status": "concept-pending",
+        "visualDraft": "Frozen sovereign spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.citadel-stalker",
+      "originalName": "Citadel Stalker",
+      "plannedName": "Citadel Stalker",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Nocturnal royal hunting predator",
+      "family": "Big cat",
+      "familyGroup": "Felids",
+      "bodyType": "Feline quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Big cat",
+      "registeredBodyType": "Feline quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.citadel-stalker",
+        "name": "Citadel Stalker",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "concept-pending",
+        "visualDraft": "Nocturnal royal hunting predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.obsidian-knight",
+      "originalName": "Obsidian Knight",
+      "plannedName": "Obsidian Knight",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Animated black ceremonial armor",
+      "family": "Animated armor",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Armored humanoid",
+      "nature": "construct",
+      "registeredBodyFamily": "Animated armor",
+      "registeredBodyType": "Armored humanoid",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.obsidian-knight",
+        "name": "Obsidian Knight",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Animated black ceremonial armor",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.void-herald",
+      "originalName": "Void Herald",
+      "plannedName": "Void Herald",
+      "biome": "Hollow Citadel",
+      "firstFloor": 81,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Apparition of royal messenger",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.void-herald",
+        "name": "Void Herald",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Apparition of royal messenger",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.gargoyle",
+      "originalName": "Gargoyle",
+      "plannedName": "Gargoyle",
+      "biome": "Hollow Citadel",
+      "firstFloor": 83,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Crouched winged gargoyle with batlike forelimbs and stone hide; distinct from knight.",
+      "family": "Gargoyle",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Winged crouching quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.gargoyle",
+        "name": "Gargoyle",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 83,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Living winged stone-skinned creature",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.bloodhound",
+      "originalName": "Bloodhound",
+      "plannedName": "Court Peacock",
+      "biome": "Hollow Citadel",
+      "firstFloor": 84,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Living escaped royal peacock with broad ornate display fan and pointed beak; no hound reskin.",
+      "family": "Peacock",
+      "familyGroup": "Birds",
+      "bodyType": "Fan-tailed bird",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.bloodhound",
+        "name": "Bloodhound",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 84,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Royal hunting animal",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.soulbound-marionette",
+      "originalName": "Soulbound Marionette",
+      "plannedName": "Soulbound Marionette",
+      "biome": "Hollow Citadel",
+      "firstFloor": 86,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Jointed porcelain court puppet in a low, broken-string pose; no glowing armored giant.",
+      "family": "Puppet",
+      "familyGroup": "Animated objects",
+      "bodyType": "Jointed humanoid object",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.soulbound-marionette",
+        "name": "Soulbound Marionette",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 86,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Articulated body with imprisoned servant",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.omen-raven",
+      "originalName": "Omen Raven",
+      "plannedName": "Crypt Gecko",
+      "biome": "Hollow Citadel",
+      "firstFloor": 88,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Reanimated wall-climbing gecko with small skull, split toes and burial ribbons; castle-specific climber.",
+      "family": "Gecko",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Wall-climbing quadruped",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.omen-raven",
+        "name": "Omen Raven",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 88,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Partially immaterial messenger bird",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-090",
+      "originalName": "Obsidian Warden",
+      "plannedName": "Obsidian Warden",
+      "biome": "Hollow Citadel",
+      "firstFloor": 90,
+      "kind": "mini-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "keep shield and armored knight, make enormous gate-shield the dominant silhouette.",
+      "family": "Animated armor",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Shield-dominant humanoid",
+      "nature": "construct",
+      "registeredBodyFamily": "Animated armor",
+      "registeredBodyType": "Shield-dominant humanoid",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-090",
+        "name": "Obsidian Warden",
+        "kind": "mini-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 90,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Gatekeeper with enormous shield",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.iron-executioner",
+      "originalName": "Iron Executioner",
+      "plannedName": "Iron Portcullis",
+      "biome": "Hollow Citadel",
+      "firstFloor": 92,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Animated iron gate on four spiked mechanical feet; wide comb-like silhouette with counterweight.",
+      "family": "Animated architecture",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Wide comb-legged walker",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.iron-executioner",
+        "name": "Iron Executioner",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 92,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Mechanical executioner",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.royal-chimera",
+      "originalName": "Royal Chimera",
+      "plannedName": "Royal Chimera",
+      "biome": "Hollow Citadel",
+      "firstFloor": 94,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Alchemical composite of swan neck, feline forequarters and plated serpentine tail; deliberately asymmetrical anatomy, no canid body.",
+      "family": "Chimera",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Asymmetric composite quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.royal-chimera",
+        "name": "Royal Chimera",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 94,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Alchemical predator with mineral tissue",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.veiled-aristocrat",
+      "originalName": "Veiled Aristocrat",
+      "plannedName": "Veiled Aristocrat",
+      "biome": "Hollow Citadel",
+      "firstFloor": 96,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Corporeal skeletal courtier, elaborate fan and collapsing hoop skirt; veil hides skull, feet visible, not floating robes.",
+      "family": "Skeletal humanoid",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Corporeal humanoid",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.veiled-aristocrat",
+        "name": "Veiled Aristocrat",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 96,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Immortal faceless court spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.sepulchral-vessel",
+      "originalName": "Sepulchral Vessel",
+      "plannedName": "Sarcophagus Mimic",
+      "biome": "Hollow Citadel",
+      "firstFloor": 98,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Haunted horizontal stone coffin with hinged articulated lid and bone fingers; not another urn.",
+      "family": "Coffin",
+      "familyGroup": "Animated objects",
+      "bodyType": "Horizontal hinged object",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.sepulchral-vessel",
+        "name": "Sepulchral Vessel",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 98,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Ceremonial container of spirits",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-100",
+      "originalName": "Hollow Monarch",
+      "plannedName": "Hollow Monarch",
+      "biome": "Hollow Citadel",
+      "firstFloor": 100,
+      "kind": "major-boss",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "cursed royal throne carried by skeletal arms with a hollow crown above; not another enlarged knight.",
+      "family": "Animated throne",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Skeletal-carried throne",
+      "nature": "possessed",
+      "registeredBodyFamily": "Animated armor",
+      "registeredBodyType": "Armored royal apparition",
+      "registeredNature": "possessed",
+      "originalDraft": {
+        "id": "boss.floor-100",
+        "name": "Hollow Monarch",
+        "kind": "major-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 100,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Spiritual monarch in royal armor",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.glass-jackal",
+      "originalName": "Glass Jackal",
+      "plannedName": "Glass Jackal",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Desert predator with translucent scales",
+      "family": "Jackal",
+      "familyGroup": "Canids",
+      "bodyType": "Canid quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Jackal",
+      "registeredBodyType": "Canid quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.glass-jackal",
+        "name": "Glass Jackal",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Desert predator with translucent scales",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.mirage-specter",
+      "originalName": "Mirage Specter",
+      "plannedName": "Mirage Specter",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Distorted traveler reflection",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.mirage-specter",
+        "name": "Mirage Specter",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Distorted traveler reflection",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.prism-colossus",
+      "originalName": "Prism Colossus",
+      "plannedName": "Prism Colossus",
+      "biome": "Glasswaste",
+      "firstFloor": 101,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Geometric crystalline construct",
+      "family": "Golem",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid construct",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.prism-colossus",
+        "name": "Prism Colossus",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 101,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Geometric crystalline construct",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.prismback-tortoise",
+      "originalName": "Prismback Tortoise",
+      "plannedName": "Prismback Tortoise",
+      "biome": "Glasswaste",
+      "firstFloor": 103,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Broad domed shell with flat stained-glass plates and low sturdy feet.",
+      "family": "Tortoise/turtle",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Domed shelled quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.prismback-tortoise",
+        "name": "Prismback Tortoise",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 103,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Dense crystalline shell",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.silica-serpent",
+      "originalName": "Silica Serpent",
+      "plannedName": "Silica Serpent",
+      "biome": "Glasswaste",
+      "firstFloor": 104,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Long sand-swimming serpent, angular head and translucent belly; not airborne.",
+      "family": "Snake",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Serpentine crawler",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.silica-serpent",
+        "name": "Silica Serpent",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 104,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Reflective burrowing snake",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.mirrorbound",
+      "originalName": "Mirrorbound",
+      "plannedName": "Mirrorbound",
+      "biome": "Glasswaste",
+      "firstFloor": 106,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Freestanding mirror with jointed silver legs and a reaching reflected hand; no humanoid outline outside glass.",
+      "family": "Mirror",
+      "familyGroup": "Animated objects",
+      "bodyType": "Walking reflective plane",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.mirrorbound",
+        "name": "Mirrorbound",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 106,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Spirit in ceremonial mirror",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.mirage-antelope",
+      "originalName": "Mirage Antelope",
+      "plannedName": "Mirage Antelope",
+      "biome": "Glasswaste",
+      "firstFloor": 108,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Thin long-legged desert antelope with double-image antlers; distinct from forest stag via body and motion.",
+      "family": "Antelope",
+      "familyGroup": "Other mammals",
+      "bodyType": "Slender horned quadruped",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.mirage-antelope",
+        "name": "Mirage Antelope",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 108,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Overlapping translucent reflections",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-110",
+      "originalName": "Prism Maw",
+      "plannedName": "Prism Maw",
+      "biome": "Glasswaste",
+      "firstFloor": 110,
+      "kind": "mini-boss",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "low tunneling predator with radial mouth and segmented glass armor.",
+      "family": "Armored burrower",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Radial-mouthed tunneler",
+      "nature": "living",
+      "registeredBodyFamily": "Armored burrower",
+      "registeredBodyType": "Radial-mouthed tunneler",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "boss.floor-110",
+        "name": "Prism Maw",
+        "kind": "mini-boss",
+        "biome": "Glasswaste",
+        "firstFloor": 110,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Subterranean armored glass predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.silicate-automaton",
+      "originalName": "Silicate Automaton",
+      "plannedName": "Glasswheel",
+      "biome": "Glasswaste",
+      "firstFloor": 112,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Rolling hexagonal glass mill wheel with a mobile toothed hub, deliberately no arms or torso.",
+      "family": "Wheel machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Rolling toothed wheel",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.silicate-automaton",
+        "name": "Silicate Automaton",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 112,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Glass panels and metallic skeleton",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.shard-mantis",
+      "originalName": "Shard Mantis",
+      "plannedName": "Shard Mantis",
+      "biome": "Glasswaste",
+      "firstFloor": 114,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Tall six-limbed insect with folding blade arms, clear triangular head; not beetle.",
+      "family": "Mantis",
+      "familyGroup": "Insects",
+      "bodyType": "Six-legged bladed insect",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.shard-mantis",
+        "name": "Shard Mantis",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 114,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Mineral-reinforced glass limbs",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.false-reflection",
+      "originalName": "False Reflection",
+      "plannedName": "False Reflection",
+      "biome": "Glasswaste",
+      "firstFloor": 116,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "A flat, floor-bound distorted humanoid reflection that tears itself from fractured ground; not another hovering spirit.",
+      "family": "Reflection",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Flat shadow manifestation",
+      "nature": "manifestation",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.false-reflection",
+        "name": "False Reflection",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 116,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Independent reflection",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.opalwing",
+      "originalName": "Opalwing",
+      "plannedName": "Opalwing",
+      "biome": "Glasswaste",
+      "firstFloor": 118,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Wide dusty moth with opalescent eyespots and powdery wing edges, reserve this moth morphology for Glasswaste.",
+      "family": "Moth",
+      "familyGroup": "Insects",
+      "bodyType": "Broad-winged insect",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.opalwing",
+        "name": "Opalwing",
+        "kind": "normal",
+        "biome": "Glasswaste",
+        "firstFloor": 118,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning",
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Spiritual moth with crystalline wings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-120",
+      "originalName": "Mirror Sovereign",
+      "plannedName": "Mirror Sovereign",
+      "biome": "Glasswaste",
+      "firstFloor": 120,
+      "kind": "major-boss",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "standing trilateral mirror court with independent reflections; architectural form rather than spectral king.",
+      "family": "Mirror",
+      "familyGroup": "Animated objects",
+      "bodyType": "Trihedral mirror court",
+      "nature": "possessed",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating royal apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "boss.floor-120",
+        "name": "Mirror Sovereign",
+        "kind": "major-boss",
+        "biome": "Glasswaste",
+        "firstFloor": 120,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Royal imitation made of reflections",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.storm-oracle",
+      "originalName": "Storm Oracle",
+      "plannedName": "Storm Oracle",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Weather scholar spirit",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.storm-oracle",
+        "name": "Storm Oracle",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Weather scholar spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.tempest-drake",
+      "originalName": "Tempest Drake",
+      "plannedName": "Tempest Drake",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Lightweight aerial dragon",
+      "family": "Drake/dragon",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Winged reptile",
+      "nature": "living",
+      "registeredBodyFamily": "Drake/dragon",
+      "registeredBodyType": "Winged reptile",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.tempest-drake",
+        "name": "Tempest Drake",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Wind",
+        "status": "concept-pending",
+        "visualDraft": "Lightweight aerial dragon",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.thunder-construct",
+      "originalName": "Thunder Construct",
+      "plannedName": "Thunder Construct",
+      "biome": "Stormvault",
+      "firstFloor": 121,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Electrical maintenance automaton",
+      "family": "Automaton",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid machine",
+      "nature": "construct",
+      "registeredBodyFamily": "Automaton",
+      "registeredBodyType": "Humanoid machine",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.thunder-construct",
+        "name": "Thunder Construct",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 121,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Electrical maintenance automaton",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.ironfin-sky-ray",
+      "originalName": "Ironfin Sky Ray",
+      "plannedName": "Ironfin Sky Ray",
+      "biome": "Stormvault",
+      "firstFloor": 123,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Broad triangular airborne ray with rigid metal fin edges; signature airborne fauna.",
+      "family": "Ray",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Broad flying ray",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.ironfin-sky-ray",
+        "name": "Ironfin Sky Ray",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 123,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Mineral-reinforced airborne ray",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.cloudpiercer",
+      "originalName": "Cloudpiercer",
+      "plannedName": "Cloudpiercer",
+      "biome": "Stormvault",
+      "firstFloor": 124,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Needle-beaked long-winged swift-like bird diving through clouds; not owl or vulture.",
+      "family": "Swift-like bird",
+      "familyGroup": "Birds",
+      "bodyType": "Long-winged bird",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.cloudpiercer",
+        "name": "Cloudpiercer",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 124,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Slender diving bird",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.possessed-gyroscope",
+      "originalName": "Possessed Gyroscope",
+      "plannedName": "Possessed Gyroscope",
+      "biome": "Stormvault",
+      "firstFloor": 126,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Small multi-axis gyroscope with tilting offset rings and trapped spark; distinguish from Thunder Crown by skewed small instrument.",
+      "family": "Gyroscope",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Rotating ring instrument",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.possessed-gyroscope",
+        "name": "Possessed Gyroscope",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 126,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Spirit in atmospheric instrument",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.nimbus-jelly",
+      "originalName": "Nimbus Jelly",
+      "plannedName": "Nimbus Jelly",
+      "biome": "Stormvault",
+      "firstFloor": 128,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Floating jellyfish with dome and hanging lightning tentacles, translucent tissue.",
+      "family": "Jellyfish",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Bell and tentacles",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.nimbus-jelly",
+        "name": "Nimbus Jelly",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 128,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Floating spiritual jellyfish",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-130",
+      "originalName": "Thunder Crown",
+      "plannedName": "Thunder Crown",
+      "biome": "Stormvault",
+      "firstFloor": 130,
+      "kind": "mini-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "retain the large suspended concentric rings; a visibly distinct nonhumanoid miniboss.",
+      "family": "Ring machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Suspended concentric rings",
+      "nature": "construct",
+      "registeredBodyFamily": "Ring machinery",
+      "registeredBodyType": "Suspended concentric rings",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-130",
+        "name": "Thunder Crown",
+        "kind": "mini-boss",
+        "biome": "Stormvault",
+        "firstFloor": 130,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Suspended armored electrical rings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.turbine-walker",
+      "originalName": "Turbine Walker",
+      "plannedName": "Turbine Walker",
+      "biome": "Stormvault",
+      "firstFloor": 132,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Low six-legged rotor platform with side propellers, vent grille and turbine housing rather than biped.",
+      "family": "Rotor machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Six-legged rotor platform",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.turbine-walker",
+        "name": "Turbine Walker",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 132,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Wind-powered bronze machinery",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.voltcarapace-beetle",
+      "originalName": "Voltcarapace Beetle",
+      "plannedName": "Thunderclap Pangolin",
+      "biome": "Stormvault",
+      "firstFloor": 134,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Conical rolling pangolin with conductive overlapping plates; avoid another large plated beetle.",
+      "family": "Pangolin",
+      "familyGroup": "Other mammals",
+      "bodyType": "Rolling plated quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.voltcarapace-beetle",
+        "name": "Voltcarapace Beetle",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 134,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Conductive armored insect",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.gale-revenant",
+      "originalName": "Gale Revenant",
+      "plannedName": "Gale Revenant",
+      "biome": "Stormvault",
+      "firstFloor": 136,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "A horizontal spiraling wind ribbon with suspended debris and no face, cloak or limbs.",
+      "family": "Wind vortex",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Formless ribbon",
+      "nature": "manifestation",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.gale-revenant",
+        "name": "Gale Revenant",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 136,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Living atmospheric vortex",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.astral-windsnake",
+      "originalName": "Astral Windsnake",
+      "plannedName": "Choir Kites",
+      "biome": "Stormvault",
+      "firstFloor": 138,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "A bound pair of spectral flying fish with ribbon tails and resonating throat sacs; not another serpent or ray.",
+      "family": "Flying fish",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Paired ribbon-tailed fish",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.astral-windsnake",
+        "name": "Astral Windsnake",
+        "kind": "normal",
+        "biome": "Stormvault",
+        "firstFloor": 138,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Chill"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Frost",
+        "status": "experimental-proposal",
+        "visualDraft": "Serpent dissolving into spiritual energy",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-140",
+      "originalName": "Eye of the Tempest",
+      "plannedName": "Eye of the Tempest",
+      "biome": "Stormvault",
+      "firstFloor": 140,
+      "kind": "major-boss",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "a spiraling storm leviathan with long flowing body; strong vertical arc.",
+      "family": "Leviathan",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Long spiraling serpent",
+      "nature": "spirit",
+      "registeredBodyFamily": "Leviathan",
+      "registeredBodyType": "Long spiraling serpent",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "boss.floor-140",
+        "name": "Eye of the Tempest",
+        "kind": "major-boss",
+        "biome": "Stormvault",
+        "firstFloor": 140,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "concept-pending",
+        "visualDraft": "Spiritual storm leviathan",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.bog-behemoth",
+      "originalName": "Bog Behemoth",
+      "plannedName": "Bog Behemoth",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Hardened sediment and roots",
+      "family": "Mud/root construct",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Heavy organic construct",
+      "nature": "uncertain",
+      "registeredBodyFamily": "Mud/root construct",
+      "registeredBodyType": "Heavy organic construct",
+      "registeredNature": "uncertain",
+      "originalDraft": {
+        "id": "enemy.bog-behemoth",
+        "name": "Bog Behemoth",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Hardened sediment and roots",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.dusk-revenant",
+      "originalName": "Dusk Revenant",
+      "plannedName": "Dusk Revenant",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Wandering wetland spirit",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.dusk-revenant",
+        "name": "Dusk Revenant",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Wandering wetland spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.mire-chimera",
+      "originalName": "Mire Chimera",
+      "plannedName": "Mire Chimera",
+      "biome": "Umbral Fens",
+      "firstFloor": 141,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Amphibious chimera",
+      "family": "Chimera",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Amphibious composite",
+      "nature": "living",
+      "registeredBodyFamily": "Chimera",
+      "registeredBodyType": "Amphibious composite",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.mire-chimera",
+        "name": "Mire Chimera",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 141,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "concept-pending",
+        "visualDraft": "Amphibious chimera",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.graveback-snail",
+      "originalName": "Graveback Snail",
+      "plannedName": "Graveback Snail",
+      "biome": "Umbral Fens",
+      "firstFloor": 143,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Slow coiled skeletal cairn shell, moist soft body and eye stalks.",
+      "family": "Snail",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Coiled shell crawler",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.graveback-snail",
+        "name": "Graveback Snail",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 143,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Mineral and skeletal shell",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.sporetoad",
+      "originalName": "Sporetoad",
+      "plannedName": "Sporetoad",
+      "biome": "Umbral Fens",
+      "firstFloor": 144,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Squat frog-like fungus symbiont, broad mushroom canopy and bulbous eyes.",
+      "family": "Frog/toad",
+      "familyGroup": "Amphibians",
+      "bodyType": "Squat amphibian",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.sporetoad",
+        "name": "Sporetoad",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 144,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Frost",
+        "status": "experimental-proposal",
+        "visualDraft": "Symbiotic fungal amphibian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.ossuary-crawler",
+      "originalName": "Ossuary Crawler",
+      "plannedName": "Ossuary Crawler",
+      "biome": "Umbral Fens",
+      "firstFloor": 146,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Ribcage on multiple articulated skeletal legs, scavenged pelvic plates; nonhuman bone structure.",
+      "family": "Skeletal composite",
+      "familyGroup": "Skeletal/mummified bodies",
+      "bodyType": "Many-legged ribcage",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.ossuary-crawler",
+        "name": "Ossuary Crawler",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 146,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Flame"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Animated skeletal structure",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.mourning-hart",
+      "originalName": "Mourning Hart",
+      "plannedName": "Mourning Spoonbill",
+      "biome": "Umbral Fens",
+      "firstFloor": 148,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Long-legged undead wetland bird with flat spoon-shaped beak and bare skeletal legs; avoid second spectral deer.",
+      "family": "Spoonbill",
+      "familyGroup": "Birds",
+      "bodyType": "Long-legged bird skeleton",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.mourning-hart",
+        "name": "Mourning Hart",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 148,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Deer with ancestral spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-150",
+      "originalName": "Mireheart",
+      "plannedName": "Mireheart",
+      "biome": "Umbral Fens",
+      "firstFloor": 150,
+      "kind": "mini-boss",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "low giant island amphibian with wetland vegetation, organic silhouette.",
+      "family": "Frog/toad",
+      "familyGroup": "Amphibians",
+      "bodyType": "Island-sized amphibian",
+      "nature": "living",
+      "registeredBodyFamily": "Frog/toad",
+      "registeredBodyType": "Island-sized amphibian",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "boss.floor-150",
+        "name": "Mireheart",
+        "kind": "mini-boss",
+        "biome": "Umbral Fens",
+        "firstFloor": 150,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Living island amphibian",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.umbral-leech",
+      "originalName": "Umbral Leech",
+      "plannedName": "Umbral Leech",
+      "biome": "Umbral Fens",
+      "firstFloor": 151,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Long boneless muscular leech with segmented suction mouth; aquatic crawler.",
+      "family": "Leech",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Boneless elongated crawler",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.umbral-leech",
+        "name": "Umbral Leech",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 151,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Magical-energy parasite",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.mycelial-bastion",
+      "originalName": "Mycelial Bastion",
+      "plannedName": "Mycelial Bastion",
+      "biome": "Umbral Fens",
+      "firstFloor": 153,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Dense mobile shelf-fungus colony with layered shell-like caps, no humanoid face.",
+      "family": "Fungus",
+      "familyGroup": "Fungi and plants",
+      "bodyType": "Layered cap colony",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.mycelial-bastion",
+        "name": "Mycelial Bastion",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 153,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Mobile armored fungal colony",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.bonehide-crocodile",
+      "originalName": "Bonehide Crocodile",
+      "plannedName": "Bonehide Crocodile",
+      "biome": "Umbral Fens",
+      "firstFloor": 155,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Living low armored crocodilian with pronounced broad jaw and reinforced osteoderms; bones are external armor, not undead.",
+      "family": "Crocodilian",
+      "familyGroup": "Reptiles and dragons",
+      "bodyType": "Low armored quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.bonehide-crocodile",
+        "name": "Bonehide Crocodile",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 155,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Overlapping skeletal plates",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.spore-apparition",
+      "originalName": "Spore Apparition",
+      "plannedName": "Spore Apparition",
+      "biome": "Umbral Fens",
+      "firstFloor": 157,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "A headless ground-hugging spore colony moving like a living stain; unlike a ghost or armored fungal bastion.",
+      "family": "Fungus",
+      "familyGroup": "Fungi and plants",
+      "bodyType": "Ground-hugging colony",
+      "nature": "manifestation",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.spore-apparition",
+        "name": "Spore Apparition",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 157,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame",
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Conscious cloud of spores",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.soulthread-centipede",
+      "originalName": "Soulthread Centipede",
+      "plannedName": "Knotted Eel",
+      "biome": "Umbral Fens",
+      "firstFloor": 158,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Reanimated eel with knotted long body, loose spectral connective threads and no legs; avoid second centipede.",
+      "family": "Eel",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Long limbless swimmer",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.soulthread-centipede",
+        "name": "Soulthread Centipede",
+        "kind": "normal",
+        "biome": "Umbral Fens",
+        "firstFloor": 158,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Partially immaterial arthropod",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-160",
+      "originalName": "Dusk Regent",
+      "plannedName": "Dusk Regent",
+      "biome": "Umbral Fens",
+      "firstFloor": 160,
+      "kind": "major-boss",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "communal wetland consciousness as a looming colony of fungal fans, reeds and skeletal mouths; not a floating robe.",
+      "family": "Fungus",
+      "familyGroup": "Fungi and plants",
+      "bodyType": "Reed and fungal colony",
+      "nature": "manifestation",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "manifestation",
+      "originalDraft": {
+        "id": "boss.floor-160",
+        "name": "Dusk Regent",
+        "kind": "major-boss",
+        "biome": "Umbral Fens",
+        "firstFloor": 160,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Collective wetland consciousness",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.astral-hound",
+      "originalName": "Astral Hound",
+      "plannedName": "Astral Hound",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Stellar tissue predator",
+      "family": "Hound",
+      "familyGroup": "Canids",
+      "bodyType": "Canid quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Hound",
+      "registeredBodyType": "Canid quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.astral-hound",
+        "name": "Astral Hound",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ember",
+        "status": "concept-pending",
+        "visualDraft": "Stellar tissue predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.nebula-seraph",
+      "originalName": "Nebula Seraph",
+      "plannedName": "Nebula Seraph",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Winged celestial spirit",
+      "family": "Seraph",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Winged humanoid apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Seraph",
+      "registeredBodyType": "Winged humanoid apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.nebula-seraph",
+        "name": "Nebula Seraph",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "concept-pending",
+        "visualDraft": "Winged celestial spirit",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.starforged-juggernaut",
+      "originalName": "Starforged Juggernaut",
+      "plannedName": "Starforged Juggernaut",
+      "biome": "Astral Foundry",
+      "firstFloor": 161,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Dense celestial alloy construct",
+      "family": "Automaton",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid machine",
+      "nature": "construct",
+      "registeredBodyFamily": "Automaton",
+      "registeredBodyType": "Humanoid machine",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.starforged-juggernaut",
+        "name": "Starforged Juggernaut",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 161,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Dense celestial alloy construct",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.meteorhide",
+      "originalName": "Meteorhide",
+      "plannedName": "Meteorhide Trilobite",
+      "biome": "Astral Foundry",
+      "firstFloor": 163,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Living flattened trilobite with mineral-rich overlapping armor and broad shovel head; avoid pangolin/armadillo similarity.",
+      "family": "Trilobite",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Flattened plated arthropod",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.meteorhide",
+        "name": "Meteorhide",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 163,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Celestial alloy armadillo",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.constellation-lynx",
+      "originalName": "Constellation Lynx",
+      "plannedName": "Comet Tapir",
+      "biome": "Astral Foundry",
+      "firstFloor": 164,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Unusual stocky short-trunked astral mammal with comet-tail hide streaks; no third feline.",
+      "family": "Tapir",
+      "familyGroup": "Other mammals",
+      "bodyType": "Stocky quadruped",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.constellation-lynx",
+        "name": "Constellation Lynx",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 164,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Constellation markings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.soulforge-anvil",
+      "originalName": "Soulforge Anvil",
+      "plannedName": "Soulforge Anvil",
+      "biome": "Astral Foundry",
+      "firstFloor": 166,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Haunted anvil with hammer pendulum and squat mechanical feet.",
+      "family": "Anvil",
+      "familyGroup": "Animated objects",
+      "bodyType": "Pendulum-footed object",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.soulforge-anvil",
+        "name": "Soulforge Anvil",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 166,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame",
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Conscious forging apparatus",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.nebula-calf",
+      "originalName": "Nebula Calf",
+      "plannedName": "Nebula Calf",
+      "biome": "Astral Foundry",
+      "firstFloor": 168,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Floating translucent juvenile whale, rounded head and paired flippers; aquatic anatomy.",
+      "family": "Whale",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Floating cetacean",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.nebula-calf",
+        "name": "Nebula Calf",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 168,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Translucent spiritual whale",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-170",
+      "originalName": "Starforged Tyrant",
+      "plannedName": "Starforged Tyrant",
+      "biome": "Astral Foundry",
+      "firstFloor": 170,
+      "kind": "mini-boss",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "enormous low mobile industrial forge with bellows and horizontal assembly arms.",
+      "family": "Forge machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Mobile industrial forge",
+      "nature": "construct",
+      "registeredBodyFamily": "Automaton",
+      "registeredBodyType": "Humanoid industrial titan",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "boss.floor-170",
+        "name": "Starforged Tyrant",
+        "kind": "mini-boss",
+        "biome": "Astral Foundry",
+        "firstFloor": 170,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Industrial titan with forging chamber",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.orbital-weaver",
+      "originalName": "Orbital Weaver",
+      "plannedName": "Orbital Weaver",
+      "biome": "Astral Foundry",
+      "firstFloor": 171,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Low articulated thread-spinning factory rig with radial arms, hanging filament spool and no robot face.",
+      "family": "Factory machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Radial articulated machine",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.orbital-weaver",
+        "name": "Orbital Weaver",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 171,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning",
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Multi-legged manufacturing machine",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.astral-nautilus",
+      "originalName": "Astral Nautilus",
+      "plannedName": "Astral Nautilus",
+      "biome": "Astral Foundry",
+      "firstFloor": 173,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Chambered spiral shell and fleshy tentacles; astronomical pattern not a snail body.",
+      "family": "Nautilus",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Spiral shell and tentacles",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.astral-nautilus",
+        "name": "Astral Nautilus",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 173,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Geometric spiral shell",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.starseed-eidolon",
+      "originalName": "Starseed Eidolon",
+      "plannedName": "Starseed Polyp",
+      "biome": "Astral Foundry",
+      "firstFloor": 175,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Spiritual star-shaped coral polyp with radial branching limbs and luminous central opening; nonhumanoid.",
+      "family": "Coral polyp",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Radial branching organism",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.starseed-eidolon",
+        "name": "Starseed Eidolon",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 175,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Incomplete spiritual consciousness",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.celestial-lotus",
+      "originalName": "Celestial Lotus",
+      "plannedName": "Celestial Lotus",
+      "biome": "Astral Foundry",
+      "firstFloor": 177,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Radial metallic flower opening around imprisoned soul; no arms, face or torso.",
+      "family": "Animated flower",
+      "familyGroup": "Animated objects",
+      "bodyType": "Radial metallic petals",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.celestial-lotus",
+        "name": "Celestial Lotus",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 177,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Metal petals and spiritual core",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.astral-lacewing",
+      "originalName": "Astral Lacewing",
+      "plannedName": "Orbit Comb Jelly",
+      "biome": "Astral Foundry",
+      "firstFloor": 178,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Spectral transparent ovoid with comb rows of starlight, drifting filaments; no moth/butterfly wings and no jellyfish bell.",
+      "family": "Comb jelly",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Ovoid with filaments",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.astral-lacewing",
+        "name": "Astral Lacewing",
+        "kind": "normal",
+        "biome": "Astral Foundry",
+        "firstFloor": 178,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Celestial map wings",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-180",
+      "originalName": "Celestial Warden",
+      "plannedName": "Celestial Warden",
+      "biome": "Astral Foundry",
+      "firstFloor": 180,
+      "kind": "major-boss",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "monumental asymmetric astronomical sculpture/sun dial with radial supports; no robot torso.",
+      "family": "Astronomical monument",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Radial architectural sculpture",
+      "nature": "enchanted",
+      "registeredBodyFamily": "Astronomical monument",
+      "registeredBodyType": "Humanoid astronomical guardian",
+      "registeredNature": "enchanted",
+      "originalDraft": {
+        "id": "boss.floor-180",
+        "name": "Celestial Warden",
+        "kind": "major-boss",
+        "biome": "Astral Foundry",
+        "firstFloor": 180,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Living astronomical monument",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.null-titan",
+      "originalName": "Null Titan",
+      "plannedName": "Null Titan",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Dense fragments around empty core",
+      "family": "Golem",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Humanoid fragment construct",
+      "nature": "construct",
+      "registeredBodyFamily": "Golem",
+      "registeredBodyType": "Humanoid fragment construct",
+      "registeredNature": "construct",
+      "originalDraft": {
+        "id": "enemy.null-titan",
+        "name": "Null Titan",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Dense fragments around empty core",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.rift-ravager",
+      "originalName": "Rift Ravager",
+      "plannedName": "Rift Ravager",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Distorted predator",
+      "family": "Distorted predator",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Predatory quadruped",
+      "nature": "living",
+      "registeredBodyFamily": "Distorted predator",
+      "registeredBodyType": "Predatory quadruped",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "enemy.rift-ravager",
+        "name": "Rift Ravager",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Distorted predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "enemy.void-cantor",
+      "originalName": "Void Cantor",
+      "plannedName": "Void Cantor",
+      "biome": "Shattered Expanse",
+      "firstFloor": 181,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-retain",
+      "visualDesign": "Spiritual resonance entity",
+      "family": "Spirit/wisp",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Floating apparition",
+      "nature": "spirit",
+      "registeredBodyFamily": "Spirit/wisp",
+      "registeredBodyType": "Floating apparition",
+      "registeredNature": "spirit",
+      "originalDraft": {
+        "id": "enemy.void-cantor",
+        "name": "Void Cantor",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 181,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Spiritual resonance entity",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.riftcarapace",
+      "originalName": "Riftcarapace",
+      "plannedName": "Rift Barnacle",
+      "biome": "Shattered Expanse",
+      "firstFloor": 183,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Living plated sessile creature walking on an articulated fragmented stalk, opening conical shell; not another crab.",
+      "family": "Barnacle",
+      "familyGroup": "Other arthropods",
+      "bodyType": "Stalked plated shell",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.riftcarapace",
+        "name": "Riftcarapace",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 183,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Compressed matter crustacean",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.eyeless-wanderer",
+      "originalName": "Eyeless Wanderer",
+      "plannedName": "Eyeless Wanderer",
+      "biome": "Shattered Expanse",
+      "firstFloor": 184,
+      "kind": "normal",
+      "classes": [
+        "Beast"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Radially limbed blind flesh creature with a sensory crown, no identifiable cat/dog shape.",
+      "family": "Aberration",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Radially limbed organism",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.eyeless-wanderer",
+        "name": "Eyeless Wanderer",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 184,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Eyeless spatial predator",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.paradox-engine",
+      "originalName": "Paradox Engine",
+      "plannedName": "Paradox Engine",
+      "biome": "Shattered Expanse",
+      "firstFloor": 186,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Keep",
+      "visualDesign": "Impossible interlocking rotating mechanical frame with haunted core; no torso.",
+      "family": "Impossible machinery",
+      "familyGroup": "Machines and mechanisms",
+      "bodyType": "Interlocking mechanical frame",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.paradox-engine",
+        "name": "Paradox Engine",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 186,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill",
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Possessed impossible geometry",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.veilfin",
+      "originalName": "Veilfin",
+      "plannedName": "Veil Siphonophore",
+      "biome": "Shattered Expanse",
+      "firstFloor": 188,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Long drifting chain of ghostly colonial organisms and tiny sacs; unlike ray or snake.",
+      "family": "Siphonophore",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Colonial chain",
+      "nature": "spirit",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.veilfin",
+        "name": "Veilfin",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 188,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Partially immaterial ray",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-190",
+      "originalName": "Rift Leviathan",
+      "plannedName": "Rift Leviathan",
+      "biome": "Shattered Expanse",
+      "firstFloor": 190,
+      "kind": "mini-boss",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "segmented armored leviathan with gaps arranged into an elongated body.",
+      "family": "Leviathan",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Long segmented serpent",
+      "nature": "living",
+      "registeredBodyFamily": "Leviathan",
+      "registeredBodyType": "Long segmented serpent",
+      "registeredNature": "living",
+      "originalDraft": {
+        "id": "boss.floor-190",
+        "name": "Rift Leviathan",
+        "kind": "mini-boss",
+        "biome": "Shattered Expanse",
+        "firstFloor": 190,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Fragmented armored leviathan",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    },
+    {
+      "id": "draft.enemy.entropy-monolith",
+      "originalName": "Entropy Monolith",
+      "plannedName": "Entropy Monolith",
+      "biome": "Shattered Expanse",
+      "firstFloor": 191,
+      "kind": "normal",
+      "classes": [
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Tall narrow pillar with split offset segments moving independently, no human limbs or eyes.",
+      "family": "Monolith",
+      "familyGroup": "Construct bodies",
+      "bodyType": "Offset pillar",
+      "nature": "construct",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.entropy-monolith",
+        "name": "Entropy Monolith",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 191,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill",
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Reconstructing mineral fragments",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.fracture-wyrm",
+      "originalName": "Fracture Wyrm",
+      "plannedName": "Fracture Wyrm",
+      "biome": "Shattered Expanse",
+      "firstFloor": 193,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Living discontinuous ring-shaped burrower with vertebral mineral armor, opening a segmented radial mouth; not humanoid dragon.",
+      "family": "Wyrm",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Ring-shaped segmented burrower",
+      "nature": "living",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.fracture-wyrm",
+        "name": "Fracture Wyrm",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 193,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Disconnected mineral vertebrae",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.the-unremembered",
+      "originalName": "The Unremembered",
+      "plannedName": "The Empty Name",
+      "biome": "Shattered Expanse",
+      "firstFloor": 195,
+      "kind": "normal",
+      "classes": [
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "An erased identity embodied in an animated collection of torn labels and negative-space human footprints, no cloaked figure.",
+      "family": "Identity manifestation",
+      "familyGroup": "Spirits and manifestations",
+      "bodyType": "Labels and negative space",
+      "nature": "manifestation",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.the-unremembered",
+        "name": "The Unremembered",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 195,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Spirit with erased identity",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.hollow-geometry",
+      "originalName": "Hollow Geometry",
+      "plannedName": "Hollow Geometry",
+      "biome": "Shattered Expanse",
+      "firstFloor": 196,
+      "kind": "normal",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Redesign",
+      "visualDesign": "Cursed folding doorway that travels on architectural hinges; distinguish from Paradox Engine's machinery.",
+      "family": "Animated architecture",
+      "familyGroup": "Architecture and monuments",
+      "bodyType": "Folding doorway",
+      "nature": "possessed",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.hollow-geometry",
+        "name": "Hollow Geometry",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 196,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Animated architectural fragments",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.eclipse-moth",
+      "originalName": "Eclipse Moth",
+      "plannedName": "Eclipse Lanternfish",
+      "biome": "Shattered Expanse",
+      "firstFloor": 198,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "status": "approved-design-only",
+      "designAction": "Replace",
+      "visualDesign": "Reanimated deep-space lanternfish with skeletal jaw and black disc lure; no second spiritual moth.",
+      "family": "Lanternfish",
+      "familyGroup": "Aquatic/mollusk/worm forms",
+      "bodyType": "Skeletal fish with lure",
+      "nature": "undead",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.eclipse-moth",
+        "name": "Eclipse Moth",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 198,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame",
+          "Cyclone"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Wings with eclipse distortions",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "draft.enemy.the-amalgamation",
+      "originalName": "The Amalgamation",
+      "plannedName": "The Amalgamation",
+      "biome": "Shattered Expanse",
+      "firstFloor": 199,
+      "kind": "normal",
+      "classes": [
+        "Beast",
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "reserved-unapproved",
+      "designAction": "Hold",
+      "visualDesign": "Reserve concept as future special encounter: asymmetric incomplete biological colony carrying mineral shell and remnant soul; triple affinity is unapproved.",
+      "family": "Aberration",
+      "familyGroup": "Fantasy organisms",
+      "bodyType": "Asymmetric biological colony",
+      "nature": "reserved",
+      "registeredBodyFamily": null,
+      "registeredBodyType": null,
+      "registeredNature": null,
+      "originalDraft": {
+        "id": "draft.enemy.the-amalgamation",
+        "name": "The Amalgamation",
+        "kind": "normal",
+        "biome": "Shattered Expanse",
+        "firstFloor": 199,
+        "classes": [
+          "Beast",
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Living tissue mineral armor and immaterial appendages",
+        "encounterDraft": "rare normal"
+      },
+      "mechanicsStatus": "not implemented; all mechanical fields pending review"
+    },
+    {
+      "id": "boss.floor-200",
+      "originalName": "The Fractured Crown",
+      "plannedName": "The Fractured Crown",
+      "biome": "Shattered Expanse",
+      "firstFloor": 200,
+      "kind": "major-boss",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "status": "registered-existing",
+      "designAction": "registered-art-direction",
+      "visualDesign": "impossible floating crown/relic fragments around an empty throne-shaped gap; not another hooded monarch.",
+      "family": "Animated crown",
+      "familyGroup": "Animated objects",
+      "bodyType": "Floating relic fragments",
+      "nature": "possessed",
+      "registeredBodyFamily": "Animated crown",
+      "registeredBodyType": "Fragmented relic entity",
+      "registeredNature": "possessed",
+      "originalDraft": {
+        "id": "boss.floor-200",
+        "name": "The Fractured Crown",
+        "kind": "major-boss",
+        "biome": "Shattered Expanse",
+        "firstFloor": 200,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Spiritual artifact fragments",
+        "encounterDraft": null
+      },
+      "mechanicsStatus": "registered unchanged"
+    }
+  ]
+}

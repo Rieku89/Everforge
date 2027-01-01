@@ -1,0 +1,41 @@
+A1 migration/progression foundation — 2026-12-31
+Verified baseline index:
+9605de43c00965cfb7c965898d8ed390e9d4bd6105f3ac66afcab60755d6e0bc  baseline/index.html
+Baseline regression:
+TOTAL 168 checks passed
+--- test_world.cjs ---
+PASS: 4,000 planned floors, 20 biome ranges, 40 regions, all milestone counts, all 200 legacy floor coordinates, invalid inputs and immutability.
+{"regular":3600,"miniboss":320,"elite":40,"major-boss":20,"biome-guardian":16,"realm-guardian":4}
+--- test_legacy_preflight.cjs ---
+PASS: early, mid, cap, post-prestige and prior-floor farm save preflight; byte preservation, hash, deterministic read-only results, unsupported/invalid input rejected.
+--- test_progression.cjs ---
+PASS fresh world opens only first biome, with no clears or legacy route
+PASS every legacy lifetime (0..200) preserves biome access without inventing expanded clears
+PASS legacy port permits are restricted to available content and do not grant farming
+PASS push/farm boundary checks, trusted milestone type and immutable transition
+PASS all 4000 floors advance with exact milestone counts, unique first-clear events, next portal unlocks
+PASS playable content cap holds completed floor, permits later continuation without resetting
+PASS non-boundary content cap and later expansion within same biome
+PASS grandfathered out-of-order biome progress stays independent; completed successor is not re-cleared
+PASS malformed or fabricated progress and invalid release boundary rejected
+TOTAL 9 progression suites passed
+--- test_migration.cjs ---
+PASS real regression-generated v0.4.3 synthetic export preserves every field and exact original bytes
+PASS early, mid, cap, farming and post-prestige snapshots preserve all progression, inventory and unknown data
+PASS migration writes only separate alpha key; second migration idempotent; all existing backups unchanged
+PASS missing and malformed old save fail closed with zero writes
+PASS quota failure during migration preserves original and no partially written candidate
+PASS persisted travel, first clear and return to legacy, no changes to account or original backup
+PASS failed clear persistence does not return first-clear event or advance revision, retry records once
+PASS changed legacy save, corrupt alpha save and unsupported schema never overwritten
+PASS invalid action or unavailable content causes no persisted changes
+TOTAL 9 migration suites passed
+--- test_bundle.cjs ---
+PASS sandbox Web Crypto bundle and Node migration produce identical checkpoints
+PASS bundle simulated reload and exact original export
+PASS bundle simulated quota failure, recovery and replay
+PASS simulated exclusive lock serializes competing writes; absent Web Locks fail closed
+PASS bundle stale revision and changed-source conflict preserve original checkpoint
+TOTAL 5 sandbox bundle suites passed; not real browser or Safari
+PASS browser bundle matches sources
+Real Chromium harness: BLOCKED before launch; /usr/lib/chromium/chromium not found. No real browser pass.

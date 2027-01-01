@@ -1,0 +1,2 @@
+Synthetic high-power, actual combat ticks: {"ticks":741845,"simulatedMinutes":2472.8166666666666,"cleared":800,"floor":800,"mode":"farm","running":false,"cores":80,"blocked":false,"defeats":0}
+PASS all 800 floors and 80 first-clear rewards through actual combat ticks; not a balance simulation

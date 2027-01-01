@@ -1,0 +1,4 @@
+PASS: combat rewards, synthesis, evolution reset
+PASS: weapon purchase and swap, selling, farming, advancement, bosses, legacy migration
+PASS: ring evolution, offline cap, simulated offline rewards, paused offline guard
+BLOCKED: Chromium navigation denied by administrator (HTTPS, localhost, file). Real Safari, import/export UI, visibility lifecycle, full offline cap and exact live parity unverified. Not deployed.

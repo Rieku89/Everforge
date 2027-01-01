@@ -1,0 +1,2508 @@
+{
+  "generation": 3,
+  "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+  "roots": [
+    {
+      "id": "weapon.t03.sword.root01",
+      "generation": 3,
+      "family": "Sword",
+      "name": "Keelblade",
+      "region": "Sunken Coast",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root01.smash.g01",
+              "parentId": "weapon.t03.sword.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Hull Cleaver",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g02",
+              "parentId": "weapon.t03.sword.root01.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Ribcutter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g03",
+              "parentId": "weapon.t03.sword.root01.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Wreck Hew",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g04",
+              "parentId": "weapon.t03.sword.root01.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Breakwater",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g05",
+              "parentId": "weapon.t03.sword.root01.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Iron Keel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g06",
+              "parentId": "weapon.t03.sword.root01.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Stormkeel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g07",
+              "parentId": "weapon.t03.sword.root01.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Hullbreaker",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.smash.g08",
+              "parentId": "weapon.t03.sword.root01.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Last Breakwater",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root01.beast.g01",
+              "parentId": "weapon.t03.sword.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Shoal Saber",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g02",
+              "parentId": "weapon.t03.sword.root01.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Reefknife",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g03",
+              "parentId": "weapon.t03.sword.root01.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Silverfin",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g04",
+              "parentId": "weapon.t03.sword.root01.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Tide Runner",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g05",
+              "parentId": "weapon.t03.sword.root01.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Long Shoal",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g06",
+              "parentId": "weapon.t03.sword.root01.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Whitewake",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g07",
+              "parentId": "weapon.t03.sword.root01.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Open Current",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.beast.g08",
+              "parentId": "weapon.t03.sword.root01.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Farwater",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g01",
+              "parentId": "weapon.t03.sword.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Pearlward",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g02",
+              "parentId": "weapon.t03.sword.root01.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Drowned Bell",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g03",
+              "parentId": "weapon.t03.sword.root01.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Low Tide",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g04",
+              "parentId": "weapon.t03.sword.root01.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Harbor Vigil",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g05",
+              "parentId": "weapon.t03.sword.root01.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Sunken Light",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g06",
+              "parentId": "weapon.t03.sword.root01.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Still Harbor",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g07",
+              "parentId": "weapon.t03.sword.root01.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Homeward",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root01.exorcism.g08",
+              "parentId": "weapon.t03.sword.root01.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Unforgotten Shore",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.sword.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Keelblade"
+      }
+    },
+    {
+      "id": "weapon.t03.sword.root02",
+      "generation": 3,
+      "family": "Sword",
+      "name": "Whiteware Sword",
+      "region": "Porcelain City",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root02.smash.g01",
+              "parentId": "weapon.t03.sword.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Kiln Cleaver",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g02",
+              "parentId": "weapon.t03.sword.root02.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Firebrick",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g03",
+              "parentId": "weapon.t03.sword.root02.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "White Mason",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g04",
+              "parentId": "weapon.t03.sword.root02.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Kiln Door",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g05",
+              "parentId": "weapon.t03.sword.root02.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Hardfired",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g06",
+              "parentId": "weapon.t03.sword.root02.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The White Bastion",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g07",
+              "parentId": "weapon.t03.sword.root02.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Corner Arch",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.smash.g08",
+              "parentId": "weapon.t03.sword.root02.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Foundation Stone",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root02.beast.g01",
+              "parentId": "weapon.t03.sword.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Slipblade",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g02",
+              "parentId": "weapon.t03.sword.root02.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Kilnneedle",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g03",
+              "parentId": "weapon.t03.sword.root02.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "White Reed",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g04",
+              "parentId": "weapon.t03.sword.root02.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Glazecutter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g05",
+              "parentId": "weapon.t03.sword.root02.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Fine Edge",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g06",
+              "parentId": "weapon.t03.sword.root02.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Ivory Seam",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g07",
+              "parentId": "weapon.t03.sword.root02.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Potter's Line",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.beast.g08",
+              "parentId": "weapon.t03.sword.root02.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The White Swallow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g01",
+              "parentId": "weapon.t03.sword.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Votive Blade",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g02",
+              "parentId": "weapon.t03.sword.root02.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "White Vessel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g03",
+              "parentId": "weapon.t03.sword.root02.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Kiln Vigil",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g04",
+              "parentId": "weapon.t03.sword.root02.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Hollow Cup",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g05",
+              "parentId": "weapon.t03.sword.root02.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Sealed Vessel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g06",
+              "parentId": "weapon.t03.sword.root02.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Blue Testament",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g07",
+              "parentId": "weapon.t03.sword.root02.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Porcelain Testament",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.sword.root02.exorcism.g08",
+              "parentId": "weapon.t03.sword.root02.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Empty Vessel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.sword.root02.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Whiteware Sword"
+      }
+    },
+    {
+      "id": "weapon.t03.hammer.root01",
+      "generation": 3,
+      "family": "Hammer",
+      "name": "Ballast Hammer",
+      "region": "Inverted Sea",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root01.smash.g01",
+              "parentId": "weapon.t03.hammer.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Anchorweight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g02",
+              "parentId": "weapon.t03.hammer.root01.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Deadfall",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g03",
+              "parentId": "weapon.t03.hammer.root01.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Keelweight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g04",
+              "parentId": "weapon.t03.hammer.root01.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Sounding Block",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g05",
+              "parentId": "weapon.t03.hammer.root01.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Deep Ballast",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g06",
+              "parentId": "weapon.t03.hammer.root01.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Lower Weight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g07",
+              "parentId": "weapon.t03.hammer.root01.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Great Sounding",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.smash.g08",
+              "parentId": "weapon.t03.hammer.root01.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Unmoving Weight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root01.beast.g01",
+              "parentId": "weapon.t03.hammer.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Drift Mallet",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g02",
+              "parentId": "weapon.t03.hammer.root01.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Floatstone",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g03",
+              "parentId": "weapon.t03.hammer.root01.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Tide Pivot",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g04",
+              "parentId": "weapon.t03.hammer.root01.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Turning Weight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g05",
+              "parentId": "weapon.t03.hammer.root01.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Skimmer",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g06",
+              "parentId": "weapon.t03.hammer.root01.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Driftwalker",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g07",
+              "parentId": "weapon.t03.hammer.root01.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Turning Tide",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.beast.g08",
+              "parentId": "weapon.t03.hammer.root01.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Freefall",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g01",
+              "parentId": "weapon.t03.hammer.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Plumb Mallet",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g02",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "The Level",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g03",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Stillpoint",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g04",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Fixed Line",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g05",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Hanging Measure",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g06",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Quiet Balance",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g07",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The True Plumb",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root01.exorcism.g08",
+              "parentId": "weapon.t03.hammer.root01.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Standing Still",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.hammer.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Ballast Hammer"
+      }
+    },
+    {
+      "id": "weapon.t03.hammer.root02",
+      "generation": 3,
+      "family": "Hammer",
+      "name": "Kiln Mallet",
+      "region": "Porcelain City",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root02.smash.g01",
+              "parentId": "weapon.t03.hammer.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Bricksetter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g02",
+              "parentId": "weapon.t03.hammer.root02.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "White Maul",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g03",
+              "parentId": "weapon.t03.hammer.root02.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Kiln Ram",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g04",
+              "parentId": "weapon.t03.hammer.root02.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Mason's Block",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g05",
+              "parentId": "weapon.t03.hammer.root02.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Pillarhead",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g06",
+              "parentId": "weapon.t03.hammer.root02.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Fired Stone",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g07",
+              "parentId": "weapon.t03.hammer.root02.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Great Kiln",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.smash.g08",
+              "parentId": "weapon.t03.hammer.root02.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Cornerstone Maul",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root02.beast.g01",
+              "parentId": "weapon.t03.hammer.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Glaze Mallet",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g02",
+              "parentId": "weapon.t03.hammer.root02.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Slipstone",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g03",
+              "parentId": "weapon.t03.hammer.root02.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Potter's Tap",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g04",
+              "parentId": "weapon.t03.hammer.root02.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Finefired",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g05",
+              "parentId": "weapon.t03.hammer.root02.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The White Shuttle",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g06",
+              "parentId": "weapon.t03.hammer.root02.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "Porcelain Swift",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g07",
+              "parentId": "weapon.t03.hammer.root02.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Fine Hand",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.beast.g08",
+              "parentId": "weapon.t03.hammer.root02.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The White Dart",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g01",
+              "parentId": "weapon.t03.hammer.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Votive Mallet",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g02",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "The Fired Bell",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g03",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Hollowware",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g04",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Sealed Bell",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g05",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Blue Vessel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g06",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Kiln Reliquary",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g07",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Porcelain Bell",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.hammer.root02.exorcism.g08",
+              "parentId": "weapon.t03.hammer.root02.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The White Chime",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.hammer.root02.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Kiln Mallet"
+      }
+    },
+    {
+      "id": "weapon.t03.bracelet.root01",
+      "generation": 3,
+      "family": "Bracelet",
+      "name": "Trellis Cuff",
+      "region": "Hanging Gardens",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g01",
+              "parentId": "weapon.t03.bracelet.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Rootbrace",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g02",
+              "parentId": "weapon.t03.bracelet.root01.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Heartwood Cuff",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g03",
+              "parentId": "weapon.t03.bracelet.root01.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Ironbark",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g04",
+              "parentId": "weapon.t03.bracelet.root01.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Root Arch",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g05",
+              "parentId": "weapon.t03.bracelet.root01.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Timberhold",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g06",
+              "parentId": "weapon.t03.bracelet.root01.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Living Brace",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g07",
+              "parentId": "weapon.t03.bracelet.root01.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Great Bough",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.smash.g08",
+              "parentId": "weapon.t03.bracelet.root01.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Heartwood Bastion",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g01",
+              "parentId": "weapon.t03.bracelet.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Willowband",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g02",
+              "parentId": "weapon.t03.bracelet.root01.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Leafweave",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g03",
+              "parentId": "weapon.t03.bracelet.root01.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Vineframe",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g04",
+              "parentId": "weapon.t03.bracelet.root01.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Spring Bough",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g05",
+              "parentId": "weapon.t03.bracelet.root01.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Green Lattice",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g06",
+              "parentId": "weapon.t03.bracelet.root01.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Supple Branch",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g07",
+              "parentId": "weapon.t03.bracelet.root01.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Growing Line",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.beast.g08",
+              "parentId": "weapon.t03.bracelet.root01.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Living Lattice",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g01",
+              "parentId": "weapon.t03.bracelet.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Seedkeeper",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g02",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Pale Husk",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g03",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Quiet Seed",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g04",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Bloom Vessel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g05",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Sheltered Root",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g06",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Seed Lantern",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g07",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Last Seed",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root01.exorcism.g08",
+              "parentId": "weapon.t03.bracelet.root01.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Promise of Spring",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.bracelet.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Trellis Cuff"
+      }
+    },
+    {
+      "id": "weapon.t03.bracelet.root02",
+      "generation": 3,
+      "family": "Bracelet",
+      "name": "Lamplighter Cuff",
+      "region": "Long Night",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash",
+          "label": "Smash",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g01",
+              "parentId": "weapon.t03.bracelet.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Iron Lantern",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g02",
+              "parentId": "weapon.t03.bracelet.root02.smash.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Furnace Cuff",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g03",
+              "parentId": "weapon.t03.bracelet.root02.smash.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Guarded Flame",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g04",
+              "parentId": "weapon.t03.bracelet.root02.smash.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Black Hearth",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g05",
+              "parentId": "weapon.t03.bracelet.root02.smash.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Iron Shutter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g06",
+              "parentId": "weapon.t03.bracelet.root02.smash.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Deep Furnace",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g07",
+              "parentId": "weapon.t03.bracelet.root02.smash.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Last Hearth",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.smash.g08",
+              "parentId": "weapon.t03.bracelet.root02.smash.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Undying Hearth",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast",
+          "label": "Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g01",
+              "parentId": "weapon.t03.bracelet.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Trailwick",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g02",
+              "parentId": "weapon.t03.bracelet.root02.beast.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Mothlight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g03",
+              "parentId": "weapon.t03.bracelet.root02.beast.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Nightwalker",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g04",
+              "parentId": "weapon.t03.bracelet.root02.beast.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Narrow Flame",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g05",
+              "parentId": "weapon.t03.bracelet.root02.beast.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Wickrunner",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g06",
+              "parentId": "weapon.t03.bracelet.root02.beast.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Lantern Trail",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g07",
+              "parentId": "weapon.t03.bracelet.root02.beast.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Passing Light",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.beast.g08",
+              "parentId": "weapon.t03.bracelet.root02.beast.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Far Lantern",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism",
+          "label": "Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g01",
+              "parentId": "weapon.t03.bracelet.root02.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Vigil Cuff",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g02",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Pale Wick",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g03",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Watchlight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g04",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Keeper's Lamp",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g05",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Silent Lantern",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g06",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Homeward Light",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g07",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Last Watch",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bracelet.root02.exorcism.g08",
+              "parentId": "weapon.t03.bracelet.root02.exorcism.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Light That Remains",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.bracelet.root02.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Lamplighter Cuff"
+      }
+    },
+    {
+      "id": "weapon.t03.lance.root01",
+      "generation": 3,
+      "family": "Lance",
+      "name": "Ballast Pike",
+      "region": "Inverted Sea",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash-lean",
+          "label": "Smash dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g01",
+              "parentId": "weapon.t03.lance.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Anchor Pike",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g02",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Iron Sounder",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g03",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Deepdriver",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g04",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Driven Weight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g05",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Stratum Pike",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g06",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Lower Anchor",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g07",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Great Plumb",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.smash-lean.g08",
+              "parentId": "weapon.t03.lance.root01.smash-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Fixed Depth",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "balanced",
+          "label": "Balanced Smash/Beast",
+          "forms": [
+            {
+              "id": "weapon.t03.lance.root01.balanced.g01",
+              "parentId": "weapon.t03.lance.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Wayfarer's Pike",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g02",
+              "parentId": "weapon.t03.lance.root01.balanced.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Tide Measure",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g03",
+              "parentId": "weapon.t03.lance.root01.balanced.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Crossing Pole",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g04",
+              "parentId": "weapon.t03.lance.root01.balanced.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Long Measure",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g05",
+              "parentId": "weapon.t03.lance.root01.balanced.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Sounding Line",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g06",
+              "parentId": "weapon.t03.lance.root01.balanced.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Even Keel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g07",
+              "parentId": "weapon.t03.lance.root01.balanced.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Far Crossing",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.balanced.g08",
+              "parentId": "weapon.t03.lance.root01.balanced.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Steady Horizon",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "beast-lean",
+          "label": "Beast dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g01",
+              "parentId": "weapon.t03.lance.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Driftpoint",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g02",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Skimmer Pike",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g03",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Slipfin",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g04",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Turning Spear",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g05",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Freewater",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g06",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Long Drift",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g07",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Fleet Current",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.lance.root01.beast-lean.g08",
+              "parentId": "weapon.t03.lance.root01.beast-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Unbound Current",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.lance.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Ballast Pike"
+      }
+    },
+    {
+      "id": "weapon.t03.scythe.root01",
+      "generation": 3,
+      "family": "Scythe",
+      "name": "Garden Harvester",
+      "region": "Hanging Gardens",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "smash-lean",
+          "label": "Smash dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g01",
+              "parentId": "weapon.t03.scythe.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Bough Cutter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g02",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Root Hew",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g03",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Ironwood Reaper",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g04",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Great Pruner",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g05",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Heartwood Hew",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g06",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Timber Reaper",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g07",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Elder Bough",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.smash-lean.g08",
+              "parentId": "weapon.t03.scythe.root01.smash-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Ancient Harvest",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "balanced",
+          "label": "Balanced Smash/Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g01",
+              "parentId": "weapon.t03.scythe.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Trellis Hook",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g02",
+              "parentId": "weapon.t03.scythe.root01.balanced.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Willow Sickle",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g03",
+              "parentId": "weapon.t03.scythe.root01.balanced.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Tending Blade",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g04",
+              "parentId": "weapon.t03.scythe.root01.balanced.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Greenbow Scythe",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g05",
+              "parentId": "weapon.t03.scythe.root01.balanced.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Woven Harvest",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g06",
+              "parentId": "weapon.t03.scythe.root01.balanced.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Gardener's Reach",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g07",
+              "parentId": "weapon.t03.scythe.root01.balanced.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Turning Garden",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.balanced.g08",
+              "parentId": "weapon.t03.scythe.root01.balanced.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Endless Season",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g01",
+              "parentId": "weapon.t03.scythe.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Seed Sickle",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g02",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Pale Harvest",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g03",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Quiet Pruner",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g04",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Sleeping Seed",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g05",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Renewal Hook",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g06",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Last Blossom",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g07",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Returning Spring",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.scythe.root01.exorcism-lean.g08",
+              "parentId": "weapon.t03.scythe.root01.exorcism-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Seed of Tomorrow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.scythe.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Garden Harvester"
+      }
+    },
+    {
+      "id": "weapon.t03.bow.root01",
+      "generation": 3,
+      "family": "Bow",
+      "name": "Keelwood Bow",
+      "region": "Sunken Coast",
+      "rootDescription": null,
+      "descriptionStatus": "missing-original",
+      "source": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "status": "recovered-summary-proposal",
+      "branches": [
+        {
+          "variantId": "beast-lean",
+          "label": "Beast dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g01",
+              "parentId": "weapon.t03.bow.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Reefbow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g02",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Shoal Hunter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g03",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Silverfin Bow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g04",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Reef Runner",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g05",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "Whitefin",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g06",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Shoalstalker",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g07",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Swiftwater",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.beast-lean.g08",
+              "parentId": "weapon.t03.bow.root01.beast-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Farwater Hunter",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "balanced",
+          "label": "Balanced Beast/Exorcism",
+          "forms": [
+            {
+              "id": "weapon.t03.bow.root01.balanced.g01",
+              "parentId": "weapon.t03.bow.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Harbor Bow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g02",
+              "parentId": "weapon.t03.bow.root01.balanced.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "Ribwood",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g03",
+              "parentId": "weapon.t03.bow.root01.balanced.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "The Deckwarden",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g04",
+              "parentId": "weapon.t03.bow.root01.balanced.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "Breakwater Bow",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g05",
+              "parentId": "weapon.t03.bow.root01.balanced.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Long Keel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g06",
+              "parentId": "weapon.t03.bow.root01.balanced.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Coastal Watch",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g07",
+              "parentId": "weapon.t03.bow.root01.balanced.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Open Passage",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.balanced.g08",
+              "parentId": "weapon.t03.bow.root01.balanced.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Harbor Sentinel",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        },
+        {
+          "variantId": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "forms": [
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g01",
+              "parentId": "weapon.t03.bow.root01.base.g00",
+              "grade": 1,
+              "rarity": "Uncommon",
+              "name": "Pearlstring",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g02",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g01",
+              "grade": 2,
+              "rarity": "Rare",
+              "name": "The Quiet Shoal",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g03",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g02",
+              "grade": 3,
+              "rarity": "Superior",
+              "name": "Harborlight",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g04",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g03",
+              "grade": 4,
+              "rarity": "Unique",
+              "name": "The Sunken Vigil",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g05",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g04",
+              "grade": 5,
+              "rarity": "Ethereal",
+              "name": "The Pale Current",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g06",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g05",
+              "grade": 6,
+              "rarity": "Mythical",
+              "name": "The Lantern Shore",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g07",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g06",
+              "grade": 7,
+              "rarity": "Legendary",
+              "name": "The Homeward Arc",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            },
+            {
+              "id": "weapon.t03.bow.root01.exorcism-lean.g08",
+              "parentId": "weapon.t03.bow.root01.exorcism-lean.g07",
+              "grade": 8,
+              "rarity": "Deity",
+              "name": "The Unforgotten Tide",
+              "originalDescription": null,
+              "descriptionStatus": "missing-original",
+              "status": "recovered-name-only"
+            }
+          ]
+        }
+      ],
+      "common": {
+        "id": "weapon.t03.bow.root01.base.g00",
+        "parentId": null,
+        "grade": 0,
+        "rarity": "Common",
+        "name": "Keelwood Bow"
+      }
+    }
+  ]
+}

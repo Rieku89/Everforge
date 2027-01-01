@@ -1,0 +1,11 @@
+PASS recovered 13-slot registry, 27 sets / 135 stable piece IDs, five unique slots per set, nine available and exact approved display aliases; no active set bonus
+PASS actual lifetime gate F15/F25/F35, reserved accessory slots locked, no portal or displayed floor shortcut, existing ring and starter slots unchanged
+PASS all nine exact cost/material debits, fresh IDs, repeated purchases, same-slot replacement, independent slots, user-controlled unequip, no purchase while running
+PASS all 128 combined head/hands/feet states at +0/+10: exact bounded defense, Ward, offline minutes, recovery and speed; no extra HP or trait modifiers
+PASS actual tick damage uses bounded physical and magic effects; real reward HP recovery applies once with HP cap
+PASS real EXP, cap overflow discarded, no mastery/SP/refinement/abilities/evolution/transfer/donor use, powder max bounded; old gear preserved
+PASS active donor queue protects slot transitions, preserves exact loadout and pilot progress; presets valid and unequipped item can be restored
+PASS online/offline seeded actual combat reward path parity with all three pilot slots, no duplicated catchup
+PASS exact v30008 prior import with active donor queue and fallback preserved; current reload; malformed IDs/slot/gate/preset/stats refused; legacy original bytes unchanged
+PASS failed acquisition/equip/unequip/powder checkpoint preserves prior committed inventory, costs, levels and slot state
+TOTAL 10 armor/slot integration suites passed

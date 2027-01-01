@@ -1,0 +1,2 @@
+# Testing
+See TEST_RESULTS.txt for deterministic VM tests; 9 new Tier II suites and 46 prior regression/boot suites, plus Tier I identity display coverage. Stress fixtures deliberately exceed attainable real gameplay; normal 1–1000 grind and physical Safari not verified. Initial Chrome preview: fresh Bow selection and forge family selection successful; game-origin console clean. Revised READY preview: compact shortcut opened Merchant, Bow filter selected Windstrung Bow, locked controls verified, game-origin console clean.

@@ -1,0 +1,46 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const read=p=>fs.readFileSync(path.join(__dirname,p),'utf8');let html=read('../growth-spectrum-foundation/index.html');
+if(crypto.createHash('sha256').update(html).digest('hex')!==read('parent.sha256').trim())throw Error('Parent changed');
+function one(a,b){if(html.split(a).length!==2)throw Error('Missing/nonunique '+a);html=html.replace(a,()=>b)}
+function all(a,b){if(!html.includes(a))throw Error('Missing '+a);html=html.split(a).join(b)}
+const entry=(id,body)=>JSON.stringify(id)+':function(require,module,exports){\n'+body+'\n}';
+const account=read('account.cjs').replaceAll('../equipment-foundation/','./').replaceAll('../tier-guardian-foundation/','./').replaceAll('../growth-spectrum-foundation/','./');
+const prior=read('../growth-spectrum-foundation/account.cjs').replaceAll('../equipment-foundation/','./').replaceAll('../tier-guardian-foundation/','./');
+one(entry('./account.cjs',prior),[entry('./account.cjs',account),entry('./training.cjs',read('training.cjs'))].join(','));
+one("Spectrum:load('./spectrum.cjs')}})();const {Account,WorldProgress,WorldTopology,EquipmentRegistry,Trial,RarityTrial,Growth,Spectrum}=AlphaDomain;","Spectrum:load('./spectrum.cjs'),Training:load('./training.cjs')}})();const {Account,WorldProgress,WorldTopology,EquipmentRegistry,Trial,RarityTrial,Growth,Spectrum,Training}=AlphaDomain;");
+all('everforge-alpha-growth-spectrum-a4ab-v1','everforge-alpha-donor-training-a4ef-v1');
+one('A4a/b · Growth trial','A4e/f · Donor training trial');
+one('Everforge — Growth and spectrum candidate','Everforge — Allocation and donor training candidate');
+one('everforge-alpha-growth-trial-save.json','everforge-alpha-donor-training-save.json');
+one('x.version===30005||x.version===30006','x.version===30005||x.version===30006||x.version===30007');
+one("e.xp*(weapons().length===2?(i===activeWeapon()?.8:.2):1)*(1+bonus('ABS')/100)","e.xp*allocationWeight(i)*(1+bonus('ABS')/100)");
+one("active?'Fighting · '+(weapons().length===1?'100':'80')+'% EXP':'Standby · 20% EXP'","(active?'Fighting · ':'Standby · ')+allocationText(w)");
+one("s.floor,s.mode,strategy(),JSON.stringify(s.prestige.artifacts)","s.floor,s.mode,strategy(),JSON.stringify(s.donorTraining.allocation),s.donorTraining.activeId,JSON.stringify(s.prestige.artifacts)");
+one("function pick(e){let a=weapons().map(w=>forecast(w,e)),mode=strategy();","function pick(e){let a=weapons().map(w=>forecast(w,e)),mode=strategy();if(Training.active(s))return a[0];");
+one("function setStrategy(v){if(!['Adaptive'","function setStrategy(v){if(Training.active(s))return;if(!['Adaptive'");
+one('Changes apply next encounter. Manual uses primary.','${Training.active(s)?\'Donor queue: primary fights; saved strategy resumes on stop.\':\'Changes apply next encounter. Manual uses primary.\'}');
+one("awards.forEach(([i,n])=>effGain(i,credit('xp'+s.items.indexOf(i),n),row));","awards.forEach(([i,n])=>{const q=credit('xp'+s.items.indexOf(i),n);effGain(i,q,row);Training.award(s,i,q,batch)});");
+one('  baseReward();\n  if(completion){','  baseReward();\n  const trainingChanged=trainingAfterKill();\n  if(completion){');
+one("   if(!batch&&!save())throw Error('Floor checkpoint failed');\n  }","   if(!batch&&!save())throw Error('Floor checkpoint failed');\n  }else if(trainingChanged){Account.validate(s);if(!batch&&!save())throw Error('Training checkpoint failed')}");
+one("state.matchHits=0;defeatRoute()","state.matchHits=0;const stopped=finishTraining('Defeated — fallback restored');defeatRoute();if(stopped&&!batch)save()");
+one("try{batch=true;const steps=Math.floor(duration*5);","try{batch=true;if(Training.active(s)&&!s.donorTraining.offline)finishTraining('Offline training disabled — fallback restored',false);const steps=Math.floor(duration*5);");
+one("+'\\nFloor '+old.floor+' → '+s.floor;","+'\\nFloor '+old.floor+' → '+s.floor+'\\nDonor training: '+s.donorTraining.stopReason;");
+one("function preset(n,load){if(s.running)return;","function preset(n,load){if(s.running||Training.active(s))return;");
+one("function equipWeapon(j,role){if(s.running)return;","function equipWeapon(j,role){if(s.running||Training.active(s))return;");
+one("function equipArmor(j){let i=","function equipArmor(j){if(Training.active(s))return;let i=");
+one("function equipRing(j){if(lifetimeCleared()","function equipRing(j){if(Training.active(s))return;if(lifetimeCleared()");
+one("function toggleLock(){let i=s.items[s.selected];","function toggleLock(){let i=s.items[s.selected];if(Training.active(s)&&trainingProtected(i))return;");
+one("function sellGear(j){if(s.equipped.includes(j)","function sellGear(j){if(trainingProtected(s.items[j])||s.equipped.includes(j)");
+one("function fusionOK(i,j,k){let b=s.items[j];return !s.running&&b&&","function fusionOK(i,j,k){let b=s.items[j];return !s.running&&b&&!trainingProtected(b)&&");
+one("function donorBlock(j){let i=s.items[j];if(!i||","function donorBlock(j){let i=s.items[j];if(trainingProtected(i))return 'Remove weapon from training queue or stop fallback protection first';if(!i||");
+one('function removeGear(j){if(s.enemy','function removeGear(j){if(trainingProtected(s.items[j]))throw Error("Training weapon protected");if(s.enemy');
+// Do not silently switch floors or equipment while a training fallback is held.
+for(const a of ['function farm(f){','function push(){','function enterBiome(id){','function resumeExpanded(){','function returnLegacy(){','function performPrestige(){'])one(a,a+'if(Training.active(s)){notice="Stop donor training first";render();return false}');
+one('${portalUI()}${guardianRewardPreview()}${combatUI(e)}','${allocationUI()}${portalUI()}${guardianRewardPreview()}${combatUI(e)}');
+one('${trainingUI(i)}</div><div','${trainingUI(i)}${donorTrainingUI(i)}</div><div');
+one('Current encounter’s fighting weapon gets 80% EXP; standby gets 20%.','Allocation follows the selected combat/slot split in the combat panel.');
+one('// Reconcile existing nodes instead of replacing live controls on every tick.',read('training-ui.cjs')+'\n// Reconcile existing nodes instead of replacing live controls on every tick.');
+if(html.includes('everforge01'))throw Error('Production storage key');
+const file=path.join(__dirname,'index.html');if(process.argv.includes('--check')){if(fs.readFileSync(file,'utf8')!==html)throw Error('Stale candidate')}else fs.writeFileSync(file,html);
+console.log('PASS reproducible A4e/f build from pinned A4a/b gameplay and isolated save key');

@@ -1,0 +1,8 @@
+# A3a/b checkpoint — 2027-01-01
+Candidate: alpha/equipment-foundation/. Parent A2e/f c5b32c20a41bab7916f4f095be777f508b0c2b65. Production v0.4.3 and save unchanged.
+- Verified original atlas plus recovered proposed names: 750 named weapon nodes, 75 Tier I (39 implemented-grade atlas and 36 planned), 675 Tier II–IV (27 common roots, 648 evolutions); 26 root and 648 evolution original descriptions missing. Newer concept archive identical to imported repository files. Three collision groups retained, no new lore.
+- Registry stable IDs, explicit ambiguous identity selection, Tier and Weapon EXP UI terminology; original family formulas, name, traits, progression and saves preserved.
+- User authorized provisional balance checks. Trial Lance, Scythe and Bow, three variants per family, actual existing five grades. Temporary starter/shop access, weighted existing matchup and split thresholds; no approved final hybrid tuning or acquisition. See candidate BALANCE.md, trial-balance.json.
+- Reproducible registry and build; 11 integration suites, 4 mocked boot, 168 baseline, 15 previous integration, prior boot and audit pass; 42 controlled damage fixtures, six one-hour fresh samples at floors 13–14. Full synthetic 1000 floors / 100 cores and actual hybrid offline guardian replay test passed. Actual browser launch blocked; no device/real lock verification, natural pacing or final balance.
+- Version 30005 isolated storage, explicit supported legacy/candidate imports; no reverse migration of trial progress. Keep original exports.
+- Next: A3c nine-grade/Tier structural progression and A3d guardian acquisition/restoration preflight. Verify exact approved rules; no guessed final stats, acquisition matrix, original descriptions or deployment.

@@ -1,0 +1,47 @@
+[
+  {
+    "source": "01-Everforge_v0.2-1-.html",
+    "sha256": "fa49f45879d46a407401304ebdc1505615b39b1450faf67f0ad9eb75b9d7c066",
+    "bytes": 17384
+  },
+  {
+    "source": "02-Everforge_START_HERE_archive-1-.md",
+    "sha256": "ed3a730742c0e5a4d70b70de3eb53f44ca22171d000e012341b7fe74e7f106ee",
+    "bytes": 2113
+  },
+  {
+    "source": "03-Everforge_Cumulative_Checkpoint_v0.2.1-1-.zip",
+    "sha256": "cda8ab47736dfa6006eeac05bae96692e5ea148c054fe6f4285bd315fb8f527f",
+    "bytes": 2570221
+  },
+  {
+    "source": "04-Everforge_Visual_Concept_Archive_2026-12-31-1-.zip",
+    "sha256": "c77524cd57c4d219fecaadb9e9fa5e13de926c88511a4d677382df16ce7c1267",
+    "bytes": 68204666
+  },
+  {
+    "source": "05-Everforge_Design_Checkpoint_2026-12-31-1-.md",
+    "sha256": "47e629304553282bdc7b8eee681da36dca052160daea32238ab508b50dde5a77",
+    "bytes": 30226
+  },
+  {
+    "source": "06-Everforge_Design_Checkpoint_2026-12-31-1-.zip",
+    "sha256": "fd70315176659235ad3e00d11e370faecb9a7549fe279f79700ca36369e363a1",
+    "bytes": 16089
+  },
+  {
+    "source": "07-Everforge_Bestiary_Batches_01_02-1-.html",
+    "sha256": "44811af9dfd6ba6bc7a437135da423f7eb146ef11891517f87a5beeb5460e910",
+    "bytes": 5826232
+  },
+  {
+    "source": "08-Everforge_Repository_Concept_Import-1-.zip",
+    "sha256": "98abe57efec16d8ac5d4ec6d2cddffb6c44edd85bd374a518a5f8143ac08e38c",
+    "bytes": 27777
+  },
+  {
+    "source": "09-Everforge_Repository_Concept_Import-2-.zip",
+    "sha256": "98abe57efec16d8ac5d4ec6d2cddffb6c44edd85bd374a518a5f8143ac08e38c",
+    "bytes": 27777
+  }
+]

@@ -1,0 +1,1 @@
+PASS reproducible A5c build from pinned A5a/b; no ring formula changes

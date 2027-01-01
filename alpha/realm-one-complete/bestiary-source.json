@@ -1,0 +1,749 @@
+{
+  "status": "recovered design records plus provisional pilot tuning; final guardian classification follows world topology",
+  "entries": [
+    {
+      "id": "enemy.citadel-stalker",
+      "name": "Citadel Stalker",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "registered-existing",
+      "originalName": "Citadel Stalker",
+      "masterPlannedName": "Citadel Stalker",
+      "visualDesign": "Nocturnal royal hunting predator",
+      "originalDraft": {
+        "id": "enemy.citadel-stalker",
+        "name": "Citadel Stalker",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "concept-pending",
+        "visualDraft": "Nocturnal royal hunting predator",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 27,
+        "name": "Citadel Stalker",
+        "region": "Hollow Citadel",
+        "lore": "An armored feline prowling the citadel.",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "0ffc7f65ffcab78506131a91a06926efa1bb8e21575df0c6cb69b38e4be82da9",
+        "embedded_image_bytes": 141384
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind"
+    },
+    {
+      "id": "enemy.obsidian-knight",
+      "name": "Obsidian Knight",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "registered-existing",
+      "originalName": "Obsidian Knight",
+      "masterPlannedName": "Obsidian Knight",
+      "visualDesign": "Animated black ceremonial armor",
+      "originalDraft": {
+        "id": "enemy.obsidian-knight",
+        "name": "Obsidian Knight",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "concept-pending",
+        "visualDraft": "Animated black ceremonial armor",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 28,
+        "name": "Obsidian Knight",
+        "region": "Hollow Citadel",
+        "lore": "Animated armor bearing a sword.",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "1f7a68beab26a9c36b3e5e81fa8239a485bf050896acaa1d8dbfa3bed7a6d277",
+        "embedded_image_bytes": 149770
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Ore"
+    },
+    {
+      "id": "enemy.void-herald",
+      "name": "Hollow Toll",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "registered-existing",
+      "originalName": "Void Herald",
+      "masterPlannedName": "Void Herald",
+      "visualDesign": "Apparition of royal messenger",
+      "originalDraft": {
+        "id": "enemy.void-herald",
+        "name": "Void Herald",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 81,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Apparition of royal messenger",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz"
+    },
+    {
+      "id": "draft.enemy.gargoyle",
+      "name": "Gargoyle",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Gargoyle",
+      "masterPlannedName": "Gargoyle",
+      "visualDesign": "Crouched winged gargoyle with batlike forelimbs and stone hide; distinct from knight.",
+      "originalDraft": {
+        "id": "draft.enemy.gargoyle",
+        "name": "Gargoyle",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 83,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "experimental-proposal",
+        "visualDraft": "Living winged stone-skinned creature",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 79,
+        "name": "Gargoyle",
+        "region": "Hollow Citadel",
+        "lore": "A winged stone grotesque.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast / Smash",
+        "floor": "82",
+        "weak": "Lightning",
+        "resist": "Cyclone",
+        "drop": "Stone",
+        "attack": "Physical",
+        "origin": "Remade",
+        "embedded_image_sha256": "8eda0ee4b5fa002dc6ac398ddddb775d465d798cc5de77327ecfb7862da87592",
+        "embedded_image_bytes": 196074
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Stone"
+    },
+    {
+      "id": "draft.enemy.bloodhound",
+      "name": "Court Peacock",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Bloodhound",
+      "masterPlannedName": "Court Peacock",
+      "visualDesign": "Living escaped royal peacock with broad ornate display fan and pointed beak; no hound reskin.",
+      "originalDraft": {
+        "id": "draft.enemy.bloodhound",
+        "name": "Bloodhound",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 84,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Royal hunting animal",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 80,
+        "name": "Court Peacock",
+        "region": "Hollow Citadel",
+        "lore": "An ornate bird with a royal plumage.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast",
+        "floor": "84",
+        "weak": "Lightning",
+        "resist": "None",
+        "drop": "Wind",
+        "attack": "Physical",
+        "origin": "Natural",
+        "embedded_image_sha256": "551f3de10e39487f14a45b90b3d22d391680fbd40a1ee1693e6037847f9bac5e",
+        "embedded_image_bytes": 262784
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind"
+    },
+    {
+      "id": "draft.enemy.soulbound-marionette",
+      "name": "Soulbound Marionette",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Soulbound Marionette",
+      "masterPlannedName": "Soulbound Marionette",
+      "visualDesign": "Jointed porcelain court puppet in a low, broken-string pose; no glowing armored giant.",
+      "originalDraft": {
+        "id": "draft.enemy.soulbound-marionette",
+        "name": "Soulbound Marionette",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 86,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Articulated body with imprisoned servant",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 81,
+        "name": "Soulbound Marionette",
+        "region": "Hollow Citadel",
+        "lore": "A possessed court puppet.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Smash / Exorcism",
+        "floor": "86",
+        "weak": "Flame",
+        "resist": "Chill",
+        "drop": "Dust",
+        "attack": "Magic",
+        "origin": "Echo",
+        "embedded_image_sha256": "7383659e58801054d253e4eafda3de659938aafeb2039964a6971d023230c054",
+        "embedded_image_bytes": 187656
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust"
+    },
+    {
+      "id": "draft.enemy.omen-raven",
+      "name": "Crypt Gecko",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Omen Raven",
+      "masterPlannedName": "Crypt Gecko",
+      "visualDesign": "Reanimated wall-climbing gecko with small skull, split toes and burial ribbons; castle-specific climber.",
+      "originalDraft": {
+        "id": "draft.enemy.omen-raven",
+        "name": "Omen Raven",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 88,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Partially immaterial messenger bird",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 82,
+        "name": "Crypt Gecko",
+        "region": "Hollow Citadel",
+        "lore": "An undead climbing reptile.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast / Exorcism",
+        "floor": "88",
+        "weak": "Cyclone",
+        "resist": "Chill",
+        "drop": "Fang",
+        "attack": "Physical",
+        "origin": "Echo",
+        "embedded_image_sha256": "841da5a227d9ce97e31ad6789aeaac0ba8a70b251a6780853abf6008467260f7",
+        "embedded_image_bytes": 109994
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "boss.floor-090",
+      "name": "Obsidian Warden",
+      "kind": "major-boss",
+      "biome": "Hollow Citadel",
+      "status": "registered-existing",
+      "originalName": "Obsidian Warden",
+      "masterPlannedName": "Obsidian Warden",
+      "visualDesign": "keep shield and armored knight, make enormous gate-shield the dominant silhouette.",
+      "originalDraft": {
+        "id": "boss.floor-090",
+        "name": "Obsidian Warden",
+        "kind": "mini-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 90,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Gatekeeper with enormous shield",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 30,
+        "name": "Obsidian Warden",
+        "region": "Hollow Citadel",
+        "lore": "A heavy armored guardian bearing a shield.",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "6ea55f404766b0f1f5a3067befd4acae02105355671d08e4cf19e5fc9b8a69e2",
+        "embedded_image_bytes": 268589
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone"
+    },
+    {
+      "id": "draft.enemy.iron-executioner",
+      "name": "Iron Portcullis",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Iron Executioner",
+      "masterPlannedName": "Iron Portcullis",
+      "visualDesign": "Animated iron gate on four spiked mechanical feet; wide comb-like silhouette with counterweight.",
+      "originalDraft": {
+        "id": "draft.enemy.iron-executioner",
+        "name": "Iron Executioner",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 92,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Mechanical executioner",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 83,
+        "name": "Iron Portcullis",
+        "region": "Hollow Citadel",
+        "lore": "An animated gate on articulated legs.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Smash",
+        "floor": "91",
+        "weak": "Lightning",
+        "resist": "Chill",
+        "drop": "Ore",
+        "attack": "Physical",
+        "origin": "Construct",
+        "embedded_image_sha256": "dd888cd28c26714e8c3c6ac0c467fc44a4cc6e9821aba872f7871a8785391525",
+        "embedded_image_bytes": 202344
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Ore"
+    },
+    {
+      "id": "draft.enemy.royal-chimera",
+      "name": "Royal Chimera",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Royal Chimera",
+      "masterPlannedName": "Royal Chimera",
+      "visualDesign": "Alchemical composite of swan neck, feline forequarters and plated serpentine tail; deliberately asymmetrical anatomy, no canid body.",
+      "originalDraft": {
+        "id": "draft.enemy.royal-chimera",
+        "name": "Royal Chimera",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 94,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Alchemical predator with mineral tissue",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 84,
+        "name": "Royal Chimera",
+        "region": "Hollow Citadel",
+        "lore": "A swan, feline and serpent composite.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast / Smash",
+        "floor": "93",
+        "weak": "Flame",
+        "resist": "Cyclone",
+        "drop": "Fang",
+        "attack": "Physical",
+        "origin": "Remade",
+        "embedded_image_sha256": "38d1f9368ff28696f62797c2838e8fe4d3bbbe76478ff0b4180b7d96d3371156",
+        "embedded_image_bytes": 207625
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "draft.enemy.veiled-aristocrat",
+      "name": "Veiled Aristocrat",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Veiled Aristocrat",
+      "masterPlannedName": "Veiled Aristocrat",
+      "visualDesign": "Corporeal skeletal courtier, elaborate fan and collapsing hoop skirt; veil hides skull, feet visible, not floating robes.",
+      "originalDraft": {
+        "id": "draft.enemy.veiled-aristocrat",
+        "name": "Veiled Aristocrat",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 96,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Immortal faceless court spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 85,
+        "name": "Veiled Aristocrat",
+        "region": "Hollow Citadel",
+        "lore": "A skeletal courtier in decaying finery.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Exorcism",
+        "floor": "95",
+        "weak": "Cyclone",
+        "resist": "Chill",
+        "drop": "Dust",
+        "attack": "Magic",
+        "origin": "Echo",
+        "embedded_image_sha256": "6e7b65ec2a6d02dc205ee6e8db42cb7270453dcef8d84df119db47d5633de9ed",
+        "embedded_image_bytes": 189593
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust"
+    },
+    {
+      "id": "draft.enemy.sepulchral-vessel",
+      "name": "Sarcophagus Mimic",
+      "kind": "normal",
+      "biome": "Hollow Citadel",
+      "status": "approved-design-only",
+      "originalName": "Sepulchral Vessel",
+      "masterPlannedName": "Sarcophagus Mimic",
+      "visualDesign": "Haunted horizontal stone coffin with hinged articulated lid and bone fingers; not another urn.",
+      "originalDraft": {
+        "id": "draft.enemy.sepulchral-vessel",
+        "name": "Sepulchral Vessel",
+        "kind": "normal",
+        "biome": "Hollow Citadel",
+        "firstFloor": 98,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Ceremonial container of spirits",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 86,
+        "name": "Sarcophagus Mimic",
+        "region": "Hollow Citadel",
+        "lore": "A possessed stone coffin.",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Smash / Exorcism",
+        "floor": "98",
+        "weak": "Lightning",
+        "resist": "Flame",
+        "drop": "Stone",
+        "attack": "Physical",
+        "origin": "Echo",
+        "embedded_image_sha256": "6fba201df975289e0b9059088c540a78096125959b4490cf35852a6d67a1dc03",
+        "embedded_image_bytes": 164649
+      },
+      "mechanicalFieldSource": "later Bestiary Batches 01–10 preview, proposed combat profile",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone"
+    },
+    {
+      "id": "boss.floor-100",
+      "name": "Hollow Monarch",
+      "kind": "realm-guardian",
+      "biome": "Hollow Citadel",
+      "status": "registered-existing",
+      "originalName": "Hollow Monarch",
+      "masterPlannedName": "Hollow Monarch",
+      "visualDesign": "cursed royal throne carried by skeletal arms with a hollow crown above; not another enlarged knight.",
+      "originalDraft": {
+        "id": "boss.floor-100",
+        "name": "Hollow Monarch",
+        "kind": "major-boss",
+        "biome": "Hollow Citadel",
+        "firstFloor": 100,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning",
+          "Flame"
+        ],
+        "resist": [
+          "Cyclone"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "concept-pending",
+        "visualDraft": "Spiritual monarch in royal armor",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning",
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Quartz"
+    }
+  ]
+}

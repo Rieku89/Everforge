@@ -1,0 +1,782 @@
+batch	reference	prior_label	approved_label	inferred_label_change	source_file	other_fields_json
+N02	boss.floor-010	Thornback Behemoth	Witchthorn Charger	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Retain thorn-covered quadruped concept; verify latest asset mapping"}
+N02	draft.enemy.hollow-stag	Hollow Stag	Mossrack Stag	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	boss.floor-030	Ironroot Sentinel	Mine Foreman	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Inspect latest artwork for fit before approving any redraw"}
+N02	enemy.crystal-wisp	Crystal Wisp	Crystal Wisp	retain	design/naming-audit/N02_DECISIONS.md	{"Decision":"Retain","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.hollow-miner	Hollow Miner	Lost Miner	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.lantern-revenant	The Canary's Bones	The Canary's Bones	retain	design/naming-audit/N02_DECISIONS.md	{"Decision":"Retain","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.spectral-salamander	Quartzbone Salamander	Quartz Salamander	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Inspect latest artwork for fit before approving any redraw"}
+N02	enemy.ember-shade	Cinderborn	Cinderborn	retain	design/naming-audit/N02_DECISIONS.md	{"Decision":"Retain","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	boss.floor-050	Ashen Ravager	Scoria Mauler	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Inspect latest artwork for fit before approving any redraw"}
+N02	boss.floor-060	Cinder Tyrant	Kiln King	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.ashwing-vulture	Ashwing Vulture	Soot Vulture	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.cinder-vessel	Cinder Vessel	Coal Vessel	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.ashborn-phoenix	Ashborn Phoenix	Firebird	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	draft.enemy.pale-cinder	Ashen Mummy	Embalmed Husk	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N02	enemy.glacier-sentinel	Glacier Sentinel	Ice Effigy	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Inspect latest artwork for fit before approving any redraw"}
+N02	draft.enemy.snowveil-owl	Snowveil Owl	Snow Owl	rename	design/naming-audit/N02_DECISIONS.md	{"Decision":"Approved display name","Sprite recommendation (not an authorization to redraw)":"Keep existing design; verify asset mapping"}
+N03	boss.floor-070	Walking Bastion	Walking Bastion	retain	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Mobile ice fortress","Decision":"retain"}
+N03	draft.enemy.entombed-knight	Frosttusk Remains	Frosttusk Remains	retain	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Ice-encased reanimated mammoth","Decision":"retain"}
+N03	draft.enemy.chronolith-construct	Chronolith Construct	Winter Clock	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Rolling bronze timepiece with frozen pendulum","Decision":"name approved"}
+N03	draft.enemy.the-forgotten	Icebound Pilgrim	Frozen Wayfarer	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Frozen mummified traveler with gear","Decision":"name approved"}
+N03	enemy.void-herald	Hollow Toll	Funeral Bell	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Possessed ceremonial bell","Decision":"name approved"}
+N03	draft.enemy.soulbound-marionette	Soulbound Marionette	Court Marionette	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Porcelain court puppet with broken strings","Decision":"name approved"}
+N03	draft.enemy.veiled-aristocrat	Veiled Aristocrat	Skeletal Courtier	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Skeletal courtier with fan and ornate dress","Decision":"name approved"}
+N03	enemy.prism-colossus	Prismback	Crystal Tortoise	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Crystal tortoise construct","Decision":"name approved"}
+N03	boss.floor-120	Mirror Sovereign	The Mirror Court	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Trilateral mirror structure with independent reflections","Decision":"name approved"}
+N03	draft.enemy.mirrorbound	Mirrorbound	Reaching Mirror	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Walking mirror with reaching reflected hand","Decision":"name approved"}
+N03	draft.enemy.shard-mantis	Shard Mantis	Glass Mantis	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Six-limbed crystalline mantis","Decision":"name approved"}
+N03	enemy.tempest-drake	Tempest Drake	Squall Drake	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Winged drake with storm silhouette","Decision":"name approved"}
+N03	enemy.storm-oracle	Storm Oracle	Living Thunderhead	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Humanoid cloud elemental","Decision":"name approved"}
+N03	boss.floor-130	Thunder Crown	Stormwheel	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Large suspended mechanical rings","Decision":"name approved"}
+N03	draft.enemy.cloudpiercer	Cloudpiercer	Needle Swift	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Long-winged needle-beaked diving bird","Decision":"name approved"}
+N03	draft.enemy.graveback-snail	Graveback Snail	Cairn Snail	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Coiled skeletal cairn shell","Decision":"name approved"}
+N03	enemy.bog-behemoth	Bog Behemoth	The Crawling Bog	rename	design/naming-audit/N03_DECISIONS.md	{"Description anchor":"Amorphous living peat and mud mass","Decision":"name approved"}
+N04	draft.enemy.ironfin-sky-ray	Ironfin Sky Ray	Ironfin	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.nimbus-jelly	Nimbus Sail	Nimbus Sail	retain	design/naming-audit/N04_DECISIONS.md	{"Decision":"retain"}
+N04	draft.enemy.voltcarapace-beetle	Thunderclap Pangolin	Static Pangolin	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.gale-revenant	Gale Revenant	Stray Gale	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.astral-windsnake	Choir Kites	Choir Kites	retain	design/naming-audit/N04_DECISIONS.md	{"Decision":"retain"}
+N04	draft.enemy.umbral-leech	Umbral Leech	Black Leech	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.mycelial-bastion	Mycelial Bastion	Mushroom Fort	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.spore-apparition	Spore Apparition	Spore Stain	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	enemy.astral-hound	Astral Ray	Star Map Ray	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.nebula-calf	Nebula Calf	Night Whale Calf	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.orbital-weaver	Orbital Weaver	Spindle Engine	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.astral-nautilus	Astral Nautilus	Pearl Nautilus	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.astral-lacewing	Orbit Comb Jelly	Rainbow Comb Jelly	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.riftcarapace	Rift Barnacle	Crag Barnacle	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.paradox-engine	Paradox Engine	Knotwork Engine	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.veilfin	Veil Siphonophore	Ghost Siphonophore	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.fracture-wyrm	Fracture Wyrm	Ringjaw Burrower	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N04	draft.enemy.eclipse-moth	Eclipse Lanternfish	Black Lanternfish	rename	design/naming-audit/N04_DECISIONS.md	{"Decision":"name approved"}
+N05	boss.floor-090	Obsidian Warden	Blackstone Shieldbearer	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Armored knight with gate-shaped shield"}
+N05	boss.floor-180	Celestial Warden	Orrery	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Astronomical mechanism; nonhumanoid"}
+N05	enemy.mirage-specter	Shatterecho	Mirror Fragments	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Floating reflective shards"}
+N05	boss.floor-020	Heartwood Guardian	Amber Shrine	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Living shrine with amber core"}
+N05	boss.floor-080	Frostveil Sovereign	The Winter King	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Frozen skeletal monarch"}
+N05	enemy.rime-wraith	Frostbound Remnant	Icebone Elk	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Reanimated icy elk"}
+N05	boss.floor-100	Hollow Monarch	Bone Throne	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Possessed throne on skeletal limbs"}
+N05	enemy.nebula-seraph	Nebula Seraph	Violet Seraph	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Angelic figure; verify coloration"}
+N05	boss.floor-170	Astral Crucible	The Star Furnace	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Mobile celestial furnace"}
+N05	draft.enemy.soulforge-anvil	Soulforge Anvil	Haunted Anvil	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Anvil containing spirit"}
+N05	draft.enemy.celestial-lotus	Celestial Lotus	Clockwork Lotus	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Articulated metallic flower"}
+N05	enemy.rift-ravager	Rift Ravager	Sixclaw	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Six-limbed predator"}
+N05	draft.enemy.entropy-monolith	Entropy Hourglass	Counterflow Hourglass	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Upward-flowing sand"}
+N05	draft.enemy.hollow-geometry	Hollow Geometry	Crooked Door	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Cursed folding doorway"}
+N05	draft.enemy.the-unremembered	The Empty Name	Lost Labels	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Absent identity and torn labels"}
+N05	draft.enemy.mossback-scarab	Mossback Scarab	Mossshield Scarab	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Moss and bark shield"}
+N05	enemy.null-titan	Null Monolith	Driftstones	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Disconnected floating stones"}
+N05	enemy.void-cantor	Void Cantor	The Bodiless Singer	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Suspended mouths and vibrating rings"}
+N05	boss.floor-190	Rift Leviathan	Split Leviathan	rename	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Separated armored body segments"}
+N05	boss.floor-200	The Fractured Crown	The Fractured Crown	retain	design/naming-audit/N05_DECISIONS.md	{"Description basis":"Signature name retained"}
+N06	audit.realm3.b11.regular3	The Unmoored	Ghost Net	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b11.regular4	Tileback	Shingle Lizard	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b11.regular7	Inkweaver	Burgundy Octopus	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b11.regular10	Choir Coral	Singing Coral	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.boss.f210	The Old Claw	Old Claw	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b12.regular4	The Empty Nest	Pilfering Nest	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b12.regular6	Basketback	Wicker Snail	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b12.regular8	The Grafted	Runaway Planter	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.boss.f240	The Mother Garden	Mother Garden	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b13.regular2	The Clockmaker	Clockmaker	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b13.regular6	The Pallbearer	Funeral Carriage	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b13.regular8	The Porcelain Child	Porcelain Doll	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b13.regular10	The Unfinished	Wandering Mosaic	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.boss.f260	The Last Artisan	The Kilnmaster	rename	design/naming-audit/N06_DECISIONS.md	{"Decision":"Rename"}
+N06	audit.realm3.b11.regular5	Widow's Anemone	Widow's Anemone	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b11.regular6	Mooring Bell	Mooring Bell	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b11.regular8	Copperplate	Copperplate	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b12.regular1	Sailtail	Sailtail	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.boss.f230	Orchard Drake	Orchard Drake	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b12.regular10	Raincatcher	Raincatcher	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b13.regular4	Kiln Tortoise	Kiln Tortoise	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.b13.regular3	Paper Dancer	Paper Dancer	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.boss.f250	The Procession	The Procession	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N06	audit.realm3.boss.f220	The Drowned Cathedral	The Drowned Cathedral	retain	design/naming-audit/N06_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular4	The Listening Dark	Listening Dark	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b14.regular5	Tunnelback	Gravel Worm	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b14.regular9	Velvet Crawler	Velvet Worm	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b14.regular10	The Sleeper Below	Folded Apparition	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.boss.f280	The Dreaming Bed	Sporebed	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b15.regular1	Sailback	Silk Slug	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b15.regular2	The Sounding Weight	Plummet	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b15.regular5	The Far Swimmer	Ribbon Swimmer	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b15.regular8	The Other Shore	Elsewhere Window	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.boss.f290	The Great Pendulum	Sea Clock	rename	design/naming-audit/N07_DECISIONS.md	{"Decision":"Rename"}
+N07	audit.realm3.b14.regular1	Pale Burrower	Pale Burrower	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular2	Glass Salamander	Glass Salamander	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular3	Stonecap	Stonecap	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular6	Milkcap Colony	Milkcap Colony	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular7	Lantern Toad	Lantern Toad	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b14.regular8	Walking Cairn	Walking Cairn	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.boss.f270	Blind Maw	Blind Maw	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular3	Borrowed Moon	Borrowed Moon	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular4	Chambered Nautilus	Chambered Nautilus	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular6	Tide Compass	Tide Compass	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular7	Cradle Star	Cradle Star	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular9	Lace Colony	Lace Colony	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.b15.regular10	Glasswing Cuttlefish	Glasswing Cuttlefish	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N07	audit.realm3.boss.f300	The Sea That Watches	The Sea That Watches	retain	design/naming-audit/N07_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c01	Dustback Sloth	Crag Sloth	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c02	Terracotta Crawler	Terracotta Millipede	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c06	The Unburied Face	Cliff Face	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c07	Pilgrim's Hand	Jeweled Hand	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c10	The Last Mourner	Burial Mask	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c11	The Old Bull	Twinhorn	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c02	Velvet Moth	Rose Moth	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c03	Scarlet Velvetworm	Scarlet Glueworm	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c04	The Unfitted	Tailor's Dummy	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c06	The Empty Gown	Dancing Gown	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c07	Spindlewalker	Spindle-Legs	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b17.c11	The Rag Collector	Rag Collector	rename	design/naming-audit/N08_DECISIONS.md	{"Decision":"Rename"}
+N08	draft.realm4.b16.c03	Marrow Beetle	Marrow Beetle	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c04	Redthorn Lizard	Redthorn Lizard	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c05	Funeral Condor	Funeral Condor	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c08	Canyon Jumper	Canyon Jumper	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c09	Wandering Root	Wandering Root	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b16.c12	The Walking Grave	The Walking Grave	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c01	Ivory Silkworm	Ivory Silkworm	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c05	Brass Shears	Brass Shears	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c08	Stitched Hare	Stitched Hare	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c09	Needlebeak	Needlebeak	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c10	Loose Ends	Loose Ends	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N08	draft.realm4.b17.c12	The Widow's Loom	The Widow's Loom	retain	design/naming-audit/N08_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c03	Chalkhide Iguana	Chalk Iguana	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b18.c05	The Saltbound	Salt Mummy	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b18.c10	The Saltkeeper's Scales	Merchant's Balance	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b18.c11	The Brine Butcher	Ivory Sea Scorpion	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c03	Petalback	Petal Slug	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c04	The Wandering Heart	Loose Heart	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c09	Living Threshold	Flesh Gate	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c10	The Unborn	Boneless Figure	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c11	The Common Body	Shared Body	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b19.c12	The First Garden	The Nursery	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c01	The Last Thylacine	Restored Thylacine	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c04	The Misaligned Sphere	Errant Armillary	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c06	The Unfinished Landscape	Escaped Landscape	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c08	The Wax Anatomist	Wax Anatomist	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c09	The Captive Grove	Glasshouse Grove	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c10	The Uncatalogued	Misfiled	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c11	The First Hunter	Crescent Hunter	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b20.c12	The Keeper of All Things	The Curator's Cabinet	rename	design/naming-audit/N09_DECISIONS.md	{"Decision":"Rename"}
+N09	draft.realm4.b18.c01	Brine Dancer	Brine Dancer	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c02	Saltstilt	Saltstilt	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c04	Saltpipe Worm	Saltpipe Worm	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c06	Blushing Colony	Blushing Colony	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c07	Saltpot Hermit	Saltpot Hermit	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c08	Pale Cuttle	Pale Cuttle	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c09	Bitterbloom	Bitterbloom	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b18.c12	The Buried Sea	The Buried Sea	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c01	Veinskin	Veinskin	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c02	Broodpod	Broodpod	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c05	Lattice Cell	Lattice Cell	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c06	Borrowed Bloom	Borrowed Bloom	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c07	The Fold	The Fold	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b19.c08	Vault Grazer	Vault Grazer	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b20.c02	Broadbill	Broadbill	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b20.c03	Specimen No. 9	Specimen No. 9	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b20.c05	Needlefoot	Needlefoot	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N09	draft.realm4.b20.c07	Ironjaw	Ironjaw	retain	design/naming-audit/N09_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.biome.f1	Verdant Hollow	Fernvale	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.biome.f21	Ironroot Mines	Ironroot Mines	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.biome.f41	Ashen Barrens	Ashen Barrens	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.biome.f61	Frostveil Ruins	Wintercourt Ruins	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.biome.f81	Hollow Citadel	The Fallen Citadel	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.biome.f101	Glasswaste	Glasswaste	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.biome.f121	Stormvault	Stormvault	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.biome.f141	Umbral Fens	Blackwater Fens	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.biome.f161	Astral Foundry	The Starworks	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.biome.f181	Shattered Expanse	Faultlands	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	audit.realm3.biome11	The Sunken Coast	The Sunken Coast	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.realm3.biome12	The Hanging Gardens	The Hanging Gardens	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.realm3.biome13	The Porcelain City	The Porcelain City	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.realm3.biome14	The Long Night	The Long Night	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	audit.realm3.biome15	The Inverted Sea	The Inverted Sea	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	draft.realm4.biome16	The Valley of Giants	The Valley of Giants	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	draft.realm4.biome17	The Silken Quarter	The Silken Quarter	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	draft.realm4.biome18	The Salt Marches	Rose Salt Flats	rename	design/naming-audit/N10_DECISIONS.md	{"Decision":"Rename"}
+N10	draft.realm4.biome19	The Living Vault	The Living Vault	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N10	draft.realm4.biome20	The Cabinet of Worlds	The Cabinet of Worlds	retain	design/naming-audit/N10_DECISIONS.md	{"Decision":"Retain"}
+N11	weapon.sword.base.g00	Rusty Sword	Rusty Sword	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N11	weapon.sword.smash.g01	Ironblade	Ironblade	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N11	weapon.sword.smash.g02	Siegebreaker	Siege Chisel	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.smash.g03	Titan Cleaver	Riveted Cleaver	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.smash.g04	Worldsplitter	Darksteel Wedge	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.smash.g05	Faultline	Faultline	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Retain"}
+N11	weapon.sword.smash.g06	Mountain's Bane	Strata	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.smash.g07	Continental Scar	Landmark	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.smash.g08	The Last Divide	The Golden Divide	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironblade","Decision":"Rename"}
+N11	weapon.sword.beast.g01	Fangblade	Fangblade	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N11	weapon.sword.beast.g02	Predator	Hunting Hook	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.beast.g03	Dreadfang	Scaled Saber	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.beast.g04	Apex Reaver	Primeval Tusk	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.beast.g05	Wildroot Fang	Amber Tooth	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.beast.g06	The Pale Hunt	The Pale Hunt	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Retain"}
+N11	weapon.sword.beast.g07	Sovereign Talon	Blackhorn	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.beast.g08	First Predator	Ivory Crescent	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Fangblade","Decision":"Rename"}
+N11	weapon.sword.exorcism.g01	Spiritblade	Silver Ring Sword	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Rename"}
+N11	weapon.sword.exorcism.g02	Soulrender	Violet Foil	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Rename"}
+N11	weapon.sword.exorcism.g03	Phantom Edge	Phantom Edge	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Retain"}
+N11	weapon.sword.exorcism.g04	Eclipse Blade	Eclipse Blade	retain	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Retain"}
+N11	weapon.sword.exorcism.g05	Veilpiercer	Pale Rapier	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Rename"}
+N11	weapon.sword.exorcism.g06	Liminal Oath	Pearl Halo	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Rename"}
+N11	weapon.sword.exorcism.g07	Starless Vigil	Midnight Script	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Rename"}
+N11	weapon.sword.exorcism.g08	Soul Meridian	The White Needle	rename	design/naming-audit/N11_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spiritblade","Decision":"Rename"}
+N12	weapon.hammer.base.g00	Wooden Mallet	Wooden Mallet	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N12	weapon.hammer.smash.g01	Ironbreaker	Iron Sledge	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Rename"}
+N12	weapon.hammer.smash.g02	Bastion Breaker	Gate Ram	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.smash.g03	Rampart Maul	Rampart Maul	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Retain"}
+N12	weapon.hammer.smash.g04	Citadel Crusher	Brass-Clad Maul	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.smash.g05	Seismic Anvil	Split Anvil	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.smash.g06	Mountain's Verdict	Basalt Maul	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.smash.g07	Earthshatter Maul	Tectonic Maul	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.smash.g08	Prime Anvil	Black Anvil	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ironbreaker","Decision":"Rename"}
+N12	weapon.hammer.beast.g01	Bonecrusher	Bonecrusher	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N12	weapon.hammer.beast.g02	Tuskmaul	Tuskmaul	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Retain"}
+N12	weapon.hammer.beast.g03	Ravager's Club	Fossil Club	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Rename"}
+N12	weapon.hammer.beast.g04	Apex Bonebreaker	Jawhammer	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Rename"}
+N12	weapon.hammer.beast.g05	Ghostjaw Maul	Amber Jaw	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Rename"}
+N12	weapon.hammer.beast.g06	Ancient Herdbreaker	Tusk Crown	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Rename"}
+N12	weapon.hammer.beast.g07	Leviathan Knuckle	Leviathan Knuckle	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Retain"}
+N12	weapon.hammer.beast.g08	The First Fangfall	The Ivory Fist	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Bonecrusher","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g01	Soulbreaker	Seal Hammer	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g02	Bell of Ash	Chapel Bell	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g03	Sanctum Maul	Cage Maul	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g04	Sepulcher's Oath	Talisman Hammer	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g05	Veilbell	Ghost Bell	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g06	Silent Litany	Triple Ring	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g07	Eventide Reliquary	Star Cage	rename	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Rename"}
+N12	weapon.hammer.exorcism.g08	Final Toll	Final Toll	retain	design/naming-audit/N12_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Soulbreaker","Decision":"Retain"}
+N13	weapon.bracelet.base.g00	Copper Bracelet	Copper Bracelet	retain	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N13	weapon.bracelet.smash.g01	Ruin Bracelet	Iron Cuff	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Rename"}
+N13	weapon.bracelet.smash.g02	Fracture Cuff	Bronze Lock	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.smash.g03	Siege Bracer	Siege Bracer	retain	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Retain"}
+N13	weapon.bracelet.smash.g04	Ruinheart Bracer	Amber Core Bracer	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.smash.g05	Faultseal Cuff	Splitstone Cuff	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.smash.g06	Atlas Bind	Basalt Band	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.smash.g07	Continental Clasp	Contour Clasp	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.smash.g08	Axis of Ruin	Bronze Orbit	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Ruin Bracelet","Decision":"Rename"}
+N13	weapon.bracelet.beast.g01	Wild Bangle	Wild Bangle	retain	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N13	weapon.bracelet.beast.g02	Fangwoven Bangle	Bone Braid	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g03	Primal Coil	Horn Coil	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g04	Apex Covenant	Tusk Bangle	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g05	Wildseed Loop	Amber Loop	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g06	Verdant Ancestry	Jade Horn	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g07	Sovereign Coil	Obsidian Bangle	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.beast.g08	Firstheart Bangle	Emerald Seed	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Wild Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g01	Spirit Bangle	Spirit Bangle	retain	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"—","Decision":"Retain"}
+N13	weapon.bracelet.exorcism.g02	Veilthread Cuff	Twin Arc Cuff	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g03	Wraithbound Halo	Pearl Ringlet	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g04	Eclipse Covenant	Crescent Cuff	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g05	Liminal Halo	Shadow Seam	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g06	Pale Oracle	Opal Lens	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g07	Starless Orbit	Silver Satellites	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N13	weapon.bracelet.exorcism.g08	Crown of the Veil	White Halo	rename	design/naming-audit/N13_DECISIONS.md	{"Stored/catalog alias (where different)":"Greater Spirit Bangle","Decision":"Rename"}
+N14	weapon.t2.sword.base.g00	Resonant Blade	Reforged Longsword	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Reforged Longsword","Decision":"Rename"}
+N14	weapon.t2.sword.smash.g01	Strata Edge	Laminar Sword	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Rivetblade","Decision":"Rename"}
+N14	weapon.t2.sword.smash.g02	Keystone Cleaver	Keystone Cleaver	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Billet Sword","Decision":"Retain"}
+N14	weapon.t2.sword.smash.g03	Gravestone Edge	Quarryman	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Quarryman","Decision":"Rename"}
+N14	weapon.t2.sword.smash.g04	Pillar of Sundering	Foundry King	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Foundry King","Decision":"Rename"}
+N14	weapon.t2.sword.smash.g05	White Temper	White Temper	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.smash.g06	Bedrock	Bedrock	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.smash.g07	The Great Wedge	Great Wedge	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N14	weapon.t2.sword.smash.g08	Godsmith's Hammermark	Smith's Mark	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N14	weapon.t2.sword.beast.g01	Marrowblade	Marrowblade	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Sawtooth","Decision":"Retain"}
+N14	weapon.t2.sword.beast.g02	Chitin Reaver	Chitin Edge	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Hornback","Decision":"Rename"}
+N14	weapon.t2.sword.beast.g03	Thornblood Saber	Briar Saber	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Mantis Cutter","Decision":"Rename"}
+N14	weapon.t2.sword.beast.g04	Heart of the Hunt	Horn Arc	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Sharkjaw","Decision":"Rename"}
+N14	weapon.t2.sword.beast.g05	Mother of Pearl	Mother of Pearl	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.beast.g06	Old Ivory	Old Ivory	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.beast.g07	Kingfisher	Kingfisher	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.beast.g08	Nature's Knife	Nature's Knife	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.exorcism.g01	Echofoil	Silver Tracer	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Silver Needle","Decision":"Rename"}
+N14	weapon.t2.sword.exorcism.g02	Vesper Needle	Crescent Foil	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Bellmetal","Decision":"Rename"}
+N14	weapon.t2.sword.exorcism.g03	Dirgeglass	Dirgeglass	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"Gravekeeper","Decision":"Retain"}
+N14	weapon.t2.sword.exorcism.g04	Oath of Silence	The Confessor	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"The Confessor","Decision":"Rename"}
+N14	weapon.t2.sword.exorcism.g05	Milkglass	Milkglass	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.exorcism.g06	Saint's Thorn	Saint's Thorn	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.exorcism.g07	The Ninth Bell	The Ninth Bell	retain	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N14	weapon.t2.sword.exorcism.g08	The Last Rite	Last Rites	rename	design/naming-audit/N14_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N15	weapon.t2.hammer.base.g00	Resonant Mallet	Mill Hammer	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Mill Hammer","Decision":"Rename"}
+N15	weapon.t2.hammer.smash.g01	Pressure Maul	Rammer	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Rammer","Decision":"Rename"}
+N15	weapon.t2.hammer.smash.g02	Keystone Ram	Dropforge	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Dropforge","Decision":"Rename"}
+N15	weapon.t2.hammer.smash.g03	Mantle Hammer	Mantle Hammer	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Pile Driver","Decision":"Retain"}
+N15	weapon.t2.hammer.smash.g04	The Deep Foundation	Foundation Block	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Kilnheart","Decision":"Rename"}
+N15	weapon.t2.hammer.smash.g05	Cold Iron Maul	Cold Iron Maul	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.smash.g06	The Press	The Press	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.smash.g07	Old Foundry	Old Foundry	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.smash.g08	The First Anvil	Founder's Anvil	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N15	weapon.t2.hammer.beast.g01	Marrowknock	Knucklebone	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Knucklebone","Decision":"Rename"}
+N15	weapon.t2.hammer.beast.g02	Carapace Maul	Carapace Maul	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Ram's Crown","Decision":"Retain"}
+N15	weapon.t2.hammer.beast.g03	Briarback Crusher	Thorn Club	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Shellback","Decision":"Rename"}
+N15	weapon.t2.hammer.beast.g04	Heart of the Herd	Ivory Cradle	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Stag Beetle","Decision":"Rename"}
+N15	weapon.t2.hammer.beast.g05	Pachyderm	Pachyderm	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.beast.g06	Mantis Shrimp	Mantis Shrimp	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.beast.g07	Thunder Lizard	Thunder Lizard	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.beast.g08	The Great Knuckle	Great Knuckle	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N15	weapon.t2.hammer.exorcism.g01	Echo Bell	Handbell	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Silver Mallet","Decision":"Rename"}
+N15	weapon.t2.hammer.exorcism.g02	Vesper Mace	Bellringer	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Bellringer","Decision":"Rename"}
+N15	weapon.t2.hammer.exorcism.g03	Dirge Reliquary	Smoke Cage	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"Sealbreaker","Decision":"Rename"}
+N15	weapon.t2.hammer.exorcism.g04	The Quiet Chime	The Sexton	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"The Sexton","Decision":"Rename"}
+N15	weapon.t2.hammer.exorcism.g05	Chalkstone	Chalkstone	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.exorcism.g06	The Abbot	The Abbot	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.exorcism.g07	Funeral Chime	Funeral Chime	retain	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N15	weapon.t2.hammer.exorcism.g08	The Quiet Hand	Quiet Hand	rename	design/naming-audit/N15_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.base.g00	Resonant Cuff	Inlaid Cuff	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Jointed Bangle","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g01	Pressure Loop	Pressure Loop	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Riveted Cuff","Decision":"Retain"}
+N16	weapon.t2.bracelet.smash.g02	Keystone Bind	Chainlink	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Chainlink","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g03	Mantle Circuit	Slate Circuit	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Lockjaw","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g04	Foundation Seal	Square Core	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Black Porcelain","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g05	Pumice Band	Pumice Band	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N16	weapon.t2.bracelet.smash.g06	Loadstone	Lodestone	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g07	The Mason's Measure	Mason's Measure	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.smash.g08	The Perfect Circle	Perfect Circle	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g01	Marrow Loop	Marrow Loop	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Briar Cuff","Decision":"Retain"}
+N16	weapon.t2.bracelet.beast.g02	Carapace Weave	Shell Chain	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Amber Beads","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g03	Briarheart Coil	Crimson Coil	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Cicada Shell","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g04	Heart of the Wild	Ivory Lattice	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Coiled Adder","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g05	Abalone	Abalone	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N16	weapon.t2.bracelet.beast.g06	Seedkeeper	Seedpod Cuff	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g07	The Coral Crown	Coral Cuff	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.beast.g08	The Living Braid	Living Braid	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g01	Echo Thread	Prayer Band	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Prayer Band","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g02	Vesper Loop	Crescent Links	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Rosary Cuff","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g03	Dirge Prism	Smokeglass Cuff	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"Cloisonné","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g04	Seal of Silence	The Mourner	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"The Mourner","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g05	Opaline	Opaline	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N16	weapon.t2.bracelet.exorcism.g06	Seven Seals	Seven Seals	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N16	weapon.t2.bracelet.exorcism.g07	The Reliquary	Reliquary Cuff	rename	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Rename"}
+N16	weapon.t2.bracelet.exorcism.g08	Absolution	Absolution	retain	design/naming-audit/N16_DECISIONS.md	{"Later draft alias (where different)":"—","Decision":"Retain"}
+N17	weapon.hybrid.lance.base.g00	Pilgrim Lance	Ironwood Lance	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Ironwood Lance","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g01	Rampike	Rampike	retain	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Ironpiercer","Decision":"Retain"}
+N17	weapon.hybrid.lance.smash-lead.g02	Bastion Pike	Crag Pike	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Cragbreaker","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g03	Riven Standard	Hornbrace Pike	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Bastion Fang","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g04	Faultpiercer	Pressure Point	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Riftspike","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g05	Iron Horizon	Stoneplate Lance	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Gravemantle","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g06	Siege Meridian	Stonejaw Pike	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Titan's Verdict","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g07	Cathedral Thorn	Lattice Spine	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Continental Spine","Decision":"Rename"}
+N17	weapon.hybrid.lance.smash-lead.g08	The Unyielding Point	The Unyielding Point	retain	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Pillar of Sundering","Decision":"Retain"}
+N17	weapon.hybrid.lance.balanced.g01	Crosswind Lance	Twincrest	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Twincrest","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g02	Accord Pike	Ironbloom	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Ironbloom","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g03	Twinward Spear	Marrowsteel	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Marrowsteel","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g04	Horizon Standard	Hornstone Spear	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Chimera's Accord","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g05	Pillarwind	Branchsteel	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Verdant Alloy","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g06	Concordant Spire	Seedpoint	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Concordant Heart","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g07	Meridian Lance	Root Lattice	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Worldroot Spear","Decision":"Rename"}
+N17	weapon.hybrid.lance.balanced.g08	The Twofold Oath	Living Ivory	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Genesis Covenant","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g01	Huntpiercer	Tuskpoint	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Tuskpoint","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g02	Talon Pike	Talon Pike	retain	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Razorhide","Decision":"Retain"}
+N17	weapon.hybrid.lance.beast-lead.g03	Ridgehunter	Ridgehunter	retain	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Raptor's Reach","Decision":"Retain"}
+N17	weapon.hybrid.lance.beast-lead.g04	Antler Spear	Hornshaft	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Dreadhorn","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g05	Sable Hunt	Veinpoint	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Wildpulse","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g06	Wild Meridian	Leviathan's Tooth	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Leviathan's Tooth","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g07	Sovereign Spur	Crystal Talon	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Primordial Talon","Decision":"Rename"}
+N17	weapon.hybrid.lance.beast-lead.g08	The Last Pursuit	Jade Pursuit	rename	design/naming-audit/N17_DECISIONS.md	{"Later draft alias (where different)":"Apex Incarnate","Decision":"Rename"}
+N18	weapon.hybrid.scythe.base.g00	Harvest Scythe	Harvest Scythe	retain	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Fieldreaper","Decision":"Retain"}
+N18	weapon.hybrid.scythe.smash-lead.g01	Slate Reaper	Ironharrow	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Ironharrow","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g02	Rift Scythe	Slatecleaver	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Slatecleaver","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g03	Boulder Crescent	Obsidian Crescent	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Obsidian Crescent","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g04	Fault Harvester	Ruinmower	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Ruinmower","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g05	Mountain Crescent	Broken Crescent	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Grave Anvil","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g06	Gravemantle	Stonewake	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Cataclysm's Edge","Decision":"Rename"}
+N18	weapon.hybrid.scythe.smash-lead.g07	Stonefall Scythe	Stonefall Scythe	retain	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Duskbreaker","Decision":"Retain"}
+N18	weapon.hybrid.scythe.smash-lead.g08	The Final Harvest	Harvest's End	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Final Fault","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g01	Twilight Reaper	Steel Hook	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Veilhook","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g02	Accord Crescent	Ashen Divide	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Ashen Divide","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g03	Hollow Harvester	Double Crescent	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Duskwrought","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g04	Dusk Meridian	Half-Light	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Silent Sundering","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g05	Silverslate Scythe	Lightstitch	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Twilight Seam","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g06	Veilbound Crescent	Crystal Yoke	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Threshold Reaper","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g07	Rift of Accord	Equinox	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Equinox Crescent","Decision":"Rename"}
+N18	weapon.hybrid.scythe.balanced.g08	The Twofold Reaping	Parting Gift	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Covenant of Endings","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g01	Mourning Scythe	Mourning Scythe	retain	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Wispcleaver","Decision":"Retain"}
+N18	weapon.hybrid.scythe.exorcism-lead.g02	Wisp Reaper	Pale Arc	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Mourning Arc","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g03	Ashen Dirge	Spiritwake	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Spiritwake","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g04	Moonlit Harvester	Elegy	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Elegy","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g05	Vesper Crescent	Silver Lattice	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Hollow Serenade","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g06	Quiet Reaping	Quiet Reaping	retain	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Requiem of Echoes","Decision":"Retain"}
+N18	weapon.hybrid.scythe.exorcism-lead.g07	Liminal Sickle	Pearl Lantern	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Last Lantern","Decision":"Rename"}
+N18	weapon.hybrid.scythe.exorcism-lead.g08	The Last Elegy	Mercy	rename	design/naming-audit/N18_DECISIONS.md	{"Later draft alias (where different)":"Mercy of Silence","Decision":"Rename"}
+N19	weapon.hybrid.bow.base.g00	Ashwood Bow	Ashwood Bow	retain	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Wayfarer's Bow","Decision":"Retain"}
+N19	weapon.hybrid.bow.beast-lead.g01	Thornbow	Thornbow	retain	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Briarshot","Decision":"Retain"}
+N19	weapon.hybrid.bow.beast-lead.g02	Talon Arc	Stagstring	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Stagstring","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g03	Wildwood Longbow	Raptorwing	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Raptorwing","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g04	Huntstring	Amberwood	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Wildheart","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g05	Briar Horizon	Hornlight	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Fangwind","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g06	Marrow Arc	Scale Arc	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Ancient Pursuit","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g07	Sovereign Draw	Clawwood	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Elderwood Talon","Decision":"Rename"}
+N19	weapon.hybrid.bow.beast-lead.g08	The Last Arrow	Ivory Flight	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Instinct Eternal","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g01	Twilight Bow	Inlaid Bow	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Veilwood","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g02	Twinstring Arc	Moonbriar	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Moonbriar","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g03	Accord Longbow	Horn Longbow	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Echoantler","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g04	Silverbriar	Silverbriar	retain	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Spiritgrove","Decision":"Retain"}
+N19	weapon.hybrid.bow.balanced.g05	Meridian Draw	Dreambranch	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Dreambranch","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g06	Veilwood Bow	Canopy Bow	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Twilight Canopy","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g07	Horizon String	Crystalwood	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Sylvan Covenant","Decision":"Rename"}
+N19	weapon.hybrid.bow.balanced.g08	The Twofold Flight	Crossgrain	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Song of the Living Veil","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g01	Spiritstring	Spiritstring	retain	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Wispstring","Decision":"Retain"}
+N19	weapon.hybrid.bow.exorcism-lead.g02	Wisp Arc	Prism Bow	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Pale Horizon","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g03	Moonveil Bow	Ivory Feather	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Soulfeather","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g04	Silent Draw	Silent Draw	retain	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Moonlit Vigil","Decision":"Retain"}
+N19	weapon.hybrid.bow.exorcism-lead.g05	Vesper Longbow	Whisperflight	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Whisperflight","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g06	Starlit Fletching	Crystal Arc	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Astral Canticle","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g07	Quiet Meridian	Pearl Constellation	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Far Lantern","Decision":"Rename"}
+N19	weapon.hybrid.bow.exorcism-lead.g08	The Last Whisper	Silver Filament	rename	design/naming-audit/N19_DECISIONS.md	{"Later draft alias (where different)":"Prayer Beyond the Stars","Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.base.g00	Echohaft Lance	Splitshaft Lance	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g01	Sharddriver	Wedge Driver	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g02	Strata Lance	Sediment Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g03	Obsidian Piston	Obsidian Piston	retain	design/naming-audit/N20_DECISIONS.md	{"Decision":"Retain"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g04	Massweaver	Chambered Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g05	Horizon Fracture	Splitpoint	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g06	Colossus Engine	Fossil Engine	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g07	Atlas Meridian	Archframe Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.smash-lead.g08	Law of Collapse	Downfall	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g01	Echohorn	Twin Horn	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g02	Graftspire	Spliced Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g03	Symbiont Lance	Seedframe	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g04	Chorus of Stone	Stone Petals	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g05	Everweave	Ivory Weft	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g06	Heart of Concord	Twin Core	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g07	Arbor Meridian	Arbor Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.balanced.g08	Living Continuum	Flowing Alloy	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g01	Fangwake	Fangwake	retain	design/naming-audit/N20_DECISIONS.md	{"Decision":"Retain"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g02	Ghostscale	Ghostscale	retain	design/naming-audit/N20_DECISIONS.md	{"Decision":"Retain"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g03	Marrowflight	Hollowbone Lance	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g04	Predator's Echo	Talon Array	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g05	Wyrm Current	Serpent Pike	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g06	Ancient Instinct	Fossil Point	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g07	Eden's Fang	Clear Fang	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N20	draft.weapon.t2.hybrid.lance.beast-lead.g08	Sovereign of Becoming	The Adapted Spear	rename	design/naming-audit/N20_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.base.g00	Veilwrought Scythe	Jointed Scythe	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g01	Riftcleaver	Split Cleaver	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g02	Basalt Reaver	Basalt Reaver	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g03	Fracturewheel	Fracturewheel	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g04	Gravestone Arc	Gravestone Arc	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g05	Horizon Shear	Floating Shear	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g06	Monolith Reaper	Machine Reaper	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g07	Architect's Undoing	Architect's Undoing	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.smash-lead.g08	End of Foundations	Demolition Scythe	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g01	Seamcutter	Seamcutter	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g02	Silver Parallax	Offset Crescent	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g03	Echo Partition	Partition Scythe	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g04	Veil Meridian	Split Crescent	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g05	Between Worlds	Overlap	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g06	Memory Loom	Memory Loom	retain	design/naming-audit/N21_DECISIONS.md	{"Decision":"Retain"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g07	Eventide Concord	Ghostframe	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.balanced.g08	The Final Threshold	Closing Gate	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g01	Wraiththread	Shroud Scythe	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g02	Pale Canticle	Pearl Refrain	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g03	Echo Shepherd	Crystal Shepherd	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g04	Lament of Stars	Nightlight	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g05	Unspoken Farewell	Farewell	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g06	Choir of the Departed	Silver Choir	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g07	Lantern Beyond Dawn	Daybreak	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N21	draft.weapon.t2.hybrid.scythe.exorcism-lead.g08	Where Silence Blooms	Afterbloom	rename	design/naming-audit/N21_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.base.g00	Echoarc Bow	Splitlimb Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g01	Thornwake	Rootfiber Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g02	Marrowcurve	Marrowcurve	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g03	Raptor's Memory	Featherbone	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g04	Wildform	Wildform	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g05	Verdant Current	Leafspring	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g06	Chitinwing	Chitinwing	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g07	Inheritance of the Wild	Hornroot Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.beast-lead.g08	The First Instinct	Ivory Stars	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g01	Glimmerbough	Glimmerbough	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g02	Ivory Reverie	Violet Ivory	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g03	Liminal Grove	Floating Grove	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g04	Twin Reverberation	Doubleframe Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g05	Dreamweft	Dreamweft	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g06	Sanctuary of Echoes	Lantern Grove	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g07	Evergreen Parallax	Offset Bough	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.balanced.g08	The Unbroken Song	Living Chord	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g01	Thread of Dusk	Evening Thread	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g02	Pale Trajectory	Pale Trajectory	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g03	Wraithpinion	Wraithpinion	retain	design/naming-audit/N22_DECISIONS.md	{"Decision":"Retain"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g04	Starlight Witness	Nightwatch Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g05	The Quiet Distance	Faint Draw	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g06	Celestial Harp	Harp Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g07	Beacon of the Lost	Beacon Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N22	draft.weapon.t2.hybrid.bow.exorcism-lead.g08	Light That Remembers	Keepsake Bow	rename	design/naming-audit/N22_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-01	Wayfarer Vestments	Wayfarer Outfit	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-01-HEAD	Wayfarer Hood	Wayfarer Hood	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-L-T1-01-TORSO	Wayfarer Jacket	Wayfarer Jacket	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-L-T1-01-LEGS	Wayfarer Trousers	Wayfarer Trousers	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-L-T1-01-HANDS	Wayfarer Gloves	Wayfarer Gloves	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-L-T1-01-FEET	Wayfarer Boots	Wayfarer Boots	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-L-T1-02	Veilweaver Attire	Silverstitch Attire	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-02-HEAD	Veilweaver Cowl	Silverstitch Cowl	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-02-TORSO	Veilweaver Jacket	Silverstitch Jacket	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-02-LEGS	Veilweaver Leggings	Silverstitch Leggings	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-02-HANDS	Veilweaver Gloves	Silverstitch Gloves	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-02-FEET	Veilweaver Slippers	Silverstitch Slippers	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03	Emberthread Raiment	Kilnworker's Outfit	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03-HEAD	Emberthread Cap	Kilnworker Cap	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03-TORSO	Emberthread Coat	Kilnworker Coat	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03-LEGS	Emberthread Trousers	Kilnworker Trousers	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03-HANDS	Emberthread Handwraps	Kilnworker Handwraps	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-L-T1-03-FEET	Emberthread Shoes	Kilnworker Shoes	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-M-T1-01	Ironwood Regalia	Ironwood Armor	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-M-T1-01-HEAD	Ironwood Mask	Ironwood Mask	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-01-TORSO	Ironwood Hauberk	Ironwood Hauberk	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-01-LEGS	Ironwood Legguards	Ironwood Legguards	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-01-HANDS	Ironwood Bracers	Ironwood Bracers	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-01-FEET	Ironwood Boots	Ironwood Boots	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02	Freeguard Harness	Freeguard Harness	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02-HEAD	Freeguard Helm	Freeguard Helm	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02-TORSO	Freeguard Hauberk	Freeguard Hauberk	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02-LEGS	Freeguard Chausses	Freeguard Chausses	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02-HANDS	Freeguard Gauntlets	Freeguard Gauntlets	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-02-FEET	Freeguard Sabatons	Freeguard Sabatons	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03	Saltmarsh Scales	Saltmarsh Scales	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03-HEAD	Saltmarsh Hood	Saltmarsh Hood	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03-TORSO	Saltmarsh Scalemail	Saltmarsh Scalemail	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03-LEGS	Saltmarsh Leggings	Saltmarsh Leggings	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03-HANDS	Saltmarsh Grips	Saltmarsh Grips	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-M-T1-03-FEET	Saltmarsh Treads	Saltmarsh Treads	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-01	Bastion Plate	Riveted Plate	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-01-HEAD	Bastion Helm	Riveted Helm	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-01-TORSO	Bastion Cuirass	Riveted Cuirass	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-01-LEGS	Bastion Legguards	Riveted Legguards	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-01-HANDS	Bastion Gauntlets	Riveted Gauntlets	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-01-FEET	Bastion Sabatons	Riveted Sabatons	rename	design/naming-audit/N23_DECISIONS.md	{"Decision":"Rename"}
+N23	EF-ARM-H-T1-02	Bloodstone Warplate	Bloodstone Warplate	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-02-HEAD	Bloodstone Warhelm	Bloodstone Warhelm	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-02-TORSO	Bloodstone Chestplate	Bloodstone Chestplate	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-02-LEGS	Bloodstone Tassets	Bloodstone Tassets	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-02-HANDS	Bloodstone Fists	Bloodstone Fists	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-02-FEET	Bloodstone Stompers	Bloodstone Stompers	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03	Deepdelver Armor	Deepdelver Armor	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03-HEAD	Deepdelver Helmet	Deepdelver Helmet	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03-TORSO	Deepdelver Breastplate	Deepdelver Breastplate	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03-LEGS	Deepdelver Legplates	Deepdelver Legplates	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03-HANDS	Deepdelver Gauntlets	Deepdelver Gauntlets	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N23	EF-ARM-H-T1-03-FEET	Deepdelver Boots	Deepdelver Boots	retain	design/naming-audit/N23_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-01	Vespercourt Vestments	Funeral Silk	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-01-HEAD	Vespercourt Veil	Mourning Veil	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-01-TORSO	Vespercourt Robe	Mourning Robe	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-01-LEGS	Vespercourt Skirt	Mourning Skirt	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-01-HANDS	Vespercourt Gloves	Mourning Gloves	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-01-FEET	Vespercourt Sandals	Mourning Sandals	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-02	Sirocco Regalia	Sirocco Attire	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-02-HEAD	Sirocco Headdress	Sirocco Headdress	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-02-TORSO	Sirocco Tunic	Sirocco Tunic	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-02-LEGS	Sirocco Legwraps	Sirocco Legwraps	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-02-HANDS	Sirocco Bracers	Sirocco Bracers	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-02-FEET	Sirocco Boots	Sirocco Boots	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-L-T2-03	Pale Archive Regalia	Archivist's Attire	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-03-HEAD	Pale Archive Circlet	Archivist Circlet	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-03-TORSO	Pale Archive Robe	Archivist Robe	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-03-LEGS	Pale Archive Trousers	Archivist Trousers	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-03-HANDS	Pale Archive Gloves	Archivist Gloves	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-L-T2-03-FEET	Pale Archive Shoes	Archivist Shoes	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-01	Gilded Pursuer	Gilded Pursuer	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-01-HEAD	Pursuer's Visor	Pursuer's Visor	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-01-TORSO	Pursuer's Carapace	Pursuer's Carapace	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-01-LEGS	Pursuer's Legplates	Pursuer's Legplates	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-01-HANDS	Pursuer's Vambraces	Pursuer's Vambraces	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-01-FEET	Pursuer's Boots	Pursuer's Boots	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-02	Chitin Aegis	Chitin Armor	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-02-HEAD	Chitin Crest	Chitin Crest	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-02-TORSO	Chitin Shell	Chitin Shell	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-02-LEGS	Chitin Tassets	Chitin Tassets	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-02-HANDS	Chitin Claws	Chitin Claws	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-02-FEET	Chitin Striders	Chitin Striders	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-M-T2-03	Mirrorbound Panoply	Looking-Glass Armor	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-03-HEAD	Mirrorbound Mask	Looking-Glass Mask	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-03-TORSO	Mirrorbound Cuirass	Looking-Glass Cuirass	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-03-LEGS	Mirrorbound Legguards	Looking-Glass Legguards	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-03-HANDS	Mirrorbound Bracers	Looking-Glass Bracers	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-M-T2-03-FEET	Mirrorbound Boots	Looking-Glass Boots	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01	Gravebound Plate	Burial Plate	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01-HEAD	Gravebound Helm	Burial Helm	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01-TORSO	Gravebound Cuirass	Burial Cuirass	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01-LEGS	Gravebound Tassets	Burial Tassets	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01-HANDS	Gravebound Gauntlets	Burial Gauntlets	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-01-FEET	Gravebound Greaves	Burial Greaves	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02	Siegeborn Harness	Siege Harness	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02-HEAD	Siegeborn Visor	Siege Visor	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02-TORSO	Siegeborn Breastplate	Siege Breastplate	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02-LEGS	Siegeborn Legplates	Siege Legplates	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02-HANDS	Siegeborn Gauntlets	Siege Gauntlets	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-02-FEET	Siegeborn Sabatons	Siege Sabatons	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-03	Cathedral Bulwark	Cathedral Plate	rename	design/naming-audit/N24_DECISIONS.md	{"Decision":"Rename"}
+N24	EF-ARM-H-T2-03-HEAD	Cathedral Greathelm	Cathedral Greathelm	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-H-T2-03-TORSO	Cathedral Cuirass	Cathedral Cuirass	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-H-T2-03-LEGS	Cathedral Legguards	Cathedral Legguards	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-H-T2-03-HANDS	Cathedral Gauntlets	Cathedral Gauntlets	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N24	EF-ARM-H-T2-03-FEET	Cathedral Sabatons	Cathedral Sabatons	retain	design/naming-audit/N24_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-L-T3-01	Celestial Weave	Observatory Robes	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-01-HEAD	Celestial Diadem	Observatory Diadem	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-01-TORSO	Celestial Robe	Observatory Robe	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-01-LEGS	Celestial Leggings	Observatory Leggings	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-01-HANDS	Celestial Gloves	Observatory Gloves	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-01-FEET	Celestial Shoes	Observatory Shoes	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02	Silken Sovereignty	Burgundy Courtwear	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02-HEAD	Sovereign Crown	Burgundy Crown	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02-TORSO	Sovereign Coat	Burgundy Coat	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02-LEGS	Sovereign Trousers	Burgundy Trousers	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02-HANDS	Sovereign Gloves	Burgundy Gloves	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-02-FEET	Sovereign Boots	Burgundy Boots	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-03	Everlasting Pilgrim	Jade Pilgrim	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-L-T3-03-HEAD	Pilgrim's Halo	Pilgrim's Halo	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-L-T3-03-TORSO	Pilgrim's Mantle	Pilgrim's Mantle	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-L-T3-03-LEGS	Pilgrim's Legwraps	Pilgrim's Legwraps	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-L-T3-03-HANDS	Pilgrim's Gloves	Pilgrim's Gloves	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-L-T3-03-FEET	Pilgrim's Boots	Pilgrim's Boots	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-01	Sunforged Mantle	Sunplate Armor	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-01-HEAD	Sunforged Crest	Sunplate Crest	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-01-TORSO	Sunforged Breastplate	Sunplate Breastplate	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-01-LEGS	Sunforged Legplates	Sunplate Legplates	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-01-HANDS	Sunforged Gauntlets	Sunplate Gauntlets	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-01-FEET	Sunforged Greaves	Sunplate Greaves	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-02	Leviathan's Oath	Leviathan Scales	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-02-HEAD	Leviathan's Crown	Leviathan's Crown	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-02-TORSO	Leviathan's Carapace	Leviathan's Carapace	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-02-LEGS	Leviathan's Tassets	Leviathan's Tassets	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-02-HANDS	Leviathan's Grips	Leviathan's Grips	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-02-FEET	Leviathan's Striders	Leviathan's Striders	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-03	Verdigris Dominion	Verdigris Armor	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-M-T3-03-HEAD	Verdigris Circlet	Verdigris Circlet	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-03-TORSO	Verdigris Brigandine	Verdigris Brigandine	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-03-LEGS	Verdigris Legguards	Verdigris Legguards	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-03-HANDS	Verdigris Bracers	Verdigris Bracers	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-M-T3-03-FEET	Verdigris Boots	Verdigris Boots	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01	Imperial Obsidian	Imperial Obsidian	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01-HEAD	Imperial Warcrest	Imperial Warcrest	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01-TORSO	Imperial Breastplate	Imperial Breastplate	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01-LEGS	Imperial Tassets	Imperial Tassets	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01-HANDS	Imperial Gauntlets	Imperial Gauntlets	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-01-FEET	Imperial Sabatons	Imperial Sabatons	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-02	Worldroot Colossus	Rootstone Plate	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-02-HEAD	Worldroot Crown	Rootstone Crown	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-02-TORSO	Worldroot Shell	Rootstone Shell	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-02-LEGS	Worldroot Pillars	Rootstone Pillars	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-02-HANDS	Worldroot Grips	Rootstone Grips	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-02-FEET	Worldroot Anchors	Rootstone Anchors	rename	design/naming-audit/N25_DECISIONS.md	{"Decision":"Rename"}
+N25	EF-ARM-H-T3-03	Violet Crucible	Violet Crucible	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-03-HEAD	Crucible Visor	Crucible Visor	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-03-TORSO	Crucible Cuirass	Crucible Cuirass	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-03-LEGS	Crucible Legplates	Crucible Legplates	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-03-HANDS	Crucible Gauntlets	Crucible Gauntlets	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N25	EF-ARM-H-T3-03-FEET	Crucible Greaves	Crucible Greaves	retain	design/naming-audit/N25_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-R-T1-01	Merchant's Seal	Merchant's Seal	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-R-T1-02	Gatherer's Band	Gatherer's Band	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-R-T1-03	Apprentice's Loop	Apprentice's Loop	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-R-T1-04	Vanguard Ring	Jasper Ring	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-R-T1-05	Hearthstone Band	Amber Band	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-R-T1-06	Nightwatch Loop	Crescent Loop	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-A-T1-01	Wardstone Pendant	Greenstone Pendant	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-A-T1-02	Lionheart Medallion	Lion Medallion	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-A-T1-03	Needlepoint Charm	Needlepoint Charm	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-C-T1-01	Wayfarer's Mantle	Wayfarer's Mantle	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-C-T1-02	Trailkeeper's Drape	Woodland Drape	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-C-T1-03	Banner of the First Forge	Forge Banner	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-T-T1-01	Runeknot Effigy	Knotted Effigy	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-T-T1-02	Flintheart Totem	Caged Flint	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-T-T1-03	Threefold Token	Threefold Token	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-B-T1-01	Artisan's Token	Anvil Brooch	rename	design/naming-audit/N26_DECISIONS.md	{"Decision":"Rename"}
+N26	EF-ACC-B-T1-02	Seedling Clasp	Seedling Clasp	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N26	EF-ACC-B-T1-03	Silversmith's Pin	Silversmith's Pin	retain	design/naming-audit/N26_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-R-T2-01	Prospector's Signet	Prospector's Signet	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-R-T2-02	Echo of Apprenticeship	Journeyman's Ring	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-R-T2-03	Widow's Thorn	Widow's Thorn	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-R-T2-04	Oathkeeper's Knot	Knot Ring	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-R-T2-05	Factor's Ledger	Factor's Ledger	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-R-T2-06	Twin Meridian	Split Silver Ring	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-A-T2-01	Sanguine Reliquary	Crimson Lattice	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-A-T2-02	Sentinel's Vigil	Caged Hourglass	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-A-T2-03	Glassfang Torque	Glassfang Torque	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-C-T2-01	Cartographer's Shroud	Mapmaker's Cloak	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-C-T2-02	Mothsilk Veil	Mothsilk Cape	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-C-T2-03	Standard of the Fallen	Standard of the Fallen	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-T-T2-01	Chalice of Ash	Chalice of Ash	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-T-T2-02	Janus Fragment	Two-Faced Fragment	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-T-T2-03	Obsidian Rosette	Obsidian Rosette	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-B-T2-01	Prismwright's Emblem	Prism Brooch	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N27	EF-ACC-B-T2-02	Mender's Rivet	Mender's Rivet	retain	design/naming-audit/N27_DECISIONS.md	{"Decision":"Retain"}
+N27	EF-ACC-B-T2-03	Scriptkeeper's Fibula	Engraved Fibula	rename	design/naming-audit/N27_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-R-T3-01	Crown of Abundance	Mosaic Band	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-R-T3-02	The Unfinished Circle	Open Circle	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-R-T3-03	Monarch's Ruin	Broken Crown Ring	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-R-T3-04	Last Ember	Last Ember	retain	design/naming-audit/N28_DECISIONS.md	{"Decision":"Retain"}
+N28	EF-ACC-R-T3-05	Prismatic Concord	Cut Crystal Ring	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-R-T3-06	Hourglass of the Exile	Exile's Ring	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-A-T3-01	The Hollow Sun	Open Sun Pendant	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-A-T3-02	Pearl of the Stillwater	Stillwater Pearl	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-A-T3-03	The Forfeit	The Forfeit	retain	design/naming-audit/N28_DECISIONS.md	{"Decision":"Retain"}
+N28	EF-ACC-C-T3-01	Mantle of the Unending Sky	Star Chart Cloak	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-C-T3-02	The Thousandfold Tapestry	Patchwork Tapestry	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-C-T3-03	Witness of Ages	Chronicle Cloak	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-T-T3-01	The Ninth Verse	Ninth Verse	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-T-T3-02	The Pendulum of Accord	Crystal Pendulum	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-T-T3-03	Heart of the Labyrinth	Maze Token	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-B-T3-01	The Ancestral Key	Heirloom Key	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-B-T3-02	The Crucible's Eye	Amber Eye	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N28	EF-ACC-B-T3-03	The Endless Loom	Weaver's Brooch	rename	design/naming-audit/N28_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T1-01	Guild Bronze	Guild Bronze	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T1-02	Harvest Amber	Harvest Amber	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T1-03	Apprentice's Insignia	Apprentice's Insignia	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T1-04	Crimson Jasper	Crimson Jasper	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T1-05	Warmstone	Warmstone	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T1-06	Dusk Quartz	Dark Quartz	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T2-01	Auric Geode	Golden Geode	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T2-02	Mnemonic Shard	Training Fragment	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T2-03	Widowfang	Widowfang	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T2-04	Sentinel Filament	Guardian Filament	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T2-05	Chartered Bullion	Chartered Bullion	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T2-06	Paired Lodestones	Paired Lodestones	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-R-T3-01	Cornucopian Crystal	Mosaic Crystal	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T3-02	Unspent Rune	Unused Rune	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T3-03	Fallen Regalia Fragment	Broken Crown Fragment	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T3-04	Undying Coal	Banked Coal	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T3-05	Polyphonic Prism	Many-Faced Prism	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-R-T3-06	Timeless Sand	Exile's Sand	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-A-T1-01	Warding Pebble	Greenstone Pebble	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-A-T1-02	Heraldic Bronze	Heraldic Bronze	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-A-T1-03	Needle Crystal	Needle Crystal	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-A-T2-01	Bloodglass Droplet	Bloodglass Droplet	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-A-T2-02	Vigil Mechanism	Hourglass Mechanism	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-A-T2-03	Faceted Fang	Faceted Fang	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-A-T3-01	Eclipsed Sunstone	Sunstone Disk	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-A-T3-02	Abyssal Pearl	Deepwater Pearl	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-A-T3-03	Severed Pact Seal	Broken Seal	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-C-T1-01	Trailcloth	Trailcloth	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-C-T1-02	Bramblefiber	Bramblefiber	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-C-T1-03	Anvilwoven Cloth	Forge Cloth	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-C-T2-01	Living Parchment	Living Parchment	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-C-T2-02	Moonmoth Silk	Moonmoth Silk	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-C-T2-03	Remnant Standard	Torn Standard	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-C-T3-01	Firmament Thread	Starlit Thread	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-C-T3-02	Polychrome Skein	Multicolored Skein	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-C-T3-03	Chronicle Fabric	Embroidered Panel	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T1-01	Knotted Runewood	Knotted Wood	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T1-02	Spark Flint	Spark Flint	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-T-T1-03	Trifold Mineral	Trifold Mineral	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-T-T2-01	Ashen Chalice Shard	Ash Chalice Fragment	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T2-02	Bifacial Relic	Two-Faced Relic	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T2-03	Volcanic Bloom	Volcanic Bloom	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-T-T3-01	Ivory Canticle	Inscribed Ivory	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T3-02	Accord Crystal	Pendulum Crystal	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-T-T3-03	Labyrinth Nucleus	Maze Core	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-B-T1-01	Stamped Copper	Stamped Copper	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-B-T1-02	Germinal Seed	Sprouting Seed	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-B-T1-03	Filigree Wire	Filigree Wire	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-B-T2-01	Spectrum Sliver	Spectrum Sliver	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-B-T2-02	Restorer's Alloy	Restorer's Alloy	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-B-T2-03	Palimpsest Leaf	Rewritten Leaf	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-B-T3-01	Lineage Cipher	Family Inscription	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-ING-B-T3-02	Tempering Pearl	Tempering Pearl	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-ING-B-T3-03	Interlaced Spindle	Threaded Spindle	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-S-01	Aethersteel Point	Longsword Point	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-S-02	Aethersteel Spine	Longsword Spine	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-S-03	Aethersteel Heel	Longsword Heel	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-S-04	Harmonic Hilt	Tuned Hilt	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-H-01	Gravimetal Striking Face	Mill Striking Face	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-H-02	Gravimetal Counterweight	Mill Counterweight	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-H-03	Shockbound Haft	Hammer Haft	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-H-04	Harmonic Keystone	Mill Keystone	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-B-01	Auralith Outer Arc	Inlaid Outer Arc	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-B-02	Auralith Inner Arc	Inlaid Inner Arc	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}
+N29	EF-CMP-T2-B-03	Inscribed Conduit	Inscribed Conduit	retain	design/naming-audit/N29_DECISIONS.md	{"Decision":"Retain"}
+N29	EF-CMP-T2-B-04	Harmonic Core	Tuned Core	rename	design/naming-audit/N29_DECISIONS.md	{"Decision":"Rename"}

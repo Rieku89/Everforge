@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "unlockLifetime": 35,
+  "levelCap": 10,
+  "status": "user-authorized temporary playtest; exact profiles proposed for this candidate",
+  "items": {
+    "EF-ARM-L-T1-01-FEET": {"name":"Wayfarer Boots","generation":1,"weight":"light","acquisition":"Crafted","purpose":"mobility","parentSet":"EF-ARM-L-T1-01","gold":220,"materials":{"Leather":6,"Fiber":4},"effects":{"SpeedPct":[1,1,10]}},
+    "EF-ARM-M-T1-02-FEET": {"name":"Freeguard Sabatons","generation":1,"weight":"medium","acquisition":"Intact","purpose":"recovery","parentSet":"EF-ARM-M-T1-02","gold":250,"materials":{},"effects":{"Recovery":[1,1,5]}},
+    "EF-ARM-H-T1-01-FEET": {"name":"Bastion Sabatons","generation":1,"weight":"heavy","acquisition":"Crafted","purpose":"endurance","parentSet":"EF-ARM-H-T1-01","gold":250,"materials":{"Plating":8,"Leather":4},"effects":{"Endurance":[5,1,2]}}
+  }
+}

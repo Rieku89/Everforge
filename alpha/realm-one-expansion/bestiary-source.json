@@ -1,0 +1,1247 @@
+{
+  "status": "recovered design records plus provisional pilot tuning",
+  "entries": [
+    {
+      "id": "enemy.ash-hound",
+      "name": "Ash Hound",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "registered-existing",
+      "originalName": "Ash Hound",
+      "masterPlannedName": "Ash Hound",
+      "visualDesign": "Volcanic hound",
+      "originalDraft": {
+        "id": "enemy.ash-hound",
+        "name": "Ash Hound",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Volcanic hound",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 17,
+        "name": "Ash Hound",
+        "lore": "A volcanic predator with glowing fissures in its coat.",
+        "region": "Ashen Barrens",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "f3ab5071c2ea071c74df976aa968820835d5c396b1774861e41f3a6a895f1fb2",
+        "embedded_image_bytes": 167477
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "enemy.cinder-golem",
+      "name": "Cinder Kiln",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "registered-existing",
+      "originalName": "Cinder Golem",
+      "masterPlannedName": "Cinder Golem",
+      "visualDesign": "Cinder construct",
+      "originalDraft": {
+        "id": "enemy.cinder-golem",
+        "name": "Cinder Golem",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Stone",
+        "status": "concept-pending",
+        "visualDraft": "Cinder construct",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 18,
+        "name": "Cinder Kiln",
+        "lore": "A walking furnace built from fired clay and stone.",
+        "region": "Ashen Barrens",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "c396828fbcf9989cc64121acbe561788584bf584dda2b4865b6f04e3e7bceacc",
+        "embedded_image_bytes": 322183
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone"
+    },
+    {
+      "id": "enemy.ember-shade",
+      "name": "Cinderborn",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "registered-existing",
+      "originalName": "Ember Shade",
+      "masterPlannedName": "Ember Shade",
+      "visualDesign": "Ember spirit",
+      "originalDraft": {
+        "id": "enemy.ember-shade",
+        "name": "Ember Shade",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 41,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending",
+        "visualDraft": "Ember spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember"
+    },
+    {
+      "id": "draft.enemy.obsidian-scorpion",
+      "name": "Obsidian Scorpion",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Obsidian Scorpion",
+      "masterPlannedName": "Obsidian Scorpion",
+      "visualDesign": "Pincer silhouette and distinctive curled stinger; obsidian plating local to the barrens.",
+      "originalDraft": {
+        "id": "draft.enemy.obsidian-scorpion",
+        "name": "Obsidian Scorpion",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 43,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Volcanic glass exoskeleton",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating"
+    },
+    {
+      "id": "draft.enemy.ashwing-vulture",
+      "name": "Ashwing Vulture",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Ashwing Vulture",
+      "masterPlannedName": "Ashwing Vulture",
+      "visualDesign": "Bald-headed scavenger, ragged wide wings and hooked beak.",
+      "originalDraft": {
+        "id": "draft.enemy.ashwing-vulture",
+        "name": "Ashwing Vulture",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 44,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Ash-covered scavenger",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind"
+    },
+    {
+      "id": "draft.enemy.cinder-vessel",
+      "name": "Cinder Vessel",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Cinder Vessel",
+      "masterPlannedName": "Cinder Vessel",
+      "visualDesign": "Low funerary urn that opens like a hinged jaw, with ceramic feet; avoid a human-shaped fire spirit.",
+      "originalDraft": {
+        "id": "draft.enemy.cinder-vessel",
+        "name": "Cinder Vessel",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 46,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Possessed funerary urn",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Quartz"
+    },
+    {
+      "id": "draft.enemy.sulfur-basilisk",
+      "name": "Sulfur Basilisk",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Sulfur Basilisk",
+      "masterPlannedName": "Sulfur Basilisk",
+      "visualDesign": "Squat frilled reptile with pale sulfur crest and almost no armor.",
+      "originalDraft": {
+        "id": "draft.enemy.sulfur-basilisk",
+        "name": "Sulfur Basilisk",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 48,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Pale thermal-pool reptile",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "boss.floor-050",
+      "name": "Ashen Ravager",
+      "kind": "mini-boss",
+      "biome": "Ashen Barrens",
+      "status": "registered-existing",
+      "originalName": "Ashen Ravager",
+      "masterPlannedName": "Ashen Ravager",
+      "visualDesign": "fast low volcanic predator, preserve recognizable animal outline.",
+      "originalDraft": {
+        "id": "boss.floor-050",
+        "name": "Ashen Ravager",
+        "kind": "mini-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 50,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Fang",
+        "status": "concept-pending",
+        "visualDraft": "Volcanic predator",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 20,
+        "name": "Ashen Ravager",
+        "lore": "A tusked beast clad in volcanic armor.",
+        "region": "Ashen Barrens",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "3a549f7e6c282825ddc335a4d07fb74f3b074c4ba4c475a3afeb7f7ee9cc1e60",
+        "embedded_image_bytes": 271278
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "draft.enemy.ashborn-phoenix",
+      "name": "Ashborn Phoenix",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Ashborn Phoenix",
+      "masterPlannedName": "Ashborn Phoenix",
+      "visualDesign": "Reanimated burning skeleton of a grand crested bird, long trailing cinders; different from vulture.",
+      "originalDraft": {
+        "id": "draft.enemy.ashborn-phoenix",
+        "name": "Ashborn Phoenix",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 52,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "experimental-proposal",
+        "visualDraft": "Spiritual bird disintegrating and reforming",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember"
+    },
+    {
+      "id": "draft.enemy.furnace-walker",
+      "name": "Clinker Roller",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Furnace Walker",
+      "masterPlannedName": "Clinker Roller",
+      "visualDesign": "Horizontal wheeled slag-compactor with thick iron drum and asymmetric crushing jaw, not upright robot.",
+      "originalDraft": {
+        "id": "draft.enemy.furnace-walker",
+        "name": "Furnace Walker",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 54,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Abandoned forge automaton",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore"
+    },
+    {
+      "id": "draft.enemy.pale-cinder",
+      "name": "Ashen Mummy",
+      "kind": "normal",
+      "biome": "Ashen Barrens",
+      "status": "approved-design-only",
+      "originalName": "Pale Cinder",
+      "masterPlannedName": "Ashen Mummy",
+      "visualDesign": "Corporeal desiccated figure wrapped in ash-gray funerary linen, charred mask and uneven gait.",
+      "originalDraft": {
+        "id": "draft.enemy.pale-cinder",
+        "name": "Pale Cinder",
+        "kind": "normal",
+        "biome": "Ashen Barrens",
+        "firstFloor": 57,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Cold ash spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "master v2 original draft mechanics: proposed, not final",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust"
+    },
+    {
+      "id": "boss.floor-060",
+      "name": "Cinder Tyrant",
+      "kind": "major-boss",
+      "biome": "Ashen Barrens",
+      "status": "registered-existing",
+      "originalName": "Cinder Tyrant",
+      "masterPlannedName": "Cinder Tyrant",
+      "visualDesign": "possessed kiln-throne on multiple ceramic supports with open furnace mouth; no humanoid titan.",
+      "originalDraft": {
+        "id": "boss.floor-060",
+        "name": "Cinder Tyrant",
+        "kind": "major-boss",
+        "biome": "Ashen Barrens",
+        "firstFloor": 60,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": true,
+        "material": "Ember",
+        "status": "concept-pending",
+        "visualDraft": "Possessed volcanic guardian",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 21,
+        "name": "Cinder Tyrant",
+        "lore": "An imposing armored figure with a blazing core.",
+        "region": "Ashen Barrens",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "f241213059e7738d59811961a8156226b22d40979b614da0dab81a32cf5ff6b1",
+        "embedded_image_bytes": 300808
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": true,
+      "material": "Ember"
+    },
+    {
+      "id": "enemy.frost-wolf",
+      "name": "Rimehorn",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "registered-existing",
+      "originalName": "Frost Wolf",
+      "masterPlannedName": "Frost Wolf",
+      "visualDesign": "Frozen woodland predator",
+      "originalDraft": {
+        "id": "enemy.frost-wolf",
+        "name": "Frost Wolf",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Frost",
+        "status": "concept-pending",
+        "visualDraft": "Frozen woodland predator",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost"
+    },
+    {
+      "id": "enemy.glacier-sentinel",
+      "name": "Glacier Sentinel",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "registered-existing",
+      "originalName": "Glacier Sentinel",
+      "masterPlannedName": "Glacier Sentinel",
+      "visualDesign": "Ice guardian",
+      "originalDraft": {
+        "id": "enemy.glacier-sentinel",
+        "name": "Glacier Sentinel",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Ice guardian",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 23,
+        "name": "Glacier Sentinel",
+        "lore": "An ice-armored guardian.",
+        "region": "Frostveil Ruins",
+        "rank": "Pending verification",
+        "status": "Recovered artwork · provisional",
+        "affinity": "Pending verification",
+        "floor": "Pending verification",
+        "weak": "Pending verification",
+        "resist": "Pending verification",
+        "drop": "Pending verification",
+        "attack": "Pending verification",
+        "origin": "Pending verification",
+        "embedded_image_sha256": "077e2df3c8e2184371c5c4a31d25eb48489382c4944f0c8fb766eff3d1def915",
+        "embedded_image_bytes": 247120
+      },
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating"
+    },
+    {
+      "id": "enemy.rime-wraith",
+      "name": "Frostbound Remnant",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "registered-existing",
+      "originalName": "Rime Wraith",
+      "masterPlannedName": "Rime Wraith",
+      "visualDesign": "Frozen spirit",
+      "originalDraft": {
+        "id": "enemy.rime-wraith",
+        "name": "Rime Wraith",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 61,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Dust",
+        "status": "concept-pending",
+        "visualDraft": "Frozen spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Dust"
+    },
+    {
+      "id": "draft.enemy.glacier-rhinoceros",
+      "name": "Glacier Rhinoceros",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Glacier Rhinoceros",
+      "masterPlannedName": "Glacier Rhinoceros",
+      "visualDesign": "Heavy prehistoric woolly rhino with layered glacial horn plates; not a walking ice boulder.",
+      "originalDraft": {
+        "id": "draft.enemy.glacier-rhinoceros",
+        "name": "Glacier Rhinoceros",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 63,
+        "classes": [
+          "Beast",
+          "Smash"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "experimental-proposal",
+        "visualDraft": "Prehistoric rhino with mineral ice armor",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 72,
+        "name": "Glacier Rhinoceros",
+        "lore": "A woolly rhinoceros with crystalline horns.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast / Smash",
+        "floor": 62,
+        "weak": "Flame",
+        "resist": "Chill",
+        "drop": "Frost",
+        "attack": "Physical",
+        "origin": "Remade",
+        "embedded_image_sha256": "f598bb1bbb0810b3135187914577688113cd8610c9cc0a6803185ff484f00620",
+        "embedded_image_bytes": 217877
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost"
+    },
+    {
+      "id": "draft.enemy.snowveil-owl",
+      "name": "Snowveil Owl",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Snowveil Owl",
+      "masterPlannedName": "Snowveil Owl",
+      "visualDesign": "Round silent snow owl with facial disc and compact wing silhouette.",
+      "originalDraft": {
+        "id": "draft.enemy.snowveil-owl",
+        "name": "Snowveil Owl",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 64,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [],
+        "magic": false,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Nocturnal snow predator",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 73,
+        "name": "Snowveil Owl",
+        "lore": "A pale owl with icy plumage.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast",
+        "floor": 64,
+        "weak": "Lightning",
+        "resist": "Chill",
+        "drop": "Wind",
+        "attack": "Physical",
+        "origin": "Natural",
+        "embedded_image_sha256": "ba8bdb260859e2a849c95ba5c8acdde269b4b2da36254abb1ff24edc096fa38f",
+        "embedded_image_bytes": 164097
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Wind"
+    },
+    {
+      "id": "draft.enemy.entombed-knight",
+      "name": "Frosttusk Remains",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Entombed Knight",
+      "masterPlannedName": "Permafrost Mammoth Bones",
+      "visualDesign": "Ribcage and tusks of an extinct mammoth reanimated under a hard ice shell; nonhumanoid undead/armor.",
+      "originalDraft": {
+        "id": "draft.enemy.entombed-knight",
+        "name": "Entombed Knight",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 66,
+        "classes": [
+          "Smash",
+          "Exorcism"
+        ],
+        "weak": [
+          "Lightning"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Ore",
+        "status": "experimental-proposal",
+        "visualDraft": "Spirit in frozen ceremonial statue",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 74,
+        "name": "Frosttusk Remains",
+        "lore": "A mammoth skeleton encased in ice.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Smash / Exorcism",
+        "floor": 66,
+        "weak": "Flame",
+        "resist": "Chill",
+        "drop": "Frost",
+        "attack": "Physical",
+        "origin": "Echo",
+        "embedded_image_sha256": "4215e96c0346cc3df17a69f7e178128105ac1fa17186e501c7d1f5bc3501e247",
+        "embedded_image_bytes": 215211
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost"
+    },
+    {
+      "id": "draft.enemy.pale-sabertooth",
+      "name": "Pale Sabertooth",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Pale Sabertooth",
+      "masterPlannedName": "Pale Sabertooth",
+      "visualDesign": "Low muscular prehistoric cat, oversized canines and short tail; differs from Citadel Stalker.",
+      "originalDraft": {
+        "id": "draft.enemy.pale-sabertooth",
+        "name": "Pale Sabertooth",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 68,
+        "classes": [
+          "Beast"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": false,
+        "material": "Fang",
+        "status": "experimental-proposal",
+        "visualDraft": "Awakened prehistoric predator",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 75,
+        "name": "Pale Sabertooth",
+        "lore": "A powerful snow-dwelling feline.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast",
+        "floor": 68,
+        "weak": "Flame",
+        "resist": "Chill",
+        "drop": "Fang",
+        "attack": "Physical",
+        "origin": "Natural",
+        "embedded_image_sha256": "1bc532507e428829fa29bc14222d9de7f30cdcaf167bd4c45fe264c85ab6fa3f",
+        "embedded_image_bytes": 167136
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Fang"
+    },
+    {
+      "id": "boss.floor-070",
+      "name": "Walking Bastion",
+      "kind": "mini-boss",
+      "biome": "Frostveil Ruins",
+      "status": "registered-existing",
+      "originalName": "Glacier Sentinel Prime",
+      "masterPlannedName": "Glacier Sentinel Prime",
+      "visualDesign": "mobile ice barricade with rotating slab shield, no humanoid limbs.",
+      "originalDraft": {
+        "id": "boss.floor-070",
+        "name": "Glacier Sentinel Prime",
+        "kind": "mini-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 70,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": false,
+        "material": "Plating",
+        "status": "concept-pending",
+        "visualDraft": "Massive ice guardian",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Plating"
+    },
+    {
+      "id": "draft.enemy.aurora-fox",
+      "name": "Aurora Hare",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Aurora Fox",
+      "masterPlannedName": "Aurora Hare",
+      "visualDesign": "Spectral long-eared snow hare with luminous branching ears and elongated jumping legs; avoid another canine.",
+      "originalDraft": {
+        "id": "draft.enemy.aurora-fox",
+        "name": "Aurora Fox",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 72,
+        "classes": [
+          "Beast",
+          "Exorcism"
+        ],
+        "weak": [
+          "Cyclone"
+        ],
+        "resist": [
+          "Lightning"
+        ],
+        "magic": true,
+        "material": "Wind",
+        "status": "experimental-proposal",
+        "visualDraft": "Translucent fur and aurora tails",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 76,
+        "name": "Aurora Hare",
+        "lore": "A spectral hare with luminous ears.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Beast / Exorcism",
+        "floor": 72,
+        "weak": "Flame",
+        "resist": "Cyclone",
+        "drop": "Dust",
+        "attack": "Magic",
+        "origin": "Echo",
+        "embedded_image_sha256": "001bd0a5694063843ef99b6418c5da9f7fdc274415bb8c14a1b20857af4f314f",
+        "embedded_image_bytes": 137895
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Beast",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Cyclone"
+      ],
+      "magic": true,
+      "material": "Dust"
+    },
+    {
+      "id": "draft.enemy.chronolith-construct",
+      "name": "Chronolith Construct",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "Chronolith Construct",
+      "masterPlannedName": "Chronolith Construct",
+      "visualDesign": "A grounded rolling astronomical timepiece with concentric bronze gears, frozen pendulum and no limbs.",
+      "originalDraft": {
+        "id": "draft.enemy.chronolith-construct",
+        "name": "Chronolith Construct",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 74,
+        "classes": [
+          "Smash"
+        ],
+        "weak": [
+          "Chill"
+        ],
+        "resist": [
+          "Flame"
+        ],
+        "magic": false,
+        "material": "Quartz",
+        "status": "experimental-proposal",
+        "visualDraft": "Bronze clockwork automaton",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 77,
+        "name": "Chronolith Construct",
+        "lore": "An ancient rolling astronomical timepiece.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Smash",
+        "floor": 75,
+        "weak": "Lightning",
+        "resist": "Chill",
+        "drop": "Ore",
+        "attack": "Physical",
+        "origin": "Construct",
+        "embedded_image_sha256": "e900a00fef31d964a0109289349344f7c23501b51999ddf192832dc8d68c8663",
+        "embedded_image_bytes": 236765
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Ore"
+    },
+    {
+      "id": "draft.enemy.the-forgotten",
+      "name": "Icebound Pilgrim",
+      "kind": "normal",
+      "biome": "Frostveil Ruins",
+      "status": "approved-design-only",
+      "originalName": "The Forgotten",
+      "masterPlannedName": "Icebound Pilgrim",
+      "visualDesign": "Mummified frozen traveler with bent walking posture, intact frost-crusted pack and snowshoes instead of faceless wraith.",
+      "originalDraft": {
+        "id": "draft.enemy.the-forgotten",
+        "name": "The Forgotten",
+        "kind": "normal",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 77,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [],
+        "resist": [],
+        "magic": true,
+        "material": "Dust",
+        "status": "experimental-proposal",
+        "visualDraft": "Faceless spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": {
+        "id": 78,
+        "name": "Icebound Pilgrim",
+        "lore": "A frozen traveler carrying the remnants of a journey.",
+        "region": "Frostveil Ruins",
+        "rank": "Regular",
+        "status": "Expansion design · proposed combat values",
+        "affinity": "Exorcism",
+        "floor": 78,
+        "weak": "Flame",
+        "resist": "Chill",
+        "drop": "Dust",
+        "attack": "Physical",
+        "origin": "Echo",
+        "embedded_image_sha256": "2c9b7fb3647e162a0b8f3645fe31aabde5169688f400ad391d07ceffc4787ba2",
+        "embedded_image_bytes": 216561
+      },
+      "mechanicalFieldSource": "later recovered Batches 01–10 preview: proposed combat values",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Dust"
+    },
+    {
+      "id": "boss.floor-080",
+      "name": "Frostveil Sovereign",
+      "kind": "major-boss",
+      "biome": "Frostveil Ruins",
+      "status": "registered-existing",
+      "originalName": "Frostveil Sovereign",
+      "masterPlannedName": "Frostveil Sovereign",
+      "visualDesign": "skeletal monarch seated in a frozen funerary sleigh or throne; corporeal regal silhouette, no floating hood.",
+      "originalDraft": {
+        "id": "boss.floor-080",
+        "name": "Frostveil Sovereign",
+        "kind": "major-boss",
+        "biome": "Frostveil Ruins",
+        "firstFloor": 80,
+        "classes": [
+          "Exorcism"
+        ],
+        "weak": [
+          "Flame"
+        ],
+        "resist": [
+          "Chill"
+        ],
+        "magic": true,
+        "material": "Frost",
+        "status": "concept-pending",
+        "visualDraft": "Frozen sovereign spirit",
+        "encounterDraft": null
+      },
+      "laterPreview": null,
+      "mechanicalFieldSource": "verified legacy registry (original route retains old name)",
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": true,
+      "material": "Frost"
+    }
+  ],
+  "sources": {
+    "repository": "design/v0.4.5/bestiary/bestiary.json at 21592295610329eafcf39adea3a56d40f3eae7a4",
+    "master": "design/recovery/2026-12-31/BESTIARY_MASTER_V2.json",
+    "preview": "design/recovery/2026-12-31/BESTIARY_BATCHES_01_10.json",
+    "aliases": "prior user-approved registered enemy rename decisions; Cinder Kiln also appears in recovered preview; Frosttusk Remains from later preview."
+  }
+}

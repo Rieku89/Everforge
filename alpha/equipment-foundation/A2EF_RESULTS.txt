@@ -1,0 +1,19 @@
+PASS reproducible integrated HTML and segmented floor tables
+PASS 1000 encounter rows, exact first 800 records and formula parity; all five regions and milestone precedence
+PASS Citadel source provenance, all 11 regular species, original aliases and both registered bosses
+PASS fresh account gate, new key, locked Realm II, no automatic prestige
+PASS actual combat at all six biome/major endpoints and new minibosses, elite and realm guardian
+PASS Citadel regular fight real count, loot and no milestone core
+PASS explicit actual 800-floor cap export upgrades exactly, unlocks Citadel but does not invent clears
+PASS previous 400-floor candidate and Verdant pilot exports still accepted; no boundary laundering
+PASS previous candidate with inactive expanded route preserves exact legacy backup, position and shared inventory
+PASS grandfathered Citadel guardian defeat is not full realm completion; true missing last clear completes all without reset
+PASS numeric farm across all five biomes, invalid/future input rejected, previous portal restores frontier
+PASS offline Frostveil to Citadel crosses once, replay/failed write does not duplicate rewards
+PASS terminal offline victory, persisted completion, replay/reload, true stage exhaustion
+PASS terminal quota failure and stale storage preserve previous checkpoint; no duplicate final rewards
+PASS original route original Void Herald, Hollow Monarch, prestige and separate progress remain unchanged
+PASS current save import and corrupt future or malformed position fail closed
+TOTAL 15 Realm I integration suites passed
+PASS boot lock granted only to first simulated tab; second tab and unavailable lock fail closed; tampered original backup rejected before gameplay
+TOTAL 4 mocked browser boot checks passed; actual Web Locks behavior still requires Chromium/Safari

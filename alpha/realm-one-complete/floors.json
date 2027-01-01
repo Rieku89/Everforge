@@ -1,0 +1,26 @@
+{
+  "status": "provisional-pilot-not-release",
+  "cap": 1000,
+  "segments": [
+    {
+      "first": 1,
+      "last": 400,
+      "path": "../world-integration/floors.json"
+    },
+    {
+      "first": 401,
+      "last": 600,
+      "path": "../realm-one-expansion/ashen-floors.json"
+    },
+    {
+      "first": 601,
+      "last": 800,
+      "path": "../realm-one-expansion/frostveil-floors.json"
+    },
+    {
+      "first": 801,
+      "last": 1000,
+      "path": "citadel-floors.json"
+    }
+  ]
+}

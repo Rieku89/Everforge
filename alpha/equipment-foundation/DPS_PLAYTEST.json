@@ -1,0 +1,670 @@
+{
+  "type": "controlled-equal-stat-dps",
+  "samples": [
+    {
+      "family": "Sword",
+      "grade": 0,
+      "identity": null,
+      "trial": false,
+      "dps": {
+        "Rat": 10,
+        "Treant": 8.5,
+        "Spirit": 8.5,
+        "Heartwood Guardian": 7.08,
+        "Crystal Excavator": 7.08,
+        "Hollow Monarch": 7.08
+      },
+      "mean": 8.04
+    },
+    {
+      "family": "Sword",
+      "grade": 2,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 222.5,
+        "Treant": 202.25,
+        "Spirit": 209.75,
+        "Heartwood Guardian": 189.38,
+        "Crystal Excavator": 168.54,
+        "Hollow Monarch": 199.79
+      },
+      "mean": 198.7
+    },
+    {
+      "family": "Sword",
+      "grade": 2,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 227.5,
+        "Treant": 197.25,
+        "Spirit": 209.75,
+        "Heartwood Guardian": 185.21,
+        "Crystal Excavator": 164.38,
+        "Hollow Monarch": 195.63
+      },
+      "mean": 196.62
+    },
+    {
+      "family": "Sword",
+      "grade": 2,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 222.5,
+        "Treant": 197.25,
+        "Spirit": 214.75,
+        "Heartwood Guardian": 189.38,
+        "Crystal Excavator": 164.38,
+        "Hollow Monarch": 199.79
+      },
+      "mean": 198.01
+    },
+    {
+      "family": "Sword",
+      "grade": 4,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 643.33,
+        "Treant": 601.21,
+        "Spirit": 608.71,
+        "Heartwood Guardian": 563.51,
+        "Crystal Excavator": 501.01,
+        "Hollow Monarch": 594.76
+      },
+      "mean": 585.42
+    },
+    {
+      "family": "Sword",
+      "grade": 4,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 673.33,
+        "Treant": 571.21,
+        "Spirit": 608.71,
+        "Heartwood Guardian": 538.51,
+        "Crystal Excavator": 476.01,
+        "Hollow Monarch": 569.76
+      },
+      "mean": 572.92
+    },
+    {
+      "family": "Sword",
+      "grade": 4,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 643.33,
+        "Treant": 571.21,
+        "Spirit": 638.71,
+        "Heartwood Guardian": 563.51,
+        "Crystal Excavator": 476.01,
+        "Hollow Monarch": 594.76
+      },
+      "mean": 581.26
+    },
+    {
+      "family": "Hammer",
+      "grade": 0,
+      "identity": null,
+      "trial": false,
+      "dps": {
+        "Rat": 10,
+        "Treant": 12,
+        "Spirit": 8.5,
+        "Heartwood Guardian": 10,
+        "Crystal Excavator": 10,
+        "Hollow Monarch": 10
+      },
+      "mean": 10.08
+    },
+    {
+      "family": "Hammer",
+      "grade": 2,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 137.5,
+        "Treant": 144,
+        "Spirit": 129.25,
+        "Heartwood Guardian": 132.5,
+        "Crystal Excavator": 120,
+        "Hollow Monarch": 138.75
+      },
+      "mean": 133.67
+    },
+    {
+      "family": "Hammer",
+      "grade": 2,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 140.5,
+        "Treant": 141,
+        "Spirit": 129.25,
+        "Heartwood Guardian": 130,
+        "Crystal Excavator": 117.5,
+        "Hollow Monarch": 136.25
+      },
+      "mean": 132.42
+    },
+    {
+      "family": "Hammer",
+      "grade": 2,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 137.5,
+        "Treant": 141,
+        "Spirit": 132.25,
+        "Heartwood Guardian": 132.5,
+        "Crystal Excavator": 117.5,
+        "Hollow Monarch": 138.75
+      },
+      "mean": 133.25
+    },
+    {
+      "family": "Hammer",
+      "grade": 4,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 390,
+        "Treant": 414,
+        "Spirit": 368.63,
+        "Heartwood Guardian": 382.5,
+        "Crystal Excavator": 345,
+        "Hollow Monarch": 401.25
+      },
+      "mean": 383.56
+    },
+    {
+      "family": "Hammer",
+      "grade": 4,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 408,
+        "Treant": 396,
+        "Spirit": 368.63,
+        "Heartwood Guardian": 367.5,
+        "Crystal Excavator": 330,
+        "Hollow Monarch": 386.25
+      },
+      "mean": 376.06
+    },
+    {
+      "family": "Hammer",
+      "grade": 4,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 390,
+        "Treant": 396,
+        "Spirit": 386.63,
+        "Heartwood Guardian": 382.5,
+        "Crystal Excavator": 330,
+        "Hollow Monarch": 401.25
+      },
+      "mean": 381.06
+    },
+    {
+      "family": "Bracelet",
+      "grade": 0,
+      "identity": null,
+      "trial": false,
+      "dps": {
+        "Rat": 10,
+        "Treant": 9,
+        "Spirit": 11.33,
+        "Heartwood Guardian": 9.44,
+        "Crystal Excavator": 7.5,
+        "Hollow Monarch": 9.44
+      },
+      "mean": 9.45
+    },
+    {
+      "family": "Bracelet",
+      "grade": 2,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 180,
+        "Treant": 164,
+        "Spirit": 193.33,
+        "Heartwood Guardian": 172.78,
+        "Crystal Excavator": 136.67,
+        "Hollow Monarch": 181.11
+      },
+      "mean": 171.31
+    },
+    {
+      "family": "Bracelet",
+      "grade": 2,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 184,
+        "Treant": 160,
+        "Spirit": 193.33,
+        "Heartwood Guardian": 169.44,
+        "Crystal Excavator": 133.33,
+        "Hollow Monarch": 177.78
+      },
+      "mean": 169.65
+    },
+    {
+      "family": "Bracelet",
+      "grade": 2,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 180,
+        "Treant": 160,
+        "Spirit": 197.33,
+        "Heartwood Guardian": 172.78,
+        "Crystal Excavator": 133.33,
+        "Hollow Monarch": 181.11
+      },
+      "mean": 170.76
+    },
+    {
+      "family": "Bracelet",
+      "grade": 4,
+      "identity": "Smash",
+      "trial": false,
+      "dps": {
+        "Rat": 516.67,
+        "Treant": 483.17,
+        "Spirit": 553.33,
+        "Heartwood Guardian": 506.11,
+        "Crystal Excavator": 402.64,
+        "Hollow Monarch": 531.11
+      },
+      "mean": 498.84
+    },
+    {
+      "family": "Bracelet",
+      "grade": 4,
+      "identity": "Beast",
+      "trial": false,
+      "dps": {
+        "Rat": 540.67,
+        "Treant": 459.17,
+        "Spirit": 553.33,
+        "Heartwood Guardian": 486.11,
+        "Crystal Excavator": 382.64,
+        "Hollow Monarch": 511.11
+      },
+      "mean": 488.84
+    },
+    {
+      "family": "Bracelet",
+      "grade": 4,
+      "identity": "Exorcism",
+      "trial": false,
+      "dps": {
+        "Rat": 516.67,
+        "Treant": 459.17,
+        "Spirit": 577.33,
+        "Heartwood Guardian": 506.11,
+        "Crystal Excavator": 382.64,
+        "Hollow Monarch": 531.11
+      },
+      "mean": 495.51
+    },
+    {
+      "family": "Lance",
+      "grade": 0,
+      "identity": null,
+      "trial": true,
+      "dps": {
+        "Rat": 10,
+        "Treant": 10.25,
+        "Spirit": 8.5,
+        "Heartwood Guardian": 8.54,
+        "Crystal Excavator": 8.54,
+        "Hollow Monarch": 8.54
+      },
+      "mean": 9.06
+    },
+    {
+      "family": "Lance",
+      "grade": 2,
+      "identity": "Smash dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 170.69,
+        "Treant": 167.57,
+        "Spirit": 159.44,
+        "Heartwood Guardian": 155.27,
+        "Crystal Excavator": 139.64,
+        "Hollow Monarch": 163.08
+      },
+      "mean": 159.28
+    },
+    {
+      "family": "Lance",
+      "grade": 2,
+      "identity": "Balanced Smash/Beast",
+      "trial": true,
+      "dps": {
+        "Rat": 171.25,
+        "Treant": 163.53,
+        "Spirit": 159.44,
+        "Heartwood Guardian": 151.9,
+        "Crystal Excavator": 136.28,
+        "Hollow Monarch": 159.71
+      },
+      "mean": 157.02
+    },
+    {
+      "family": "Lance",
+      "grade": 2,
+      "identity": "Beast dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 171.81,
+        "Treant": 159.49,
+        "Spirit": 159.44,
+        "Heartwood Guardian": 148.53,
+        "Crystal Excavator": 132.91,
+        "Hollow Monarch": 156.35
+      },
+      "mean": 154.76
+    },
+    {
+      "family": "Lance",
+      "grade": 4,
+      "identity": "Smash dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 492.88,
+        "Treant": 485.11,
+        "Spirit": 458.66,
+        "Heartwood Guardian": 451.13,
+        "Crystal Excavator": 404.26,
+        "Hollow Monarch": 474.57
+      },
+      "mean": 461.1
+    },
+    {
+      "family": "Lance",
+      "grade": 4,
+      "identity": "Balanced Smash/Beast",
+      "trial": true,
+      "dps": {
+        "Rat": 496.25,
+        "Treant": 472.52,
+        "Spirit": 458.66,
+        "Heartwood Guardian": 440.64,
+        "Crystal Excavator": 393.76,
+        "Hollow Monarch": 464.08
+      },
+      "mean": 454.32
+    },
+    {
+      "family": "Lance",
+      "grade": 4,
+      "identity": "Beast dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 499.62,
+        "Treant": 459.92,
+        "Spirit": 458.66,
+        "Heartwood Guardian": 430.14,
+        "Crystal Excavator": 383.27,
+        "Hollow Monarch": 453.58
+      },
+      "mean": 447.53
+    },
+    {
+      "family": "Scythe",
+      "grade": 0,
+      "identity": null,
+      "trial": true,
+      "dps": {
+        "Rat": 10,
+        "Treant": 10.25,
+        "Spirit": 10.25,
+        "Heartwood Guardian": 10,
+        "Crystal Excavator": 8.54,
+        "Hollow Monarch": 10
+      },
+      "mean": 9.84
+    },
+    {
+      "family": "Scythe",
+      "grade": 2,
+      "identity": "Smash dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 160,
+        "Treant": 158.35,
+        "Spirit": 159.5,
+        "Heartwood Guardian": 154.12,
+        "Crystal Excavator": 131.96,
+        "Hollow Monarch": 161.47
+      },
+      "mean": 154.23
+    },
+    {
+      "family": "Scythe",
+      "grade": 2,
+      "identity": "Balanced Smash/Exorcism",
+      "trial": true,
+      "dps": {
+        "Rat": 160,
+        "Treant": 154.51,
+        "Spirit": 163.34,
+        "Heartwood Guardian": 154.12,
+        "Crystal Excavator": 128.76,
+        "Hollow Monarch": 161.47
+      },
+      "mean": 153.7
+    },
+    {
+      "family": "Scythe",
+      "grade": 2,
+      "identity": "Exorcism dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 160,
+        "Treant": 150.68,
+        "Spirit": 167.17,
+        "Heartwood Guardian": 154.12,
+        "Crystal Excavator": 125.57,
+        "Hollow Monarch": 161.47
+      },
+      "mean": 153.17
+    },
+    {
+      "family": "Scythe",
+      "grade": 4,
+      "identity": "Smash dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 457.06,
+        "Treant": 457.21,
+        "Spirit": 459.91,
+        "Heartwood Guardian": 448.24,
+        "Crystal Excavator": 381.01,
+        "Hollow Monarch": 470.29
+      },
+      "mean": 445.62
+    },
+    {
+      "family": "Scythe",
+      "grade": 4,
+      "identity": "Balanced Smash/Exorcism",
+      "trial": true,
+      "dps": {
+        "Rat": 457.06,
+        "Treant": 445.32,
+        "Spirit": 471.79,
+        "Heartwood Guardian": 448.24,
+        "Crystal Excavator": 371.1,
+        "Hollow Monarch": 470.29
+      },
+      "mean": 443.97
+    },
+    {
+      "family": "Scythe",
+      "grade": 4,
+      "identity": "Exorcism dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 457.06,
+        "Treant": 433.44,
+        "Spirit": 483.68,
+        "Heartwood Guardian": 448.24,
+        "Crystal Excavator": 361.2,
+        "Hollow Monarch": 470.29
+      },
+      "mean": 442.32
+    },
+    {
+      "family": "Bow",
+      "grade": 0,
+      "identity": null,
+      "trial": true,
+      "dps": {
+        "Rat": 10,
+        "Treant": 8.5,
+        "Spirit": 10.25,
+        "Heartwood Guardian": 8.54,
+        "Crystal Excavator": 7.08,
+        "Hollow Monarch": 8.54
+      },
+      "mean": 8.82
+    },
+    {
+      "family": "Bow",
+      "grade": 2,
+      "identity": "Beast dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 209.15,
+        "Treant": 182.73,
+        "Spirit": 205.59,
+        "Heartwood Guardian": 180.94,
+        "Crystal Excavator": 152.28,
+        "Hollow Monarch": 190.56
+      },
+      "mean": 186.88
+    },
+    {
+      "family": "Bow",
+      "grade": 2,
+      "identity": "Balanced Beast/Exorcism",
+      "trial": true,
+      "dps": {
+        "Rat": 208.46,
+        "Treant": 182.73,
+        "Spirit": 210.44,
+        "Heartwood Guardian": 184.98,
+        "Crystal Excavator": 152.28,
+        "Hollow Monarch": 194.6
+      },
+      "mean": 188.92
+    },
+    {
+      "family": "Bow",
+      "grade": 2,
+      "identity": "Exorcism dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 207.77,
+        "Treant": 182.73,
+        "Spirit": 215.29,
+        "Heartwood Guardian": 189.03,
+        "Crystal Excavator": 152.28,
+        "Hollow Monarch": 198.64
+      },
+      "mean": 190.96
+    },
+    {
+      "family": "Bow",
+      "grade": 4,
+      "identity": "Beast dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 612.62,
+        "Treant": 527.92,
+        "Spirit": 598.43,
+        "Heartwood Guardian": 527.54,
+        "Crystal Excavator": 439.94,
+        "Hollow Monarch": 556.38
+      },
+      "mean": 543.8
+    },
+    {
+      "family": "Bow",
+      "grade": 4,
+      "identity": "Balanced Beast/Exorcism",
+      "trial": true,
+      "dps": {
+        "Rat": 608.46,
+        "Treant": 527.92,
+        "Spirit": 613.81,
+        "Heartwood Guardian": 540.35,
+        "Crystal Excavator": 439.94,
+        "Hollow Monarch": 569.2
+      },
+      "mean": 549.95
+    },
+    {
+      "family": "Bow",
+      "grade": 4,
+      "identity": "Exorcism dominant",
+      "trial": true,
+      "dps": {
+        "Rat": 604.31,
+        "Treant": 527.92,
+        "Spirit": 629.19,
+        "Heartwood Guardian": 553.17,
+        "Crystal Excavator": 439.94,
+        "Hollow Monarch": 582.02
+      },
+      "mean": 556.09
+    }
+  ],
+  "ranges": [
+    {
+      "grade": 0,
+      "originalMeanRange": [
+        8.04,
+        10.08
+      ],
+      "trialMeanRange": [
+        8.82,
+        9.84
+      ]
+    },
+    {
+      "grade": 2,
+      "originalMeanRange": [
+        132.42,
+        198.7
+      ],
+      "trialMeanRange": [
+        153.17,
+        190.96
+      ]
+    },
+    {
+      "grade": 4,
+      "originalMeanRange": [
+        376.06,
+        585.42
+      ],
+      "trialMeanRange": [
+        442.32,
+        556.09
+      ]
+    }
+  ]
+}

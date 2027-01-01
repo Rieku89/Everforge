@@ -1,0 +1,1087 @@
+{
+  "schema": 1,
+  "grades": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Superior",
+    "Unique",
+    "Ethereal",
+    "Mythical",
+    "Legendary",
+    "Deity"
+  ],
+  "implementedMaxGrade": 4,
+  "families": {
+    "Sword": {
+      "name": "Sword",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 12,
+        "attackIntervalSeconds": 1.2,
+        "role": "Versatile; no innate advantage against armored/spirit classes."
+      }
+    },
+    "Hammer": {
+      "name": "Hammer",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 20,
+        "attackIntervalSeconds": 2,
+        "role": "Smash innate family matchup advantage."
+      }
+    },
+    "Bracelet": {
+      "name": "Bracelet",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 10,
+        "attackIntervalSeconds": 1.5,
+        "role": "Exorcism innate family matchup advantage; arcane visual form."
+      }
+    },
+    "Lance": {
+      "name": "Lance",
+      "kind": "hybrid",
+      "disciplines": [
+        "Smash",
+        "Beast"
+      ],
+      "variants": [
+        {
+          "id": "smash-lean",
+          "label": "Smash dominant",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Smash/Beast",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": null
+        },
+        {
+          "id": "beast-lean",
+          "label": "Beast dominant",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": "Beast"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    },
+    "Scythe": {
+      "name": "Scythe",
+      "kind": "hybrid",
+      "disciplines": [
+        "Smash",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash-lean",
+          "label": "Smash dominant",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Smash/Exorcism",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": null
+        },
+        {
+          "id": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    },
+    "Bow": {
+      "name": "Bow",
+      "kind": "hybrid",
+      "disciplines": [
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "beast-lean",
+          "label": "Beast dominant",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Beast/Exorcism",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": null
+        },
+        {
+          "id": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    }
+  },
+  "nodes": [
+    {
+      "id": "weapon.sword.base.g00",
+      "parentId": null,
+      "family": "Sword",
+      "identity": null,
+      "grade": 0,
+      "rarity": "Common",
+      "proposedName": "Rusty Sword",
+      "legacyRuntimeName": "Rusty Sword",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.base.g00",
+      "parentId": null,
+      "family": "Hammer",
+      "identity": null,
+      "grade": 0,
+      "rarity": "Common",
+      "proposedName": "Wooden Mallet",
+      "legacyRuntimeName": "Wooden Mallet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.base.g00",
+      "parentId": null,
+      "family": "Bracelet",
+      "identity": null,
+      "grade": 0,
+      "rarity": "Common",
+      "proposedName": "Copper Bracelet",
+      "legacyRuntimeName": "Copper Bracelet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.smash.g01",
+      "parentId": "weapon.sword.base.g00",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Ironblade",
+      "legacyRuntimeName": "Ironblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.smash.g02",
+      "parentId": "weapon.sword.smash.g01",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Siegebreaker",
+      "legacyRuntimeName": "Greater Ironblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.smash.g03",
+      "parentId": "weapon.sword.smash.g02",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Titan Cleaver",
+      "legacyRuntimeName": "Greater Ironblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.smash.g04",
+      "parentId": "weapon.sword.smash.g03",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Worldsplitter",
+      "legacyRuntimeName": "Greater Ironblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.smash.g05",
+      "parentId": "weapon.sword.smash.g04",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Faultline",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.smash.g06",
+      "parentId": "weapon.sword.smash.g05",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Mountain's Bane",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.smash.g07",
+      "parentId": "weapon.sword.smash.g06",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Continental Scar",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.smash.g08",
+      "parentId": "weapon.sword.smash.g07",
+      "family": "Sword",
+      "identity": "Smash",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "The Last Divide",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.beast.g01",
+      "parentId": "weapon.sword.base.g00",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Fangblade",
+      "legacyRuntimeName": "Fangblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.beast.g02",
+      "parentId": "weapon.sword.beast.g01",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Predator",
+      "legacyRuntimeName": "Greater Fangblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.beast.g03",
+      "parentId": "weapon.sword.beast.g02",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Dreadfang",
+      "legacyRuntimeName": "Greater Fangblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.beast.g04",
+      "parentId": "weapon.sword.beast.g03",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Apex Reaver",
+      "legacyRuntimeName": "Greater Fangblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.beast.g05",
+      "parentId": "weapon.sword.beast.g04",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Wildroot Fang",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.beast.g06",
+      "parentId": "weapon.sword.beast.g05",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "The Pale Hunt",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.beast.g07",
+      "parentId": "weapon.sword.beast.g06",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Sovereign Talon",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.beast.g08",
+      "parentId": "weapon.sword.beast.g07",
+      "family": "Sword",
+      "identity": "Beast",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "First Predator",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.exorcism.g01",
+      "parentId": "weapon.sword.base.g00",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Spiritblade",
+      "legacyRuntimeName": "Spiritblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.exorcism.g02",
+      "parentId": "weapon.sword.exorcism.g01",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Soulrender",
+      "legacyRuntimeName": "Greater Spiritblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.exorcism.g03",
+      "parentId": "weapon.sword.exorcism.g02",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Phantom Edge",
+      "legacyRuntimeName": "Greater Spiritblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.exorcism.g04",
+      "parentId": "weapon.sword.exorcism.g03",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Eclipse Blade",
+      "legacyRuntimeName": "Greater Spiritblade",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.sword.exorcism.g05",
+      "parentId": "weapon.sword.exorcism.g04",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Veilpiercer",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.exorcism.g06",
+      "parentId": "weapon.sword.exorcism.g05",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Liminal Oath",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.exorcism.g07",
+      "parentId": "weapon.sword.exorcism.g06",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Starless Vigil",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.sword.exorcism.g08",
+      "parentId": "weapon.sword.exorcism.g07",
+      "family": "Sword",
+      "identity": "Exorcism",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Soul Meridian",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.smash.g01",
+      "parentId": "weapon.hammer.base.g00",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Ironbreaker",
+      "legacyRuntimeName": "Ironbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.smash.g02",
+      "parentId": "weapon.hammer.smash.g01",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Bastion Breaker",
+      "legacyRuntimeName": "Greater Ironbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.smash.g03",
+      "parentId": "weapon.hammer.smash.g02",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Rampart Maul",
+      "legacyRuntimeName": "Greater Ironbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.smash.g04",
+      "parentId": "weapon.hammer.smash.g03",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Citadel Crusher",
+      "legacyRuntimeName": "Greater Ironbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.smash.g05",
+      "parentId": "weapon.hammer.smash.g04",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Seismic Anvil",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.smash.g06",
+      "parentId": "weapon.hammer.smash.g05",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Mountain's Verdict",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.smash.g07",
+      "parentId": "weapon.hammer.smash.g06",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Earthshatter Maul",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.smash.g08",
+      "parentId": "weapon.hammer.smash.g07",
+      "family": "Hammer",
+      "identity": "Smash",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Prime Anvil",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.beast.g01",
+      "parentId": "weapon.hammer.base.g00",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Bonecrusher",
+      "legacyRuntimeName": "Bonecrusher",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.beast.g02",
+      "parentId": "weapon.hammer.beast.g01",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Tuskmaul",
+      "legacyRuntimeName": "Greater Bonecrusher",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.beast.g03",
+      "parentId": "weapon.hammer.beast.g02",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Ravager's Club",
+      "legacyRuntimeName": "Greater Bonecrusher",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.beast.g04",
+      "parentId": "weapon.hammer.beast.g03",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Apex Bonebreaker",
+      "legacyRuntimeName": "Greater Bonecrusher",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.beast.g05",
+      "parentId": "weapon.hammer.beast.g04",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Ghostjaw Maul",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.beast.g06",
+      "parentId": "weapon.hammer.beast.g05",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Ancient Herdbreaker",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.beast.g07",
+      "parentId": "weapon.hammer.beast.g06",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Leviathan Knuckle",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.beast.g08",
+      "parentId": "weapon.hammer.beast.g07",
+      "family": "Hammer",
+      "identity": "Beast",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "The First Fangfall",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g01",
+      "parentId": "weapon.hammer.base.g00",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Soulbreaker",
+      "legacyRuntimeName": "Soulbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g02",
+      "parentId": "weapon.hammer.exorcism.g01",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Bell of Ash",
+      "legacyRuntimeName": "Greater Soulbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g03",
+      "parentId": "weapon.hammer.exorcism.g02",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Sanctum Maul",
+      "legacyRuntimeName": "Greater Soulbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g04",
+      "parentId": "weapon.hammer.exorcism.g03",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Sepulcher's Oath",
+      "legacyRuntimeName": "Greater Soulbreaker",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g05",
+      "parentId": "weapon.hammer.exorcism.g04",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Veilbell",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g06",
+      "parentId": "weapon.hammer.exorcism.g05",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Silent Litany",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g07",
+      "parentId": "weapon.hammer.exorcism.g06",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Eventide Reliquary",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.hammer.exorcism.g08",
+      "parentId": "weapon.hammer.exorcism.g07",
+      "family": "Hammer",
+      "identity": "Exorcism",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Final Toll",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.smash.g01",
+      "parentId": "weapon.bracelet.base.g00",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Ruin Bracelet",
+      "legacyRuntimeName": "Ruin Bracelet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.smash.g02",
+      "parentId": "weapon.bracelet.smash.g01",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Fracture Cuff",
+      "legacyRuntimeName": "Greater Ruin Bracelet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.smash.g03",
+      "parentId": "weapon.bracelet.smash.g02",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Siege Bracer",
+      "legacyRuntimeName": "Greater Ruin Bracelet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.smash.g04",
+      "parentId": "weapon.bracelet.smash.g03",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Ruinheart Bracer",
+      "legacyRuntimeName": "Greater Ruin Bracelet",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.smash.g05",
+      "parentId": "weapon.bracelet.smash.g04",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Faultseal Cuff",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.smash.g06",
+      "parentId": "weapon.bracelet.smash.g05",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Atlas Bind",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.smash.g07",
+      "parentId": "weapon.bracelet.smash.g06",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Continental Clasp",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.smash.g08",
+      "parentId": "weapon.bracelet.smash.g07",
+      "family": "Bracelet",
+      "identity": "Smash",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Axis of Ruin",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.beast.g01",
+      "parentId": "weapon.bracelet.base.g00",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Wild Bangle",
+      "legacyRuntimeName": "Wild Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.beast.g02",
+      "parentId": "weapon.bracelet.beast.g01",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Fangwoven Bangle",
+      "legacyRuntimeName": "Greater Wild Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.beast.g03",
+      "parentId": "weapon.bracelet.beast.g02",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Primal Coil",
+      "legacyRuntimeName": "Greater Wild Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.beast.g04",
+      "parentId": "weapon.bracelet.beast.g03",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Apex Covenant",
+      "legacyRuntimeName": "Greater Wild Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.beast.g05",
+      "parentId": "weapon.bracelet.beast.g04",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Wildseed Loop",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.beast.g06",
+      "parentId": "weapon.bracelet.beast.g05",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Verdant Ancestry",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.beast.g07",
+      "parentId": "weapon.bracelet.beast.g06",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Sovereign Coil",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.beast.g08",
+      "parentId": "weapon.bracelet.beast.g07",
+      "family": "Bracelet",
+      "identity": "Beast",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Firstheart Bangle",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g01",
+      "parentId": "weapon.bracelet.base.g00",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 1,
+      "rarity": "Uncommon",
+      "proposedName": "Spirit Bangle",
+      "legacyRuntimeName": "Spirit Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g02",
+      "parentId": "weapon.bracelet.exorcism.g01",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 2,
+      "rarity": "Rare",
+      "proposedName": "Veilthread Cuff",
+      "legacyRuntimeName": "Greater Spirit Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g03",
+      "parentId": "weapon.bracelet.exorcism.g02",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 3,
+      "rarity": "Superior",
+      "proposedName": "Wraithbound Halo",
+      "legacyRuntimeName": "Greater Spirit Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g04",
+      "parentId": "weapon.bracelet.exorcism.g03",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 4,
+      "rarity": "Unique",
+      "proposedName": "Eclipse Covenant",
+      "legacyRuntimeName": "Greater Spirit Bangle",
+      "status": "implemented-grade-proposed-display"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g05",
+      "parentId": "weapon.bracelet.exorcism.g04",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 5,
+      "rarity": "Ethereal",
+      "proposedName": "Liminal Halo",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g06",
+      "parentId": "weapon.bracelet.exorcism.g05",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 6,
+      "rarity": "Mythical",
+      "proposedName": "Pale Oracle",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g07",
+      "parentId": "weapon.bracelet.exorcism.g06",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 7,
+      "rarity": "Legendary",
+      "proposedName": "Starless Orbit",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    },
+    {
+      "id": "weapon.bracelet.exorcism.g08",
+      "parentId": "weapon.bracelet.exorcism.g07",
+      "family": "Bracelet",
+      "identity": "Exorcism",
+      "grade": 8,
+      "rarity": "Deity",
+      "proposedName": "Crown of the Veil",
+      "legacyRuntimeName": null,
+      "status": "future-grade-design-only"
+    }
+  ]
+}

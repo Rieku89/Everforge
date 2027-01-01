@@ -1,0 +1,12 @@
+{
+  "status": "user-authorized temporary playtest only; not approved final tuning",
+  "generation": 1,
+  "grades": [
+    {"grade":5,"rarity":"Ethereal","statCap":420,"levelCap":35,"xpMultiplier":6.4,"attackBonus":130,"requiredLevel":30,"requiredAttack":180,"requiredDiscipline":150,"gold":12000,"cores":8},
+    {"grade":6,"rarity":"Mythical","statCap":600,"levelCap":40,"xpMultiplier":8.8,"attackBonus":185,"requiredLevel":35,"requiredAttack":280,"requiredDiscipline":230,"gold":30000,"cores":12},
+    {"grade":7,"rarity":"Legendary","statCap":850,"levelCap":45,"xpMultiplier":12,"attackBonus":255,"requiredLevel":40,"requiredAttack":420,"requiredDiscipline":330,"gold":75000,"cores":18},
+    {"grade":8,"rarity":"Deity","statCap":1200,"levelCap":50,"xpMultiplier":16,"attackBonus":345,"requiredLevel":45,"requiredAttack":600,"requiredDiscipline":480,"gold":180000,"cores":25}
+  ],
+  "retention": 0.55,
+  "notes": "Existing level-cap progression, identity contribution, SP gain, abilities and mastery continue. No new traits or additional floor gates. Only weapons; armor/accessories remain capped at Unique. No finalized names or Deity tempering."
+}

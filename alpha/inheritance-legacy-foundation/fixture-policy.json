@@ -1,0 +1,16 @@
+{
+  "mode": "synthetic-fixture-only",
+  "schema": 1,
+  "ordinaryTransferPercent": 65,
+  "ancestralTransferPercent": 40,
+  "donorConsumed": true,
+  "direction": "any-strictly-lower-generation",
+  "crossFamily": true,
+  "levelCaps": [10,15,20,25,30,35,40,45,50],
+  "awakeningBasisPoints": [
+    [1000,2000],[2000,3000],[3000,4000],[4000,5000],[5000,6000],
+    [6000,7000],[7000,8000],[8000,9000],[9000,10000]
+  ],
+  "legacyPotencyUnitsByDonorGrade": [100,200,300,400,500,600,700,800,900],
+  "notes": "Temporary test allowances only. Reserve percentage per stat, separate from ordinary cap. Potency units are symbolic, not damage, rank or a combat multiplier. Any lower tier and cross-family transfer are fixture interpretations; actual acquisition, final gap/family rules, allowance caps, refund and effect mapping deferred."
+}

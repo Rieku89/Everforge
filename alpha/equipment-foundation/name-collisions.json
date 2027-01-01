@@ -1,0 +1,50 @@
+{
+  "status": "review-only; no renames",
+  "groups": [
+    {
+      "normalized": "bastion-breaker",
+      "entries": [
+        {
+          "id": "weapon.hammer.smash.g02",
+          "name": "Bastion Breaker",
+          "source": "tier-1-atlas"
+        },
+        {
+          "id": "weapon.t02.hammer.root02.smash.g04",
+          "name": "Bastion Breaker",
+          "source": "recovered-proposal"
+        }
+      ]
+    },
+    {
+      "normalized": "relic-mallet",
+      "entries": [
+        {
+          "id": "weapon.t02.hammer.root02.exorcism.g01",
+          "name": "Relic Mallet",
+          "source": "recovered-proposal"
+        },
+        {
+          "id": "weapon.t04.hammer.root01.exorcism.g01",
+          "name": "Relic Mallet",
+          "source": "recovered-proposal"
+        }
+      ]
+    },
+    {
+      "normalized": "the-pale-current",
+      "entries": [
+        {
+          "id": "weapon.t03.bow.root01.exorcism-lean.g05",
+          "name": "The Pale Current",
+          "source": "recovered-proposal"
+        },
+        {
+          "id": "weapon.t04.hammer.root02.beast.g07",
+          "name": "The Pale Current",
+          "source": "recovered-proposal"
+        }
+      ]
+    }
+  ]
+}

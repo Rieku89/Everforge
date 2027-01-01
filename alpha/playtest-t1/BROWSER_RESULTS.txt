@@ -1,0 +1,4 @@
+PASS actual hosted Chrome preview dpl_ENogQcepAYn3aCkgGRaywZKX6Kro: fresh Floor 1/1000, six choices, choose Sword, combat, pause, 1/8 encounters, 54 gold, 8/100 Weapon EXP.
+PASS real evolution path names, Tier I accessory alias labels and armor catalog/Deity prefix; reload preserves progress; second tab blocked by Web Lock; width 1348 <= viewport 1363.
+No game-origin console errors observed; cloud extension metadata errors only. Physical Safari/mobile viewport not tested.
+PASS live production short alias fresh Floor 1/1000 and 6 starting weapon choices, alpha version 0.5.0-alpha.1; bare URL after authorized access. Longer alias Vercel login requested in cloud browser; both aliases mapped to the same READY release. Existing auth settings unchanged.

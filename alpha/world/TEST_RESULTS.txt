@@ -1,0 +1,2 @@
+PASS: 4,000 planned floors, 20 biome ranges, 40 regions, all milestone counts, all 200 legacy floor coordinates, invalid inputs and immutability.
+{"regular":3600,"miniboss":320,"elite":40,"major-boss":20,"biome-guardian":16,"realm-guardian":4}

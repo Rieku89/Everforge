@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "generationTerminology": "Tier in UI, generation in technical metadata",
+  "experienceTerminology": "Weapon EXP in UI; underlying ABS keys retained",
+  "sources": [
+    {
+      "path": "design/v0.4.4a/weapon_catalog.json",
+      "gitBlob": "3a231add1d054df2b36ddad4f454de3b44135967"
+    },
+    {
+      "path": "design/concepts/2026-12-31/WEAPON_DESCRIPTION_REGISTRY.md",
+      "gitBlob": "8fc5a10f7c8533d2fb0f2e0925396eb57b04510b"
+    },
+    {
+      "path": "design/concepts/2026-12-31/DECISIONS.md",
+      "gitBlob": "79edfdf102b676e0ffbe3cac600bbe6b157fc852"
+    }
+  ],
+  "grades": [
+    "Common",
+    "Uncommon",
+    "Rare",
+    "Superior",
+    "Unique",
+    "Ethereal",
+    "Mythical",
+    "Legendary",
+    "Deity"
+  ],
+  "implementedMaxGrade": 4,
+  "implementedGeneration": 1,
+  "families": {
+    "Sword": {
+      "name": "Sword",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 12,
+        "attackIntervalSeconds": 1.2,
+        "role": "Versatile; no innate advantage against armored/spirit classes."
+      }
+    },
+    "Hammer": {
+      "name": "Hammer",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 20,
+        "attackIntervalSeconds": 2,
+        "role": "Smash innate family matchup advantage."
+      }
+    },
+    "Bracelet": {
+      "name": "Bracelet",
+      "kind": "original",
+      "disciplines": [
+        "Smash",
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash",
+          "label": "Smash",
+          "disciplines": [
+            "Smash"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "beast",
+          "label": "Beast",
+          "disciplines": [
+            "Beast"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "exorcism",
+          "label": "Exorcism",
+          "disciplines": [
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "implemented",
+      "baseline": {
+        "baseAttack": 10,
+        "attackIntervalSeconds": 1.5,
+        "role": "Exorcism innate family matchup advantage; arcane visual form."
+      }
+    },
+    "Lance": {
+      "name": "Lance",
+      "kind": "hybrid",
+      "disciplines": [
+        "Smash",
+        "Beast"
+      ],
+      "variants": [
+        {
+          "id": "smash-lean",
+          "label": "Smash dominant",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Smash/Beast",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": null
+        },
+        {
+          "id": "beast-lean",
+          "label": "Beast dominant",
+          "disciplines": [
+            "Smash",
+            "Beast"
+          ],
+          "focus": "Beast"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    },
+    "Scythe": {
+      "name": "Scythe",
+      "kind": "hybrid",
+      "disciplines": [
+        "Smash",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "smash-lean",
+          "label": "Smash dominant",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": "Smash"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Smash/Exorcism",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": null
+        },
+        {
+          "id": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "disciplines": [
+            "Smash",
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    },
+    "Bow": {
+      "name": "Bow",
+      "kind": "hybrid",
+      "disciplines": [
+        "Beast",
+        "Exorcism"
+      ],
+      "variants": [
+        {
+          "id": "beast-lean",
+          "label": "Beast dominant",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": "Beast"
+        },
+        {
+          "id": "balanced",
+          "label": "Balanced Beast/Exorcism",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": null
+        },
+        {
+          "id": "exorcism-lean",
+          "label": "Exorcism dominant",
+          "disciplines": [
+            "Beast",
+            "Exorcism"
+          ],
+          "focus": "Exorcism"
+        }
+      ],
+      "combatStatus": "design-only-unverified-numbers",
+      "baseline": null,
+      "weights": null
+    }
+  },
+  "counts": {
+    "tier1AtlasNodes": 75,
+    "tier1RuntimeGradeNodes": 39,
+    "tier1FutureGradeNodes": 36,
+    "higherTierCommonRoots": 27,
+    "higherTierNamedEvolutions": 648,
+    "higherTierNamedForms": 675,
+    "missingOriginalHigherTierEvolutions": 648,
+    "allNamedNodes": 750,
+    "normalizedNameCollisionGroups": 3
+  },
+  "files": {
+    "tier1": "tier-1.json",
+    "tiers": [
+      "tier-2.json",
+      "tier-3.json",
+      "tier-4.json"
+    ],
+    "collisions": "name-collisions.json"
+  },
+  "constraints": {
+    "higherTiers": "design-only; guardian acquisition, fragment/restore, inheritance and numerical progression deferred",
+    "higherGradeStats": "unverified for grades 5–8",
+    "hybridTier1Roots": "not recovered; do not invent",
+    "hybridCombat": "numeric coefficients, base attack, interval, requirements and traits not verified; no defaults"
+  }
+}

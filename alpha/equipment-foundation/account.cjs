@@ -1,0 +1,77 @@
+'use strict';
+// Shared candidate contract; no browser or production storage dependency.
+const P=require('../world/progression.cjs'),T=require('../world/world.cjs'),{describeLegacySave}=require('../world/legacy-core.cjs');
+const KEY='everforge-alpha-equipment-a3-v1',VERSION=30005,CAP=1000;
+const EquipmentRegistry=require('./registry.cjs');
+const clone=x=>JSON.parse(JSON.stringify(x)),whole=(v,a,b)=>Number.isSafeInteger(v)&&v>=a&&v<=b;
+const routeKeys=['floor','cleared','mode','count','enemy','clock','enemyClock','wait','efficiency','bestiary'];
+function routeCopy(s){const out={};for(const k of routeKeys)if(s[k]!==undefined)out[k]=clone(s[k]);return out}
+function install(s,r){for(const k of routeKeys){delete s[k];if(r[k]!==undefined)s[k]=clone(r[k])}}
+function total(w){return Object.values(w.clearedThrough).reduce((a,b)=>a+b,0)}
+function expandedFrontier(w,f){const b=T.biomes[Math.floor((f-1)/200)];return b.first+(w.clearedThrough[b.id]||0)-1}
+function expandedRoute(w,efficiency){return {floor:w.position.floor,cleared:expandedFrontier(w,w.position.floor),mode:w.position.mode,count:0,enemy:null,clock:0,enemyClock:0,wait:0,efficiency,bestiary:{}}}
+function basic(s){if(!s||!Array.isArray(s.items)||!s.items.length||!Array.isArray(s.equipped)||!s.items.every(i=>i&&typeof i.name==='string'&&['weapon','armor','accessory'].includes(i.cat)&&Number.isSafeInteger(i.grade)&&i.grade>=0&&i.grade<=4&&i.stats&&typeof i.stats==='object')||!s.equipped.length||new Set(s.equipped).size!==s.equipped.length||s.equipped.some(j=>!whole(j,0,s.items.length-1))||s.items[s.equipped[0]]?.cat!=='weapon'||!EquipmentRegistry.implementedWeapon(s.items[s.equipped[0]])||!Number.isFinite(s.gold)||s.gold<0||!whole(s.cores,0,Number.MAX_SAFE_INTEGER)||!s.materials||typeof s.materials!=='object'||!s.prestige||s.prestige.schema!==1||!whole(s.prestige.lifetime,0,200)||!whole(s.prestige.count,0,Number.MAX_SAFE_INTEGER)||!whole(s.prestige.relics,0,Number.MAX_SAFE_INTEGER)||!Number.isFinite(s.hp)||!Number.isFinite(s.time))throw Error('Unsupported or invalid account data');if(s.items.some(i=>i.cat==='weapon'&&!EquipmentRegistry.implementedWeapon(i)))throw Error('Unsupported weapon family, tier or rarity; original export left intact');return s}
+function checkRoute(r,route,w){
+ if(!r||!whole(r.floor,1,route==='legacy'?200:CAP)||!whole(r.cleared,0,route==='legacy'?200:CAP)||!['push','farm'].includes(r.mode)||!whole(r.count,0,Number.MAX_SAFE_INTEGER)||r.efficiency?.schema!==1)throw Error('Invalid combat route');
+ if(route==='legacy'){
+  if(r.mode==='farm'&&r.floor>r.cleared&&!(r.floor===1&&r.cleared===0)||r.mode==='push'&&r.floor!==Math.min(200,r.cleared+1))throw Error('Inconsistent legacy frontier');
+ }else{
+  const p=w.position;
+  if(!p||p.floor!==r.floor||p.mode!==r.mode||r.cleared!==expandedFrontier(w,r.floor))throw Error('Expanded position mismatch');
+ }
+ if(r.enemy&&(!Number.isFinite(r.enemy.hp)||r.enemy.hp<=0||!Number.isFinite(r.enemy.atk)||typeof r.enemy.name!=='string'))throw Error('Invalid active enemy');
+}
+function validate(s){
+ basic(s);
+ if(s.version!==VERSION||s.alphaSchema!==1||!whole(s.alphaRevision,0,Number.MAX_SAFE_INTEGER)||!s.alphaRoutes||!s.pilotWorld)throw Error('Invalid integrated candidate schema');
+ const w=P.assertWorld(s.pilotWorld);
+ if(Object.keys(w.clearedThrough).some(k=>!T.biomes.slice(0,CAP/200).some(b=>b.id===k))||w.position?.floor>CAP)throw Error('Beyond playable content');
+ const routes=s.alphaRoutes,active=w.route,other=active==='legacy'?'expanded':'legacy';
+ if(routes[active]!==null)throw Error('Duplicate active route');
+ checkRoute(s,active,w);
+ if(w.legacyLifetime!==null){
+  if(!s.alphaOrigin||s.alphaOrigin.version!=='0.4.3'||typeof s.alphaOrigin.originalExport!=='string'||!/^([0-9a-f]{64})$/.test(s.alphaOrigin.hash)||!whole(s.alphaOrigin.bytes,1,Number.MAX_SAFE_INTEGER)||s.prestige.lifetime!==w.legacyLifetime)throw Error('Legacy origin or lifetime invalid');
+  const origin=describeLegacySave(s.alphaOrigin.originalExport,s.alphaOrigin.hash,s.alphaOrigin.bytes);
+  if(origin.legacy.lifetime>w.legacyLifetime)throw Error('Historical lifetime decreased');
+  if(other==='legacy')checkRoute(routes.legacy,'legacy',w);
+  else if(w.position===null){if(routes.expanded!==null)throw Error('Uninitialized expanded route');}
+  else checkRoute(routes.expanded,'expanded',w);
+  const legacy=active==='legacy'?s:routes.legacy;
+  if(legacy.cleared>s.prestige.lifetime)throw Error('Legacy frontier exceeds lifetime');
+ }else if(active!=='expanded'||routes.legacy!==null||s.alphaOrigin!==null||s.prestige.lifetime!==0||s.prestige.count!==0)throw Error('Fresh account cannot acquire a legacy route');
+ return s;
+}
+function newAccount(s){s.version=VERSION;s.alphaSchema=1;s.alphaRevision=0;s.alphaOrigin=null;s.alphaRoutes={legacy:null,expanded:null};s.pilotWorld=P.createWorld();return validate(s)}
+function fromLegacy(raw,hash,bytes){
+ const p=describeLegacySave(raw,hash,bytes),s=basic(JSON.parse(raw));if(s.items.some(i=>i.hybridTrial===true))throw Error('Trial weapons are not part of the original save schema');
+ s.version=VERSION;s.alphaSchema=1;s.alphaRevision=0;s.alphaOrigin={version:'0.4.3',hash,bytes,originalExport:raw};s.alphaRoutes={legacy:null,expanded:null};s.pilotWorld=P.createWorld(p.legacy.lifetime);s.running=false;
+ return validate(s);
+}
+function fromPilot(raw){
+ const s=basic(JSON.parse(raw));
+ if(s.items.some(i=>i.hybridTrial===true))throw Error('Trial weapons are not part of the prior save schema');
+ if(s.version!==30001||s.pilotSchema!==1||s.pilotWorld?.legacyLifetime!==null||s.pilotWorld?.route!=='expanded'||s.prestige.count!==0||s.prestige.lifetime!==s.cleared||s.cleared>200||s.floor>200||Object.keys(s.pilotWorld.clearedThrough).some(k=>k!=='r01-b01'))throw Error('Invalid Verdant-only pilot');
+ delete s.pilotSchema;s.version=VERSION;s.alphaSchema=1;s.alphaRevision=0;s.alphaOrigin=null;s.alphaRoutes={legacy:null,expanded:null};s.prestige.lifetime=0;s.running=false;return validate(s)
+}
+// Accept prior isolated candidates only within their own original schema/boundary.
+function fromIntegrated(x){
+ const s=clone(x),limit=s.version===30002?400:s.version===30003?800:s.version===30004?1000:0;
+ if(!limit||s.items?.some(i=>i.hybridTrial===true)||s.alphaSchema!==1||Object.keys(s.pilotWorld?.clearedThrough||{}).some(k=>!T.biomes.slice(0,limit/200).some(b=>b.id===k))||s.pilotWorld?.position?.floor>limit||s.pilotWorld?.route==='expanded'&&(s.floor>limit||s.cleared>limit)||s.alphaRoutes?.expanded&&(s.alphaRoutes.expanded.floor>limit||s.alphaRoutes.expanded.cleared>limit))throw Error('Invalid prior integrated candidate boundary');
+ s.version=VERSION;s.running=false;return validate(s)
+}
+// Caller must persist full state transactionally; no account duplication.
+function switchRoute(s,target,w,emptyEfficiency){
+ validate(s);
+ const old=s.pilotWorld.route;
+ if(target===old)throw Error('Already on requested route');
+ if(target==='legacy'&&s.alphaRoutes.legacy===null)throw Error('No legacy expedition');
+ s.alphaRoutes[old]=routeCopy(s);
+ let r=s.alphaRoutes[target];
+ if(target==='expanded'&&!r)r=expandedRoute(w,emptyEfficiency);
+ // Same expanded position when returning; explicit portal travel is applied separately.
+ if(!r)throw Error('Route absent');
+ s.alphaRoutes[target]=null;install(s,r);s.pilotWorld=w;s.running=false;
+ if(s.enemy)delete s.enemy.weapon;
+ return validate(s)
+}
+module.exports={KEY,VERSION,CAP,validate,basic,newAccount,fromLegacy,fromPilot,fromIntegrated,switchRoute,total,expandedFrontier,routeCopy,expandedRoute};

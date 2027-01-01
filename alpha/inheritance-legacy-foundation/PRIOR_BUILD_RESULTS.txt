@@ -1,0 +1,1 @@
+PASS A4 build pinned A3c/d, isolated key

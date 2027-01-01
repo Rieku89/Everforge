@@ -1,0 +1,235 @@
+{
+  "baseline": [
+    {
+      "id": "enemy.slime",
+      "name": "Slime",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 1,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Frost",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.rat",
+      "name": "Rat",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 2,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.spider",
+      "name": "Spider",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 4,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Wind",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.wolf",
+      "name": "Wolf",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 6,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Chill"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.goblin",
+      "name": "Goblin",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 8,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.crawler",
+      "name": "Crawler",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 11,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Stone",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.spirit",
+      "name": "Spirit",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 12,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": true,
+      "material": "Dust",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "enemy.treant",
+      "name": "Treant",
+      "kind": "normal",
+      "biome": "Verdant Hollow",
+      "firstFloor": 16,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": false,
+      "material": "Ember",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "boss.floor-010",
+      "name": "Thornback Behemoth",
+      "kind": "mini-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 10,
+      "classes": [
+        "Beast",
+        "Smash"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Fang",
+      "status": "first-board-concept"
+    },
+    {
+      "id": "boss.floor-020",
+      "name": "Heartwood Guardian",
+      "kind": "major-boss",
+      "biome": "Verdant Hollow",
+      "firstFloor": 20,
+      "classes": [
+        "Smash",
+        "Exorcism"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Ember",
+      "status": "first-board-concept"
+    }
+  ],
+  "provisional": [
+    {
+      "id": 57,
+      "name": "Mossback Scarab",
+      "lore": "A stone-armored beetle carrying a miniature woodland on its shell.",
+      "affinity": "Smash",
+      "rank": "Regular",
+      "floor": 4,
+      "weak": "Flame",
+      "resist": "None",
+      "drop": "Stone",
+      "attack": "Physical",
+      "origin": "Remade",
+      "status": "Expansion design · proposed combat values",
+      "region": "Verdant Hollow",
+      "embedded_image_sha256": "707b6cc4d190da6147b984be2467cb729b688bdbe2a2871249c691c14816a0ee",
+      "embedded_image_bytes": 410741
+    },
+    {
+      "id": 58,
+      "name": "Gravecap",
+      "lore": "A living fungal apparition with a luminous face beneath its cap.",
+      "affinity": "Exorcism",
+      "rank": "Regular",
+      "floor": 8,
+      "weak": "Flame",
+      "resist": "None",
+      "drop": "Dust",
+      "attack": "Magic",
+      "origin": "Echo",
+      "status": "Expansion design · proposed combat values",
+      "region": "Verdant Hollow",
+      "embedded_image_sha256": "8ac086f33278461c0ce66bd63ea9c00ccbf7f93fe44c48ff54506d6773a2bd99",
+      "embedded_image_bytes": 388113
+    },
+    {
+      "id": 59,
+      "name": "Hollow Stag",
+      "lore": "A spectral deer with branching antlers and a leafy mane.",
+      "affinity": "Beast / Exorcism",
+      "rank": "Regular",
+      "floor": 14,
+      "weak": "Flame",
+      "resist": "Cyclone",
+      "drop": "Fang",
+      "attack": "Magic",
+      "origin": "Echo",
+      "status": "Expansion design · proposed combat values",
+      "region": "Verdant Hollow",
+      "embedded_image_sha256": "f5fbfa35a43b2472aa36ba1fafa1ee0e2bb065822251e5bbc8fbc03717690342",
+      "embedded_image_bytes": 437181
+    }
+  ]
+}

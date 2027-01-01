@@ -1,0 +1,189 @@
+{
+  "baseline": [
+    {
+      "id": "enemy.mine-rat",
+      "name": "Mine Rat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Flame"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Ore",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.iron-golem",
+      "name": "Iron Golem",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 26,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Plating",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.crystal-wisp",
+      "name": "Crystal Wisp",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 31,
+      "classes": [
+        "Exorcism"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [
+        "Lightning"
+      ],
+      "magic": true,
+      "material": "Quartz",
+      "status": "concept-pending"
+    },
+    {
+      "id": "enemy.cave-bat",
+      "name": "Cave Bat",
+      "kind": "normal",
+      "biome": "Ironroot Mines",
+      "firstFloor": 21,
+      "classes": [
+        "Beast"
+      ],
+      "weak": [
+        "Cyclone"
+      ],
+      "resist": [],
+      "magic": false,
+      "material": "Dust",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-030",
+      "name": "Ironroot Sentinel",
+      "kind": "mini-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 30,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Flame"
+      ],
+      "magic": false,
+      "material": "Stone",
+      "status": "concept-pending"
+    },
+    {
+      "id": "boss.floor-040",
+      "name": "Crystal Colossus",
+      "kind": "major-boss",
+      "biome": "Ironroot Mines",
+      "firstFloor": 40,
+      "classes": [
+        "Smash"
+      ],
+      "weak": [
+        "Lightning"
+      ],
+      "resist": [
+        "Chill"
+      ],
+      "magic": false,
+      "material": "Quartz",
+      "status": "concept-pending"
+    }
+  ],
+  "provisional": [
+    {
+      "affinity": "Beast / Smash",
+      "floor": 23,
+      "weak": "Lightning",
+      "resist": "None",
+      "drop": "Stone",
+      "attack": "Physical",
+      "origin": "Natural",
+      "id": 60,
+      "name": "Stone Crab",
+      "lore": "A mineral-armored crustacean.",
+      "rank": "Regular",
+      "region": "Ironroot Mines",
+      "status": "Expansion design · proposed combat values",
+      "embedded_image_sha256": "5b3c93cffbf3b92970f3a093ffb596f0e32727ac171553302fddb21ab421b872",
+      "embedded_image_bytes": 280903
+    },
+    {
+      "affinity": "Smash / Exorcism",
+      "floor": 28,
+      "weak": "Lightning",
+      "resist": "Chill",
+      "drop": "Ore",
+      "attack": "Physical",
+      "origin": "Remade",
+      "id": 62,
+      "name": "Hollow Miner",
+      "lore": "A skeletal miner fused with a mine cart.",
+      "rank": "Regular",
+      "region": "Ironroot Mines",
+      "status": "Expansion design · proposed combat values",
+      "embedded_image_sha256": "a8d05a0b21e5a269be8c82b56644154b0f4a76ff64b7d2551857a6abc8ea3ac1",
+      "embedded_image_bytes": 283843
+    },
+    {
+      "affinity": "Exorcism",
+      "floor": 33,
+      "weak": "Cyclone",
+      "resist": "None",
+      "drop": "Dust",
+      "attack": "Magic",
+      "origin": "Echo",
+      "id": 63,
+      "name": "The Canary’s Bones",
+      "lore": "A skeletal canary haunting its cage.",
+      "rank": "Regular",
+      "region": "Ironroot Mines",
+      "status": "Expansion design · proposed combat values",
+      "embedded_image_sha256": "151ddfaeb119f043ad9b6e6900a20d3189643adf5acde014ba019e55a4e439a1",
+      "embedded_image_bytes": 274869
+    },
+    {
+      "affinity": "Beast / Exorcism",
+      "floor": 36,
+      "weak": "Lightning",
+      "resist": "Chill",
+      "drop": "Quartz",
+      "attack": "Magic",
+      "origin": "Remade",
+      "id": 64,
+      "name": "Quartzbone Salamander",
+      "lore": "A translucent crystalline salamander with exposed bones.",
+      "rank": "Regular",
+      "region": "Ironroot Mines",
+      "status": "Expansion design · proposed combat values",
+      "embedded_image_sha256": "683897d5e2359fa26397deedc43c1d75f1dbe08e96e83696557e0b9924dda5d2",
+      "embedded_image_bytes": 203905
+    }
+  ],
+  "names": {
+    "Mine Rat": "Oreclaw Mole",
+    "Crystal Colossus": "Crystal Excavator"
+  },
+  "nameProvenance": "Prior user-approved monster redesign decisions, stable legacy IDs retained; Crystal Excavator also in recovered chat archive. Legacy route uses original names."
+}

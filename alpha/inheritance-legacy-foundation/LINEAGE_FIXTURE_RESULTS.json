@@ -1,0 +1,532 @@
+{
+  "status": "synthetic-fixture-only",
+  "transfers": [
+    {
+      "from": "I",
+      "to": "II",
+      "ordinary": {
+        "Attack": 65,
+        "Beast": 52
+      },
+      "ancestral": {},
+      "combined": {
+        "Attack": 65,
+        "Beast": 52
+      },
+      "awakeAtCommon": {
+        "Attack": 6,
+        "Beast": 5
+      },
+      "dormantAtCommon": {
+        "Attack": 59,
+        "Beast": 47
+      },
+      "legacy": {
+        "signatureId": "fixture-signature:sword:smash",
+        "sourceFamily": "Sword",
+        "sourceIdentity": "Smash",
+        "sourceGrade": 4,
+        "sourceGeneration": 1,
+        "sourceWeaponId": "fixture-I",
+        "potencyUnits": 500
+      }
+    },
+    {
+      "from": "II",
+      "to": "III",
+      "ordinary": {
+        "Attack": 26,
+        "Smash": 13
+      },
+      "ancestral": {
+        "Attack": 26,
+        "Beast": 20
+      },
+      "combined": {
+        "Attack": 52,
+        "Beast": 20,
+        "Smash": 13
+      },
+      "awakeAtCommon": {
+        "Attack": 5,
+        "Beast": 2,
+        "Smash": 1
+      },
+      "dormantAtCommon": {
+        "Attack": 47,
+        "Beast": 18,
+        "Smash": 12
+      },
+      "legacy": {
+        "signatureId": "fixture-signature:sword:smash",
+        "sourceFamily": "Sword",
+        "sourceIdentity": "Smash",
+        "sourceGrade": 4,
+        "sourceGeneration": 1,
+        "sourceWeaponId": "fixture-I",
+        "potencyUnits": 500
+      }
+    },
+    {
+      "from": "III",
+      "to": "IV",
+      "ordinary": {
+        "Attack": 39,
+        "Beast": 6
+      },
+      "ancestral": {
+        "Attack": 20,
+        "Beast": 8,
+        "Smash": 5
+      },
+      "combined": {
+        "Attack": 59,
+        "Beast": 14,
+        "Smash": 5
+      },
+      "awakeAtCommon": {
+        "Attack": 5,
+        "Beast": 1
+      },
+      "dormantAtCommon": {
+        "Attack": 54,
+        "Beast": 13,
+        "Smash": 5
+      },
+      "legacy": {
+        "signatureId": "fixture-signature:sword:smash",
+        "sourceFamily": "Sword",
+        "sourceIdentity": "Smash",
+        "sourceGrade": 4,
+        "sourceGeneration": 1,
+        "sourceWeaponId": "fixture-I",
+        "potencyUnits": 500
+      }
+    }
+  ],
+  "awakeningCurve": [
+    {
+      "rarity": 0,
+      "level": 0,
+      "awake": {
+        "Attack": 5,
+        "Beast": 1
+      },
+      "dormant": {
+        "Attack": 54,
+        "Beast": 13,
+        "Smash": 5
+      },
+      "potency": 50
+    },
+    {
+      "rarity": 0,
+      "level": 10,
+      "awake": {
+        "Attack": 11,
+        "Beast": 2,
+        "Smash": 1
+      },
+      "dormant": {
+        "Attack": 48,
+        "Beast": 12,
+        "Smash": 4
+      },
+      "potency": 100
+    },
+    {
+      "rarity": 1,
+      "level": 0,
+      "awake": {
+        "Attack": 11,
+        "Beast": 2,
+        "Smash": 1
+      },
+      "dormant": {
+        "Attack": 48,
+        "Beast": 12,
+        "Smash": 4
+      },
+      "potency": 100
+    },
+    {
+      "rarity": 1,
+      "level": 15,
+      "awake": {
+        "Attack": 17,
+        "Beast": 4,
+        "Smash": 1
+      },
+      "dormant": {
+        "Attack": 42,
+        "Beast": 10,
+        "Smash": 4
+      },
+      "potency": 150
+    },
+    {
+      "rarity": 2,
+      "level": 0,
+      "awake": {
+        "Attack": 17,
+        "Beast": 4,
+        "Smash": 1
+      },
+      "dormant": {
+        "Attack": 42,
+        "Beast": 10,
+        "Smash": 4
+      },
+      "potency": 150
+    },
+    {
+      "rarity": 2,
+      "level": 20,
+      "awake": {
+        "Attack": 23,
+        "Beast": 5,
+        "Smash": 2
+      },
+      "dormant": {
+        "Attack": 36,
+        "Beast": 9,
+        "Smash": 3
+      },
+      "potency": 200
+    },
+    {
+      "rarity": 3,
+      "level": 0,
+      "awake": {
+        "Attack": 23,
+        "Beast": 5,
+        "Smash": 2
+      },
+      "dormant": {
+        "Attack": 36,
+        "Beast": 9,
+        "Smash": 3
+      },
+      "potency": 200
+    },
+    {
+      "rarity": 3,
+      "level": 25,
+      "awake": {
+        "Attack": 29,
+        "Beast": 7,
+        "Smash": 2
+      },
+      "dormant": {
+        "Attack": 30,
+        "Beast": 7,
+        "Smash": 3
+      },
+      "potency": 250
+    },
+    {
+      "rarity": 4,
+      "level": 0,
+      "awake": {
+        "Attack": 29,
+        "Beast": 7,
+        "Smash": 2
+      },
+      "dormant": {
+        "Attack": 30,
+        "Beast": 7,
+        "Smash": 3
+      },
+      "potency": 250
+    },
+    {
+      "rarity": 4,
+      "level": 30,
+      "awake": {
+        "Attack": 35,
+        "Beast": 8,
+        "Smash": 3
+      },
+      "dormant": {
+        "Attack": 24,
+        "Beast": 6,
+        "Smash": 2
+      },
+      "potency": 300
+    },
+    {
+      "rarity": 5,
+      "level": 0,
+      "awake": {
+        "Attack": 35,
+        "Beast": 8,
+        "Smash": 3
+      },
+      "dormant": {
+        "Attack": 24,
+        "Beast": 6,
+        "Smash": 2
+      },
+      "potency": 300
+    },
+    {
+      "rarity": 5,
+      "level": 35,
+      "awake": {
+        "Attack": 41,
+        "Beast": 9,
+        "Smash": 3
+      },
+      "dormant": {
+        "Attack": 18,
+        "Beast": 5,
+        "Smash": 2
+      },
+      "potency": 350
+    },
+    {
+      "rarity": 6,
+      "level": 0,
+      "awake": {
+        "Attack": 41,
+        "Beast": 9,
+        "Smash": 3
+      },
+      "dormant": {
+        "Attack": 18,
+        "Beast": 5,
+        "Smash": 2
+      },
+      "potency": 350
+    },
+    {
+      "rarity": 6,
+      "level": 40,
+      "awake": {
+        "Attack": 47,
+        "Beast": 11,
+        "Smash": 4
+      },
+      "dormant": {
+        "Attack": 12,
+        "Beast": 3,
+        "Smash": 1
+      },
+      "potency": 400
+    },
+    {
+      "rarity": 7,
+      "level": 0,
+      "awake": {
+        "Attack": 47,
+        "Beast": 11,
+        "Smash": 4
+      },
+      "dormant": {
+        "Attack": 12,
+        "Beast": 3,
+        "Smash": 1
+      },
+      "potency": 400
+    },
+    {
+      "rarity": 7,
+      "level": 45,
+      "awake": {
+        "Attack": 53,
+        "Beast": 12,
+        "Smash": 4
+      },
+      "dormant": {
+        "Attack": 6,
+        "Beast": 2,
+        "Smash": 1
+      },
+      "potency": 450
+    },
+    {
+      "rarity": 8,
+      "level": 0,
+      "awake": {
+        "Attack": 53,
+        "Beast": 12,
+        "Smash": 4
+      },
+      "dormant": {
+        "Attack": 6,
+        "Beast": 2,
+        "Smash": 1
+      },
+      "potency": 450
+    },
+    {
+      "rarity": 8,
+      "level": 50,
+      "awake": {
+        "Attack": 59,
+        "Beast": 14,
+        "Smash": 5
+      },
+      "dormant": {},
+      "potency": 500
+    }
+  ],
+  "final": {
+    "id": "fixture-IV",
+    "generation": 4,
+    "grade": 8,
+    "level": 50,
+    "identity": "Balanced Beast/Exorcism",
+    "inheritanceUsed": true,
+    "stats": {
+      "ordinary": {
+        "Attack": 50
+      },
+      "natural": {},
+      "total": {
+        "Attack": 59,
+        "Beast": 14,
+        "Smash": 5
+      },
+      "allowanceBasisPoints": 10000,
+      "awakened": {
+        "Attack": 59,
+        "Beast": 14,
+        "Smash": 5
+      },
+      "dormant": {}
+    },
+    "legacy": {
+      "signatureId": "fixture-signature:sword:smash",
+      "sourceFamily": "Sword",
+      "sourceIdentity": "Smash",
+      "sourceGrade": 4,
+      "sourceGeneration": 1,
+      "sourceWeaponId": "fixture-I",
+      "potencyUnits": 500,
+      "allowanceBasisPoints": 10000,
+      "activePotencyUnits": 500,
+      "dormantPotencyUnits": 0
+    },
+    "history": [
+      {
+        "receipt": "inherit-I-II",
+        "donorId": "fixture-I",
+        "recipientId": "fixture-II",
+        "donorGeneration": 1,
+        "recipientGeneration": 2,
+        "donorFamily": "Sword",
+        "donorIdentity": "Smash",
+        "donorGrade": 4,
+        "choice": "donor-signature",
+        "total": {
+          "Attack": 65,
+          "Beast": 52
+        },
+        "ordinary": {
+          "Attack": 65,
+          "Beast": 52
+        },
+        "ancestral": {},
+        "selectedLegacy": {
+          "signatureId": "fixture-signature:sword:smash",
+          "sourceFamily": "Sword",
+          "sourceIdentity": "Smash",
+          "sourceGrade": 4,
+          "sourceGeneration": 1,
+          "sourceWeaponId": "fixture-I",
+          "potencyUnits": 500
+        }
+      },
+      {
+        "receipt": "inherit-II-III",
+        "donorId": "fixture-II",
+        "recipientId": "fixture-III",
+        "donorGeneration": 2,
+        "recipientGeneration": 3,
+        "donorFamily": "Hammer",
+        "donorIdentity": null,
+        "donorGrade": 0,
+        "choice": "carry-ancestor",
+        "total": {
+          "Attack": 52,
+          "Beast": 20,
+          "Smash": 13
+        },
+        "ordinary": {
+          "Attack": 26,
+          "Smash": 13
+        },
+        "ancestral": {
+          "Attack": 26,
+          "Beast": 20
+        },
+        "selectedLegacy": {
+          "signatureId": "fixture-signature:sword:smash",
+          "sourceFamily": "Sword",
+          "sourceIdentity": "Smash",
+          "sourceGrade": 4,
+          "sourceGeneration": 1,
+          "sourceWeaponId": "fixture-I",
+          "potencyUnits": 500
+        }
+      },
+      {
+        "receipt": "inherit-III-IV",
+        "donorId": "fixture-III",
+        "recipientId": "fixture-IV",
+        "donorGeneration": 3,
+        "recipientGeneration": 4,
+        "donorFamily": "Lance",
+        "donorIdentity": null,
+        "donorGrade": 0,
+        "choice": "carry-ancestor",
+        "total": {
+          "Attack": 59,
+          "Beast": 14,
+          "Smash": 5
+        },
+        "ordinary": {
+          "Attack": 39,
+          "Beast": 6
+        },
+        "ancestral": {
+          "Attack": 20,
+          "Beast": 8,
+          "Smash": 5
+        },
+        "selectedLegacy": {
+          "signatureId": "fixture-signature:sword:smash",
+          "sourceFamily": "Sword",
+          "sourceIdentity": "Smash",
+          "sourceGrade": 4,
+          "sourceGeneration": 1,
+          "sourceWeaponId": "fixture-I",
+          "potencyUnits": 500
+        }
+      }
+    ]
+  },
+  "receipts": [
+    "inherit-I-II",
+    "inherit-II-III",
+    "inherit-III-IV",
+    "lvl-0",
+    "grade-0",
+    "lvl-1",
+    "grade-1",
+    "lvl-2",
+    "grade-2",
+    "lvl-3",
+    "grade-3",
+    "lvl-4",
+    "grade-4",
+    "lvl-5",
+    "grade-5",
+    "lvl-6",
+    "grade-6",
+    "lvl-7",
+    "grade-7",
+    "lvl-8"
+  ]
+}

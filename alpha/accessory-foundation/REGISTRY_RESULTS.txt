@@ -1,0 +1,1 @@
+PASS 54 historic accessory IDs and 54 reciprocal unique signature IDs; approved aliases and exact per-tier/category counts; no runtime acquisition

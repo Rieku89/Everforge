@@ -1,0 +1,2 @@
+PASS boot lock granted only to first simulated tab; second tab and unavailable lock fail closed; tampered original backup rejected before gameplay
+TOTAL 4 mocked browser boot checks passed; actual Web Locks behavior still requires Chromium/Safari

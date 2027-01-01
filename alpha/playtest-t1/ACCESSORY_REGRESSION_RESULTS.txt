@@ -1,0 +1,8 @@
+PASS 54 historic designs, 54 unique signatures, exact aliases; inspect is read-only and locked by design
+PASS actual F20 clear grants existing Copper Ring once; F19 gate blocks, farming F20 does not duplicate
+PASS 100-gold price and insufficient funds; replace only Ring I; invalid indices and reserved slots cannot equip
+PASS all five existing rarities and three identities retain exact bonus and combat EXP against parent
+PASS donor queue protects Ring I equip and preserves fallback; purchases do not equip
+PASS failed purchase and equip do not charge, lose gear, or overwrite last good save
+PASS explicit v30009 import retains armor slot and training state, item data, gold, equipped indices; duplicate slot and fake catalog gear rejected
+TOTAL 7 accessory suites passed
