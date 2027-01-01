@@ -1,0 +1,127 @@
+{
+  "provisional": true,
+  "rows": [
+    {
+      "biome": "Verdant Hollow",
+      "first": 1,
+      "last": 200,
+      "normalSpecies": 11,
+      "regularKillsWithoutLantern": 6486,
+      "milestoneKills": 20,
+      "minimumKillsWithoutLantern": 6506,
+      "firstFloorMaxHP": 40,
+      "lastFloorMaxHP": 5347,
+      "firstFloorMaxATK": 4,
+      "lastFloorMaxATK": 133.82355899005384,
+      "guardian": "Heartwood Guardian",
+      "guardianHP": 34756,
+      "guardianATK": 221,
+      "ranks": {
+        "regular": 180,
+        "miniboss": 16,
+        "elite": 2,
+        "major-boss": 1,
+        "biome-guardian": 1
+      }
+    },
+    {
+      "biome": "Ironroot Mines",
+      "first": 201,
+      "last": 400,
+      "normalSpecies": 8,
+      "regularKillsWithoutLantern": 10600,
+      "milestoneKills": 20,
+      "minimumKillsWithoutLantern": 10620,
+      "firstFloorMaxHP": 6240,
+      "lastFloorMaxHP": 29889,
+      "firstFloorMaxATK": 151.3821379254459,
+      "lastFloorMaxATK": 502.74741910641524,
+      "guardian": "Crystal Excavator",
+      "guardianHP": 194279,
+      "guardianATK": 830,
+      "ranks": {
+        "regular": 180,
+        "miniboss": 16,
+        "elite": 2,
+        "major-boss": 1,
+        "biome-guardian": 1
+      }
+    },
+    {
+      "biome": "Ashen Barrens",
+      "first": 401,
+      "last": 600,
+      "normalSpecies": 10,
+      "regularKillsWithoutLantern": 13600,
+      "milestoneKills": 20,
+      "minimumKillsWithoutLantern": 13620,
+      "firstFloorMaxHP": 32688,
+      "lastFloorMaxHP": 53963,
+      "firstFloorMaxATK": 493.56070636174906,
+      "lastFloorMaxATK": 786.4531540945816,
+      "guardian": "Cinder Tyrant",
+      "guardianHP": 350760,
+      "guardianATK": 1298,
+      "ranks": {
+        "regular": 180,
+        "miniboss": 16,
+        "elite": 2,
+        "major-boss": 1,
+        "biome-guardian": 1
+      }
+    },
+    {
+      "biome": "Frostveil Ruins",
+      "first": 601,
+      "last": 800,
+      "normalSpecies": 10,
+      "regularKillsWithoutLantern": 15600,
+      "milestoneKills": 20,
+      "minimumKillsWithoutLantern": 15620,
+      "firstFloorMaxHP": 60410,
+      "lastFloorMaxHP": 99727,
+      "firstFloorMaxATK": 795.0012358346062,
+      "lastFloorMaxATK": 1220.089649896568,
+      "guardian": "Frostveil Sovereign",
+      "guardianHP": 648226,
+      "guardianATK": 2013,
+      "ranks": {
+        "regular": 180,
+        "miniboss": 16,
+        "elite": 2,
+        "major-boss": 1,
+        "biome-guardian": 1
+      }
+    },
+    {
+      "biome": "Hollow Citadel",
+      "first": 801,
+      "last": 1000,
+      "normalSpecies": 11,
+      "regularKillsWithoutLantern": 17600,
+      "milestoneKills": 20,
+      "minimumKillsWithoutLantern": 17620,
+      "firstFloorMaxHP": 111870,
+      "lastFloorMaxHP": 169876,
+      "firstFloorMaxATK": 1181.1517448524576,
+      "lastFloorMaxATK": 1772.5389433075225,
+      "guardian": "Hollow Monarch",
+      "guardianHP": 1359008,
+      "guardianATK": 3191,
+      "ranks": {
+        "regular": 180,
+        "miniboss": 16,
+        "elite": 2,
+        "major-boss": 1,
+        "realm-guardian": 1
+      }
+    }
+  ],
+  "totals": {
+    "normalSpecies": 50,
+    "regularKillsWithoutLantern": 63886,
+    "milestoneKills": 100,
+    "minimumKillsWithoutLantern": 63986,
+    "firstClearReplayFarmChecks": 1000
+  }
+}
