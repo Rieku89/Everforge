@@ -1,0 +1,223 @@
+{
+  "source": "design/concepts/2026-12-31/ARMOR.md",
+  "sourceGitBlob": "5b2efb8211356ba35a281a66b08d3be657a32974",
+  "policy": "Separate from historic 27 sets; no automatic ID mapping or additional live sets; per-piece descriptions and final acquisition not recovered",
+  "sets": [
+    {
+      "tier": 2,
+      "name": "Dune Walker",
+      "weight": "Light",
+      "region": "Glasswaste",
+      "visualSummary": "Cross-wrapped sandstone tunic, asymmetric mineral shoulder, leather ribs",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Glassguard",
+      "weight": "Medium",
+      "region": "Glasswaste",
+      "visualSummary": "Six amber mineral panels enclosed bronze over dark leather",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Stormwarden",
+      "weight": "Medium",
+      "region": "Stormvault",
+      "visualSummary": "Horizontal steel plates, copper channels, ceramic junctions",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Fenstalker",
+      "weight": "Light",
+      "region": "Umbral Fens",
+      "visualSummary": "Sleeveless marsh-leather coat, diagonal closure, split hem",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Mireguard",
+      "weight": "Heavy",
+      "region": "Umbral Fens",
+      "visualSummary": "Rounded sealed bogiron plates, short armored skirt",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Foundry Custodian",
+      "weight": "Medium",
+      "region": "Astral Foundry",
+      "visualSummary": "Symmetric steel torso, central ridge, articulated ribs",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Foundry Sentinel",
+      "weight": "Heavy",
+      "region": "Astral Foundry",
+      "visualSummary": "Continuous angular steel, integrated shoulders",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 2,
+      "name": "Wayfarer's Mantle",
+      "weight": "Light",
+      "region": "Shattered Expanse",
+      "visualSummary": "Split reconstructed robe, visible seams, recovered shoulder plate",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Shoalrunner",
+      "weight": "Light",
+      "region": "Sunken Coast",
+      "visualSummary": "Sleeveless maritime jacket, shell ribs, diagonal fastening",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Breakwater",
+      "weight": "Heavy",
+      "region": "Sunken Coast",
+      "visualSummary": "Bronze breastplate with three curved ribs",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Boughwarden",
+      "weight": "Medium",
+      "region": "Hanging Gardens",
+      "visualSummary": "Open hardwood arches over woven undersuit",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Votive Vestments",
+      "weight": "Light",
+      "region": "Porcelain City",
+      "visualSummary": "Divided ceremonial robe, ceramic collar, folded headdress",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "White Bastion",
+      "weight": "Heavy",
+      "region": "Porcelain City",
+      "visualSummary": "Ivory architectural breastplate, compact shoulders",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Nightwatch",
+      "weight": "Light",
+      "region": "Long Night",
+      "visualSummary": "Waist-length explorer jacket, enclosed chest light",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Lantern Guard",
+      "weight": "Medium",
+      "region": "Long Night",
+      "visualSummary": "Steel breastplate over split surcoat, amber chamber",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 3,
+      "name": "Ballast Guard",
+      "weight": "Medium",
+      "region": "Inverted Sea",
+      "visualSummary": "Compact steel torso, lower rib housings, hip plates",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Ridgehunter",
+      "weight": "Medium",
+      "region": "Valley of Giants",
+      "visualSummary": "Sculpted fossil composite over dark leather",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Giant's Ward",
+      "weight": "Heavy",
+      "region": "Valley of Giants",
+      "visualSummary": "Skeletal arches converge at sternum, rounded shoulders",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Masterweaver",
+      "weight": "Light",
+      "region": "Silken Quarter",
+      "visualSummary": "Layered ankle-length robe, broad folded collar, metallic cuffs",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Silverweft",
+      "weight": "Medium",
+      "region": "Silken Quarter",
+      "visualSummary": "Armored doublet, overlapping metallic textile panels",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Saltwalker",
+      "weight": "Light",
+      "region": "Salt Marches",
+      "visualSummary": "Traveling tunic, asymmetric mantle, mineral ribs",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Saltcast Bulwark",
+      "weight": "Heavy",
+      "region": "Salt Marches",
+      "visualSummary": "Three stepped mineral layers around steel",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Shellwarden",
+      "weight": "Medium",
+      "region": "Living Vault",
+      "visualSummary": "Overlapping ivory/burgundy chitin, flexible membrane seams",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    },
+    {
+      "tier": 4,
+      "name": "Archivist",
+      "weight": "Light",
+      "region": "Cabinet of Worlds",
+      "visualSummary": "Knee-length scholarly coat, squared collar, three compartments",
+      "status": "later-design-reproposal-unreleased",
+      "piecesRecovered": false
+    }
+  ]
+}

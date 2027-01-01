@@ -1,0 +1,235 @@
+{
+  "schema": 3,
+  "sourceCatalogGitBlob": "f6befa21e3d874ecf8c4edfecfded95a073109e0",
+  "slots": [
+    {
+      "id": "weapon-primary",
+      "category": "weapon",
+      "type": "weapon",
+      "released": true,
+      "unlockOrder": 0,
+      "rule": "existing rules unchanged"
+    },
+    {
+      "id": "weapon-secondary",
+      "category": "weapon",
+      "type": "weapon",
+      "released": true,
+      "unlockOrder": 1,
+      "rule": "existing rules unchanged"
+    },
+    {
+      "id": "armor-torso",
+      "category": "armor",
+      "type": "torso",
+      "released": true,
+      "unlockOrder": 2,
+      "rule": "existing rules unchanged"
+    },
+    {
+      "id": "armor-legs",
+      "category": "armor",
+      "type": "legs",
+      "released": true,
+      "unlockOrder": 3,
+      "rule": "existing rules unchanged"
+    },
+    {
+      "id": "accessory-ring-1",
+      "category": "accessory",
+      "type": "ring",
+      "released": true,
+      "unlockOrder": 4,
+      "rule": "existing lifetime F20 acquisition/equip; preserve historically stored valid gear"
+    },
+    {
+      "id": "armor-head",
+      "category": "armor",
+      "type": "head",
+      "released": true,
+      "unlockOrder": 5,
+      "rule": "Lifetime floor 15; three approved Phase06B pilot identities only; one head equipped; acquisition/equip/unequip paused."
+    },
+    {
+      "id": "armor-hands",
+      "category": "armor",
+      "type": "hands",
+      "released": true,
+      "unlockOrder": 6,
+      "rule": "Lifetime floor 25; three approved hands pilot identities only; one hands equipped; acquisition/equip/unequip paused."
+    },
+    {
+      "id": "armor-feet",
+      "category": "armor",
+      "type": "feet",
+      "released": false,
+      "unlockOrder": 7,
+      "rule": "locked; explicit staged implementation required"
+    },
+    {
+      "id": "accessory-ring-2",
+      "category": "accessory",
+      "type": "ring",
+      "released": false,
+      "unlockOrder": 8,
+      "rule": "locked; explicit staged implementation required"
+    },
+    {
+      "id": "accessory-amulet",
+      "category": "accessory",
+      "type": "amulet",
+      "released": false,
+      "unlockOrder": 9,
+      "rule": "locked; explicit staged implementation required"
+    },
+    {
+      "id": "accessory-cloak",
+      "category": "accessory",
+      "type": "cloak",
+      "released": false,
+      "unlockOrder": 10,
+      "rule": "locked; explicit staged implementation required"
+    },
+    {
+      "id": "accessory-talisman",
+      "category": "accessory",
+      "type": "talisman",
+      "released": false,
+      "unlockOrder": 11,
+      "rule": "locked; explicit staged implementation required"
+    },
+    {
+      "id": "accessory-brooch",
+      "category": "accessory",
+      "type": "brooch",
+      "released": false,
+      "unlockOrder": 12,
+      "rule": "locked; explicit staged implementation required"
+    }
+  ],
+  "releasedNonWeaponCatalogIds": [
+    "EF-ARM-L-T1-01-HEAD",
+    "EF-ARM-M-T1-02-HEAD",
+    "EF-ARM-H-T1-01-HEAD",
+    "EF-ARM-L-T1-02-HANDS",
+    "EF-ARM-M-T1-03-HANDS",
+    "EF-ARM-H-T1-01-HANDS"
+  ],
+  "instanceRules": {
+    "weapon": "primary mandatory, secondary optional; role determined by existing equipped ordering",
+    "armor": "one instance per released positional type",
+    "accessory": "one per released slot; second ring reserved but not active",
+    "projection": "existing ordered equipped/presets indices; stable ID-backed runtime; derive slot assignment from type, no redundant persisted assignment map",
+    "catalogIdentity": "gearCatalogId reserved for future nonweapon catalog records; never substitute for physical itemId",
+    "legacyType": "weapon from category, armor from explicit part or exact previous Tunic/Torso fallback, accessory ring; persist resolved slotType without renaming, regrading or changing stats"
+  },
+  "categoryBudget": {
+    "armor": {
+      "grades": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "perStatCaps": [
+        30,
+        60,
+        110,
+        180,
+        280
+      ],
+      "levelCaps": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "abilityRankCaps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abilitySlots": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "equippedMaximum": 4,
+      "legacyEquippedMaximum": 2,
+      "pilotHead": "One head. Level 0\u201310, fixed effect formulas from helmet-config.json; no SP, generic stat/trait/ability/mastery/evolution/refinement budget.",
+      "pilotHands": "One hands. Level 0\u201310, fixed effects in gloves-config.json. No generic armor budget, mastery, SP or set bonus.",
+      "combinedPilotMaximum": {
+        "Defense": 27,
+        "Ward": 17,
+        "EnduranceMinutes": 20,
+        "RecoveryPerKill": 3,
+        "note": "Per-effect ceilings are not simultaneously achievable; one head and one hands. Legacy torso/legs budget unchanged."
+      }
+    },
+    "accessory": {
+      "grades": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "perStatCaps": [
+        30,
+        60,
+        110,
+        180,
+        280
+      ],
+      "levelCaps": [
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "abilityRankCaps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "abilitySlots": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "equippedMaximum": 1
+    },
+    "expansionPolicy": "Existing budgets unchanged; future slot budgets, category-wide shared effect ceilings, set bonuses, weight profiles and generation upgrades must be measured and approved before release; never multiply full existing item budget by the number of new slots."
+  },
+  "acquisitionContract": {
+    "status": "Three head and three hands pilot records released; all other future gear locked.",
+    "required": [
+      "immutable catalog identifier and source eligibility",
+      "explicit release and generation/slot gates",
+      "repeatable or protected non-circular acquisition",
+      "atomic resource/gold debit and verified write",
+      "distinct physical item ID for new copies",
+      "source hints, first/repeat eligibility, finite limits and previews",
+      "no unreleased denominator or phantom discoveries"
+    ],
+    "armorModes": {
+      "Intact": "Complete piece from explicitly released source; no restoration or additional mandatory fragments.",
+      "Crafted": "Recipe from released, reachable ordinary/signature materials as appropriate; explicit preview.",
+      "Damaged": "One restoration, not durability; preserve physical identity, stats and progress across state change; non-circular restore inputs.",
+      "Fragmented": "Craft complete armor piece from identified required fragments and recipe only for catalog entries explicitly marked fragmented; no new weapon restoration."
+    },
+    "accessory": "Signature ingredient association from Phase05C plus approved ordinary materials/gold recipe; avoid duplicate-signature stacking; source class is a design hint, not an implemented drop. Repeat access and first-copy protection required where appropriate.",
+    "unapprovedNumbers": "Head numbers unchanged; hands F25, costs, fixed bounded effects provisional, all remaining numbers unapproved."
+  }
+}
