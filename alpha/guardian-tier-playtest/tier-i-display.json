@@ -1,0 +1,3140 @@
+{
+  "sourceHash": "0af6eed5bab2e6e7dba894ec071d562091d48d0652601db0fad196f655457a88",
+  "weapons": {
+    "Sword|base|0": {
+      "id": "T1-SW-000",
+      "name": "Wayfarer's Sword"
+    },
+    "Sword|Beast|1": {
+      "id": "T1-SW-B01",
+      "name": "Briar Knife"
+    },
+    "Sword|Beast|2": {
+      "id": "T1-SW-B02",
+      "name": "Hartsteel"
+    },
+    "Sword|Beast|3": {
+      "id": "T1-SW-B03",
+      "name": "Redwood Sabre"
+    },
+    "Sword|Beast|4": {
+      "id": "T1-SW-B04",
+      "name": "Iron Tusk"
+    },
+    "Sword|Beast|5": {
+      "id": "T1-SW-B05",
+      "name": "White Antler"
+    },
+    "Sword|Beast|6": {
+      "id": "T1-SW-B06",
+      "name": "Kingwood"
+    },
+    "Sword|Beast|7": {
+      "id": "T1-SW-B07",
+      "name": "Old Antler"
+    },
+    "Sword|Beast|8": {
+      "id": "T1-SW-B08",
+      "name": "The Woodland King"
+    },
+    "Sword|Smash|1": {
+      "id": "T1-SW-S01",
+      "name": "Quarry Blade"
+    },
+    "Sword|Smash|2": {
+      "id": "T1-SW-S02",
+      "name": "Pitman's Sword"
+    },
+    "Sword|Smash|3": {
+      "id": "T1-SW-S03",
+      "name": "Furnace Sabre"
+    },
+    "Sword|Smash|4": {
+      "id": "T1-SW-S04",
+      "name": "Garrison Sword"
+    },
+    "Sword|Smash|5": {
+      "id": "T1-SW-S05",
+      "name": "Porcelain"
+    },
+    "Sword|Smash|6": {
+      "id": "T1-SW-S06",
+      "name": "Maker's Mark"
+    },
+    "Sword|Smash|7": {
+      "id": "T1-SW-S07",
+      "name": "Keystone"
+    },
+    "Sword|Smash|8": {
+      "id": "T1-SW-S08",
+      "name": "Tribute"
+    },
+    "Sword|Exorcism|1": {
+      "id": "T1-SW-E01",
+      "name": "Votive Sword"
+    },
+    "Sword|Exorcism|2": {
+      "id": "T1-SW-E02",
+      "name": "Silver Needle"
+    },
+    "Sword|Exorcism|3": {
+      "id": "T1-SW-E03",
+      "name": "Bellmetal"
+    },
+    "Sword|Exorcism|4": {
+      "id": "T1-SW-E04",
+      "name": "Pallbearer"
+    },
+    "Sword|Exorcism|5": {
+      "id": "T1-SW-E05",
+      "name": "Alabaster"
+    },
+    "Sword|Exorcism|6": {
+      "id": "T1-SW-E06",
+      "name": "Scripture"
+    },
+    "Sword|Exorcism|7": {
+      "id": "T1-SW-E07",
+      "name": "Requiem"
+    },
+    "Sword|Exorcism|8": {
+      "id": "T1-SW-E08",
+      "name": "Absolution"
+    },
+    "Hammer|base|0": {
+      "id": "T1-HM-000",
+      "name": "Carpenter's Mallet"
+    },
+    "Hammer|Beast|1": {
+      "id": "T1-HM-B01",
+      "name": "Root Maul"
+    },
+    "Hammer|Beast|2": {
+      "id": "T1-HM-B02",
+      "name": "Ram's Head"
+    },
+    "Hammer|Beast|3": {
+      "id": "T1-HM-B03",
+      "name": "Knucklebone"
+    },
+    "Hammer|Beast|4": {
+      "id": "T1-HM-B04",
+      "name": "Woodwright"
+    },
+    "Hammer|Beast|5": {
+      "id": "T1-HM-B05",
+      "name": "Bullhorn"
+    },
+    "Hammer|Beast|6": {
+      "id": "T1-HM-B06",
+      "name": "Burlwood"
+    },
+    "Hammer|Beast|7": {
+      "id": "T1-HM-B07",
+      "name": "Iron Ox"
+    },
+    "Hammer|Beast|8": {
+      "id": "T1-HM-B08",
+      "name": "Gilded Oak"
+    },
+    "Hammer|Smash|1": {
+      "id": "T1-HM-S01",
+      "name": "Miner's Hammer"
+    },
+    "Hammer|Smash|2": {
+      "id": "T1-HM-S02",
+      "name": "Cross Peen"
+    },
+    "Hammer|Smash|3": {
+      "id": "T1-HM-S03",
+      "name": "Stamp Mill"
+    },
+    "Hammer|Smash|4": {
+      "id": "T1-HM-S04",
+      "name": "Battering Ram"
+    },
+    "Hammer|Smash|5": {
+      "id": "T1-HM-S05",
+      "name": "Kilnstone"
+    },
+    "Hammer|Smash|6": {
+      "id": "T1-HM-S06",
+      "name": "The Foundry"
+    },
+    "Hammer|Smash|7": {
+      "id": "T1-HM-S07",
+      "name": "Deadweight"
+    },
+    "Hammer|Smash|8": {
+      "id": "T1-HM-S08",
+      "name": "The Ironmaster"
+    },
+    "Hammer|Exorcism|1": {
+      "id": "T1-HM-E01",
+      "name": "Chime Mallet"
+    },
+    "Hammer|Exorcism|2": {
+      "id": "T1-HM-E02",
+      "name": "Handbell"
+    },
+    "Hammer|Exorcism|3": {
+      "id": "T1-HM-E03",
+      "name": "Thurible"
+    },
+    "Hammer|Exorcism|4": {
+      "id": "T1-HM-E04",
+      "name": "Steeple"
+    },
+    "Hammer|Exorcism|5": {
+      "id": "T1-HM-E05",
+      "name": "Ivory Chapel"
+    },
+    "Hammer|Exorcism|6": {
+      "id": "T1-HM-E06",
+      "name": "Carillon"
+    },
+    "Hammer|Exorcism|7": {
+      "id": "T1-HM-E07",
+      "name": "Evening Bell"
+    },
+    "Hammer|Exorcism|8": {
+      "id": "T1-HM-E08",
+      "name": "Providence"
+    },
+    "Bracelet|base|0": {
+      "id": "T1-BR-000",
+      "name": "Copper Bracelet"
+    },
+    "Bracelet|Beast|1": {
+      "id": "T1-BR-B01",
+      "name": "Willow Bangle"
+    },
+    "Bracelet|Beast|2": {
+      "id": "T1-BR-B02",
+      "name": "Antler Beads"
+    },
+    "Bracelet|Beast|3": {
+      "id": "T1-BR-B03",
+      "name": "Tortoiseshell"
+    },
+    "Bracelet|Beast|4": {
+      "id": "T1-BR-B04",
+      "name": "Hedgerow"
+    },
+    "Bracelet|Beast|5": {
+      "id": "T1-BR-B05",
+      "name": "Ivory Coil"
+    },
+    "Bracelet|Beast|6": {
+      "id": "T1-BR-B06",
+      "name": "Marquetry"
+    },
+    "Bracelet|Beast|7": {
+      "id": "T1-BR-B07",
+      "name": "Amberwood"
+    },
+    "Bracelet|Beast|8": {
+      "id": "T1-BR-B08",
+      "name": "The Green Mantle"
+    },
+    "Bracelet|Smash|1": {
+      "id": "T1-BR-S01",
+      "name": "Iron Band"
+    },
+    "Bracelet|Smash|2": {
+      "id": "T1-BR-S02",
+      "name": "Rivetlink"
+    },
+    "Bracelet|Smash|3": {
+      "id": "T1-BR-S03",
+      "name": "Ratchet"
+    },
+    "Bracelet|Smash|4": {
+      "id": "T1-BR-S04",
+      "name": "Bulkhead"
+    },
+    "Bracelet|Smash|5": {
+      "id": "T1-BR-S05",
+      "name": "Stoneware"
+    },
+    "Bracelet|Smash|6": {
+      "id": "T1-BR-S06",
+      "name": "Dovetail"
+    },
+    "Bracelet|Smash|7": {
+      "id": "T1-BR-S07",
+      "name": "Counterpoise"
+    },
+    "Bracelet|Smash|8": {
+      "id": "T1-BR-S08",
+      "name": "The Gold Standard"
+    },
+    "Bracelet|Exorcism|1": {
+      "id": "T1-BR-E01",
+      "name": "Prayer Beads"
+    },
+    "Bracelet|Exorcism|2": {
+      "id": "T1-BR-E02",
+      "name": "Silver Locket"
+    },
+    "Bracelet|Exorcism|3": {
+      "id": "T1-BR-E03",
+      "name": "Rosette"
+    },
+    "Bracelet|Exorcism|4": {
+      "id": "T1-BR-E04",
+      "name": "Cloister"
+    },
+    "Bracelet|Exorcism|5": {
+      "id": "T1-BR-E05",
+      "name": "Mother of Pearl"
+    },
+    "Bracelet|Exorcism|6": {
+      "id": "T1-BR-E06",
+      "name": "Illuminator"
+    },
+    "Bracelet|Exorcism|7": {
+      "id": "T1-BR-E07",
+      "name": "Memento"
+    },
+    "Bracelet|Exorcism|8": {
+      "id": "T1-BR-E08",
+      "name": "The Testament"
+    },
+    "Lance|base|0": {
+      "id": "T1-LN-000",
+      "name": "Ashwood Spear"
+    },
+    "Lance|Beast dominant|1": {
+      "id": "T1-LN-B01",
+      "name": "Boar Spear"
+    },
+    "Lance|Beast dominant|2": {
+      "id": "T1-LN-B02",
+      "name": "Bramble"
+    },
+    "Lance|Beast dominant|3": {
+      "id": "T1-LN-B03",
+      "name": "Staghorn"
+    },
+    "Lance|Beast dominant|4": {
+      "id": "T1-LN-B04",
+      "name": "Ironwood Pike"
+    },
+    "Lance|Beast dominant|5": {
+      "id": "T1-LN-B05",
+      "name": "White Quill"
+    },
+    "Lance|Beast dominant|6": {
+      "id": "T1-LN-B06",
+      "name": "Heartgrain"
+    },
+    "Lance|Beast dominant|7": {
+      "id": "T1-LN-B07",
+      "name": "Longtooth"
+    },
+    "Lance|Beast dominant|8": {
+      "id": "T1-LN-B08",
+      "name": "The Huntsman"
+    },
+    "Lance|Smash dominant|1": {
+      "id": "T1-LN-S01",
+      "name": "Iron Pike"
+    },
+    "Lance|Smash dominant|2": {
+      "id": "T1-LN-S02",
+      "name": "Gusset"
+    },
+    "Lance|Smash dominant|3": {
+      "id": "T1-LN-S03",
+      "name": "Auger"
+    },
+    "Lance|Smash dominant|4": {
+      "id": "T1-LN-S04",
+      "name": "Portcullis"
+    },
+    "Lance|Smash dominant|5": {
+      "id": "T1-LN-S05",
+      "name": "Fireclay"
+    },
+    "Lance|Smash dominant|6": {
+      "id": "T1-LN-S06",
+      "name": "Kingpin"
+    },
+    "Lance|Smash dominant|7": {
+      "id": "T1-LN-S07",
+      "name": "The Plumbline"
+    },
+    "Lance|Smash dominant|8": {
+      "id": "T1-LN-S08",
+      "name": "The Standard Bearer"
+    },
+    "Lance|Balanced Smash/Beast|1": {
+      "id": "T1-LN-M01",
+      "name": "Field Spear"
+    },
+    "Lance|Balanced Smash/Beast|2": {
+      "id": "T1-LN-M02",
+      "name": "Halfshaft"
+    },
+    "Lance|Balanced Smash/Beast|3": {
+      "id": "T1-LN-M03",
+      "name": "Scarf Joint"
+    },
+    "Lance|Balanced Smash/Beast|4": {
+      "id": "T1-LN-M04",
+      "name": "Wishbone"
+    },
+    "Lance|Balanced Smash/Beast|5": {
+      "id": "T1-LN-M05",
+      "name": "Palisander"
+    },
+    "Lance|Balanced Smash/Beast|6": {
+      "id": "T1-LN-M06",
+      "name": "Inlay"
+    },
+    "Lance|Balanced Smash/Beast|7": {
+      "id": "T1-LN-M07",
+      "name": "The Journeyman"
+    },
+    "Lance|Balanced Smash/Beast|8": {
+      "id": "T1-LN-M08",
+      "name": "The Masterpiece"
+    },
+    "Scythe|base|0": {
+      "id": "T1-SC-000",
+      "name": "Farmer's Scythe"
+    },
+    "Scythe|Exorcism dominant|1": {
+      "id": "T1-SC-E01",
+      "name": "Harvest Scythe"
+    },
+    "Scythe|Exorcism dominant|2": {
+      "id": "T1-SC-E02",
+      "name": "Silver Sickle"
+    },
+    "Scythe|Exorcism dominant|3": {
+      "id": "T1-SC-E03",
+      "name": "Crosier"
+    },
+    "Scythe|Exorcism dominant|4": {
+      "id": "T1-SC-E04",
+      "name": "The Reaper's Bell"
+    },
+    "Scythe|Exorcism dominant|5": {
+      "id": "T1-SC-E05",
+      "name": "Moonstone"
+    },
+    "Scythe|Exorcism dominant|6": {
+      "id": "T1-SC-E06",
+      "name": "Filigree"
+    },
+    "Scythe|Exorcism dominant|7": {
+      "id": "T1-SC-E07",
+      "name": "The Mourner"
+    },
+    "Scythe|Exorcism dominant|8": {
+      "id": "T1-SC-E08",
+      "name": "Harvest's End"
+    },
+    "Scythe|Smash dominant|1": {
+      "id": "T1-SC-S01",
+      "name": "Brush Hook"
+    },
+    "Scythe|Smash dominant|2": {
+      "id": "T1-SC-S02",
+      "name": "Billhook"
+    },
+    "Scythe|Smash dominant|3": {
+      "id": "T1-SC-S03",
+      "name": "Drawknife"
+    },
+    "Scythe|Smash dominant|4": {
+      "id": "T1-SC-S04",
+      "name": "Cleaver"
+    },
+    "Scythe|Smash dominant|5": {
+      "id": "T1-SC-S05",
+      "name": "Clinker"
+    },
+    "Scythe|Smash dominant|6": {
+      "id": "T1-SC-S06",
+      "name": "The Millwright"
+    },
+    "Scythe|Smash dominant|7": {
+      "id": "T1-SC-S07",
+      "name": "Millstone"
+    },
+    "Scythe|Smash dominant|8": {
+      "id": "T1-SC-S08",
+      "name": "The Iron Harvest"
+    },
+    "Scythe|Balanced Smash/Exorcism|1": {
+      "id": "T1-SC-M01",
+      "name": "Meadow Blade"
+    },
+    "Scythe|Balanced Smash/Exorcism|2": {
+      "id": "T1-SC-M02",
+      "name": "Crook"
+    },
+    "Scythe|Balanced Smash/Exorcism|3": {
+      "id": "T1-SC-M03",
+      "name": "Halfmoon"
+    },
+    "Scythe|Balanced Smash/Exorcism|4": {
+      "id": "T1-SC-M04",
+      "name": "Portico"
+    },
+    "Scythe|Balanced Smash/Exorcism|5": {
+      "id": "T1-SC-M05",
+      "name": "Pewter"
+    },
+    "Scythe|Balanced Smash/Exorcism|6": {
+      "id": "T1-SC-M06",
+      "name": "Engraver"
+    },
+    "Scythe|Balanced Smash/Exorcism|7": {
+      "id": "T1-SC-M07",
+      "name": "Keepsake"
+    },
+    "Scythe|Balanced Smash/Exorcism|8": {
+      "id": "T1-SC-M08",
+      "name": "Posterity"
+    },
+    "Bow|base|0": {
+      "id": "T1-BW-000",
+      "name": "Ash Bow"
+    },
+    "Bow|Beast dominant|1": {
+      "id": "T1-BW-B01",
+      "name": "Yew Bow"
+    },
+    "Bow|Beast dominant|2": {
+      "id": "T1-BW-B02",
+      "name": "Harewood"
+    },
+    "Bow|Beast dominant|3": {
+      "id": "T1-BW-B03",
+      "name": "Ibex"
+    },
+    "Bow|Beast dominant|4": {
+      "id": "T1-BW-B04",
+      "name": "Kingfisher"
+    },
+    "Bow|Beast dominant|5": {
+      "id": "T1-BW-B05",
+      "name": "Ivory Reed"
+    },
+    "Bow|Beast dominant|6": {
+      "id": "T1-BW-B06",
+      "name": "Heartwood"
+    },
+    "Bow|Beast dominant|7": {
+      "id": "T1-BW-B07",
+      "name": "The Old Stag"
+    },
+    "Bow|Beast dominant|8": {
+      "id": "T1-BW-B08",
+      "name": "The Forester"
+    },
+    "Bow|Exorcism dominant|1": {
+      "id": "T1-BW-E01",
+      "name": "Wayside Bow"
+    },
+    "Bow|Exorcism dominant|2": {
+      "id": "T1-BW-E02",
+      "name": "Silver Willow"
+    },
+    "Bow|Exorcism dominant|3": {
+      "id": "T1-BW-E03",
+      "name": "Harp"
+    },
+    "Bow|Exorcism dominant|4": {
+      "id": "T1-BW-E04",
+      "name": "Tracery"
+    },
+    "Bow|Exorcism dominant|5": {
+      "id": "T1-BW-E05",
+      "name": "Opaline"
+    },
+    "Bow|Exorcism dominant|6": {
+      "id": "T1-BW-E06",
+      "name": "Illumination"
+    },
+    "Bow|Exorcism dominant|7": {
+      "id": "T1-BW-E07",
+      "name": "The Witness"
+    },
+    "Bow|Exorcism dominant|8": {
+      "id": "T1-BW-E08",
+      "name": "Remembrance"
+    },
+    "Bow|Balanced Beast/Exorcism|1": {
+      "id": "T1-BW-M01",
+      "name": "Hazel Bow"
+    },
+    "Bow|Balanced Beast/Exorcism|2": {
+      "id": "T1-BW-M02",
+      "name": "Spindle"
+    },
+    "Bow|Balanced Beast/Exorcism|3": {
+      "id": "T1-BW-M03",
+      "name": "Tern"
+    },
+    "Bow|Balanced Beast/Exorcism|4": {
+      "id": "T1-BW-M04",
+      "name": "Parquet"
+    },
+    "Bow|Balanced Beast/Exorcism|5": {
+      "id": "T1-BW-M05",
+      "name": "Cameo"
+    },
+    "Bow|Balanced Beast/Exorcism|6": {
+      "id": "T1-BW-M06",
+      "name": "Cabinetmaker"
+    },
+    "Bow|Balanced Beast/Exorcism|7": {
+      "id": "T1-BW-M07",
+      "name": "The Pilgrim"
+    },
+    "Bow|Balanced Beast/Exorcism|8": {
+      "id": "T1-BW-M08",
+      "name": "The Fellowship"
+    }
+  },
+  "accessories": {
+    "EF-ACC-R-T1-01": {
+      "name": "Ducat",
+      "ability": null,
+      "visual": "Bronze octagonal merchant signet/coin face"
+    },
+    "EF-ACC-R-T1-02": {
+      "name": "Honeycomb",
+      "ability": null,
+      "visual": "Copper band with five amber hexagonal cells"
+    },
+    "EF-ACC-R-T1-03": {
+      "name": "The Hallmark",
+      "ability": null,
+      "visual": "Forged steel shield-face with Apprentice's Insignia"
+    },
+    "EF-ACC-R-T1-04": {
+      "name": "Red Jasper",
+      "ability": null,
+      "visual": "Reinforced steel setting around broad Crimson Jasper"
+    },
+    "EF-ACC-R-T1-05": {
+      "name": "The Hearth",
+      "ability": null,
+      "visual": "Rounded bronze ring cradling Warmstone cabochon"
+    },
+    "EF-ACC-R-T1-06": {
+      "name": "The Nightjar",
+      "ability": null,
+      "visual": "Asymmetrical dark-silver crescent with Dusk Quartz and navigation-star accent"
+    },
+    "EF-ACC-A-T1-01": {
+      "name": "The Lodestone",
+      "ability": "Quiet Ward",
+      "visual": "Shield-shaped greenstone in dark steel framework"
+    },
+    "EF-ACC-A-T1-02": {
+      "name": "The Lion's Share",
+      "ability": "Steadfast Heart",
+      "visual": "Heavy circular bronze lion medallion with twelve-part mane and red mineral accent"
+    },
+    "EF-ACC-A-T1-03": {
+      "name": "The Silver Barb",
+      "ability": "Keen Instinct",
+      "visual": "Slender lavender-blue crystal in silver arrowhead/barb framework"
+    },
+    "EF-ACC-C-T1-01": {
+      "name": "The Long Road",
+      "ability": "Road Without End",
+      "visual": "Full-length olive/tan traveling cape with winding embroidered roads, milestone clasps and repairs"
+    },
+    "EF-ACC-C-T1-02": {
+      "name": "Coppice",
+      "ability": "Familiar Ground",
+      "visual": null
+    },
+    "EF-ACC-C-T1-03": {
+      "name": "The Journeyman's Colours",
+      "ability": "Forged Through Practice",
+      "visual": null
+    },
+    "EF-ACC-T-T1-01": {
+      "name": "The Pendulum",
+      "ability": "Steady Invocation",
+      "visual": "Suspended weighted instrument"
+    },
+    "EF-ACC-T-T1-02": {
+      "name": "Tinderbox",
+      "ability": "First Spark",
+      "visual": "Flint/striker fire-starting talisman"
+    },
+    "EF-ACC-T-T1-03": {
+      "name": "Trefoil",
+      "ability": "Common Ground",
+      "visual": "Three interlocking discipline materials"
+    },
+    "EF-ACC-B-T1-01": {
+      "name": "Touchmark",
+      "ability": "Careful Craft",
+      "visual": "Shield-shaped anvil maker's seal"
+    },
+    "EF-ACC-B-T1-02": {
+      "name": "Acorn",
+      "ability": "First Growth",
+      "visual": "Hardwood acorn brooch"
+    },
+    "EF-ACC-B-T1-03": {
+      "name": "Silver Thimble",
+      "ability": "Delicate Work",
+      "visual": "Miniature silver finger guard"
+    }
+  },
+  "sets": {
+    "EF-ARM-L-T1-01": "The Drover",
+    "EF-ARM-L-T1-03": "The Kilnman",
+    "EF-ARM-L-T1-02": "Silverstitch",
+    "EF-ARM-M-T1-01": "Ironwood",
+    "EF-ARM-M-T1-02": "Freeguard",
+    "EF-ARM-M-T1-03": "The Saltmarsh",
+    "EF-ARM-H-T1-03": "Deepdelver",
+    "EF-ARM-H-T1-01": "The Riveter",
+    "EF-ARM-H-T1-02": "Bloodstone"
+  },
+  "pieces": {
+    "EF-ARM-L-T1-01-HEAD|0": {
+      "name": null,
+      "prefix": "The Drover",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|0": {
+      "name": null,
+      "prefix": "The Drover",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|0": {
+      "name": null,
+      "prefix": "The Drover",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|0": {
+      "name": null,
+      "prefix": "The Drover",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|0": {
+      "name": null,
+      "prefix": "The Drover",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|1": {
+      "name": null,
+      "prefix": "Field",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|1": {
+      "name": null,
+      "prefix": "Field",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|1": {
+      "name": null,
+      "prefix": "Field",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|1": {
+      "name": null,
+      "prefix": "Field",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|1": {
+      "name": null,
+      "prefix": "Field",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|2": {
+      "name": null,
+      "prefix": "Pathfinder",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|2": {
+      "name": null,
+      "prefix": "Pathfinder",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|2": {
+      "name": null,
+      "prefix": "Pathfinder",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|2": {
+      "name": null,
+      "prefix": "Pathfinder",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|2": {
+      "name": null,
+      "prefix": "Pathfinder",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|3": {
+      "name": null,
+      "prefix": "Fellwalker",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|3": {
+      "name": null,
+      "prefix": "Fellwalker",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|3": {
+      "name": null,
+      "prefix": "Fellwalker",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|3": {
+      "name": null,
+      "prefix": "Fellwalker",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|3": {
+      "name": null,
+      "prefix": "Fellwalker",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|4": {
+      "name": null,
+      "prefix": "Hawthorn",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|4": {
+      "name": null,
+      "prefix": "Hawthorn",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|4": {
+      "name": null,
+      "prefix": "Hawthorn",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|4": {
+      "name": null,
+      "prefix": "Hawthorn",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|4": {
+      "name": null,
+      "prefix": "Hawthorn",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|5": {
+      "name": null,
+      "prefix": "Gossamer",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|5": {
+      "name": null,
+      "prefix": "Gossamer",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|5": {
+      "name": null,
+      "prefix": "Gossamer",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|5": {
+      "name": null,
+      "prefix": "Gossamer",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|5": {
+      "name": null,
+      "prefix": "Gossamer",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|6": {
+      "name": null,
+      "prefix": "The Green Road",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|6": {
+      "name": null,
+      "prefix": "The Green Road",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|6": {
+      "name": null,
+      "prefix": "The Green Road",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|6": {
+      "name": null,
+      "prefix": "The Green Road",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|6": {
+      "name": null,
+      "prefix": "The Green Road",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|7": {
+      "name": null,
+      "prefix": "The Longstride",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|7": {
+      "name": null,
+      "prefix": "The Longstride",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|7": {
+      "name": null,
+      "prefix": "The Longstride",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|7": {
+      "name": null,
+      "prefix": "The Longstride",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|7": {
+      "name": null,
+      "prefix": "The Longstride",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HEAD|8": {
+      "name": null,
+      "prefix": "The Crossroads",
+      "slot": "Hood",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-TORSO|8": {
+      "name": null,
+      "prefix": "The Crossroads",
+      "slot": "Coat",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-LEGS|8": {
+      "name": null,
+      "prefix": "The Crossroads",
+      "slot": "Trousers",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-HANDS|8": {
+      "name": null,
+      "prefix": "The Crossroads",
+      "slot": "Gloves",
+      "visual": null
+    },
+    "EF-ARM-L-T1-01-FEET|8": {
+      "name": null,
+      "prefix": "The Crossroads",
+      "slot": "Boots",
+      "visual": null
+    },
+    "EF-ARM-L-T1-03-HEAD|0": {
+      "name": "Kilnman Goggles",
+      "prefix": "Kilnman",
+      "slot": "Goggles",
+      "visual": "smoked round lenses in stitched leather cups"
+    },
+    "EF-ARM-L-T1-03-TORSO|0": {
+      "name": "Kilnman Apron Coat",
+      "prefix": "Kilnman",
+      "slot": "Apron Coat",
+      "visual": "short brown wrap coat with removable split leather apron"
+    },
+    "EF-ARM-L-T1-03-LEGS|0": {
+      "name": "Kilnman Trousers",
+      "prefix": "Kilnman",
+      "slot": "Trousers",
+      "visual": "loose russet canvas with doubled knees"
+    },
+    "EF-ARM-L-T1-03-HANDS|0": {
+      "name": "Kilnman Gloves",
+      "prefix": "Kilnman",
+      "slot": "Gloves",
+      "visual": "soft hide with doubled palms"
+    },
+    "EF-ARM-L-T1-03-FEET|0": {
+      "name": "Kilnman Boots",
+      "prefix": "Kilnman",
+      "slot": "Boots",
+      "visual": "ankle leather with broad stitched soles"
+    },
+    "EF-ARM-L-T1-03-HEAD|1": {
+      "name": "Stoker Goggles",
+      "prefix": "Stoker",
+      "slot": "Goggles",
+      "visual": "bronze lens rims and adjustable rear strap"
+    },
+    "EF-ARM-L-T1-03-TORSO|1": {
+      "name": "Stoker Apron Coat",
+      "prefix": "Stoker",
+      "slot": "Apron Coat",
+      "visual": "charcoal wool with overlapping apron bib and copper hooks"
+    },
+    "EF-ARM-L-T1-03-LEGS|1": {
+      "name": "Stoker Trousers",
+      "prefix": "Stoker",
+      "slot": "Trousers",
+      "visual": "dark canvas with replaceable knee patches"
+    },
+    "EF-ARM-L-T1-03-HANDS|1": {
+      "name": "Stoker Gloves",
+      "prefix": "Stoker",
+      "slot": "Gloves",
+      "visual": "longer cuffs with folded leather edges"
+    },
+    "EF-ARM-L-T1-03-FEET|1": {
+      "name": "Stoker Boots",
+      "prefix": "Stoker",
+      "slot": "Boots",
+      "visual": "mid-calf uppers with covered laces"
+    },
+    "EF-ARM-L-T1-03-HEAD|2": {
+      "name": "Firebrick Goggles",
+      "prefix": "Firebrick",
+      "slot": "Goggles",
+      "visual": "amber lenses in recessed ceramic rims"
+    },
+    "EF-ARM-L-T1-03-TORSO|2": {
+      "name": "Firebrick Apron Coat",
+      "prefix": "Firebrick",
+      "slot": "Apron Coat",
+      "visual": "brick-red coat with small ceramic forearm tiles and split apron"
+    },
+    "EF-ARM-L-T1-03-LEGS|2": {
+      "name": "Firebrick Trousers",
+      "prefix": "Firebrick",
+      "slot": "Trousers",
+      "visual": "tapered brown legs with curved clay knee inserts"
+    },
+    "EF-ARM-L-T1-03-HANDS|2": {
+      "name": "Firebrick Gloves",
+      "prefix": "Firebrick",
+      "slot": "Gloves",
+      "visual": "layered hide with narrow ceramic wrist guards"
+    },
+    "EF-ARM-L-T1-03-FEET|2": {
+      "name": "Firebrick Boots",
+      "prefix": "Firebrick",
+      "slot": "Boots",
+      "visual": "rounded toes with ceramic shin strips"
+    },
+    "EF-ARM-L-T1-03-HEAD|3": {
+      "name": "Bellows Goggles",
+      "prefix": "Bellows",
+      "slot": "Goggles",
+      "visual": "oval lenses joined by a flexible leather bridge"
+    },
+    "EF-ARM-L-T1-03-TORSO|3": {
+      "name": "Bellows Apron Coat",
+      "prefix": "Bellows",
+      "slot": "Apron Coat",
+      "visual": "pleated side panels and articulated leather shoulders over a rust coat"
+    },
+    "EF-ARM-L-T1-03-LEGS|3": {
+      "name": "Bellows Trousers",
+      "prefix": "Bellows",
+      "slot": "Trousers",
+      "visual": "gusseted thighs and overlapping knee pads"
+    },
+    "EF-ARM-L-T1-03-HANDS|3": {
+      "name": "Bellows Gloves",
+      "prefix": "Bellows",
+      "slot": "Gloves",
+      "visual": "ribbed backs and articulated thumb gussets"
+    },
+    "EF-ARM-L-T1-03-FEET|3": {
+      "name": "Bellows Boots",
+      "prefix": "Bellows",
+      "slot": "Boots",
+      "visual": "accordion ankle gussets and recessed buckles"
+    },
+    "EF-ARM-L-T1-03-HEAD|4": {
+      "name": "Terracotta Goggles",
+      "prefix": "Terracotta",
+      "slot": "Goggles",
+      "visual": "glazed russet ceramic lens housings with bronze collars"
+    },
+    "EF-ARM-L-T1-03-TORSO|4": {
+      "name": "Terracotta Apron Coat",
+      "prefix": "Terracotta",
+      "slot": "Apron Coat",
+      "visual": "fitted ochre coat with incised ceramic apron clasps"
+    },
+    "EF-ARM-L-T1-03-LEGS|4": {
+      "name": "Terracotta Trousers",
+      "prefix": "Terracotta",
+      "slot": "Trousers",
+      "visual": "dark umber cloth with glazed knee plaques"
+    },
+    "EF-ARM-L-T1-03-HANDS|4": {
+      "name": "Terracotta Gloves",
+      "prefix": "Terracotta",
+      "slot": "Gloves",
+      "visual": "polished brown hide with terracotta cuff insets"
+    },
+    "EF-ARM-L-T1-03-FEET|4": {
+      "name": "Terracotta Boots",
+      "prefix": "Terracotta",
+      "slot": "Boots",
+      "visual": "russet leather with shaped ceramic shin caps"
+    },
+    "EF-ARM-L-T1-03-HEAD|5": {
+      "name": "Porcelain Glaze Goggles",
+      "prefix": "Porcelain Glaze",
+      "slot": "Goggles",
+      "visual": "pale glazed lens frames with smoked glass"
+    },
+    "EF-ARM-L-T1-03-TORSO|5": {
+      "name": "Porcelain Glaze Apron Coat",
+      "prefix": "Porcelain Glaze",
+      "slot": "Apron Coat",
+      "visual": "ivory-lined charcoal coat with thin cream ceramic borders"
+    },
+    "EF-ARM-L-T1-03-LEGS|5": {
+      "name": "Porcelain Glaze Trousers",
+      "prefix": "Porcelain Glaze",
+      "slot": "Trousers",
+      "visual": "gray-brown fabric with small ivory knee inserts"
+    },
+    "EF-ARM-L-T1-03-HANDS|5": {
+      "name": "Porcelain Glaze Gloves",
+      "prefix": "Porcelain Glaze",
+      "slot": "Gloves",
+      "visual": "fine dark leather with pale glazed cuff borders"
+    },
+    "EF-ARM-L-T1-03-FEET|5": {
+      "name": "Porcelain Glaze Boots",
+      "prefix": "Porcelain Glaze",
+      "slot": "Boots",
+      "visual": "soft brown uppers with ivory ankle fittings"
+    },
+    "EF-ARM-L-T1-03-HEAD|6": {
+      "name": "The Pottery Goggles",
+      "prefix": "The Pottery",
+      "slot": "Goggles",
+      "visual": "asymmetric maker-stamped bronze lens surrounds"
+    },
+    "EF-ARM-L-T1-03-TORSO|6": {
+      "name": "The Pottery Apron Coat",
+      "prefix": "The Pottery",
+      "slot": "Apron Coat",
+      "visual": "layered clay-red apron coat with individually patterned ceramic fasteners"
+    },
+    "EF-ARM-L-T1-03-LEGS|6": {
+      "name": "The Pottery Trousers",
+      "prefix": "The Pottery",
+      "slot": "Trousers",
+      "visual": "warm gray cloth with incised geometric knee fittings"
+    },
+    "EF-ARM-L-T1-03-HANDS|6": {
+      "name": "The Pottery Gloves",
+      "prefix": "The Pottery",
+      "slot": "Gloves",
+      "visual": "ochre leather with stamped workshop emblems"
+    },
+    "EF-ARM-L-T1-03-FEET|6": {
+      "name": "The Pottery Boots",
+      "prefix": "The Pottery",
+      "slot": "Boots",
+      "visual": "brown leather with patterned ceramic side clasps"
+    },
+    "EF-ARM-L-T1-03-HEAD|7": {
+      "name": "The Kilnmaster Goggles",
+      "prefix": "The Kilnmaster",
+      "slot": "Goggles",
+      "visual": "precisely fitted bronze and black ceramic goggles"
+    },
+    "EF-ARM-L-T1-03-TORSO|7": {
+      "name": "The Kilnmaster Apron Coat",
+      "prefix": "The Kilnmaster",
+      "slot": "Apron Coat",
+      "visual": "deep red tailored coat with broad dark apron and gold-thread seams"
+    },
+    "EF-ARM-L-T1-03-LEGS|7": {
+      "name": "The Kilnmaster Trousers",
+      "prefix": "The Kilnmaster",
+      "slot": "Trousers",
+      "visual": "charcoal trousers with recessed bronze-edged knee panels"
+    },
+    "EF-ARM-L-T1-03-HANDS|7": {
+      "name": "The Kilnmaster Gloves",
+      "prefix": "The Kilnmaster",
+      "slot": "Gloves",
+      "visual": "dark hide with fine bronze cuff frames"
+    },
+    "EF-ARM-L-T1-03-FEET|7": {
+      "name": "The Kilnmaster Boots",
+      "prefix": "The Kilnmaster",
+      "slot": "Boots",
+      "visual": "black-brown boots with polished bronze shin edging"
+    },
+    "EF-ARM-L-T1-03-HEAD|8": {
+      "name": "Giltware Goggles",
+      "prefix": "Giltware",
+      "slot": "Goggles",
+      "visual": "ivory ceramic frames with gold-inlaid kiln marks"
+    },
+    "EF-ARM-L-T1-03-TORSO|8": {
+      "name": "Giltware Apron Coat",
+      "prefix": "Giltware",
+      "slot": "Apron Coat",
+      "visual": "umber coat with cream lining and flowing gold geometric apron borders"
+    },
+    "EF-ARM-L-T1-03-LEGS|8": {
+      "name": "Giltware Trousers",
+      "prefix": "Giltware",
+      "slot": "Trousers",
+      "visual": "deep brown fitted cloth with ivory and bronze knee fittings"
+    },
+    "EF-ARM-L-T1-03-HANDS|8": {
+      "name": "Giltware Gloves",
+      "prefix": "Giltware",
+      "slot": "Gloves",
+      "visual": "fine russet leather with engraved ceramic wrist clasps"
+    },
+    "EF-ARM-L-T1-03-FEET|8": {
+      "name": "Giltware Boots",
+      "prefix": "Giltware",
+      "slot": "Boots",
+      "visual": "warm leather with ivory shin inserts and gold-edged cuffs"
+    },
+    "EF-ARM-L-T1-02-HEAD|0": {
+      "name": "Silverstitch Hood",
+      "prefix": "Silverstitch",
+      "slot": "Hood",
+      "visual": "soft plum hood with narrow gray binding"
+    },
+    "EF-ARM-L-T1-02-TORSO|0": {
+      "name": "Silverstitch Coat",
+      "prefix": "Silverstitch",
+      "slot": "Coat",
+      "visual": "violet wrap coat with simple silver running stitches"
+    },
+    "EF-ARM-L-T1-02-LEGS|0": {
+      "name": "Silverstitch Trousers",
+      "prefix": "Silverstitch",
+      "slot": "Trousers",
+      "visual": "loose charcoal-purple cloth with sewn knee patches"
+    },
+    "EF-ARM-L-T1-02-HANDS|0": {
+      "name": "Silverstitch Gloves",
+      "prefix": "Silverstitch",
+      "slot": "Gloves",
+      "visual": "plum cloth-backed leather gloves"
+    },
+    "EF-ARM-L-T1-02-FEET|0": {
+      "name": "Silverstitch Boots",
+      "prefix": "Silverstitch",
+      "slot": "Boots",
+      "visual": "soft dark leather with violet cuffs"
+    },
+    "EF-ARM-L-T1-02-HEAD|1": {
+      "name": "Hemstitch Hood",
+      "prefix": "Hemstitch",
+      "slot": "Hood",
+      "visual": "rounded hood with openwork border"
+    },
+    "EF-ARM-L-T1-02-TORSO|1": {
+      "name": "Hemstitch Coat",
+      "prefix": "Hemstitch",
+      "slot": "Coat",
+      "visual": "fitted violet coat with hemstitched split panels"
+    },
+    "EF-ARM-L-T1-02-LEGS|1": {
+      "name": "Hemstitch Trousers",
+      "prefix": "Hemstitch",
+      "slot": "Trousers",
+      "visual": "tapered trousers with openwork outer seams"
+    },
+    "EF-ARM-L-T1-02-HANDS|1": {
+      "name": "Hemstitch Gloves",
+      "prefix": "Hemstitch",
+      "slot": "Gloves",
+      "visual": "fine leather with stitched fabric cuffs"
+    },
+    "EF-ARM-L-T1-02-FEET|1": {
+      "name": "Hemstitch Boots",
+      "prefix": "Hemstitch",
+      "slot": "Boots",
+      "visual": "folded cuffs with silver-thread seams"
+    },
+    "EF-ARM-L-T1-02-HEAD|2": {
+      "name": "Samite Hood",
+      "prefix": "Samite",
+      "slot": "Hood",
+      "visual": "deep purple hood with lustrous lining"
+    },
+    "EF-ARM-L-T1-02-TORSO|2": {
+      "name": "Samite Coat",
+      "prefix": "Samite",
+      "slot": "Coat",
+      "visual": "layered patterned textile coat with silver collar clasp"
+    },
+    "EF-ARM-L-T1-02-LEGS|2": {
+      "name": "Samite Trousers",
+      "prefix": "Samite",
+      "slot": "Trousers",
+      "visual": "dense purple fabric with woven knee reinforcement"
+    },
+    "EF-ARM-L-T1-02-HANDS|2": {
+      "name": "Samite Gloves",
+      "prefix": "Samite",
+      "slot": "Gloves",
+      "visual": "silk-backed leather with small silver wrist tabs"
+    },
+    "EF-ARM-L-T1-02-FEET|2": {
+      "name": "Samite Boots",
+      "prefix": "Samite",
+      "slot": "Boots",
+      "visual": "dark leather with patterned textile shafts"
+    },
+    "EF-ARM-L-T1-02-HEAD|3": {
+      "name": "Damask Hood",
+      "prefix": "Damask",
+      "slot": "Hood",
+      "visual": "woven floral hood border and fitted brow"
+    },
+    "EF-ARM-L-T1-02-TORSO|3": {
+      "name": "Damask Coat",
+      "prefix": "Damask",
+      "slot": "Coat",
+      "visual": "reversible patterned coat with broad diagonal lapel"
+    },
+    "EF-ARM-L-T1-02-LEGS|3": {
+      "name": "Damask Trousers",
+      "prefix": "Damask",
+      "slot": "Trousers",
+      "visual": "subtle patterned outer thighs and plain inner legs"
+    },
+    "EF-ARM-L-T1-02-HANDS|3": {
+      "name": "Damask Gloves",
+      "prefix": "Damask",
+      "slot": "Gloves",
+      "visual": "patterned cloth backs with flexible leather fingers"
+    },
+    "EF-ARM-L-T1-02-FEET|3": {
+      "name": "Damask Boots",
+      "prefix": "Damask",
+      "slot": "Boots",
+      "visual": "damask cuffs and slender silver side buckles"
+    },
+    "EF-ARM-L-T1-02-HEAD|4": {
+      "name": "Needlelace Hood",
+      "prefix": "Needlelace",
+      "slot": "Hood",
+      "visual": "fine ivory lace over opaque plum hood"
+    },
+    "EF-ARM-L-T1-02-TORSO|4": {
+      "name": "Needlelace Coat",
+      "prefix": "Needlelace",
+      "slot": "Coat",
+      "visual": "asymmetric lace-edged coat panels with silver fastenings"
+    },
+    "EF-ARM-L-T1-02-LEGS|4": {
+      "name": "Needlelace Trousers",
+      "prefix": "Needlelace",
+      "slot": "Trousers",
+      "visual": "narrow lace strips over reinforced outer seams"
+    },
+    "EF-ARM-L-T1-02-HANDS|4": {
+      "name": "Needlelace Gloves",
+      "prefix": "Needlelace",
+      "slot": "Gloves",
+      "visual": "delicate embroidered backs and fitted silver clasps"
+    },
+    "EF-ARM-L-T1-02-FEET|4": {
+      "name": "Needlelace Boots",
+      "prefix": "Needlelace",
+      "slot": "Boots",
+      "visual": "ivory lace cuff overlays and dark rounded toes"
+    },
+    "EF-ARM-L-T1-02-HEAD|5": {
+      "name": "Mooncloth Hood",
+      "prefix": "Mooncloth",
+      "slot": "Hood",
+      "visual": "pale lilac hood with softly lustrous lining"
+    },
+    "EF-ARM-L-T1-02-TORSO|5": {
+      "name": "Mooncloth Coat",
+      "prefix": "Mooncloth",
+      "slot": "Coat",
+      "visual": "silver-gray layered textile coat with translucent outer hems"
+    },
+    "EF-ARM-L-T1-02-LEGS|5": {
+      "name": "Mooncloth Trousers",
+      "prefix": "Mooncloth",
+      "slot": "Trousers",
+      "visual": "muted lilac cloth with opaque reinforced knees"
+    },
+    "EF-ARM-L-T1-02-HANDS|5": {
+      "name": "Mooncloth Gloves",
+      "prefix": "Mooncloth",
+      "slot": "Gloves",
+      "visual": "gray leather with pale woven hand panels"
+    },
+    "EF-ARM-L-T1-02-FEET|5": {
+      "name": "Mooncloth Boots",
+      "prefix": "Mooncloth",
+      "slot": "Boots",
+      "visual": "slate leather with silver-gray fabric shafts"
+    },
+    "EF-ARM-L-T1-02-HEAD|6": {
+      "name": "The Tapestry Hood",
+      "prefix": "The Tapestry",
+      "slot": "Hood",
+      "visual": "hood with miniature woven architectural border"
+    },
+    "EF-ARM-L-T1-02-TORSO|6": {
+      "name": "The Tapestry Coat",
+      "prefix": "The Tapestry",
+      "slot": "Coat",
+      "visual": "deep violet coat with continuous woven narrative along split hems"
+    },
+    "EF-ARM-L-T1-02-LEGS|6": {
+      "name": "The Tapestry Trousers",
+      "prefix": "The Tapestry",
+      "slot": "Trousers",
+      "visual": "dark plum trousers with coordinated woven side panels"
+    },
+    "EF-ARM-L-T1-02-HANDS|6": {
+      "name": "The Tapestry Gloves",
+      "prefix": "The Tapestry",
+      "slot": "Gloves",
+      "visual": "embroidered cuffs showing miniature arches"
+    },
+    "EF-ARM-L-T1-02-FEET|6": {
+      "name": "The Tapestry Boots",
+      "prefix": "The Tapestry",
+      "slot": "Boots",
+      "visual": "purple leather with woven architectural cuff bands"
+    },
+    "EF-ARM-L-T1-02-HEAD|7": {
+      "name": "The Silversmith’s Thread Hood",
+      "prefix": "The Silversmith’s Thread",
+      "slot": "Hood",
+      "visual": "rounded dark hood with precise silver braid"
+    },
+    "EF-ARM-L-T1-02-TORSO|7": {
+      "name": "The Silversmith’s Thread Coat",
+      "prefix": "The Silversmith’s Thread",
+      "slot": "Coat",
+      "visual": "ink-purple tailored coat with interlocking silver embroidery"
+    },
+    "EF-ARM-L-T1-02-LEGS|7": {
+      "name": "The Silversmith’s Thread Trousers",
+      "prefix": "The Silversmith’s Thread",
+      "slot": "Trousers",
+      "visual": "charcoal cloth with silver-edged tailored knee panels"
+    },
+    "EF-ARM-L-T1-02-HANDS|7": {
+      "name": "The Silversmith’s Thread Gloves",
+      "prefix": "The Silversmith’s Thread",
+      "slot": "Gloves",
+      "visual": "fine black leather with silver wire embroidery"
+    },
+    "EF-ARM-L-T1-02-FEET|7": {
+      "name": "The Silversmith’s Thread Boots",
+      "prefix": "The Silversmith’s Thread",
+      "slot": "Boots",
+      "visual": "dark boots with silver braid and compact engraved clasps"
+    },
+    "EF-ARM-L-T1-02-HEAD|8": {
+      "name": "The Great Loom Hood",
+      "prefix": "The Great Loom",
+      "slot": "Hood",
+      "visual": "ivory-lined purple hood with intricate woven borders"
+    },
+    "EF-ARM-L-T1-02-TORSO|8": {
+      "name": "The Great Loom Coat",
+      "prefix": "The Great Loom",
+      "slot": "Coat",
+      "visual": "royal plum coat with ivory panels and continuous silver tapestry"
+    },
+    "EF-ARM-L-T1-02-LEGS|8": {
+      "name": "The Great Loom Trousers",
+      "prefix": "The Great Loom",
+      "slot": "Trousers",
+      "visual": "deep purple trousers with elaborate woven outer seams"
+    },
+    "EF-ARM-L-T1-02-HANDS|8": {
+      "name": "The Great Loom Gloves",
+      "prefix": "The Great Loom",
+      "slot": "Gloves",
+      "visual": "supple plum leather with silver and ivory cuffs"
+    },
+    "EF-ARM-L-T1-02-FEET|8": {
+      "name": "The Great Loom Boots",
+      "prefix": "The Great Loom",
+      "slot": "Boots",
+      "visual": "dark violet leather with ivory woven shafts and silver fittings"
+    },
+    "EF-ARM-M-T1-01-HEAD|0": {
+      "name": "Ironwood Goggles",
+      "prefix": "Ironwood",
+      "slot": "Goggles",
+      "visual": "round clear lenses in leather frames"
+    },
+    "EF-ARM-M-T1-01-TORSO|0": {
+      "name": "Ironwood Harness",
+      "prefix": "Ironwood",
+      "slot": "Harness",
+      "visual": "brown leather vest with curved hardwood ribs"
+    },
+    "EF-ARM-M-T1-01-LEGS|0": {
+      "name": "Ironwood Legguards",
+      "prefix": "Ironwood",
+      "slot": "Legguards",
+      "visual": "canvas legs with small wood knee guards"
+    },
+    "EF-ARM-M-T1-01-HANDS|0": {
+      "name": "Ironwood Gloves",
+      "prefix": "Ironwood",
+      "slot": "Gloves",
+      "visual": "hide gloves with wooden back tabs"
+    },
+    "EF-ARM-M-T1-01-FEET|0": {
+      "name": "Ironwood Boots",
+      "prefix": "Ironwood",
+      "slot": "Boots",
+      "visual": "brown boots with leather shin straps"
+    },
+    "EF-ARM-M-T1-01-HEAD|1": {
+      "name": "Sapwood Goggles",
+      "prefix": "Sapwood",
+      "slot": "Goggles",
+      "visual": "bronze-rimmed goggles with padded bridge"
+    },
+    "EF-ARM-M-T1-01-TORSO|1": {
+      "name": "Sapwood Harness",
+      "prefix": "Sapwood",
+      "slot": "Harness",
+      "visual": "pale bentwood shoulder strips over dark leather"
+    },
+    "EF-ARM-M-T1-01-LEGS|1": {
+      "name": "Sapwood Legguards",
+      "prefix": "Sapwood",
+      "slot": "Legguards",
+      "visual": "layered leather thighs and pale wood knee cups"
+    },
+    "EF-ARM-M-T1-01-HANDS|1": {
+      "name": "Sapwood Gloves",
+      "prefix": "Sapwood",
+      "slot": "Gloves",
+      "visual": "stitched hide with bentwood wrist strips"
+    },
+    "EF-ARM-M-T1-01-FEET|1": {
+      "name": "Sapwood Boots",
+      "prefix": "Sapwood",
+      "slot": "Boots",
+      "visual": "leather boots with pale wood shin splints"
+    },
+    "EF-ARM-M-T1-01-HEAD|2": {
+      "name": "Joinery Goggles",
+      "prefix": "Joinery",
+      "slot": "Goggles",
+      "visual": "oval lenses in carved hardwood surrounds"
+    },
+    "EF-ARM-M-T1-01-TORSO|2": {
+      "name": "Joinery Harness",
+      "prefix": "Joinery",
+      "slot": "Harness",
+      "visual": "dark hardwood rib cage with overlapping bronze joints"
+    },
+    "EF-ARM-M-T1-01-LEGS|2": {
+      "name": "Joinery Legguards",
+      "prefix": "Joinery",
+      "slot": "Legguards",
+      "visual": "shaped wood thigh panels and articulated knees"
+    },
+    "EF-ARM-M-T1-01-HANDS|2": {
+      "name": "Joinery Gloves",
+      "prefix": "Joinery",
+      "slot": "Gloves",
+      "visual": "curved wood hand plates over leather"
+    },
+    "EF-ARM-M-T1-01-FEET|2": {
+      "name": "Joinery Boots",
+      "prefix": "Joinery",
+      "slot": "Boots",
+      "visual": "fitted wood shin panels and recessed buckles"
+    },
+    "EF-ARM-M-T1-01-HEAD|3": {
+      "name": "Mortise Goggles",
+      "prefix": "Mortise",
+      "slot": "Goggles",
+      "visual": "goggle frames joined by visible pegged bridge"
+    },
+    "EF-ARM-M-T1-01-TORSO|3": {
+      "name": "Mortise Harness",
+      "prefix": "Mortise",
+      "slot": "Harness",
+      "visual": "interlocking hardwood chest panels with recessed bronze pins"
+    },
+    "EF-ARM-M-T1-01-LEGS|3": {
+      "name": "Mortise Legguards",
+      "prefix": "Mortise",
+      "slot": "Legguards",
+      "visual": "jointed thigh slats with flexible knee gaps"
+    },
+    "EF-ARM-M-T1-01-HANDS|3": {
+      "name": "Mortise Gloves",
+      "prefix": "Mortise",
+      "slot": "Gloves",
+      "visual": "pegged wood back plates and leather fingers"
+    },
+    "EF-ARM-M-T1-01-FEET|3": {
+      "name": "Mortise Boots",
+      "prefix": "Mortise",
+      "slot": "Boots",
+      "visual": "mortised shin strips with hinged side straps"
+    },
+    "EF-ARM-M-T1-01-HEAD|4": {
+      "name": "Burr Oak Goggles",
+      "prefix": "Burr Oak",
+      "slot": "Goggles",
+      "visual": "polished burl frames with bronze lens collars"
+    },
+    "EF-ARM-M-T1-01-TORSO|4": {
+      "name": "Burr Oak Harness",
+      "prefix": "Burr Oak",
+      "slot": "Harness",
+      "visual": "figured oak chest ribs and curved shoulder shells"
+    },
+    "EF-ARM-M-T1-01-LEGS|4": {
+      "name": "Burr Oak Legguards",
+      "prefix": "Burr Oak",
+      "slot": "Legguards",
+      "visual": "burlwood knee caps with dark leather surrounds"
+    },
+    "EF-ARM-M-T1-01-HANDS|4": {
+      "name": "Burr Oak Gloves",
+      "prefix": "Burr Oak",
+      "slot": "Gloves",
+      "visual": "polished burl hand plates with bronze edges"
+    },
+    "EF-ARM-M-T1-01-FEET|4": {
+      "name": "Burr Oak Boots",
+      "prefix": "Burr Oak",
+      "slot": "Boots",
+      "visual": "figured wood shin guards over chestnut leather"
+    },
+    "EF-ARM-M-T1-01-HEAD|5": {
+      "name": "Whitewood Goggles",
+      "prefix": "Whitewood",
+      "slot": "Goggles",
+      "visual": "pale wood goggles with silver rims"
+    },
+    "EF-ARM-M-T1-01-TORSO|5": {
+      "name": "Whitewood Harness",
+      "prefix": "Whitewood",
+      "slot": "Harness",
+      "visual": "light-colored laminated hardwood ribs over sage leather"
+    },
+    "EF-ARM-M-T1-01-LEGS|5": {
+      "name": "Whitewood Legguards",
+      "prefix": "Whitewood",
+      "slot": "Legguards",
+      "visual": "pale laminated thigh plates and compact knee cups"
+    },
+    "EF-ARM-M-T1-01-HANDS|5": {
+      "name": "Whitewood Gloves",
+      "prefix": "Whitewood",
+      "slot": "Gloves",
+      "visual": "ivory-toned wood plates with flexible joints"
+    },
+    "EF-ARM-M-T1-01-FEET|5": {
+      "name": "Whitewood Boots",
+      "prefix": "Whitewood",
+      "slot": "Boots",
+      "visual": "pale wood shin shells and dark flexible ankles"
+    },
+    "EF-ARM-M-T1-01-HEAD|6": {
+      "name": "The Coppicer Goggles",
+      "prefix": "The Coppicer",
+      "slot": "Goggles",
+      "visual": "green-lined carved goggles with leaf-shaped bridge"
+    },
+    "EF-ARM-M-T1-01-TORSO|6": {
+      "name": "The Coppicer Harness",
+      "prefix": "The Coppicer",
+      "slot": "Harness",
+      "visual": "layered dark wood harness with carved growth rings"
+    },
+    "EF-ARM-M-T1-01-LEGS|6": {
+      "name": "The Coppicer Legguards",
+      "prefix": "The Coppicer",
+      "slot": "Legguards",
+      "visual": "articulated wood thigh guards with grain-following edges"
+    },
+    "EF-ARM-M-T1-01-HANDS|6": {
+      "name": "The Coppicer Gloves",
+      "prefix": "The Coppicer",
+      "slot": "Gloves",
+      "visual": "carved wood knuckle strips on leather"
+    },
+    "EF-ARM-M-T1-01-FEET|6": {
+      "name": "The Coppicer Boots",
+      "prefix": "The Coppicer",
+      "slot": "Boots",
+      "visual": "curved hardwood shin guards with carved ring motifs"
+    },
+    "EF-ARM-M-T1-01-HEAD|7": {
+      "name": "The Joiner Goggles",
+      "prefix": "The Joiner",
+      "slot": "Goggles",
+      "visual": "precision-fitted wood and bronze goggle frames"
+    },
+    "EF-ARM-M-T1-01-TORSO|7": {
+      "name": "The Joiner Harness",
+      "prefix": "The Joiner",
+      "slot": "Harness",
+      "visual": "complex interlocking wood chest ribs with flush bronze joints"
+    },
+    "EF-ARM-M-T1-01-LEGS|7": {
+      "name": "The Joiner Legguards",
+      "prefix": "The Joiner",
+      "slot": "Legguards",
+      "visual": "fitted laminated thigh and knee assemblies"
+    },
+    "EF-ARM-M-T1-01-HANDS|7": {
+      "name": "The Joiner Gloves",
+      "prefix": "The Joiner",
+      "slot": "Gloves",
+      "visual": "jointed hardwood hand plates with flush pins"
+    },
+    "EF-ARM-M-T1-01-FEET|7": {
+      "name": "The Joiner Boots",
+      "prefix": "The Joiner",
+      "slot": "Boots",
+      "visual": "laminated shin guards with precise hinged fastenings"
+    },
+    "EF-ARM-M-T1-01-HEAD|8": {
+      "name": "The Old Oak Goggles",
+      "prefix": "The Old Oak",
+      "slot": "Goggles",
+      "visual": "dark polished oak frames with gold-inlaid grain"
+    },
+    "EF-ARM-M-T1-01-TORSO|8": {
+      "name": "The Old Oak Harness",
+      "prefix": "The Old Oak",
+      "slot": "Harness",
+      "visual": "masterwork curved oak harness with bronze-framed growth-ring motif"
+    },
+    "EF-ARM-M-T1-01-LEGS|8": {
+      "name": "The Old Oak Legguards",
+      "prefix": "The Old Oak",
+      "slot": "Legguards",
+      "visual": "dark oak articulated thigh plates with gold-edged knee cups"
+    },
+    "EF-ARM-M-T1-01-HANDS|8": {
+      "name": "The Old Oak Gloves",
+      "prefix": "The Old Oak",
+      "slot": "Gloves",
+      "visual": "polished oak hand guards with fine inlaid grain"
+    },
+    "EF-ARM-M-T1-01-FEET|8": {
+      "name": "The Old Oak Boots",
+      "prefix": "The Old Oak",
+      "slot": "Boots",
+      "visual": "dark leather boots with oak shin shells and gold-edged joints"
+    },
+    "EF-ARM-M-T1-02-HEAD|0": {
+      "name": "Freeguard Helmet",
+      "prefix": "Freeguard",
+      "slot": "Helmet",
+      "visual": "open iron cap with leather neck flap"
+    },
+    "EF-ARM-M-T1-02-TORSO|0": {
+      "name": "Freeguard Harness",
+      "prefix": "Freeguard",
+      "slot": "Harness",
+      "visual": "short mail shirt under brown leather harness"
+    },
+    "EF-ARM-M-T1-02-LEGS|0": {
+      "name": "Freeguard Legguards",
+      "prefix": "Freeguard",
+      "slot": "Legguards",
+      "visual": "padded trousers with leather knee cups"
+    },
+    "EF-ARM-M-T1-02-HANDS|0": {
+      "name": "Freeguard Gauntlets",
+      "prefix": "Freeguard",
+      "slot": "Gauntlets",
+      "visual": "leather gloves with mail backs"
+    },
+    "EF-ARM-M-T1-02-FEET|0": {
+      "name": "Freeguard Boots",
+      "prefix": "Freeguard",
+      "slot": "Boots",
+      "visual": "sturdy leather boots with iron buckles"
+    },
+    "EF-ARM-M-T1-02-HEAD|1": {
+      "name": "Watchman Helmet",
+      "prefix": "Watchman",
+      "slot": "Helmet",
+      "visual": "rounded cap with brow band and cheek tabs"
+    },
+    "EF-ARM-M-T1-02-TORSO|1": {
+      "name": "Watchman Harness",
+      "prefix": "Watchman",
+      "slot": "Harness",
+      "visual": "mail vest with compact iron shoulder plates"
+    },
+    "EF-ARM-M-T1-02-LEGS|1": {
+      "name": "Watchman Legguards",
+      "prefix": "Watchman",
+      "slot": "Legguards",
+      "visual": "mail-backed thigh strips and iron knee cups"
+    },
+    "EF-ARM-M-T1-02-HANDS|1": {
+      "name": "Watchman Gauntlets",
+      "prefix": "Watchman",
+      "slot": "Gauntlets",
+      "visual": "mail-backed gloves with iron wrist bands"
+    },
+    "EF-ARM-M-T1-02-FEET|1": {
+      "name": "Watchman Boots",
+      "prefix": "Watchman",
+      "slot": "Boots",
+      "visual": "leather boots with small iron shin plates"
+    },
+    "EF-ARM-M-T1-02-HEAD|2": {
+      "name": "Pikeman Helmet",
+      "prefix": "Pikeman",
+      "slot": "Helmet",
+      "visual": "open steel helmet with fitted cheek guards"
+    },
+    "EF-ARM-M-T1-02-TORSO|2": {
+      "name": "Pikeman Harness",
+      "prefix": "Pikeman",
+      "slot": "Harness",
+      "visual": "steel breast panel over mail and split red skirt"
+    },
+    "EF-ARM-M-T1-02-LEGS|2": {
+      "name": "Pikeman Legguards",
+      "prefix": "Pikeman",
+      "slot": "Legguards",
+      "visual": "steel thigh splints over padded cloth"
+    },
+    "EF-ARM-M-T1-02-HANDS|2": {
+      "name": "Pikeman Gauntlets",
+      "prefix": "Pikeman",
+      "slot": "Gauntlets",
+      "visual": "segmented steel hand guards over leather"
+    },
+    "EF-ARM-M-T1-02-FEET|2": {
+      "name": "Pikeman Boots",
+      "prefix": "Pikeman",
+      "slot": "Boots",
+      "visual": "articulated steel shin strips and leather toes"
+    },
+    "EF-ARM-M-T1-02-HEAD|3": {
+      "name": "Garrison Helmet",
+      "prefix": "Garrison",
+      "slot": "Helmet",
+      "visual": "steel cap with hinged cheek sections"
+    },
+    "EF-ARM-M-T1-02-TORSO|3": {
+      "name": "Garrison Harness",
+      "prefix": "Garrison",
+      "slot": "Harness",
+      "visual": "fitted breastplate with articulated shoulder lames and red sash"
+    },
+    "EF-ARM-M-T1-02-LEGS|3": {
+      "name": "Garrison Legguards",
+      "prefix": "Garrison",
+      "slot": "Legguards",
+      "visual": "layered thigh plates with rounded knee cops"
+    },
+    "EF-ARM-M-T1-02-HANDS|3": {
+      "name": "Garrison Gauntlets",
+      "prefix": "Garrison",
+      "slot": "Gauntlets",
+      "visual": "steel hand lames with fitted wrist cuffs"
+    },
+    "EF-ARM-M-T1-02-FEET|3": {
+      "name": "Garrison Boots",
+      "prefix": "Garrison",
+      "slot": "Boots",
+      "visual": "curved greaves with recessed straps"
+    },
+    "EF-ARM-M-T1-02-HEAD|4": {
+      "name": "The Contract Helmet",
+      "prefix": "The Contract",
+      "slot": "Helmet",
+      "visual": "engraved open helmet with maker-stamped brow"
+    },
+    "EF-ARM-M-T1-02-TORSO|4": {
+      "name": "The Contract Harness",
+      "prefix": "The Contract",
+      "slot": "Harness",
+      "visual": "steel harness with red cloth panel and engraved contract clasp"
+    },
+    "EF-ARM-M-T1-02-LEGS|4": {
+      "name": "The Contract Legguards",
+      "prefix": "The Contract",
+      "slot": "Legguards",
+      "visual": "steel thigh plates with stamped edge markings"
+    },
+    "EF-ARM-M-T1-02-HANDS|4": {
+      "name": "The Contract Gauntlets",
+      "prefix": "The Contract",
+      "slot": "Gauntlets",
+      "visual": "engraved steel hand plates and leather fingers"
+    },
+    "EF-ARM-M-T1-02-FEET|4": {
+      "name": "The Contract Boots",
+      "prefix": "The Contract",
+      "slot": "Boots",
+      "visual": "polished greaves with stamped side clasps"
+    },
+    "EF-ARM-M-T1-02-HEAD|5": {
+      "name": "Pale Steel Helmet",
+      "prefix": "Pale Steel",
+      "slot": "Helmet",
+      "visual": "satin pale helmet with dark red lining"
+    },
+    "EF-ARM-M-T1-02-TORSO|5": {
+      "name": "Pale Steel Harness",
+      "prefix": "Pale Steel",
+      "slot": "Harness",
+      "visual": "pale steel breastplate over charcoal mail and muted red panels"
+    },
+    "EF-ARM-M-T1-02-LEGS|5": {
+      "name": "Pale Steel Legguards",
+      "prefix": "Pale Steel",
+      "slot": "Legguards",
+      "visual": "light steel thigh lames and dark padded joints"
+    },
+    "EF-ARM-M-T1-02-HANDS|5": {
+      "name": "Pale Steel Gauntlets",
+      "prefix": "Pale Steel",
+      "slot": "Gauntlets",
+      "visual": "pale steel articulated gauntlets"
+    },
+    "EF-ARM-M-T1-02-FEET|5": {
+      "name": "Pale Steel Boots",
+      "prefix": "Pale Steel",
+      "slot": "Boots",
+      "visual": "pale greaves over dark leather boots"
+    },
+    "EF-ARM-M-T1-02-HEAD|6": {
+      "name": "The Company Helmet",
+      "prefix": "The Company",
+      "slot": "Helmet",
+      "visual": "helmet with small red cloth crest laid flat"
+    },
+    "EF-ARM-M-T1-02-TORSO|6": {
+      "name": "The Company Harness",
+      "prefix": "The Company",
+      "slot": "Harness",
+      "visual": "steel harness with red company colors and compact shoulders"
+    },
+    "EF-ARM-M-T1-02-LEGS|6": {
+      "name": "The Company Legguards",
+      "prefix": "The Company",
+      "slot": "Legguards",
+      "visual": "red-backed steel thigh plates with company marks"
+    },
+    "EF-ARM-M-T1-02-HANDS|6": {
+      "name": "The Company Gauntlets",
+      "prefix": "The Company",
+      "slot": "Gauntlets",
+      "visual": "steel gauntlets with red-lined cuffs"
+    },
+    "EF-ARM-M-T1-02-FEET|6": {
+      "name": "The Company Boots",
+      "prefix": "The Company",
+      "slot": "Boots",
+      "visual": "steel greaves with red leather straps"
+    },
+    "EF-ARM-M-T1-02-HEAD|7": {
+      "name": "The Captain Helmet",
+      "prefix": "The Captain",
+      "slot": "Helmet",
+      "visual": "polished open helmet with bronze brow inlay"
+    },
+    "EF-ARM-M-T1-02-TORSO|7": {
+      "name": "The Captain Harness",
+      "prefix": "The Captain",
+      "slot": "Harness",
+      "visual": "tailored steel breastplate with red split surcoat and bronze edging"
+    },
+    "EF-ARM-M-T1-02-LEGS|7": {
+      "name": "The Captain Legguards",
+      "prefix": "The Captain",
+      "slot": "Legguards",
+      "visual": "fitted steel thigh lames with bronze knee borders"
+    },
+    "EF-ARM-M-T1-02-HANDS|7": {
+      "name": "The Captain Gauntlets",
+      "prefix": "The Captain",
+      "slot": "Gauntlets",
+      "visual": "polished gauntlets with engraved cuff bands"
+    },
+    "EF-ARM-M-T1-02-FEET|7": {
+      "name": "The Captain Boots",
+      "prefix": "The Captain",
+      "slot": "Boots",
+      "visual": "steel greaves with bronze-edged ankle articulation"
+    },
+    "EF-ARM-M-T1-02-HEAD|8": {
+      "name": "The Free Company Helmet",
+      "prefix": "The Free Company",
+      "slot": "Helmet",
+      "visual": "masterwork steel helmet with red lining and gold brow mark"
+    },
+    "EF-ARM-M-T1-02-TORSO|8": {
+      "name": "The Free Company Harness",
+      "prefix": "The Free Company",
+      "slot": "Harness",
+      "visual": "balanced silver-steel harness with deep red cloth and fine gold insignia"
+    },
+    "EF-ARM-M-T1-02-LEGS|8": {
+      "name": "The Free Company Legguards",
+      "prefix": "The Free Company",
+      "slot": "Legguards",
+      "visual": "articulated thigh and knee armor with gold-inlaid company marks"
+    },
+    "EF-ARM-M-T1-02-HANDS|8": {
+      "name": "The Free Company Gauntlets",
+      "prefix": "The Free Company",
+      "slot": "Gauntlets",
+      "visual": "fine steel gauntlets with gold-inlaid cuffs"
+    },
+    "EF-ARM-M-T1-02-FEET|8": {
+      "name": "The Free Company Boots",
+      "prefix": "The Free Company",
+      "slot": "Boots",
+      "visual": "polished greaves with gold-edged fittings and flexible leather toes"
+    },
+    "EF-ARM-M-T1-03-HEAD|0": {
+      "name": "Saltmarsh Helmet",
+      "prefix": "Saltmarsh",
+      "slot": "Helmet",
+      "visual": "soft leather cap with short brow"
+    },
+    "EF-ARM-M-T1-03-TORSO|0": {
+      "name": "Saltmarsh Scale Coat",
+      "prefix": "Saltmarsh",
+      "slot": "Scale Coat",
+      "visual": "olive leather coat with small overlapping hide scales"
+    },
+    "EF-ARM-M-T1-03-LEGS|0": {
+      "name": "Saltmarsh Legguards",
+      "prefix": "Saltmarsh",
+      "slot": "Legguards",
+      "visual": "brown trousers with scale knee patches"
+    },
+    "EF-ARM-M-T1-03-HANDS|0": {
+      "name": "Saltmarsh Gloves",
+      "prefix": "Saltmarsh",
+      "slot": "Gloves",
+      "visual": "oiled leather gloves with scale backs"
+    },
+    "EF-ARM-M-T1-03-FEET|0": {
+      "name": "Saltmarsh Boots",
+      "prefix": "Saltmarsh",
+      "slot": "Boots",
+      "visual": "brown boots with folded waterproof-looking cuffs"
+    },
+    "EF-ARM-M-T1-03-HEAD|1": {
+      "name": "Reedbed Helmet",
+      "prefix": "Reedbed",
+      "slot": "Helmet",
+      "visual": "olive cap with woven reed-pattern border"
+    },
+    "EF-ARM-M-T1-03-TORSO|1": {
+      "name": "Reedbed Scale Coat",
+      "prefix": "Reedbed",
+      "slot": "Scale Coat",
+      "visual": "layered green scales over brown leather ribs"
+    },
+    "EF-ARM-M-T1-03-LEGS|1": {
+      "name": "Reedbed Legguards",
+      "prefix": "Reedbed",
+      "slot": "Legguards",
+      "visual": "woven outer thighs and overlapping knee scales"
+    },
+    "EF-ARM-M-T1-03-HANDS|1": {
+      "name": "Reedbed Gloves",
+      "prefix": "Reedbed",
+      "slot": "Gloves",
+      "visual": "green scale-backed gloves with leather cuffs"
+    },
+    "EF-ARM-M-T1-03-FEET|1": {
+      "name": "Reedbed Boots",
+      "prefix": "Reedbed",
+      "slot": "Boots",
+      "visual": "oiled boots with woven cuff bindings"
+    },
+    "EF-ARM-M-T1-03-HEAD|2": {
+      "name": "Mudflat Helmet",
+      "prefix": "Mudflat",
+      "slot": "Helmet",
+      "visual": "rounded bronze-edged cap with cheek flaps"
+    },
+    "EF-ARM-M-T1-03-TORSO|2": {
+      "name": "Mudflat Scale Coat",
+      "prefix": "Mudflat",
+      "slot": "Scale Coat",
+      "visual": "dark teal scale vest with bronze fastening strips"
+    },
+    "EF-ARM-M-T1-03-LEGS|2": {
+      "name": "Mudflat Legguards",
+      "prefix": "Mudflat",
+      "slot": "Legguards",
+      "visual": "brown cloth with teal scale thigh panels"
+    },
+    "EF-ARM-M-T1-03-HANDS|2": {
+      "name": "Mudflat Gloves",
+      "prefix": "Mudflat",
+      "slot": "Gloves",
+      "visual": "teal scale hand guards and dark palms"
+    },
+    "EF-ARM-M-T1-03-FEET|2": {
+      "name": "Mudflat Boots",
+      "prefix": "Mudflat",
+      "slot": "Boots",
+      "visual": "dark leather with bronze shin strips"
+    },
+    "EF-ARM-M-T1-03-HEAD|3": {
+      "name": "Shingle Helmet",
+      "prefix": "Shingle",
+      "slot": "Helmet",
+      "visual": "helmet with overlapping rounded brow scales"
+    },
+    "EF-ARM-M-T1-03-TORSO|3": {
+      "name": "Shingle Scale Coat",
+      "prefix": "Shingle",
+      "slot": "Scale Coat",
+      "visual": "curved scale rows arranged like roof shingles"
+    },
+    "EF-ARM-M-T1-03-LEGS|3": {
+      "name": "Shingle Legguards",
+      "prefix": "Shingle",
+      "slot": "Legguards",
+      "visual": "articulated scale thigh panels and rounded knee cups"
+    },
+    "EF-ARM-M-T1-03-HANDS|3": {
+      "name": "Shingle Gloves",
+      "prefix": "Shingle",
+      "slot": "Gloves",
+      "visual": "overlapping bronze-edged hand scales"
+    },
+    "EF-ARM-M-T1-03-FEET|3": {
+      "name": "Shingle Boots",
+      "prefix": "Shingle",
+      "slot": "Boots",
+      "visual": "layered scale shin guards over leather"
+    },
+    "EF-ARM-M-T1-03-HEAD|4": {
+      "name": "Verdigris Helmet",
+      "prefix": "Verdigris",
+      "slot": "Helmet",
+      "visual": "patinated bronze helmet with teal leather lining"
+    },
+    "EF-ARM-M-T1-03-TORSO|4": {
+      "name": "Verdigris Scale Coat",
+      "prefix": "Verdigris",
+      "slot": "Scale Coat",
+      "visual": "teal scales with weathered bronze borders and diagonal closure"
+    },
+    "EF-ARM-M-T1-03-LEGS|4": {
+      "name": "Verdigris Legguards",
+      "prefix": "Verdigris",
+      "slot": "Legguards",
+      "visual": "patinated knee fittings and dark olive cloth"
+    },
+    "EF-ARM-M-T1-03-HANDS|4": {
+      "name": "Verdigris Gloves",
+      "prefix": "Verdigris",
+      "slot": "Gloves",
+      "visual": "bronze-edged teal hand scales"
+    },
+    "EF-ARM-M-T1-03-FEET|4": {
+      "name": "Verdigris Boots",
+      "prefix": "Verdigris",
+      "slot": "Boots",
+      "visual": "dark boots with patinated bronze ankle clasps"
+    },
+    "EF-ARM-M-T1-03-HEAD|5": {
+      "name": "Sea Glass Helmet",
+      "prefix": "Sea Glass",
+      "slot": "Helmet",
+      "visual": "pale green mineral insets in rounded helmet rim"
+    },
+    "EF-ARM-M-T1-03-TORSO|5": {
+      "name": "Sea Glass Scale Coat",
+      "prefix": "Sea Glass",
+      "slot": "Scale Coat",
+      "visual": "muted sea-green scales with small translucent decorative insets"
+    },
+    "EF-ARM-M-T1-03-LEGS|5": {
+      "name": "Sea Glass Legguards",
+      "prefix": "Sea Glass",
+      "slot": "Legguards",
+      "visual": "gray-green cloth and pale mineral knee ornaments"
+    },
+    "EF-ARM-M-T1-03-HANDS|5": {
+      "name": "Sea Glass Gloves",
+      "prefix": "Sea Glass",
+      "slot": "Gloves",
+      "visual": "soft gray leather with pale green scale backs"
+    },
+    "EF-ARM-M-T1-03-FEET|5": {
+      "name": "Sea Glass Boots",
+      "prefix": "Sea Glass",
+      "slot": "Boots",
+      "visual": "gray leather with green mineral cuff clasps"
+    },
+    "EF-ARM-M-T1-03-HEAD|6": {
+      "name": "The Tidemark Helmet",
+      "prefix": "The Tidemark",
+      "slot": "Helmet",
+      "visual": "helmet engraved with horizontal waterline motifs"
+    },
+    "EF-ARM-M-T1-03-TORSO|6": {
+      "name": "The Tidemark Scale Coat",
+      "prefix": "The Tidemark",
+      "slot": "Scale Coat",
+      "visual": "dark teal scale coat with sweeping waterline borders"
+    },
+    "EF-ARM-M-T1-03-LEGS|6": {
+      "name": "The Tidemark Legguards",
+      "prefix": "The Tidemark",
+      "slot": "Legguards",
+      "visual": "overlapping scale thighs with etched horizontal bands"
+    },
+    "EF-ARM-M-T1-03-HANDS|6": {
+      "name": "The Tidemark Gloves",
+      "prefix": "The Tidemark",
+      "slot": "Gloves",
+      "visual": "teal hand scales with engraved wave lines"
+    },
+    "EF-ARM-M-T1-03-FEET|6": {
+      "name": "The Tidemark Boots",
+      "prefix": "The Tidemark",
+      "slot": "Boots",
+      "visual": "curved bronze shin guards with waterline engraving"
+    },
+    "EF-ARM-M-T1-03-HEAD|7": {
+      "name": "The Harbour Helmet",
+      "prefix": "The Harbour",
+      "slot": "Helmet",
+      "visual": "bronze-framed helmet with fitted teal cheek guards"
+    },
+    "EF-ARM-M-T1-03-TORSO|7": {
+      "name": "The Harbour Scale Coat",
+      "prefix": "The Harbour",
+      "slot": "Scale Coat",
+      "visual": "deep green scale harness with polished bronze hull-like ribs"
+    },
+    "EF-ARM-M-T1-03-LEGS|7": {
+      "name": "The Harbour Legguards",
+      "prefix": "The Harbour",
+      "slot": "Legguards",
+      "visual": "articulated scales framed by bronze knee arches"
+    },
+    "EF-ARM-M-T1-03-HANDS|7": {
+      "name": "The Harbour Gloves",
+      "prefix": "The Harbour",
+      "slot": "Gloves",
+      "visual": "bronze-edged scale gauntlets with fitted cuffs"
+    },
+    "EF-ARM-M-T1-03-FEET|7": {
+      "name": "The Harbour Boots",
+      "prefix": "The Harbour",
+      "slot": "Boots",
+      "visual": "teal leather boots with polished bronze shin frames"
+    },
+    "EF-ARM-M-T1-03-HEAD|8": {
+      "name": "The Breakwater Road Helmet",
+      "prefix": "The Breakwater Road",
+      "slot": "Helmet",
+      "visual": "rounded teal helmet with ivory lining and gold-bronze inlay"
+    },
+    "EF-ARM-M-T1-03-TORSO|8": {
+      "name": "The Breakwater Road Scale Coat",
+      "prefix": "The Breakwater Road",
+      "slot": "Scale Coat",
+      "visual": "masterwork teal scales with ivory cloth and curved gold-bronze ribs"
+    },
+    "EF-ARM-M-T1-03-LEGS|8": {
+      "name": "The Breakwater Road Legguards",
+      "prefix": "The Breakwater Road",
+      "slot": "Legguards",
+      "visual": "layered thigh scales with finely engraved knee fittings"
+    },
+    "EF-ARM-M-T1-03-HANDS|8": {
+      "name": "The Breakwater Road Gloves",
+      "prefix": "The Breakwater Road",
+      "slot": "Gloves",
+      "visual": "fine scale-backed gloves with ivory cuffs"
+    },
+    "EF-ARM-M-T1-03-FEET|8": {
+      "name": "The Breakwater Road Boots",
+      "prefix": "The Breakwater Road",
+      "slot": "Boots",
+      "visual": "dark teal boots with articulated bronze shin shells"
+    },
+    "EF-ARM-H-T1-03-HEAD|0": {
+      "name": "Deepdelver Helmet",
+      "prefix": "Deepdelver",
+      "slot": "Helmet",
+      "visual": "rounded iron helmet with thick brow"
+    },
+    "EF-ARM-H-T1-03-TORSO|0": {
+      "name": "Deepdelver Breastplate",
+      "prefix": "Deepdelver",
+      "slot": "Breastplate",
+      "visual": "broad iron breastplate over brown padded harness"
+    },
+    "EF-ARM-H-T1-03-LEGS|0": {
+      "name": "Deepdelver Legguards",
+      "prefix": "Deepdelver",
+      "slot": "Legguards",
+      "visual": "thick leather thighs with iron knee cups"
+    },
+    "EF-ARM-H-T1-03-HANDS|0": {
+      "name": "Deepdelver Gauntlets",
+      "prefix": "Deepdelver",
+      "slot": "Gauntlets",
+      "visual": "heavy leather gloves with iron back plates"
+    },
+    "EF-ARM-H-T1-03-FEET|0": {
+      "name": "Deepdelver Sabatons",
+      "prefix": "Deepdelver",
+      "slot": "Sabatons",
+      "visual": "thick-soled boots with iron toe caps"
+    },
+    "EF-ARM-H-T1-03-HEAD|1": {
+      "name": "Pithead Helmet",
+      "prefix": "Pithead",
+      "slot": "Helmet",
+      "visual": "reinforced iron helmet with short neck guard"
+    },
+    "EF-ARM-H-T1-03-TORSO|1": {
+      "name": "Pithead Breastplate",
+      "prefix": "Pithead",
+      "slot": "Breastplate",
+      "visual": "rounded chest plate with broad shoulder bands"
+    },
+    "EF-ARM-H-T1-03-LEGS|1": {
+      "name": "Pithead Legguards",
+      "prefix": "Pithead",
+      "slot": "Legguards",
+      "visual": "iron thigh splints and broad knee cups"
+    },
+    "EF-ARM-H-T1-03-HANDS|1": {
+      "name": "Pithead Gauntlets",
+      "prefix": "Pithead",
+      "slot": "Gauntlets",
+      "visual": "layered iron hand plates and deep cuffs"
+    },
+    "EF-ARM-H-T1-03-FEET|1": {
+      "name": "Pithead Sabatons",
+      "prefix": "Pithead",
+      "slot": "Sabatons",
+      "visual": "iron toe caps and short shin plates"
+    },
+    "EF-ARM-H-T1-03-HEAD|2": {
+      "name": "Bedrock Helmet",
+      "prefix": "Bedrock",
+      "slot": "Helmet",
+      "visual": "steel helmet with reinforced central ridge"
+    },
+    "EF-ARM-H-T1-03-TORSO|2": {
+      "name": "Bedrock Breastplate",
+      "prefix": "Bedrock",
+      "slot": "Breastplate",
+      "visual": "thick curved steel chest with structural rib bands"
+    },
+    "EF-ARM-H-T1-03-LEGS|2": {
+      "name": "Bedrock Legguards",
+      "prefix": "Bedrock",
+      "slot": "Legguards",
+      "visual": "steel thigh plates and rounded articulated knees"
+    },
+    "EF-ARM-H-T1-03-HANDS|2": {
+      "name": "Bedrock Gauntlets",
+      "prefix": "Bedrock",
+      "slot": "Gauntlets",
+      "visual": "segmented steel gauntlets with broad wrist guards"
+    },
+    "EF-ARM-H-T1-03-FEET|2": {
+      "name": "Bedrock Sabatons",
+      "prefix": "Bedrock",
+      "slot": "Sabatons",
+      "visual": "steel sabatons over thick leather soles"
+    },
+    "EF-ARM-H-T1-03-HEAD|3": {
+      "name": "The Shaft Helmet",
+      "prefix": "The Shaft",
+      "slot": "Helmet",
+      "visual": "helmet with recessed rectangular brow fitting"
+    },
+    "EF-ARM-H-T1-03-TORSO|3": {
+      "name": "The Shaft Breastplate",
+      "prefix": "The Shaft",
+      "slot": "Breastplate",
+      "visual": "steel breastplate with vertical reinforcement channels"
+    },
+    "EF-ARM-H-T1-03-LEGS|3": {
+      "name": "The Shaft Legguards",
+      "prefix": "The Shaft",
+      "slot": "Legguards",
+      "visual": "vertical thigh ribs and reinforced knee hinges"
+    },
+    "EF-ARM-H-T1-03-HANDS|3": {
+      "name": "The Shaft Gauntlets",
+      "prefix": "The Shaft",
+      "slot": "Gauntlets",
+      "visual": "steel hand plates with recessed longitudinal ribs"
+    },
+    "EF-ARM-H-T1-03-FEET|3": {
+      "name": "The Shaft Sabatons",
+      "prefix": "The Shaft",
+      "slot": "Sabatons",
+      "visual": "tall greaves with vertical reinforcement ridges"
+    },
+    "EF-ARM-H-T1-03-HEAD|4": {
+      "name": "Orebody Helmet",
+      "prefix": "Orebody",
+      "slot": "Helmet",
+      "visual": "dark steel helmet with brass mineral-shaped inlay"
+    },
+    "EF-ARM-H-T1-03-TORSO|4": {
+      "name": "Orebody Breastplate",
+      "prefix": "Orebody",
+      "slot": "Breastplate",
+      "visual": "rounded dark steel chest with brass-framed mineral ornament"
+    },
+    "EF-ARM-H-T1-03-LEGS|4": {
+      "name": "Orebody Legguards",
+      "prefix": "Orebody",
+      "slot": "Legguards",
+      "visual": "dark thigh plates with brass-edged knee cups"
+    },
+    "EF-ARM-H-T1-03-HANDS|4": {
+      "name": "Orebody Gauntlets",
+      "prefix": "Orebody",
+      "slot": "Gauntlets",
+      "visual": "dark steel gauntlets with brass cuff borders"
+    },
+    "EF-ARM-H-T1-03-FEET|4": {
+      "name": "Orebody Sabatons",
+      "prefix": "Orebody",
+      "slot": "Sabatons",
+      "visual": "dark steel sabatons with brass shin edging"
+    },
+    "EF-ARM-H-T1-03-HEAD|5": {
+      "name": "Quartz Seam Helmet",
+      "prefix": "Quartz Seam",
+      "slot": "Helmet",
+      "visual": "pale mineral line set flush into steel helmet"
+    },
+    "EF-ARM-H-T1-03-TORSO|5": {
+      "name": "Quartz Seam Breastplate",
+      "prefix": "Quartz Seam",
+      "slot": "Breastplate",
+      "visual": "satin steel breastplate with narrow quartz-colored inlays"
+    },
+    "EF-ARM-H-T1-03-LEGS|5": {
+      "name": "Quartz Seam Legguards",
+      "prefix": "Quartz Seam",
+      "slot": "Legguards",
+      "visual": "steel thigh plates with pale recessed lines"
+    },
+    "EF-ARM-H-T1-03-HANDS|5": {
+      "name": "Quartz Seam Gauntlets",
+      "prefix": "Quartz Seam",
+      "slot": "Gauntlets",
+      "visual": "steel gauntlets with pale mineral cuff insets"
+    },
+    "EF-ARM-H-T1-03-FEET|5": {
+      "name": "Quartz Seam Sabatons",
+      "prefix": "Quartz Seam",
+      "slot": "Sabatons",
+      "visual": "steel greaves with pale inlaid seams"
+    },
+    "EF-ARM-H-T1-03-HEAD|6": {
+      "name": "The Quarryman Helmet",
+      "prefix": "The Quarryman",
+      "slot": "Helmet",
+      "visual": "heavy helmet with engraved quarry tool mark"
+    },
+    "EF-ARM-H-T1-03-TORSO|6": {
+      "name": "The Quarryman Breastplate",
+      "prefix": "The Quarryman",
+      "slot": "Breastplate",
+      "visual": "broad steel chest with chiseled geometric borders"
+    },
+    "EF-ARM-H-T1-03-LEGS|6": {
+      "name": "The Quarryman Legguards",
+      "prefix": "The Quarryman",
+      "slot": "Legguards",
+      "visual": "substantial thigh plates with engraved stonework patterns"
+    },
+    "EF-ARM-H-T1-03-HANDS|6": {
+      "name": "The Quarryman Gauntlets",
+      "prefix": "The Quarryman",
+      "slot": "Gauntlets",
+      "visual": "heavy gauntlets with stamped tool marks"
+    },
+    "EF-ARM-H-T1-03-FEET|6": {
+      "name": "The Quarryman Sabatons",
+      "prefix": "The Quarryman",
+      "slot": "Sabatons",
+      "visual": "rounded sabatons with engraved shin borders"
+    },
+    "EF-ARM-H-T1-03-HEAD|7": {
+      "name": "The Deep Works Helmet",
+      "prefix": "The Deep Works",
+      "slot": "Helmet",
+      "visual": "polished steel helmet with bronze structural bands"
+    },
+    "EF-ARM-H-T1-03-TORSO|7": {
+      "name": "The Deep Works Breastplate",
+      "prefix": "The Deep Works",
+      "slot": "Breastplate",
+      "visual": "articulated heavy chest with bronze-framed shoulder plates"
+    },
+    "EF-ARM-H-T1-03-LEGS|7": {
+      "name": "The Deep Works Legguards",
+      "prefix": "The Deep Works",
+      "slot": "Legguards",
+      "visual": "fitted heavy thigh plates and bronze-edged knee cops"
+    },
+    "EF-ARM-H-T1-03-HANDS|7": {
+      "name": "The Deep Works Gauntlets",
+      "prefix": "The Deep Works",
+      "slot": "Gauntlets",
+      "visual": "precise steel gauntlets with bronze joint housings"
+    },
+    "EF-ARM-H-T1-03-FEET|7": {
+      "name": "The Deep Works Sabatons",
+      "prefix": "The Deep Works",
+      "slot": "Sabatons",
+      "visual": "articulated sabatons with bronze-edged greaves"
+    },
+    "EF-ARM-H-T1-03-HEAD|8": {
+      "name": "The Foundation Helmet",
+      "prefix": "The Foundation",
+      "slot": "Helmet",
+      "visual": "masterwork rounded steel helmet with gold-bronze ridge"
+    },
+    "EF-ARM-H-T1-03-TORSO|8": {
+      "name": "The Foundation Breastplate",
+      "prefix": "The Foundation",
+      "slot": "Breastplate",
+      "visual": "heavy steel chest with integrated structural arches and gold-bronze inlay"
+    },
+    "EF-ARM-H-T1-03-LEGS|8": {
+      "name": "The Foundation Legguards",
+      "prefix": "The Foundation",
+      "slot": "Legguards",
+      "visual": "broad articulated thigh plates with engraved knee arches"
+    },
+    "EF-ARM-H-T1-03-HANDS|8": {
+      "name": "The Foundation Gauntlets",
+      "prefix": "The Foundation",
+      "slot": "Gauntlets",
+      "visual": "substantial gauntlets with gold-bronze framed cuffs"
+    },
+    "EF-ARM-H-T1-03-FEET|8": {
+      "name": "The Foundation Sabatons",
+      "prefix": "The Foundation",
+      "slot": "Sabatons",
+      "visual": "heavy rounded sabatons with precisely fitted shin arches"
+    },
+    "EF-ARM-H-T1-01-HEAD|0": {
+      "name": "Riveter Helmet",
+      "prefix": "Riveter",
+      "slot": "Helmet",
+      "visual": "plain iron helmet with visible seam rivets"
+    },
+    "EF-ARM-H-T1-01-TORSO|0": {
+      "name": "Riveter Breastplate",
+      "prefix": "Riveter",
+      "slot": "Breastplate",
+      "visual": "iron chest plates joined by rows of flush rivets"
+    },
+    "EF-ARM-H-T1-01-LEGS|0": {
+      "name": "Riveter Legguards",
+      "prefix": "Riveter",
+      "slot": "Legguards",
+      "visual": "iron thigh strips over padded leather"
+    },
+    "EF-ARM-H-T1-01-HANDS|0": {
+      "name": "Riveter Gauntlets",
+      "prefix": "Riveter",
+      "slot": "Gauntlets",
+      "visual": "iron-backed gloves with riveted cuffs"
+    },
+    "EF-ARM-H-T1-01-FEET|0": {
+      "name": "Riveter Sabatons",
+      "prefix": "Riveter",
+      "slot": "Sabatons",
+      "visual": "iron toe plates and riveted shin straps"
+    },
+    "EF-ARM-H-T1-01-HEAD|1": {
+      "name": "Rivethead Helmet",
+      "prefix": "Rivethead",
+      "slot": "Helmet",
+      "visual": "rounded helmet with doubled brow seam"
+    },
+    "EF-ARM-H-T1-01-TORSO|1": {
+      "name": "Rivethead Breastplate",
+      "prefix": "Rivethead",
+      "slot": "Breastplate",
+      "visual": "overlapping steel chest plates with staggered rivets"
+    },
+    "EF-ARM-H-T1-01-LEGS|1": {
+      "name": "Rivethead Legguards",
+      "prefix": "Rivethead",
+      "slot": "Legguards",
+      "visual": "layered thigh plates with recessed fasteners"
+    },
+    "EF-ARM-H-T1-01-HANDS|1": {
+      "name": "Rivethead Gauntlets",
+      "prefix": "Rivethead",
+      "slot": "Gauntlets",
+      "visual": "segmented hand plates with riveted hinges"
+    },
+    "EF-ARM-H-T1-01-FEET|1": {
+      "name": "Rivethead Sabatons",
+      "prefix": "Rivethead",
+      "slot": "Sabatons",
+      "visual": "steel toe lames and riveted greaves"
+    },
+    "EF-ARM-H-T1-01-HEAD|2": {
+      "name": "Fishplate Helmet",
+      "prefix": "Fishplate",
+      "slot": "Helmet",
+      "visual": "steel helmet with external joining strip"
+    },
+    "EF-ARM-H-T1-01-TORSO|2": {
+      "name": "Fishplate Breastplate",
+      "prefix": "Fishplate",
+      "slot": "Breastplate",
+      "visual": "steel breastplate with narrow reinforcing splice plates"
+    },
+    "EF-ARM-H-T1-01-LEGS|2": {
+      "name": "Fishplate Legguards",
+      "prefix": "Fishplate",
+      "slot": "Legguards",
+      "visual": "joined thigh sections and compact knee hinges"
+    },
+    "EF-ARM-H-T1-01-HANDS|2": {
+      "name": "Fishplate Gauntlets",
+      "prefix": "Fishplate",
+      "slot": "Gauntlets",
+      "visual": "steel gauntlets with visible splice strips"
+    },
+    "EF-ARM-H-T1-01-FEET|2": {
+      "name": "Fishplate Sabatons",
+      "prefix": "Fishplate",
+      "slot": "Sabatons",
+      "visual": "greaves with reinforced longitudinal joints"
+    },
+    "EF-ARM-H-T1-01-HEAD|3": {
+      "name": "The Jig Helmet",
+      "prefix": "The Jig",
+      "slot": "Helmet",
+      "visual": "precision-shaped helmet with symmetric rivet rows"
+    },
+    "EF-ARM-H-T1-01-TORSO|3": {
+      "name": "The Jig Breastplate",
+      "prefix": "The Jig",
+      "slot": "Breastplate",
+      "visual": "fitted chest plates with consistent spacing and articulated shoulders"
+    },
+    "EF-ARM-H-T1-01-LEGS|3": {
+      "name": "The Jig Legguards",
+      "prefix": "The Jig",
+      "slot": "Legguards",
+      "visual": "aligned thigh plates and recessed hinge pins"
+    },
+    "EF-ARM-H-T1-01-HANDS|3": {
+      "name": "The Jig Gauntlets",
+      "prefix": "The Jig",
+      "slot": "Gauntlets",
+      "visual": "precisely spaced rivets on articulated fingers"
+    },
+    "EF-ARM-H-T1-01-FEET|3": {
+      "name": "The Jig Sabatons",
+      "prefix": "The Jig",
+      "slot": "Sabatons",
+      "visual": "fitted sabatons with uniform hinge spacing"
+    },
+    "EF-ARM-H-T1-01-HEAD|4": {
+      "name": "The Press Helmet",
+      "prefix": "The Press",
+      "slot": "Helmet",
+      "visual": "pressed steel helmet with curved recessed channels"
+    },
+    "EF-ARM-H-T1-01-TORSO|4": {
+      "name": "The Press Breastplate",
+      "prefix": "The Press",
+      "slot": "Breastplate",
+      "visual": "formed steel breastplate with broad stamped ribs"
+    },
+    "EF-ARM-H-T1-01-LEGS|4": {
+      "name": "The Press Legguards",
+      "prefix": "The Press",
+      "slot": "Legguards",
+      "visual": "pressed thigh plates and curved knee cups"
+    },
+    "EF-ARM-H-T1-01-HANDS|4": {
+      "name": "The Press Gauntlets",
+      "prefix": "The Press",
+      "slot": "Gauntlets",
+      "visual": "pressed steel hand shells with recessed rivets"
+    },
+    "EF-ARM-H-T1-01-FEET|4": {
+      "name": "The Press Sabatons",
+      "prefix": "The Press",
+      "slot": "Sabatons",
+      "visual": "formed greaves and rounded toe lames"
+    },
+    "EF-ARM-H-T1-01-HEAD|5": {
+      "name": "White Iron Helmet",
+      "prefix": "White Iron",
+      "slot": "Helmet",
+      "visual": "pale satin helmet with dark recessed fasteners"
+    },
+    "EF-ARM-H-T1-01-TORSO|5": {
+      "name": "White Iron Breastplate",
+      "prefix": "White Iron",
+      "slot": "Breastplate",
+      "visual": "pale steel chest with contrasting dark joint strips"
+    },
+    "EF-ARM-H-T1-01-LEGS|5": {
+      "name": "White Iron Legguards",
+      "prefix": "White Iron",
+      "slot": "Legguards",
+      "visual": "pale thigh plates with dark hinge housings"
+    },
+    "EF-ARM-H-T1-01-HANDS|5": {
+      "name": "White Iron Gauntlets",
+      "prefix": "White Iron",
+      "slot": "Gauntlets",
+      "visual": "pale steel gauntlets with dark rivet heads"
+    },
+    "EF-ARM-H-T1-01-FEET|5": {
+      "name": "White Iron Sabatons",
+      "prefix": "White Iron",
+      "slot": "Sabatons",
+      "visual": "pale greaves with dark articulated ankle joints"
+    },
+    "EF-ARM-H-T1-01-HEAD|6": {
+      "name": "The Assembly Helmet",
+      "prefix": "The Assembly",
+      "slot": "Helmet",
+      "visual": "steel helmet with bronze-framed seam junctions"
+    },
+    "EF-ARM-H-T1-01-TORSO|6": {
+      "name": "The Assembly Breastplate",
+      "prefix": "The Assembly",
+      "slot": "Breastplate",
+      "visual": "modular steel chest with bronze joint housings and visible articulation"
+    },
+    "EF-ARM-H-T1-01-LEGS|6": {
+      "name": "The Assembly Legguards",
+      "prefix": "The Assembly",
+      "slot": "Legguards",
+      "visual": "interlocking thigh plates with bronze knee hinges"
+    },
+    "EF-ARM-H-T1-01-HANDS|6": {
+      "name": "The Assembly Gauntlets",
+      "prefix": "The Assembly",
+      "slot": "Gauntlets",
+      "visual": "segmented gauntlets with bronze wrist housings"
+    },
+    "EF-ARM-H-T1-01-FEET|6": {
+      "name": "The Assembly Sabatons",
+      "prefix": "The Assembly",
+      "slot": "Sabatons",
+      "visual": "modular sabatons with bronze ankle fittings"
+    },
+    "EF-ARM-H-T1-01-HEAD|7": {
+      "name": "The Patternmaker Helmet",
+      "prefix": "The Patternmaker",
+      "slot": "Helmet",
+      "visual": "polished helmet with engraved assembly marks"
+    },
+    "EF-ARM-H-T1-01-TORSO|7": {
+      "name": "The Patternmaker Breastplate",
+      "prefix": "The Patternmaker",
+      "slot": "Breastplate",
+      "visual": "precision steel breastplate with bronze-inlaid construction diagrams"
+    },
+    "EF-ARM-H-T1-01-LEGS|7": {
+      "name": "The Patternmaker Legguards",
+      "prefix": "The Patternmaker",
+      "slot": "Legguards",
+      "visual": "tailored heavy leg plates with engraved alignment marks"
+    },
+    "EF-ARM-H-T1-01-HANDS|7": {
+      "name": "The Patternmaker Gauntlets",
+      "prefix": "The Patternmaker",
+      "slot": "Gauntlets",
+      "visual": "polished gauntlets with engraved cuff guides"
+    },
+    "EF-ARM-H-T1-01-FEET|7": {
+      "name": "The Patternmaker Sabatons",
+      "prefix": "The Patternmaker",
+      "slot": "Sabatons",
+      "visual": "steel greaves with bronze-inlaid seam guides"
+    },
+    "EF-ARM-H-T1-01-HEAD|8": {
+      "name": "The Master Riveter Helmet",
+      "prefix": "The Master Riveter",
+      "slot": "Helmet",
+      "visual": "masterwork steel helmet with flush gold-bronze rivets"
+    },
+    "EF-ARM-H-T1-01-TORSO|8": {
+      "name": "The Master Riveter Breastplate",
+      "prefix": "The Master Riveter",
+      "slot": "Breastplate",
+      "visual": "integrated articulated chest plates with gold-bronze joint frames"
+    },
+    "EF-ARM-H-T1-01-LEGS|8": {
+      "name": "The Master Riveter Legguards",
+      "prefix": "The Master Riveter",
+      "slot": "Legguards",
+      "visual": "precision thigh and knee plates with flush decorative fasteners"
+    },
+    "EF-ARM-H-T1-01-HANDS|8": {
+      "name": "The Master Riveter Gauntlets",
+      "prefix": "The Master Riveter",
+      "slot": "Gauntlets",
+      "visual": "fully articulated steel gauntlets with gold-bronze cuff frames"
+    },
+    "EF-ARM-H-T1-01-FEET|8": {
+      "name": "The Master Riveter Sabatons",
+      "prefix": "The Master Riveter",
+      "slot": "Sabatons",
+      "visual": "polished sabatons with coordinated gold-bronze joint housings"
+    },
+    "EF-ARM-H-T1-02-HEAD|0": {
+      "name": "Bloodstone Helmet",
+      "prefix": "Bloodstone",
+      "slot": "Helmet",
+      "visual": "dark iron helmet with red cloth lining"
+    },
+    "EF-ARM-H-T1-02-TORSO|0": {
+      "name": "Bloodstone Breastplate",
+      "prefix": "Bloodstone",
+      "slot": "Breastplate",
+      "visual": "dark iron chest over burgundy padded cloth"
+    },
+    "EF-ARM-H-T1-02-LEGS|0": {
+      "name": "Bloodstone Legguards",
+      "prefix": "Bloodstone",
+      "slot": "Legguards",
+      "visual": "dark padded legs with iron knee cups"
+    },
+    "EF-ARM-H-T1-02-HANDS|0": {
+      "name": "Bloodstone Gauntlets",
+      "prefix": "Bloodstone",
+      "slot": "Gauntlets",
+      "visual": "dark leather gloves with iron back plates"
+    },
+    "EF-ARM-H-T1-02-FEET|0": {
+      "name": "Bloodstone Sabatons",
+      "prefix": "Bloodstone",
+      "slot": "Sabatons",
+      "visual": "black-brown boots with iron toe caps"
+    },
+    "EF-ARM-H-T1-02-HEAD|1": {
+      "name": "Redoubt Helmet",
+      "prefix": "Redoubt",
+      "slot": "Helmet",
+      "visual": "dark helmet with red brow stripe"
+    },
+    "EF-ARM-H-T1-02-TORSO|1": {
+      "name": "Redoubt Breastplate",
+      "prefix": "Redoubt",
+      "slot": "Breastplate",
+      "visual": "rounded dark steel chest with red shoulder bindings"
+    },
+    "EF-ARM-H-T1-02-LEGS|1": {
+      "name": "Redoubt Legguards",
+      "prefix": "Redoubt",
+      "slot": "Legguards",
+      "visual": "steel thigh plates over burgundy cloth"
+    },
+    "EF-ARM-H-T1-02-HANDS|1": {
+      "name": "Redoubt Gauntlets",
+      "prefix": "Redoubt",
+      "slot": "Gauntlets",
+      "visual": "steel hand plates with red cuff straps"
+    },
+    "EF-ARM-H-T1-02-FEET|1": {
+      "name": "Redoubt Sabatons",
+      "prefix": "Redoubt",
+      "slot": "Sabatons",
+      "visual": "dark greaves with red leather fastenings"
+    },
+    "EF-ARM-H-T1-02-HEAD|2": {
+      "name": "Hematite Helmet",
+      "prefix": "Hematite",
+      "slot": "Helmet",
+      "visual": "polished dark helmet with small red mineral inset"
+    },
+    "EF-ARM-H-T1-02-TORSO|2": {
+      "name": "Hematite Breastplate",
+      "prefix": "Hematite",
+      "slot": "Breastplate",
+      "visual": "dark steel breastplate with red mineral clasp and fitted shoulders"
+    },
+    "EF-ARM-H-T1-02-LEGS|2": {
+      "name": "Hematite Legguards",
+      "prefix": "Hematite",
+      "slot": "Legguards",
+      "visual": "dark thigh plates with red knee insets"
+    },
+    "EF-ARM-H-T1-02-HANDS|2": {
+      "name": "Hematite Gauntlets",
+      "prefix": "Hematite",
+      "slot": "Gauntlets",
+      "visual": "dark steel gauntlets with red wrist insets"
+    },
+    "EF-ARM-H-T1-02-FEET|2": {
+      "name": "Hematite Sabatons",
+      "prefix": "Hematite",
+      "slot": "Sabatons",
+      "visual": "dark sabatons with red mineral shin clasps"
+    },
+    "EF-ARM-H-T1-02-HEAD|3": {
+      "name": "Claret Helmet",
+      "prefix": "Claret",
+      "slot": "Helmet",
+      "visual": "deep burgundy helmet lining and red enamel brow"
+    },
+    "EF-ARM-H-T1-02-TORSO|3": {
+      "name": "Claret Breastplate",
+      "prefix": "Claret",
+      "slot": "Breastplate",
+      "visual": "dark chest with burgundy enamel borders and articulated ribs"
+    },
+    "EF-ARM-H-T1-02-LEGS|3": {
+      "name": "Claret Legguards",
+      "prefix": "Claret",
+      "slot": "Legguards",
+      "visual": "dark thigh plates with burgundy enamel knee borders"
+    },
+    "EF-ARM-H-T1-02-HANDS|3": {
+      "name": "Claret Gauntlets",
+      "prefix": "Claret",
+      "slot": "Gauntlets",
+      "visual": "dark gauntlets with burgundy cuff enamel"
+    },
+    "EF-ARM-H-T1-02-FEET|3": {
+      "name": "Claret Sabatons",
+      "prefix": "Claret",
+      "slot": "Sabatons",
+      "visual": "dark greaves with red enamel edging"
+    },
+    "EF-ARM-H-T1-02-HEAD|4": {
+      "name": "Garnet Helmet",
+      "prefix": "Garnet",
+      "slot": "Helmet",
+      "visual": "dark helmet with recessed garnet-colored ornament"
+    },
+    "EF-ARM-H-T1-02-TORSO|4": {
+      "name": "Garnet Breastplate",
+      "prefix": "Garnet",
+      "slot": "Breastplate",
+      "visual": "blackened steel breastplate with polished red mineral centerpiece"
+    },
+    "EF-ARM-H-T1-02-LEGS|4": {
+      "name": "Garnet Legguards",
+      "prefix": "Garnet",
+      "slot": "Legguards",
+      "visual": "dark leg plates with small red mineral knee settings"
+    },
+    "EF-ARM-H-T1-02-HANDS|4": {
+      "name": "Garnet Gauntlets",
+      "prefix": "Garnet",
+      "slot": "Gauntlets",
+      "visual": "blackened gauntlets with recessed red cuff stones"
+    },
+    "EF-ARM-H-T1-02-FEET|4": {
+      "name": "Garnet Sabatons",
+      "prefix": "Garnet",
+      "slot": "Sabatons",
+      "visual": "blackened sabatons with red mineral ankle clasps"
+    },
+    "EF-ARM-H-T1-02-HEAD|5": {
+      "name": "Red Lacquer Helmet",
+      "prefix": "Red Lacquer",
+      "slot": "Helmet",
+      "visual": "satin dark helmet with translucent red lacquer panels"
+    },
+    "EF-ARM-H-T1-02-TORSO|5": {
+      "name": "Red Lacquer Breastplate",
+      "prefix": "Red Lacquer",
+      "slot": "Breastplate",
+      "visual": "dark steel chest with layered red lacquer and silver seams"
+    },
+    "EF-ARM-H-T1-02-LEGS|5": {
+      "name": "Red Lacquer Legguards",
+      "prefix": "Red Lacquer",
+      "slot": "Legguards",
+      "visual": "dark thigh plates with red lacquered outer panels"
+    },
+    "EF-ARM-H-T1-02-HANDS|5": {
+      "name": "Red Lacquer Gauntlets",
+      "prefix": "Red Lacquer",
+      "slot": "Gauntlets",
+      "visual": "dark gauntlets with lacquered hand shells"
+    },
+    "EF-ARM-H-T1-02-FEET|5": {
+      "name": "Red Lacquer Sabatons",
+      "prefix": "Red Lacquer",
+      "slot": "Sabatons",
+      "visual": "dark greaves with red lacquered shin panels"
+    },
+    "EF-ARM-H-T1-02-HEAD|6": {
+      "name": "The Standard Helmet",
+      "prefix": "The Standard",
+      "slot": "Helmet",
+      "visual": "dark helmet with compact red heraldic brow emblem"
+    },
+    "EF-ARM-H-T1-02-TORSO|6": {
+      "name": "The Standard Breastplate",
+      "prefix": "The Standard",
+      "slot": "Breastplate",
+      "visual": "black steel chest with deep red heraldic cloth and silver borders"
+    },
+    "EF-ARM-H-T1-02-LEGS|6": {
+      "name": "The Standard Legguards",
+      "prefix": "The Standard",
+      "slot": "Legguards",
+      "visual": "dark leg plates with engraved red heraldic panels"
+    },
+    "EF-ARM-H-T1-02-HANDS|6": {
+      "name": "The Standard Gauntlets",
+      "prefix": "The Standard",
+      "slot": "Gauntlets",
+      "visual": "black steel gauntlets with red heraldic cuff marks"
+    },
+    "EF-ARM-H-T1-02-FEET|6": {
+      "name": "The Standard Sabatons",
+      "prefix": "The Standard",
+      "slot": "Sabatons",
+      "visual": "dark sabatons with silver-edged red shin emblems"
+    },
+    "EF-ARM-H-T1-02-HEAD|7": {
+      "name": "The Marshal Helmet",
+      "prefix": "The Marshal",
+      "slot": "Helmet",
+      "visual": "polished dark helmet with bronze-edged red crest laid flat"
+    },
+    "EF-ARM-H-T1-02-TORSO|7": {
+      "name": "The Marshal Breastplate",
+      "prefix": "The Marshal",
+      "slot": "Breastplate",
+      "visual": "fitted black steel chest with deep red inlay and bronze articulation"
+    },
+    "EF-ARM-H-T1-02-LEGS|7": {
+      "name": "The Marshal Legguards",
+      "prefix": "The Marshal",
+      "slot": "Legguards",
+      "visual": "heavy articulated thigh plates with bronze-framed red knees"
+    },
+    "EF-ARM-H-T1-02-HANDS|7": {
+      "name": "The Marshal Gauntlets",
+      "prefix": "The Marshal",
+      "slot": "Gauntlets",
+      "visual": "dark steel gauntlets with bronze-edged red cuffs"
+    },
+    "EF-ARM-H-T1-02-FEET|7": {
+      "name": "The Marshal Sabatons",
+      "prefix": "The Marshal",
+      "slot": "Sabatons",
+      "visual": "polished dark greaves with bronze and red inlays"
+    },
+    "EF-ARM-H-T1-02-HEAD|8": {
+      "name": "The Red Keep Helmet",
+      "prefix": "The Red Keep",
+      "slot": "Helmet",
+      "visual": "masterwork dark helmet with gold-edged red mineral brow"
+    },
+    "EF-ARM-H-T1-02-TORSO|8": {
+      "name": "The Red Keep Breastplate",
+      "prefix": "The Red Keep",
+      "slot": "Breastplate",
+      "visual": "blackened steel breastplate with red mineral ribs and gold-inlaid borders"
+    },
+    "EF-ARM-H-T1-02-LEGS|8": {
+      "name": "The Red Keep Legguards",
+      "prefix": "The Red Keep",
+      "slot": "Legguards",
+      "visual": "articulated dark thigh plates with red mineral and gold knee ornament"
+    },
+    "EF-ARM-H-T1-02-HANDS|8": {
+      "name": "The Red Keep Gauntlets",
+      "prefix": "The Red Keep",
+      "slot": "Gauntlets",
+      "visual": "dark steel gauntlets with gold-framed red cuff insets"
+    },
+    "EF-ARM-H-T1-02-FEET|8": {
+      "name": "The Red Keep Sabatons",
+      "prefix": "The Red Keep",
+      "slot": "Sabatons",
+      "visual": "heavy dark sabatons with gold-edged red shin panels"
+    }
+  }
+}

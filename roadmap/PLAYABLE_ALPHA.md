@@ -74,3 +74,5 @@ A5a/b checkpoint: history/concepts/2027-01-01-a5ab-armor-slots.md; older consoli
 A5c checkpoint: history/concepts/2027-01-01-a5c-accessories.md. No production changes.
 
 Owner requested playable alpha releases incrementally at original URL. Live 0.5.0-alpha.1 release uses A5c and approved Tier I labels and read-only catalog; stable alpha save key. Future sections should be tested and released without resetting progress. Next A5d; no premature higher-tier activation.
+
+A5d core guardian/Tier II release candidate complete: verified old Phase04F policy against new realm and recovered nine Tier II roots; user approved flexible first signature plus three components, temporary Common–Unique progression and 65%/40% inheritance. New rematch, forge, component inventory UI and all 27 branch transitions verified. Actual F800/1000 gates; temporary post-completion grade gates. Next reconcile the limited guardian-exclusive equipment and companion systems separately, then regional crafting and final equipment acquisition matrix (explicitly reserved). No new sprites.
