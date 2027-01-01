@@ -8,3 +8,7 @@ v0.4.4b: proposed weapon reference artwork, then placeholder collection and evol
 v0.4.4c–e: proposed boss/miniboss and regular monster asset design, bestiary/combat portraits, optimization and regression verification.
 v0.5.0: scope to revisit after player efficiency/economy review. Floors 101–200 already delivered in v0.4.1; future gear progression remains proposed. No release date commitment.
 Permanent source/rollback history in releases/. Retain temporary playtest shop pending economy pass.
+
+
+## Updated development direction (2026-12-31)
+See [Playable alpha roadmap](roadmap/PLAYABLE_ALPHA.md) for the gameplay-first sequence and [reconciliation](history/concepts/2026-12-31-reconciliation.md). Earlier art milestones remain archived but deferred until alpha gameplay, save integrity and progression are sound. Production v0.4.3 remains unchanged.

@@ -1,0 +1,2 @@
+# Historical recovery archive; never deploy
+These text and code files come from the older cumulative v0.2.1 checkpoint and standalone historical v0.2 source. Source fidelity of v0.2.1 is expressly unverified. The original ZIP retains its historical icon binary and complete source snapshot. The authoritative production source is documented in the latest repository START_HERE.md; never use these files as a substitute. Historical checksums for the original archive may reference the binary not copied here.

@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "status": "proposed-world-topology-not-runtime",
+  "biomes": [
+    {
+      "id": "r01-b01",
+      "realm": 1,
+      "biome": 1,
+      "name": "Verdant Hollow",
+      "first": 1,
+      "last": 200,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Sunlit Threshold",
+          "first": 1,
+          "last": 100
+        },
+        {
+          "id": "inner",
+          "name": "Forgotten Grove",
+          "first": 101,
+          "last": 200
+        }
+      ]
+    },
+    {
+      "id": "r01-b02",
+      "realm": 1,
+      "biome": 2,
+      "name": "Ironroot Mines",
+      "first": 201,
+      "last": 400,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Abandoned Workings",
+          "first": 201,
+          "last": 300
+        },
+        {
+          "id": "inner",
+          "name": "Deep Excavations",
+          "first": 301,
+          "last": 400
+        }
+      ]
+    },
+    {
+      "id": "r01-b03",
+      "realm": 1,
+      "biome": 3,
+      "name": "Ashen Barrens",
+      "first": 401,
+      "last": 600,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Cinder Flats",
+          "first": 401,
+          "last": 500
+        },
+        {
+          "id": "inner",
+          "name": "The Furnace Basin",
+          "first": 501,
+          "last": 600
+        }
+      ]
+    },
+    {
+      "id": "r01-b04",
+      "realm": 1,
+      "biome": 4,
+      "name": "Frostveil Ruins",
+      "first": 601,
+      "last": 800,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Snowbound Crossing",
+          "first": 601,
+          "last": 700
+        },
+        {
+          "id": "inner",
+          "name": "The Buried Halls",
+          "first": 701,
+          "last": 800
+        }
+      ]
+    },
+    {
+      "id": "r01-b05",
+      "realm": 1,
+      "biome": 5,
+      "name": "Hollow Citadel",
+      "first": 801,
+      "last": 1000,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Silent Ward",
+          "first": 801,
+          "last": 900
+        },
+        {
+          "id": "inner",
+          "name": "The Vacant Keep",
+          "first": 901,
+          "last": 1000
+        }
+      ]
+    },
+    {
+      "id": "r02-b01",
+      "realm": 2,
+      "biome": 1,
+      "name": "Glasswaste",
+      "first": 1001,
+      "last": 1200,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Glass Dunes",
+          "first": 1001,
+          "last": 1100
+        },
+        {
+          "id": "inner",
+          "name": "The Fractured Basin",
+          "first": 1101,
+          "last": 1200
+        }
+      ]
+    },
+    {
+      "id": "r02-b02",
+      "realm": 2,
+      "biome": 2,
+      "name": "Stormvault",
+      "first": 1201,
+      "last": 1400,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Thunderhead Ridge",
+          "first": 1201,
+          "last": 1300
+        },
+        {
+          "id": "inner",
+          "name": "The Crownworks",
+          "first": 1301,
+          "last": 1400
+        }
+      ]
+    },
+    {
+      "id": "r02-b03",
+      "realm": 2,
+      "biome": 3,
+      "name": "Umbral Fens",
+      "first": 1401,
+      "last": 1600,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Reedwater Marsh",
+          "first": 1401,
+          "last": 1500
+        },
+        {
+          "id": "inner",
+          "name": "The Drowned Quarter",
+          "first": 1501,
+          "last": 1600
+        }
+      ]
+    },
+    {
+      "id": "r02-b04",
+      "realm": 2,
+      "biome": 4,
+      "name": "Astral Foundry",
+      "first": 1601,
+      "last": 1800,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Starwatch Terraces",
+          "first": 1601,
+          "last": 1700
+        },
+        {
+          "id": "inner",
+          "name": "The Celestial Crucible",
+          "first": 1701,
+          "last": 1800
+        }
+      ]
+    },
+    {
+      "id": "r02-b05",
+      "realm": 2,
+      "biome": 5,
+      "name": "Shattered Expanse",
+      "first": 1801,
+      "last": 2000,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Broken Reach",
+          "first": 1801,
+          "last": 1900
+        },
+        {
+          "id": "inner",
+          "name": "The Severed Lands",
+          "first": 1901,
+          "last": 2000
+        }
+      ]
+    },
+    {
+      "id": "r03-b01",
+      "realm": 3,
+      "biome": 1,
+      "name": "The Sunken Coast",
+      "first": 2001,
+      "last": 2200,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Weathered Shore",
+          "first": 2001,
+          "last": 2100
+        },
+        {
+          "id": "inner",
+          "name": "The Lost Harbor",
+          "first": 2101,
+          "last": 2200
+        }
+      ]
+    },
+    {
+      "id": "r03-b02",
+      "realm": 3,
+      "biome": 2,
+      "name": "The Hanging Gardens",
+      "first": 2201,
+      "last": 2400,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Garden Terraces",
+          "first": 2201,
+          "last": 2300
+        },
+        {
+          "id": "inner",
+          "name": "The Living Canopy",
+          "first": 2301,
+          "last": 2400
+        }
+      ]
+    },
+    {
+      "id": "r03-b03",
+      "realm": 3,
+      "biome": 3,
+      "name": "The Porcelain City",
+      "first": 2401,
+      "last": 2600,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Painted Streets",
+          "first": 2401,
+          "last": 2500
+        },
+        {
+          "id": "inner",
+          "name": "The Grand Atelier",
+          "first": 2501,
+          "last": 2600
+        }
+      ]
+    },
+    {
+      "id": "r03-b04",
+      "realm": 3,
+      "biome": 4,
+      "name": "The Long Night",
+      "first": 2601,
+      "last": 2800,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Lantern Roads",
+          "first": 2601,
+          "last": 2700
+        },
+        {
+          "id": "inner",
+          "name": "The Great Lamphouse",
+          "first": 2701,
+          "last": 2800
+        }
+      ]
+    },
+    {
+      "id": "r03-b05",
+      "realm": 3,
+      "biome": 5,
+      "name": "The Inverted Sea",
+      "first": 2801,
+      "last": 3000,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Upturned Shore",
+          "first": 2801,
+          "last": 2900
+        },
+        {
+          "id": "inner",
+          "name": "The Anchorworks",
+          "first": 2901,
+          "last": 3000
+        }
+      ]
+    },
+    {
+      "id": "r04-b01",
+      "realm": 4,
+      "biome": 1,
+      "name": "Valley of Giants",
+      "first": 3001,
+      "last": 3200,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "The Ancient Lowlands",
+          "first": 3001,
+          "last": 3100
+        },
+        {
+          "id": "inner",
+          "name": "The Great Ossuary",
+          "first": 3101,
+          "last": 3200
+        }
+      ]
+    },
+    {
+      "id": "r04-b02",
+      "realm": 4,
+      "biome": 2,
+      "name": "Silken Quarter",
+      "first": 3201,
+      "last": 3400,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Weaver’s Ward",
+          "first": 3201,
+          "last": 3300
+        },
+        {
+          "id": "inner",
+          "name": "Grand Loom",
+          "first": 3301,
+          "last": 3400
+        }
+      ]
+    },
+    {
+      "id": "r04-b03",
+      "realm": 4,
+      "biome": 3,
+      "name": "Salt Marches",
+      "first": 3401,
+      "last": 3600,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Rosewater Flats",
+          "first": 3401,
+          "last": 3500
+        },
+        {
+          "id": "inner",
+          "name": "Preserved Basin",
+          "first": 3501,
+          "last": 3600
+        }
+      ]
+    },
+    {
+      "id": "r04-b04",
+      "realm": 4,
+      "biome": 4,
+      "name": "Living Vault",
+      "first": 3601,
+      "last": 3800,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Grown Enclosures",
+          "first": 3601,
+          "last": 3700
+        },
+        {
+          "id": "inner",
+          "name": "Growth Chambers",
+          "first": 3701,
+          "last": 3800
+        }
+      ]
+    },
+    {
+      "id": "r04-b05",
+      "realm": 4,
+      "biome": 5,
+      "name": "Cabinet of Worlds",
+      "first": 3801,
+      "last": 4000,
+      "regions": [
+        {
+          "id": "outer",
+          "name": "Exhibition Galleries",
+          "first": 3801,
+          "last": 3900
+        },
+        {
+          "id": "inner",
+          "name": "Impossible Collection",
+          "first": 3901,
+          "last": 4000
+        }
+      ]
+    }
+  ]
+}
