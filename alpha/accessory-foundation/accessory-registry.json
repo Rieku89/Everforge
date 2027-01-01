@@ -1,0 +1,1371 @@
+{
+  "schema": 1,
+  "sourceCatalogBlob": "f6befa21e3d874ecf8c4edfecfded95a073109e0",
+  "sourceLabelsBlob": "1e3c81d8039ba2392d32cca4b8cb020fb819635f",
+  "status": "design-preview-only",
+  "entries": [
+    {
+      "id": "EF-ACC-R-T1-01",
+      "name": "Merchant's Seal",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Gold earned",
+      "designDetails": [
+        "Bronze guild signet"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-01",
+      "displayName": "Merchant's Seal",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-01",
+        "name": "Guild Bronze",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-01",
+        "historicalAccessoryName": "Merchant's Seal",
+        "sourceClass": "Merchant",
+        "displayName": "Guild Bronze",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T1-02",
+      "name": "Gatherer's Band",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Ordinary material quantity",
+      "designDetails": [
+        "Copper harvest engraving"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-02",
+      "displayName": "Gatherer's Band",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-02",
+        "name": "Harvest Amber",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-02",
+        "historicalAccessoryName": "Gatherer's Band",
+        "sourceClass": "Regional creatures",
+        "displayName": "Harvest Amber",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T1-03",
+      "name": "Apprentice's Loop",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "General weapon EXP",
+      "designDetails": [
+        "Iron and copper engraving"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-03",
+      "displayName": "Apprentice's Loop",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-03",
+        "name": "Apprentice's Insignia",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-03",
+        "historicalAccessoryName": "Apprentice's Loop",
+        "sourceClass": "Training milestone",
+        "displayName": "Apprentice's Insignia",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T1-04",
+      "name": "Vanguard Ring",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "General offense",
+      "designDetails": [
+        "Steel and red jasper"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-04",
+      "displayName": "Jasper Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-04",
+        "name": "Crimson Jasper",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-04",
+        "historicalAccessoryName": "Vanguard Ring",
+        "sourceClass": "Merchant",
+        "displayName": "Crimson Jasper",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T1-05",
+      "name": "Hearthstone Band",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Between-encounter recovery",
+      "designDetails": [
+        "Bronze and amber"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-05",
+      "displayName": "Amber Band",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-05",
+        "name": "Warmstone",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-05",
+        "historicalAccessoryName": "Hearthstone Band",
+        "sourceClass": "Mineral gathering",
+        "displayName": "Warmstone",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T1-06",
+      "name": "Nightwatch Loop",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "ring",
+      "purpose": "Offline capacity",
+      "designDetails": [
+        "Dark silver, crescent, blue stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T1-06",
+      "displayName": "Crescent Loop",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T1-06",
+        "name": "Dusk Quartz",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T1-06",
+        "historicalAccessoryName": "Nightwatch Loop",
+        "sourceClass": "Expedition milestone",
+        "displayName": "Dark Quartz",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-01",
+      "name": "Prospector's Signet",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Rare material discovery",
+      "designDetails": [
+        "Guild signet, faceted mineral"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-01",
+      "displayName": "Prospector's Signet",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-01",
+        "name": "Auric Geode",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-01",
+        "historicalAccessoryName": "Prospector's Signet",
+        "sourceClass": "Mining elites",
+        "displayName": "Golden Geode",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-02",
+      "name": "Echo of Apprenticeship",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Secondary weapon training",
+      "designDetails": [
+        "Interwoven bands, violet stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-02",
+      "displayName": "Journeyman's Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-02",
+        "name": "Mnemonic Shard",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-02",
+        "historicalAccessoryName": "Echo of Apprenticeship",
+        "sourceClass": "Donor training",
+        "displayName": "Training Fragment",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-03",
+      "name": "Widow's Thorn",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Critical damage",
+      "designDetails": [
+        "Black metal thorns, garnet"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-03",
+      "displayName": "Widow's Thorn",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-03",
+        "name": "Widowfang",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-03",
+        "historicalAccessoryName": "Widow's Thorn",
+        "sourceClass": "Venomous creature",
+        "displayName": "Widowfang",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-04",
+      "name": "Oathkeeper's Knot",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Encounter defense",
+      "designDetails": [
+        "Silver bronze knot"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-04",
+      "displayName": "Knot Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-04",
+        "name": "Sentinel Filament",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-04",
+        "historicalAccessoryName": "Oathkeeper's Knot",
+        "sourceClass": "Ancient guardian",
+        "displayName": "Guardian Filament",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-05",
+      "name": "Factor's Ledger",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Merchant cost efficiency",
+      "designDetails": [
+        "Rectangular gold trade signet"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-05",
+      "displayName": "Factor's Ledger",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-05",
+        "name": "Chartered Bullion",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-05",
+        "historicalAccessoryName": "Factor's Ledger",
+        "sourceClass": "Merchant progression",
+        "displayName": "Chartered Bullion",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T2-06",
+      "name": "Twin Meridian",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "ring",
+      "purpose": "Dual weapon combat",
+      "designDetails": [
+        "Split silver, opposing stones"
+      ],
+      "signatureIngredient": "EF-ING-R-T2-06",
+      "displayName": "Split Silver Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T2-06",
+        "name": "Paired Lodestones",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T2-06",
+        "historicalAccessoryName": "Twin Meridian",
+        "sourceClass": "Dual-weapon challenge",
+        "displayName": "Paired Lodestones",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-01",
+      "name": "Crown of Abundance",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Diverse resource farming",
+      "designDetails": [
+        "Interlocking metals, gemstones"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-01",
+      "displayName": "Mosaic Band",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-01",
+        "name": "Cornucopian Crystal",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-01",
+        "historicalAccessoryName": "Crown of Abundance",
+        "sourceClass": "Advanced resource crafting",
+        "displayName": "Mosaic Crystal",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-02",
+      "name": "The Unfinished Circle",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Capped equipment mastery",
+      "designDetails": [
+        "Open metal band"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-02",
+      "displayName": "Open Circle",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-02",
+        "name": "Unspent Rune",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-02",
+        "historicalAccessoryName": "The Unfinished Circle",
+        "sourceClass": "Mastery milestone",
+        "displayName": "Unused Rune",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-03",
+      "name": "Monarch's Ruin",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Boss combat",
+      "designDetails": [
+        "Broken crown, crimson stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-03",
+      "displayName": "Broken Crown Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-03",
+        "name": "Fallen Regalia Fragment",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-03",
+        "historicalAccessoryName": "Monarch's Ruin",
+        "sourceClass": "Major boss",
+        "displayName": "Broken Crown Fragment",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-04",
+      "name": "Last Ember",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Bounded emergency survival",
+      "designDetails": [
+        "Dark mineral, ember stone"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-04",
+      "displayName": "Last Ember",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-04",
+        "name": "Undying Coal",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-04",
+        "historicalAccessoryName": "Last Ember",
+        "sourceClass": "Ancient guardian",
+        "displayName": "Banked Coal",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-05",
+      "name": "Prismatic Concord",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Complementary ability synergy",
+      "designDetails": [
+        "Faceted crystal, silver frame"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-05",
+      "displayName": "Cut Crystal Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-05",
+        "name": "Polyphonic Prism",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-05",
+        "historicalAccessoryName": "Prismatic Concord",
+        "sourceClass": "Advanced ability crafting",
+        "displayName": "Many-Faced Prism",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-R-T3-06",
+      "name": "Hourglass of the Exile",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "ring",
+      "purpose": "Offline productivity",
+      "designDetails": [
+        "Silver enclosed mineral dust"
+      ],
+      "signatureIngredient": "EF-ING-R-T3-06",
+      "displayName": "Exile's Ring",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-R-T3-06",
+        "name": "Timeless Sand",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-R-T3-06",
+        "historicalAccessoryName": "Hourglass of the Exile",
+        "sourceClass": "Expedition milestone",
+        "displayName": "Exile's Sand",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T1-01",
+      "name": "Wardstone Pendant",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Magical resistance",
+      "designDetails": [
+        "Quiet Ward",
+        "Blue-green stone, iron frame, braided cord"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-01",
+      "displayName": "Greenstone Pendant",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T1-01",
+        "name": "Warding Pebble",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T1-01",
+        "historicalAccessoryName": "Wardstone Pendant",
+        "sourceClass": "Mineral crafting",
+        "displayName": "Greenstone Pebble",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T1-02",
+      "name": "Lionheart Medallion",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Maximum health",
+      "designDetails": [
+        "Steadfast Heart",
+        "Hammered bronze lion medallion"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-02",
+      "displayName": "Lion Medallion",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T1-02",
+        "name": "Heraldic Bronze",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T1-02",
+        "historicalAccessoryName": "Lionheart Medallion",
+        "sourceClass": "Merchant",
+        "displayName": "Heraldic Bronze",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T1-03",
+      "name": "Needlepoint Charm",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "amulet",
+      "purpose": "Critical frequency",
+      "designDetails": [
+        "Keen Instinct",
+        "Silver arrowhead pendant"
+      ],
+      "signatureIngredient": "EF-ING-A-T1-03",
+      "displayName": "Needlepoint Charm",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T1-03",
+        "name": "Needle Crystal",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T1-03",
+        "historicalAccessoryName": "Needlepoint Charm",
+        "sourceClass": "Ordinary enemy",
+        "displayName": "Needle Crystal",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T2-01",
+      "name": "Sanguine Reliquary",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Damage-linked healing",
+      "designDetails": [
+        "Crimson Renewal",
+        "Silver lattice, crimson mineral"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-01",
+      "displayName": "Crimson Lattice",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T2-01",
+        "name": "Bloodglass Droplet",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T2-01",
+        "historicalAccessoryName": "Sanguine Reliquary",
+        "sourceClass": "Rare creature",
+        "displayName": "Bloodglass Droplet",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T2-02",
+      "name": "Sentinel's Vigil",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Opening encounter protection",
+      "designDetails": [
+        "First Vigil",
+        "Miniature hourglass, bronze cage"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-02",
+      "historicalName": "Sentinel's Hourglass",
+      "displayName": "Caged Hourglass",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T2-02",
+        "name": "Vigil Mechanism",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T2-02",
+        "historicalAccessoryName": "Sentinel's Hourglass",
+        "sourceClass": "Ancient guardian",
+        "displayName": "Hourglass Mechanism",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T2-03",
+      "name": "Glassfang Torque",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "amulet",
+      "purpose": "Existing elemental weakness exploitation",
+      "designDetails": [
+        "Fractured Resistance",
+        "Open collar, translucent crystal fangs"
+      ],
+      "signatureIngredient": "EF-ING-A-T2-03",
+      "displayName": "Glassfang Torque",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T2-03",
+        "name": "Faceted Fang",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T2-03",
+        "historicalAccessoryName": "Glassfang Torque",
+        "sourceClass": "Crystalline creature",
+        "displayName": "Faceted Fang",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T3-01",
+      "name": "The Hollow Sun",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Bounded sustained encounter offense",
+      "designDetails": [
+        "Rising Radiance",
+        "Golden disk, empty center"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-01",
+      "displayName": "Open Sun Pendant",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T3-01",
+        "name": "Eclipsed Sunstone",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T3-01",
+        "historicalAccessoryName": "The Hollow Sun",
+        "sourceClass": "Major boss",
+        "displayName": "Sunstone Disk",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T3-02",
+      "name": "Pearl of the Stillwater",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Large-hit mitigation",
+      "designDetails": [
+        "Stillwater Barrier",
+        "Iridescent pearl, wave framework"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-02",
+      "displayName": "Stillwater Pearl",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T3-02",
+        "name": "Abyssal Pearl",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T3-02",
+        "historicalAccessoryName": "Pearl of the Stillwater",
+        "sourceClass": "Aquatic guardian",
+        "displayName": "Deepwater Pearl",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-A-T3-03",
+      "name": "The Forfeit",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "amulet",
+      "purpose": "Defense-for-offense tradeoff",
+      "designDetails": [
+        "Forbidden Bargain",
+        "Fractured seals, dark metal threads"
+      ],
+      "signatureIngredient": "EF-ING-A-T3-03",
+      "historicalName": "The Broken Covenant",
+      "displayName": "The Forfeit",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-A-T3-03",
+        "name": "Severed Pact Seal",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-A-T3-03",
+        "historicalAccessoryName": "The Broken Covenant",
+        "sourceClass": "Ancient relic crafting",
+        "displayName": "Broken Seal",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T1-01",
+      "name": "Wayfarer's Mantle",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Offline duration",
+      "designDetails": [
+        "Road Without End",
+        "Weathered cloth, bronze",
+        "Early expedition or merchant"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-01",
+      "displayName": "Wayfarer's Mantle",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T1-01",
+        "name": "Trailcloth",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T1-01",
+        "historicalAccessoryName": "Wayfarer's Mantle",
+        "sourceClass": "Merchant",
+        "displayName": "Trailcloth",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T1-02",
+      "name": "Trailkeeper's Drape",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Cleared-floor farming consistency",
+      "designDetails": [
+        "Familiar Ground",
+        "Woodland panels, leather",
+        "Cleared-floor farming"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-02",
+      "displayName": "Woodland Drape",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T1-02",
+        "name": "Bramblefiber",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T1-02",
+        "historicalAccessoryName": "Trailkeeper's Drape",
+        "sourceClass": "Regional farming",
+        "displayName": "Bramblefiber",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T1-03",
+      "name": "Banner of the First Forge",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "cloak",
+      "purpose": "Armor EXP",
+      "designDetails": [
+        "Forged Through Practice",
+        "Crimson forge banner",
+        "Armor development milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T1-03",
+      "displayName": "Forge Banner",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T1-03",
+        "name": "Anvilwoven Cloth",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T1-03",
+        "historicalAccessoryName": "Banner of the First Forge",
+        "sourceClass": "Armor milestone",
+        "displayName": "Forge Cloth",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T2-01",
+      "name": "Cartographer's Shroud",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Uncleared frontier combat",
+      "designDetails": [
+        "Beyond the Known",
+        "Parchment cloth, embroidered maps",
+        "Exploration milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-01",
+      "displayName": "Mapmaker's Cloak",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T2-01",
+        "name": "Living Parchment",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T2-01",
+        "historicalAccessoryName": "Cartographer's Shroud",
+        "sourceClass": "Exploration milestone",
+        "displayName": "Living Parchment",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T2-02",
+      "name": "Mothsilk Veil",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Between-encounter recovery",
+      "designDetails": [
+        "Gentle Passage",
+        "Pale moth-wing textile",
+        "Creature materials or workshop"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-02",
+      "displayName": "Mothsilk Cape",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T2-02",
+        "name": "Moonmoth Silk",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T2-02",
+        "historicalAccessoryName": "Mothsilk Veil",
+        "sourceClass": "Rare creature",
+        "displayName": "Moonmoth Silk",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T2-03",
+      "name": "Standard of the Fallen",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "cloak",
+      "purpose": "Post-prestige rebuilding",
+      "designDetails": [
+        "Rise Again",
+        "Torn military standard",
+        "Prestige milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T2-03",
+      "displayName": "Standard of the Fallen",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T2-03",
+        "name": "Remnant Standard",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T2-03",
+        "historicalAccessoryName": "Standard of the Fallen",
+        "sourceClass": "Prestige milestone",
+        "displayName": "Torn Standard",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T3-01",
+      "name": "Mantle of the Unending Sky",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Extended expedition sustain",
+      "designDetails": [
+        "Distant Horizon",
+        "Midnight cloth, constellations",
+        "Advanced expedition milestone"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-01",
+      "displayName": "Star Chart Cloak",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T3-01",
+        "name": "Firmament Thread",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T3-01",
+        "historicalAccessoryName": "Mantle of the Unending Sky",
+        "sourceClass": "Advanced expedition",
+        "displayName": "Starlit Thread",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T3-02",
+      "name": "The Thousandfold Tapestry",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Accessory EXP",
+      "designDetails": [
+        "Interwoven Knowledge",
+        "Multicolor craft panels",
+        "Accessory collection development"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-02",
+      "displayName": "Patchwork Tapestry",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T3-02",
+        "name": "Polychrome Skein",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T3-02",
+        "historicalAccessoryName": "The Thousandfold Tapestry",
+        "sourceClass": "Accessory development",
+        "displayName": "Multicolored Skein",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-C-T3-03",
+      "name": "Witness of Ages",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "cloak",
+      "purpose": "Bounded achievement utility",
+      "designDetails": [
+        "Living Chronicle",
+        "Ivory, milestone embroidery",
+        "Broad late-game achievements"
+      ],
+      "signatureIngredient": "EF-ING-C-T3-03",
+      "displayName": "Chronicle Cloak",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-C-T3-03",
+        "name": "Chronicle Fabric",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-C-T3-03",
+        "historicalAccessoryName": "Witness of Ages",
+        "sourceClass": "Achievement milestone",
+        "displayName": "Embroidered Panel",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T1-01",
+      "name": "Runeknot Effigy",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Chance-based ability reliability",
+      "designDetails": [
+        "Steady Invocation",
+        "Carved wood, green thread",
+        "Only eligible chance-based effects; no magnitude increase"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-01",
+      "historicalName": "Runeknot Fetish",
+      "displayName": "Knotted Effigy",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T1-01",
+        "name": "Knotted Runewood",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T1-01",
+        "historicalAccessoryName": "Runeknot Fetish",
+        "sourceClass": "Crafting",
+        "displayName": "Knotted Wood",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T1-02",
+      "name": "Flintheart Totem",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Opening attack",
+      "designDetails": [
+        "First Spark",
+        "Flint, copper cage",
+        "Once per new enemy; no switch retrigger"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-02",
+      "displayName": "Caged Flint",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T1-02",
+        "name": "Spark Flint",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T1-02",
+        "historicalAccessoryName": "Flintheart Totem",
+        "sourceClass": "Ordinary enemy",
+        "displayName": "Spark Flint",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T1-03",
+      "name": "Threefold Token",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "talisman",
+      "purpose": "Weaker discipline contributions",
+      "designDetails": [
+        "Common Ground",
+        "Three mineral fragments, metal frame",
+        "No missing discipline grant or specialist displacement"
+      ],
+      "signatureIngredient": "EF-ING-T-T1-03",
+      "displayName": "Threefold Token",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T1-03",
+        "name": "Trifold Mineral",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T1-03",
+        "historicalAccessoryName": "Threefold Token",
+        "sourceClass": "Introductory challenge",
+        "displayName": "Trifold Mineral",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T2-01",
+      "name": "Chalice of Ash",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Excess healing protection",
+      "designDetails": [
+        "Preserved Grace",
+        "Miniature chalice, preserved ash",
+        "Bounded protection; no healing feedback"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-01",
+      "displayName": "Chalice of Ash",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T2-01",
+        "name": "Ashen Chalice Shard",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T2-01",
+        "historicalAccessoryName": "Chalice of Ash",
+        "sourceClass": "Guardian",
+        "displayName": "Ash Chalice Fragment",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T2-02",
+      "name": "Janus Fragment",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Weapon transitions",
+      "designDetails": [
+        "Changing Faces",
+        "Two-faced mask fragment",
+        "Meaningful between-encounter changes only; no switch spam"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-02",
+      "displayName": "Two-Faced Fragment",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T2-02",
+        "name": "Bifacial Relic",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T2-02",
+        "historicalAccessoryName": "Janus Fragment",
+        "sourceClass": "Exploration",
+        "displayName": "Two-Faced Relic",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T2-03",
+      "name": "Obsidian Rosette",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "talisman",
+      "purpose": "Resistance adaptation",
+      "designDetails": [
+        "Unyielding Petals",
+        "Volcanic glass flower",
+        "Cannot erase resistance or invert matchup"
+      ],
+      "signatureIngredient": "EF-ING-T-T2-03",
+      "displayName": "Obsidian Rosette",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T2-03",
+        "name": "Volcanic Bloom",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T2-03",
+        "historicalAccessoryName": "Obsidian Rosette",
+        "sourceClass": "Rare enemy",
+        "displayName": "Volcanic Bloom",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T3-01",
+      "name": "The Ninth Verse",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Focused ability loadout",
+      "designDetails": [
+        "Singular Invocation",
+        "Nine ivory tablets",
+        "No rank or slot cap bypass; meaningful opportunity cost"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-01",
+      "displayName": "Ninth Verse",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T3-01",
+        "name": "Ivory Canticle",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T3-01",
+        "historicalAccessoryName": "The Ninth Verse",
+        "sourceClass": "Ability challenge",
+        "displayName": "Inscribed Ivory",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T3-02",
+      "name": "The Pendulum of Accord",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Complementary weapon disciplines",
+      "designDetails": [
+        "Balanced Resonance",
+        "Crystal pendulum, opposing arcs",
+        "No permanent transfer or simultaneous full strengths"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-02",
+      "displayName": "Crystal Pendulum",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T3-02",
+        "name": "Accord Crystal",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T3-02",
+        "historicalAccessoryName": "The Pendulum of Accord",
+        "sourceClass": "Dual-weapon challenge",
+        "displayName": "Pendulum Crystal",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-T-T3-03",
+      "name": "Heart of the Labyrinth",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "talisman",
+      "purpose": "Repeated damage adaptation",
+      "designDetails": [
+        "Learned Resistance",
+        "Interlocking metal passages, luminous mineral",
+        "Capped; resets per encounter; no immunity"
+      ],
+      "signatureIngredient": "EF-ING-T-T3-03",
+      "displayName": "Maze Token",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-T-T3-03",
+        "name": "Labyrinth Nucleus",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-T-T3-03",
+        "historicalAccessoryName": "Heart of the Labyrinth",
+        "sourceClass": "Guardian",
+        "displayName": "Maze Core",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T1-01",
+      "name": "Artisan's Token",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Ordinary refinement material conservation",
+      "designDetails": [
+        "Careful Craft",
+        "Bronze hammer/anvil",
+        "No evolution discount or increased refunds"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-01",
+      "displayName": "Anvil Brooch",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T1-01",
+        "name": "Stamped Copper",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T1-01",
+        "historicalAccessoryName": "Artisan's Token",
+        "sourceClass": "Merchant",
+        "displayName": "Stamped Copper",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T1-02",
+      "name": "Seedling Clasp",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Early donor development",
+      "designDetails": [
+        "First Growth",
+        "Copper leaves, green stone",
+        "No +5 bypass or free SP"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-02",
+      "displayName": "Seedling Clasp",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T1-02",
+        "name": "Germinal Seed",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T1-02",
+        "historicalAccessoryName": "Seedling Clasp",
+        "sourceClass": "Donor milestone",
+        "displayName": "Sprouting Seed",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T1-03",
+      "name": "Silversmith's Pin",
+      "status": "approved_future_unreleased",
+      "generation": 1,
+      "category": "brooch",
+      "purpose": "Accessory refinement",
+      "designDetails": [
+        "Delicate Work",
+        "Silver wirework",
+        "Accessory only"
+      ],
+      "signatureIngredient": "EF-ING-B-T1-03",
+      "displayName": "Silversmith's Pin",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T1-03",
+        "name": "Filigree Wire",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T1-03",
+        "historicalAccessoryName": "Silversmith's Pin",
+        "sourceClass": "Crafting",
+        "displayName": "Filigree Wire",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T2-01",
+      "name": "Prismwright's Emblem",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Spectrumization rounding conservation",
+      "designDetails": [
+        "Refined Spectrum",
+        "Triangular crystal, geometric frame",
+        "No retention/cap/tier bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-01",
+      "displayName": "Prism Brooch",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T2-01",
+        "name": "Spectrum Sliver",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T2-01",
+        "historicalAccessoryName": "Prismwright's Emblem",
+        "sourceClass": "Synthesis milestone",
+        "displayName": "Spectrum Sliver",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T2-02",
+      "name": "Mender's Rivet",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Armor refinement",
+      "designDetails": [
+        "Patient Restoration",
+        "Bronze miniature plates",
+        "No armor EXP or cap increase"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-02",
+      "historicalName": "Mender's Rosette",
+      "displayName": "Mender's Rivet",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T2-02",
+        "name": "Restorer's Alloy",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T2-02",
+        "historicalAccessoryName": "Mender's Rosette",
+        "sourceClass": "Armor crafting",
+        "displayName": "Restorer's Alloy",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T2-03",
+      "name": "Scriptkeeper's Fibula",
+      "status": "approved_future_unreleased",
+      "generation": 2,
+      "category": "brooch",
+      "purpose": "Ability fusion overflow conservation",
+      "designDetails": [
+        "Preserved Lessons",
+        "Inscribed fastening",
+        "No duplication, free ranks or cap bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T2-03",
+      "displayName": "Engraved Fibula",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T2-03",
+        "name": "Palimpsest Leaf",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T2-03",
+        "historicalAccessoryName": "Scriptkeeper's Fibula",
+        "sourceClass": "Ability fusion milestone",
+        "displayName": "Rewritten Leaf",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T3-01",
+      "name": "The Ancestral Key",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Inheritance preparation costs",
+      "designDetails": [
+        "Honored Lineage",
+        "Gold key, inscriptions",
+        "No inheritance rate or eligibility change"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-01",
+      "displayName": "Heirloom Key",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T3-01",
+        "name": "Lineage Cipher",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T3-01",
+        "historicalAccessoryName": "The Ancestral Key",
+        "sourceClass": "Inheritance challenge",
+        "displayName": "Family Inscription",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T3-02",
+      "name": "The Crucible's Eye",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Late refinement/tempering",
+      "designDetails": [
+        "Final Temper",
+        "Dark metal, amber mineral",
+        "No cap or requirement bypass"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-02",
+      "displayName": "Amber Eye",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T3-02",
+        "name": "Tempering Pearl",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T3-02",
+        "historicalAccessoryName": "The Crucible's Eye",
+        "sourceClass": "Advanced forge challenge",
+        "displayName": "Tempering Pearl",
+        "acquisitionEnabled": false
+      }
+    },
+    {
+      "id": "EF-ACC-B-T3-03",
+      "name": "The Endless Loom",
+      "status": "approved_future_unreleased",
+      "generation": 3,
+      "category": "brooch",
+      "purpose": "Cross-category development",
+      "designDetails": [
+        "Interlaced Craft",
+        "Silver, jade, gold threads",
+        "No equip spam or disposable-item reward loops"
+      ],
+      "signatureIngredient": "EF-ING-B-T3-03",
+      "displayName": "Weaver's Brooch",
+      "acquisitionEnabled": false,
+      "signature": {
+        "id": "EF-ING-B-T3-03",
+        "name": "Interlaced Spindle",
+        "status": "approved_future_unreleased",
+        "accessory": "EF-ACC-B-T3-03",
+        "historicalAccessoryName": "The Endless Loom",
+        "sourceClass": "Cross-category milestone",
+        "displayName": "Threaded Spindle",
+        "acquisitionEnabled": false
+      }
+    }
+  ]
+}

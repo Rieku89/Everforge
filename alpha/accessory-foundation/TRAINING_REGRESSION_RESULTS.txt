@@ -1,0 +1,12 @@
+PASS preserved default 80/20 combat-role, explicit 80/20 slot mode, all shares and single 100%; modifiers and nonweapon EXP unchanged
+PASS actual EXP carried per item, normal vs mastery boundaries, armor and ring separate
+PASS unlock requires actual clear; no push queue, no zero-donor EXP, locked/equipped refused
+PASS actual reward loop trains and rotates standby donors, restores exact fallback, preserves equipment and completion
+PASS queue reorder/remove and stable item IDs survive unrelated item removal; protection from sale/spectrum/fusion
+PASS rarity/attribute/yield objectives preview actual values, stop at cap for manual progression, no automatic usage of resources
+PASS stop on defeat and fallback restored; paused/blocked manual rotation never consumes items
+PASS offline enabled uses same reward path, exact queue analytics, completion and restart guard
+PASS offline disabled restores fallback, normal farm can continue but donor earns no offline EXP
+PASS v30007 import preserves actual prior growth and grade data, current active save reload preserves fallback, invalid schema rejected
+PASS failed queue start and failed rotation checkpoint leave last committed state intact
+TOTAL 11 allocation/donor training integration suites passed

@@ -1,0 +1,343 @@
+{
+  "status": "proposed_unreleased_condensed",
+  "source": "imports/design/concepts/2026-12-31/ACCESSORIES.md",
+  "sourceGitBlob": "f367053228d676b37235362d0abd854b06c48875",
+  "sourceAggregateCounts": {
+    "rings": 24,
+    "necklaces": 21,
+    "provisionalBrooches": 15
+  },
+  "note": "Historical summary counts only; no per-entry slot, ID, recipe, effect or mapping to earlier 54 inferred.",
+  "groups": [
+    {
+      "tier": "II",
+      "region": "Glasswaste",
+      "concepts": [
+        {
+          "name": "Jackal's Eye",
+          "description": "precision"
+        },
+        {
+          "name": "Quarryman's Signet",
+          "description": "Smash"
+        },
+        {
+          "name": "Caravan Pendant",
+          "description": "survival"
+        },
+        {
+          "name": "Surveyor's Clasp",
+          "description": "minerals"
+        }
+      ]
+    },
+    {
+      "tier": "II",
+      "region": "Stormvault",
+      "concepts": [
+        {
+          "name": "Copper Current Ring",
+          "description": "attack frequency"
+        },
+        {
+          "name": "Stormkeeper's Amulet",
+          "description": "elemental defense"
+        },
+        {
+          "name": "Windward Pendant",
+          "description": "sustained combat"
+        },
+        {
+          "name": "Maintenance Badge",
+          "description": "offline efficiency"
+        }
+      ]
+    },
+    {
+      "tier": "II",
+      "region": "Umbral Fens",
+      "concepts": [
+        {
+          "name": "Ironroot Ring",
+          "description": "defense"
+        },
+        {
+          "name": "Sedgeband",
+          "description": "recovery"
+        },
+        {
+          "name": "Keeper's Vessel",
+          "description": "Exorcism"
+        },
+        {
+          "name": "Gatherer's Seal",
+          "description": "organic materials"
+        }
+      ]
+    },
+    {
+      "tier": "II",
+      "region": "Astral Foundry",
+      "concepts": [
+        {
+          "name": "Apprentice's Signet",
+          "description": "ABS"
+        },
+        {
+          "name": "Fulcrum Ring",
+          "description": "offense"
+        },
+        {
+          "name": "Amulet of True Measure",
+          "description": "donor training"
+        },
+        {
+          "name": "Refiner's Mark",
+          "description": "refinement"
+        }
+      ]
+    },
+    {
+      "tier": "II",
+      "region": "Shattered Expanse",
+      "concepts": [
+        {
+          "name": "Mended Band",
+          "description": "hybrid"
+        },
+        {
+          "name": "Wayfarer's Keepsake",
+          "description": "exploration"
+        },
+        {
+          "name": "Restorer's Amulet",
+          "description": "recovery"
+        },
+        {
+          "name": "Salvager's Badge",
+          "description": "equipment drops"
+        }
+      ]
+    },
+    {
+      "tier": "III",
+      "region": "Sunken Coast",
+      "concepts": [
+        {
+          "name": "Shoalhunter's Ring",
+          "description": "critical attacks"
+        },
+        {
+          "name": "Hullbreaker's Signet",
+          "description": "penetration"
+        },
+        {
+          "name": "Amulet of the Open Tide",
+          "description": "targeted hunting"
+        },
+        {
+          "name": "Wreckfinder's Clasp",
+          "description": "salvage"
+        }
+      ]
+    },
+    {
+      "tier": "III",
+      "region": "Hanging Gardens",
+      "concepts": [
+        {
+          "name": "Heartwood Ring",
+          "description": "natural growth"
+        },
+        {
+          "name": "Springband",
+          "description": "recovery"
+        },
+        {
+          "name": "Seedkeeper's Amulet",
+          "description": "development"
+        },
+        {
+          "name": "Cultivator's Clasp",
+          "description": "organic materials"
+        }
+      ]
+    },
+    {
+      "tier": "III",
+      "region": "Porcelain City",
+      "concepts": [
+        {
+          "name": "Votive Signet",
+          "description": "Exorcism"
+        },
+        {
+          "name": "Amulet of the White Ward",
+          "description": "mitigation"
+        },
+        {
+          "name": "The Sealed Testament",
+          "description": "spiritual endurance"
+        },
+        {
+          "name": "Kilnmaster's Seal",
+          "description": "refinement"
+        }
+      ]
+    },
+    {
+      "tier": "III",
+      "region": "Long Night",
+      "concepts": [
+        {
+          "name": "Watchlight Ring",
+          "description": "sustained farming"
+        },
+        {
+          "name": "Amulet of the Last Watch",
+          "description": "offline combat"
+        },
+        {
+          "name": "Pathfinder's Light",
+          "description": "rare discovery"
+        },
+        {
+          "name": "Lamplighter's Badge",
+          "description": "offline duration"
+        }
+      ]
+    },
+    {
+      "tier": "III",
+      "region": "Inverted Sea",
+      "concepts": [
+        {
+          "name": "Twinweight Ring",
+          "description": "balanced hybrid"
+        },
+        {
+          "name": "Shiftstone Ring",
+          "description": "adaptation"
+        },
+        {
+          "name": "Amulet of the Even Keel",
+          "description": "dual weapon training"
+        },
+        {
+          "name": "Quartermaster's Clasp",
+          "description": "donor automation"
+        }
+      ]
+    },
+    {
+      "tier": "IV",
+      "region": "Valley of Giants",
+      "concepts": [
+        {
+          "name": "Marrow Signet",
+          "description": "heavy strikes"
+        },
+        {
+          "name": "Oldbone Ring",
+          "description": "defense"
+        },
+        {
+          "name": "Amulet of the Giant's Hand",
+          "description": "guardians"
+        },
+        {
+          "name": "Amulet of the Ancient Remains",
+          "description": "spiritual guardians"
+        }
+      ]
+    },
+    {
+      "tier": "IV",
+      "region": "Silken Quarter",
+      "concepts": [
+        {
+          "name": "Needlepoint Ring",
+          "description": "critical precision"
+        },
+        {
+          "name": "Ring of the Running Thread",
+          "description": "rapid attacks"
+        },
+        {
+          "name": "Masterweaver's Amulet",
+          "description": "abilities"
+        },
+        {
+          "name": "Patternkeeper's Clasp",
+          "description": "essences"
+        }
+      ]
+    },
+    {
+      "tier": "IV",
+      "region": "Salt Marches",
+      "concepts": [
+        {
+          "name": "Bedrock Ring",
+          "description": "endurance"
+        },
+        {
+          "name": "Amulet of the Sealed Deposit",
+          "description": "conservation"
+        },
+        {
+          "name": "Saltmaster's Seal",
+          "description": "refinement"
+        },
+        {
+          "name": "Preserver's Clasp",
+          "description": "reclamation"
+        }
+      ]
+    },
+    {
+      "tier": "IV",
+      "region": "Living Vault",
+      "concepts": [
+        {
+          "name": "Renewal Ring",
+          "description": "recovery"
+        },
+        {
+          "name": "Adaptation Band",
+          "description": "defense"
+        },
+        {
+          "name": "Amulet of the Second Growth",
+          "description": "natural growth"
+        },
+        {
+          "name": "Cultivation Seal",
+          "description": "rare organics"
+        }
+      ]
+    },
+    {
+      "tier": "IV",
+      "region": "Cabinet of Worlds",
+      "concepts": [
+        {
+          "name": "Curator's Signet",
+          "description": "donor training"
+        },
+        {
+          "name": "Amulet of the First Record",
+          "description": "inheritance"
+        },
+        {
+          "name": "The Keeper's Testament",
+          "description": "legacy abilities"
+        },
+        {
+          "name": "Archivist's Badge",
+          "description": "collection completion"
+        }
+      ]
+    }
+  ]
+}

@@ -40,7 +40,7 @@ A4e/f (alpha/donor-training-foundation/) adjustable role/slot allocation and saf
 
 A5a/b (alpha/armor-slot-foundation/) recovered prior consolidated branch 13-slot registry and six helmet/glove trials; added user-authorized F35 boots, membership only, no bonuses. 27 historic catalog sets/135 pieces and separate 24 later proposed sets; 9 active bounded identities. 10 new suites/128 combinations, 25 prior integration suites, four mock boots, 12 exact parity fresh samples, six 4h/four F35 comparative samples. Natural helmets only, no real browser.
 
-Next doubled batch A5c/d verify original 54 accessory identities/roles and user-approved reserved slot rules, and recover earlier guardian/Tier II acquisition implementation from consolidated branch before any new reward experiments. Preserve distinct prior implementations; changes to realm geometry require explicit compatibility and balancing. Companions and regional crafting follow; final acquisition matrix reserved. No production deployment or sprites.
+A5c complete separately: 54 verified future accessory designs and signatures, existing Ring I validation only, 60 later proposals preserved separately. Next A5d: recover earlier guardian/Tier II acquisition implementation from consolidated branch before any new reward experiments. Preserve distinct prior implementations; changes to realm geometry require explicit compatibility and balancing. Companions and regional crafting follow; final acquisition matrix reserved. No production deployment or sprites.
 
 ## Stop conditions
 No mass rename or missing-description reconstruction in this import. No automatic item or floor loss, hidden stat rebalancing, altered relic costs, new mandatory currency, guessed drop matrix, or production deployment. No release until verified source, save migration, gameplay tests, mobile review, current and fallback source/archive and changelog are complete.
@@ -70,3 +70,5 @@ A4c/d checkpoint: history/concepts/2027-01-01-a4cd-inheritance-legacy.md. No pro
 A4e/f checkpoint: history/concepts/2027-01-01-a4ef-donor-training.md. No production changes.
 
 A5a/b checkpoint: history/concepts/2027-01-01-a5ab-armor-slots.md; older consolidated branch explicitly reconciled for armor only, remaining earlier runtime differences tracked. No production changes.
+
+A5c checkpoint: history/concepts/2027-01-01-a5c-accessories.md. No production changes.
