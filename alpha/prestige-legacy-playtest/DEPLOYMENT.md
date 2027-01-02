@@ -1,0 +1,2 @@
+# Staged preview
+0.5.0-alpha.10 candidate dpl_8RAsk93h5cXpP3tEpdkhJgYUxHgs READY, https://everforge-loe7y392t-hernajt89-6947.vercel.app/. All seven file UIDs match exact local SHA1; authorized version fetch HTTP 200, schema 30017. VM functional tests passed. Protected preview browser authentication blocked prior alpha.9 smoke and local Chromium executable is unavailable; alpha.10 real browser smoke not run. No production promotion or protection modification. Production alpha.8 dpl_CXhVXhKRSEbHFyUFn9cBR6RjfGX3 remains verified live. Do not promote until browser verification.
