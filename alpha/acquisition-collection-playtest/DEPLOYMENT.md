@@ -1,0 +1,2 @@
+# Staging verification
+Alpha.11 candidate dpl_BVPL6rneB1eYUY7Jp1S86PfWFior READY. Source SHA1 seven file UIDs match local values; authorized version.json HTTP 200, 0.5.0-alpha.11 schema 30018. Git index blob 62288a46dcd0acea98a9cee0f2b5e521458a2677. All seven functional suites and fresh staged Chrome acquisition/collection UI passed. Existing production alpha.10 dpl_FttNX6nSrBoU1Hewerz4PBaGqDGx is rollback reference (requires older save backup). Production status recorded separately after verification.
