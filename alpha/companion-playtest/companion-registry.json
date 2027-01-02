@@ -1,0 +1,52 @@
+{
+  "status": "user-approved four-concept provisional alpha pilot; thresholds and effects temporary; no elemental assignments finalized",
+  "pets": [
+    {
+      "id": "EF-CMP-R1-01",
+      "name": "Badger",
+      "historical": "Flintback",
+      "region": "Verdant Hollow",
+      "floor": 10,
+      "role": "Combat \u00b7 Smash-class targets",
+      "effect": "smash",
+      "description": "Badger with mineral back plates.",
+      "discipline": "Smash",
+      "element": null
+    },
+    {
+      "id": "EF-CMP-R1-02",
+      "name": "Orebeak",
+      "region": "Ironroot Mines",
+      "floor": 210,
+      "role": "Gathering \u00b7 direct mineral yield",
+      "effect": "mineral",
+      "description": "Ground bird with a copper wedge beak.",
+      "discipline": null,
+      "element": null
+    },
+    {
+      "id": "EF-CMP-R1-03",
+      "name": "Bastion Whelp",
+      "region": "Frostveil Ruins",
+      "floor": 700,
+      "role": "Guardian \u00b7 incoming damage reduction",
+      "effect": "defense",
+      "description": "Four-legged foldsteel construct with a blue mineral head.",
+      "discipline": null,
+      "element": null
+    },
+    {
+      "id": "EF-CMP-R1-04",
+      "name": "Crownling",
+      "region": "Hollow Citadel",
+      "floor": 1000,
+      "role": "Guardian \u00b7 Exorcism-class targets",
+      "effect": "exorcism",
+      "description": "Hovering silver mask with bronze supports and burgundy mantle.",
+      "discipline": "Exorcism",
+      "element": null
+    }
+  ],
+  "maxLevel": 10,
+  "killsPerLevel": 25
+}

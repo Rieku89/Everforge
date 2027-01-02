@@ -1,0 +1,37 @@
+'use strict';
+const fs=require('node:fs'),http=require('node:http'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm'),{webcrypto}=require('node:crypto'),{chromium}=require('playwright');
+const fixtureSource=fs.readFileSync('test_companion.cjs','utf8').split('const parent=load')[0].replace("'use strict';","");
+// Build a synthetic validated alpha.8 fixture via existing VM harness, never a real user save.
+const make=new Function('require',fixtureSource+"\nconst f=load('../regional-guardian-playtest/index.html');f.ev(\"choose('Sword');s.pilotWorld.clearedThrough={'r01-b01':200,'r01-b02':200,'r01-b03':200,'r01-b04':200,'r01-b05':200};s.pilotWorld.position={floor:1000,mode:'farm'};syncPosition();s.running=false;save()\");return f.raw()");
+const raw=make(require);
+const server=http.createServer((req,res)=>{const loc=new URL(req.url,'http://localhost').pathname;const file=loc==='/'?'index.html':loc.slice(1);const type=file.endsWith('.json')?'application/json':file.endsWith('.css')?'text/css':file.endsWith('.png')?'image/png':'text/html';if(!['index.html','manifest.json','slots.css','version.json','assets/icon-180.png','assets/icon-192.png','assets/icon-512.png'].includes(file)){res.writeHead(404);res.end();return}res.writeHead(200,{'Content-Type':type});res.end(fs.readFileSync(file))});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;try{
+ browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
+ const page=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ await page.getByRole('button',{name:'Equipment',exact:true}).click();
+ await page.getByRole('button',{name:/Companions/}).click();
+ await page.getByText('Recruit after actual floor 10 clear').waitFor();
+ assert.equal(await page.getByRole('button',{name:'Recruit',exact:true}).count(),4);
+ for(const btn of await page.getByRole('button',{name:'Recruit',exact:true}).all())assert.ok(await btn.isDisabled());
+ await page.getByRole('button',{name:'Save',exact:true}).click();
+ await page.locator('input[type=file]').setInputFiles({name:'synthetic-alpha8.json',mimeType:'application/json',buffer:Buffer.from(raw)});
+ await page.getByText(/Imported into alpha/).waitFor();
+ await page.getByRole('button',{name:'Equipment',exact:true}).click();
+ const recruits=page.getByRole('button',{name:'Recruit',exact:true});
+ if(await recruits.count()===0)await page.getByRole('button',{name:/Companions/}).click();
+ for(let i=0;i<4;i++)await recruits.first().click();
+ assert.equal(await page.getByRole('button',{name:'Activate',exact:true}).count(),4);
+ await page.locator('.entry').filter({hasText:'Badger'}).getByRole('button',{name:'Activate'}).click();
+ await page.getByText('Active: Badger',{exact:true}).waitFor();
+ await page.locator('.entry').filter({hasText:'Crownling'}).getByRole('button',{name:'Activate'}).click();
+ await page.getByText('Active: Crownling',{exact:true}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'Rest',exact:true}).count(),1);
+ await page.getByRole('button',{name:'Combat',exact:true}).click();await page.getByText('Companion: Crownling',{exact:true}).waitFor();
+ await page.reload();
+ await page.getByText('Companion: Crownling',{exact:true}).waitFor();
+ assert.equal(errors.length,0,errors.join('\n'));
+ const wide=await page.evaluate(()=>document.documentElement.scrollWidth>window.innerWidth+1);assert.equal(wide,false);
+ console.log('PASS headless Chromium 390px fresh/locked UI, actual alpha.8 import, four recruit buttons, single activate/switch/rest, combat status, reload and no page errors/horizontal overflow');
+ }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});

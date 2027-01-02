@@ -1,0 +1,2 @@
+# Staged preview
+0.5.0-alpha.9 candidate dpl_2CZafU5k2E2Z8xVjd44sFKRUTy7W READY, https://everforge-5tu4jgcye-hernajt89-6947.vercel.app/. All seven file UIDs match local SHA1, version endpoint via authorized Vercel fetch returns HTTP 200 and schema 30016. Browser smoke blocked by Vercel Authentication; no project protection changes. Temporary test share link revoked. Local browser executable missing. No production promotion. Both permanent aliases remain alpha.8 dpl_CXhVXhKRSEbHFyUFn9cBR6RjfGX3.

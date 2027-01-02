@@ -1,0 +1,5 @@
+# Everforge 0.5.0-alpha.9 — companions (staged candidate)
+Parent: verified live alpha.8 source commit 55bd66919b68e5d367036b944ee243aa7d819796, index blob 9ee55df43255a70d2ec27a9894c33994cc48cf64.
+Owner approved four provisional Realm I companions, one active, temporary mechanics, no collection-wide effects; approved Badger replacing Flintback. Original concepts retained in design/concepts/2026-12-31/COMPANIONS.md, blob b75319567f53b5c729c2dd2cc26319ea5ee91d2e. Other 11 concepts remain separate. No elemental assignments invented; only archived explicit Smash/Exorcism role identities carried over, not elemental damage.
+Manage in Equipment > Companions; actual floor clear required, same account collection, one active or none, pause to change, no added equipment slot, no consumption. Combat shows active companion. Normal Realm I kills grant growth, including offline catchup; isolated challenges can use effects but do not award growth; no effect in legacy expedition. No collection-wide effects.
+See registry, BALANCE, SAVE_SCHEMA, SOURCE_AUDIT, TESTS, TEST_RESULTS, DEPLOYMENT, CHANGELOG. No scaling changes. Production remains alpha.8 until browser UI verification.
