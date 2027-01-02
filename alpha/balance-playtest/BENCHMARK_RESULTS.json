@@ -1,0 +1,812 @@
+[
+  {
+    "family": "Sword",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 20,
+      "hp": 118
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 32,
+      "hp": 296
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 7,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 73,
+      "hp": 477
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 9,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 112,
+      "hp": 1023
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 17,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 175,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 27,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 259,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 25,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 220,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 34,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 425,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Sword",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 24,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 301,
+      "hp": 4008
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 4,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 12,
+      "hp": 166
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 24,
+      "hp": 352
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 6,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 40,
+      "hp": 670
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 10,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 58,
+      "hp": 1023
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 13,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 90,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 20,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 278,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 21,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 114,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 25,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 208,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Hammer",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 18,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 144,
+      "hp": 4008
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 6,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 21,
+      "hp": 118
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 47,
+      "hp": 205
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 6,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 39,
+      "hp": 664
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 10,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 111,
+      "hp": 1023
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 14,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 84,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 22,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 126,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 22,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 231,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 27,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 204,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Bracelet",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 19,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 141,
+      "hp": 4008
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 4,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 16,
+      "hp": 147
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 27,
+      "hp": 333
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 7,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 53,
+      "hp": 622
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 10,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 80,
+      "hp": 1023
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 14,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 122,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 22,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 266,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 22,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 155,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 29,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 288,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Lance",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 21,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 205,
+      "hp": 4008
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 4,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 15,
+      "hp": 147
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 4,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 32,
+      "hp": 294
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 6,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 39,
+      "hp": 672
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 8,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 77,
+      "hp": 1014
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 12,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 97,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 20,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 179,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 20,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 158,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 24,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 219,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Scythe",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 17,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 155,
+      "hp": 4008
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 30,
+    "grade": 1,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 5,
+    "boss": {
+      "name": "Mossback Scarab · Miniboss",
+      "boss": true,
+      "win": true,
+      "sec": 22,
+      "hp": 118
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 100,
+    "grade": 2,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 4,
+    "boss": {
+      "name": "Thornback Behemoth",
+      "boss": true,
+      "win": true,
+      "sec": 37,
+      "hp": 270
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 200,
+    "grade": 3,
+    "regularWins": 4,
+    "regularTotal": 4,
+    "regularAvg": 6,
+    "boss": {
+      "name": "Heartwood Guardian",
+      "boss": true,
+      "win": true,
+      "sec": 50,
+      "hp": 648
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 400,
+    "grade": 4,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 10,
+    "boss": {
+      "name": "Crystal Excavator",
+      "boss": true,
+      "win": true,
+      "sec": 113,
+      "hp": 1023
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 600,
+    "grade": 5,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 15,
+    "boss": {
+      "name": "Cinder Tyrant",
+      "boss": true,
+      "win": true,
+      "sec": 118,
+      "hp": 1487
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 800,
+    "grade": 6,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 25,
+    "boss": {
+      "name": "Frostveil Sovereign",
+      "boss": true,
+      "win": true,
+      "sec": 173,
+      "hp": 2115
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 900,
+    "grade": 7,
+    "regularWins": 6,
+    "regularTotal": 6,
+    "regularAvg": 23,
+    "boss": {
+      "name": "Obsidian Warden",
+      "boss": true,
+      "win": true,
+      "sec": 229,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 1000,
+    "grade": 7,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 28,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 280,
+      "hp": 2915
+    }
+  },
+  {
+    "family": "Bow",
+    "floor": 1000,
+    "grade": 8,
+    "regularWins": 5,
+    "regularTotal": 5,
+    "regularAvg": 20,
+    "boss": {
+      "name": "Hollow Monarch",
+      "boss": true,
+      "win": true,
+      "sec": 200,
+      "hp": 4008
+    }
+  }
+]

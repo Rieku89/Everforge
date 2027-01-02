@@ -1,0 +1,84 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+function load(file, raw=null){
+ const html=fs.readFileSync(file,'utf8'),src=html.split('<script type="text/plain" id="alphaGame">')[1].split('</script>')[0];
+ let markup='',scrolls=0;
+ const KEY='everforge-alpha-accessory-a5c-v1',storage=new Map(raw?[[KEY,raw]]:[]);
+ const c=vm.createContext({console,crypto:webcrypto,TextEncoder,AlphaSession:{locked:true,verifiedRaw:raw},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},Date,Blob,URL,confirm:()=>true,alert:()=>{},setInterval(){},setTimeout(){},location:{protocol:'file:',reload(){}},window:{addEventListener(){},scrollTo(){scrolls++}},document:{hidden:false,addEventListener(){},activeElement:null,createElement(t){if(t==='template')return {set innerHTML(v){markup=v},content:{childNodes:[]}};return {}},getElementById(){return {childNodes:[]}}}});
+ const ev=s=>vm.runInContext(s,c);
+ ev(src.slice(0,src.lastIndexOf('render();catchup(away);save();')));
+ return {ev,markup:()=>markup,scrolls:()=>scrolls,raw:()=>storage.get(KEY),backup:()=>storage.get(KEY+'-pre-prestige-30016')};
+}
+const parent=load('../companion-playtest/index.html');
+parent.ev("choose('Sword');s.gold=1234;s.materials.Ore=19;s.items[0].stats.Attack=12;s.running=true;save()");
+const old=parent.raw(),migrated=load('index.html',old);
+assert.deepEqual(JSON.parse(migrated.ev('JSON.stringify(s)')),{...JSON.parse(old),version:30018});migrated.ev('save()');assert.equal(migrated.backup(),old);
+console.log('PASS exact alpha.9 running-state migration and raw rollback checkpoint');
+const c=load('index.html'),ev=c.ev;
+ev("choose('Sword');s.gold=1e8;s.cores=10000;s.materials={Quartz:1000,Fiber:1000,CopperDust:1000,Fabric:1000,PolishedQuartz:1000};save()");
+assert.equal(ev('Slots.acquisition.sources.length'),18);assert.equal(ev('Slots.acquisition.gear.length'),15);assert.equal(ev("startRewardChallenge(200)"),false);assert.equal(ev("claimGuardianGear('G-W01')"),false);
+assert.equal(ev("acquireAlternative('EF-ACC-A-T1-01')"),false);
+ev("s.pilotWorld.clearedThrough={'r01-b01':60};s.pilotWorld.position={floor:61,mode:'push'};syncPosition();save()");
+assert.equal(ev("acquireAlternative('EF-ACC-A-T1-01')"),true);
+assert.equal(ev("s.materials['EF-ING-A-T1-01']"),1);assert.equal(ev('s.materials.Quartz'),998);
+assert.equal(ev("acquireAlternative('EF-ACC-T-T1-01')"),true);
+assert.equal(ev("acquireAlternative('EF-ACC-B-T1-03')"),true);
+assert.equal(ev("acquireAlternative('EF-ACC-R-T1-06')"),true);assert.equal(ev("acquireAlternative('EF-ACC-R-T1-06')"),true);assert.equal(ev("acquireAlternative('EF-ACC-R-T1-06')"),true);assert.equal(ev("acquireAlternative('EF-ACC-R-T1-06')"),false);
+ev("s.items[0].level=5;s.items[1].level=5");
+assert.equal(ev("acquireAlternative('EF-ACC-R-T1-03')"),true);
+assert.equal(ev("acquireAlternative('EF-ACC-R-T1-03')"),false);
+assert.equal(ev("acquireAlternative('EF-ACC-C-T1-03')"),true);
+ev("for(let n=0;n<10;n++)regionalKill({boss:false},55,'farm')");
+for(const id of ['R-T1-02','A-T1-03','T-T1-02','C-T1-02'])assert.equal(ev("s.materials['EF-ING-"+id+"']"),1,id);
+ev("for(let n=0;n<10;n++)regionalAdvance('EF-ACC-R-T1-05')");assert.equal(ev("s.materials['EF-ING-R-T1-05']"),1);
+ev("for(let n=0;n<10;n++)regionalKill({boss:true},55,'farm')");assert.equal(ev("s.materials['EF-ING-R-T1-02']"),1);
+assert.equal(ev("buySignature('EF-ACC-R-T1-02')"),true);assert.equal(ev("craftAccessory('EF-ACC-R-T1-02')"),true);
+assert.equal(ev("s.items[s.selected].accessoryDesignId"),'EF-ACC-R-T1-02');
+assert.equal(ev("buySignature('G-ACC-HRT')"),false);
+assert.equal(ev("craftAccessory('G-ACC-HRT')"),false);
+ev("s.donorTraining.nextId=2;acquisitionLedger().donors['train-1']=true;save()");
+assert.equal(ev("acquireAlternative('EF-ACC-B-T1-02')"),true);
+assert.equal(ev("acquireAlternative('EF-ACC-B-T1-02')"),false);
+console.log('PASS exact source classes, milestone/recipe gates, deterministic qualifying sources, donor history and merchant fallback');
+// Run actual challenge combat on an isolated clone (test makes enemy 1 HP).
+function win(f){assert.equal(ev('startRewardChallenge('+f+')'),true);const k=ev('s.kills'),g=ev('s.gold'),hp=ev('s.hp'),pos=ev('s.floor');ev("guardianChallenge.clone.enemy.hp=1;guardianChallenge.clone.clock=999;challengeTick(.2)");assert.equal(ev('guardianChallenge===null'),true);assert.equal(ev('s.kills'),k);assert.equal(ev('s.gold'),g);assert.equal(ev('s.hp'),hp);assert.equal(ev('s.floor'),pos);assert.equal(ev('storageBlocked'),false)}
+win(10);assert.equal(ev("s.materials['EF-ING-T-T1-03']"),1);
+const before=ev("JSON.stringify(s.acquisition)");assert.equal(ev('startRewardChallenge(10)'),true);ev('cancelGuardianChallenge()');assert.equal(ev("JSON.stringify(s.acquisition)"),before);
+ev("s.pilotWorld.clearedThrough={'r01-b01':200,'r01-b02':200,'r01-b03':200,'r01-b04':200,'r01-b05':200};s.pilotWorld.position={floor:1000,mode:'farm'};syncPosition();s.running=false;save()");
+assert.equal(ev("Slots.rewardCredits(s,200)"),1);assert.equal(ev("Slots.rewardCredits(s,700)"),1);
+const ids=JSON.parse(ev("JSON.stringify(Slots.acquisition.gear.map(g=>g.id))"));let index={};
+for(const id of ids){
+ const q=JSON.stringify(id),f=ev("Slots.guardianById["+q+"].floor");
+ if(ev("Slots.rewardCredits(s,"+f+")")<1)win(f);
+ assert.equal(ev("claimGuardianGear("+q+")"),true,id);
+ const j=ev('s.selected');index[id]=j;assert.equal(ev("s.items[s.selected].grade"),4);assert.equal(ev("itemLabel(s.items[s.selected])"),ev("Slots.guardianById["+q+"].name"));assert.equal(ev("s.items[s.selected].guardianDesignId"),id);
+ assert.equal(ev("evolve(0)"),false);assert.equal(ev("advanceArmorTrial()"),false);assert.equal(ev("advanceRarityTrial()"),false);
+ assert.match(ev("donorBlock(s.selected)"),/protected/);
+ assert.equal(ev("storageBlocked"),false);
+}
+assert.equal(ev("claimGuardianGear('G-W01')"),false);
+assert.equal(ev("buyCatalogArmor('G-ARM-HRT-HEAD')"),false);
+const core=ev('s.cores');win(600);win(800);assert.equal(ev('s.cores'),core+2);
+ev("equipWeapon("+index['G-W01']+",'primary');equipCatalogArmor("+index['G-ARM-HRT-HEAD']+");equipCatalogArmor("+index['G-ARM-HRT-TORSO']+");equipAccessory("+index['G-ACC-EXC']+",1);equipAccessory("+index['G-ACC-MON']+");equipAccessory("+index['G-ACC-HRT']+");save()");
+assert.equal(ev("signature('penetration')"),5);assert.equal(ev("signature('spiritBoss')"),5);assert.equal(ev("signature('recovery')"),5);
+assert.equal(ev("Slots.setMembership(s)['G-ARM-HRT']"),2);
+assert.equal(ev("Slots.setEffects(s).defense"),undefined);
+assert.equal(ev("s.items[s.equipped[0]].name"),"Excavator's Maul");
+assert.equal(ev("ringBonus(s.items["+index['G-ACC-EXC']+"],'Gold')"),0);
+assert.equal(ev("s.selected="+index['G-W01']+";s.items[s.selected].stats.Attack=cap(s.items[s.selected]);s.materials.Ore=1000;refine('Ore',1)"),true);
+const copy=load('index.html',c.raw());assert.equal(copy.ev("s.items.filter(i=>i.guardianDesignId).length"),15);
+assert.equal(copy.ev("signature('penetration')"),5);
+console.log('PASS 15 fixed guardian gear claims, all 7 rematches, no clone leakage, retroactive credits, protected gear, equip/refinement and save reload');
+ev("setTab('combat');toggleUI('world');render()");
+assert.match(c.markup(),/Guardian challenges & rewards/);console.log('PASS guardian challenge UI and persisted state');
+// Real reward path, including batched/offline simulation flag, on cleared Verdant combat.
+const h=load('index.html'),he=h.ev;he("choose('Sword');s.gold=1e6;s.pilotWorld.clearedThrough={'r01-b01':60};s.pilotWorld.position={floor:55,mode:'farm'};syncPosition();s.running=true;s.hp=vit();save()");
+for(let n=0;n<10;n++)he("s.wait=0;spawn();s.enemy.hp=1;s.clock=999;normalTick(.2)");
+assert.equal(he("s.materials['EF-ING-R-T1-02']"),1);
+assert.equal(he("s.materials['EF-ING-C-T1-02']"),1);
+assert.equal(he('s.kills'),10);
+he('batch=true');for(let n=0;n<10;n++)he("s.wait=0;spawn();s.enemy.hp=1;s.clock=999;normalTick(.2)");he('batch=false;save()');
+assert.equal(he("s.materials['EF-ING-R-T1-02']"),2);
+assert.equal(he("s.materials['EF-ING-C-T1-02']"),2);
+assert.equal(load('index.html',h.raw()).ev("s.materials['EF-ING-R-T1-02']"),2);
+console.log('PASS actual online and batched reward path, persisted signature drops');

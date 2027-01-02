@@ -1,0 +1,3 @@
+# Release verification
+Parent live alpha.11: dpl_DrycAMXX4F7taSiDLjvszohiMDki. Existing permanent production aliases https://everforge-rpg.vercel.app and https://everforge-rpg-hernajt89-6947.vercel.app.
+Staged candidate dpl_8L64jnAr7XHTwq7vrbWJLWQhFg8p READY; staged version.json HTTP 200 alpha.12, schema 30018; seven file UIDs matched local bytes, recorded SHA256 in DEPLOYMENT_SHA256SUMS.txt. Chrome fresh start, combat, merchant and save/reload verified. Production promotion only after repository source commit and full modeled run, now both test criteria satisfied except pending source commit. Actual production status to be appended after verification. No actual player save touched.
