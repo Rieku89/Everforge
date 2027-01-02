@@ -1,0 +1,17 @@
+PASS exact alpha.7 running-state migration and raw rollback checkpoint
+PASS exact source classes, milestone/recipe gates, deterministic qualifying sources, donor history and merchant fallback
+PASS 15 fixed guardian gear claims, all 7 rematches, no clone leakage, retroactive credits, protected gear, equip/refinement and save reload
+PASS guardian challenge UI and persisted state
+PASS actual online and batched reward path, persisted signature drops
+PASS alpha.7 save migration and rollback checkpoint
+PASS 18 exact signatures, recipes, approved IDs/names, 72 ordinary evolution transitions
+PASS all six accessory slots, signatures, duplicate rejection, presets, opening hit consumption, savings and actual-spend refund
+PASS shaped equipment slot render
+PASS independent Ring II, second-only preset and migration-safe reload
+PASS alpha.7 → alpha.8 exact state migration (except schema); running flag and raw rollback backup preserved.
+PASS all 45 Common pieces purchase, full fixed classes and slot mapping, 360 evolution transitions, 5-piece membership and save validation.
+PASS old pilots preserved, ordinary head equip/unequip, synthesis and EXP, complete schema-30015 reload.
+PASS invalid ID, classification, part, duplicate-slot/loadout and gate corruption rejected.
+PASS ordinary refinement, armor ability, mastery, and spectrum consumption on all three previously bounded slots.
+PASS every set at 0–5 pieces, gameplay hook integration, mixed sets, replacement, reload, pilot exclusion and all 13 fixed slots.
+PASS upper-grade gate rejects incomplete requirements, insufficient resources and legacy gear.
