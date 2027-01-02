@@ -1,0 +1,7 @@
+PASS alpha.5 → alpha.6 exact state migration (except schema); running flag and raw rollback backup preserved.
+PASS all 45 Common pieces purchase, full fixed classes and slot mapping, 360 evolution transitions, 5-piece membership and save validation.
+PASS old pilots preserved, ordinary head equip/unequip, synthesis and EXP, complete schema-30013 reload.
+PASS invalid ID, classification, part, duplicate-slot/loadout and gate corruption rejected.
+PASS ordinary refinement, armor ability, mastery, and spectrum consumption on all three previously bounded slots.
+PASS every set at 0–5 pieces, gameplay hook integration, mixed sets, replacement, reload, pilot exclusion and all 13 fixed slots.
+PASS upper-grade gate rejects incomplete requirements, insufficient resources and legacy gear.

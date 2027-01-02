@@ -1,0 +1,5 @@
+# 0.5.0-alpha.6 — Tier I armor rarity and matching sets
+Owner authorizes explicitly provisional upper armor rarity fixtures and rudimentary set effects; full adjustment deferred until all progression systems are implemented.
+All 45 named armor identities now evolve independently from Common through Deity, with 405 playable forms. Existing Common–Unique requirements, classes, identities, mastery, refinement, skills and stats stay intact. Nine pilot and legacy generic items unchanged. Matching 2/3/5-piece milestones count only ordinary named Tier I pieces equipped in distinct slots, across rarities. Bonuses add at each milestone and do not require a particular weapon/discipline. No additional traits or armor inheritance. Merchant access remains temporary.
+Equipped view is a fixed anatomical 13-slot board, with slot-shaped CSS placeholders, weapon-family symbols, occupied/empty/locked status and matching-set progress. Bag and presets remain available. Combat stays separate. No actual artwork produced.
+Build: python build.py; test: node test_armor_set.cjs. See BALANCE.md, TESTS.md, SAVE_SCHEMA.md and DEPLOYMENT.md.

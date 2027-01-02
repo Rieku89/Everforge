@@ -1,0 +1,2 @@
+# Source
+Parent exact verified alpha.5 index Git blob 735a3a9f140738c988fdc62a2329a6ee31145a4a; sha256 in parent.sha256. Original production dpl_83c4yx2Dp4pVtZYDP6DQP3RUx3RH. Recovered roles and decision record: history/concepts/2027-01-01-phase-1b-armor-rules-recovery.md. User explicitly approved placeholder higher-grade armor and rudimentary matching set effects, plus user-requested slot arrangement. Numerical values are newly selected temporary fixtures, not claimed as original approvals. Existing catalog, grade names and mechanics preserved.
