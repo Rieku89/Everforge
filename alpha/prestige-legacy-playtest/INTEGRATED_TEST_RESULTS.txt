@@ -1,0 +1,30 @@
+== test_accessory.cjs ==
+PASS alpha.9 save migration and rollback checkpoint
+PASS 18 exact signatures, recipes, approved IDs/names, 72 ordinary evolution transitions
+PASS all six accessory slots, signatures, duplicate rejection, presets, opening hit consumption, savings and actual-spend refund
+PASS shaped equipment slot render
+PASS independent Ring II, second-only preset and migration-safe reload
+== test_acquisition.cjs ==
+PASS exact alpha.9 running-state migration and raw rollback checkpoint
+PASS exact source classes, milestone/recipe gates, deterministic qualifying sources, donor history and merchant fallback
+PASS 15 fixed guardian gear claims, all 7 rematches, no clone leakage, retroactive credits, protected gear, equip/refinement and save reload
+PASS guardian challenge UI and persisted state
+PASS actual online and batched reward path, persisted signature drops
+== test_armor_regression.cjs ==
+PASS alpha.9 → alpha.10 exact state migration (except schema); running flag and raw rollback backup preserved.
+PASS all 45 Common pieces purchase, full fixed classes and slot mapping, 360 evolution transitions, 5-piece membership and save validation.
+PASS old pilots preserved, ordinary head equip/unequip, synthesis and EXP, complete schema-30017 reload.
+PASS invalid ID, classification, part, duplicate-slot/loadout and gate corruption rejected.
+PASS ordinary refinement, armor ability, mastery, and spectrum consumption on all three previously bounded slots.
+PASS every set at 0–5 pieces, gameplay hook integration, mixed sets, replacement, reload, pilot exclusion and all 13 fixed slots.
+PASS upper-grade gate rejects incomplete requirements, insufficient resources and legacy gear.
+== test_companion.cjs ==
+PASS four actual-clear claim gates, no duplicates, one active or rest, no passive stacking, all growth caps, online/batched normal combat EXP, isolated guardian challenge, reload, invalid ledger rejection, UI and migration
+PASS actual targeted damage multiplier, defense mitigation, deterministic mineral yield via normal reward path, actual catchup() persisted companion growth
+== test_progression.cjs ==
+PASS actual first-clear, retroactive once-only claims, artifact purchase, 5 isolated replay stages/cancel/persistence/reward, guardian and family rematch relics, invalid ledgers, exact alpha.9 migration
+PASS genuine Tier II forge, donor consumed once, legacy optional signature provenance, active damage hook and all 18 identity IDs/weights, invalid slot rejection/reload
+PASS direct alpha.8 migration, actual offline first-clear relic checkpoint, Compass advance and cancelled replay
+
+PASS 1000 sequential actual floor clear transactions (controlled final encounters); 100 milestone claims, four companions, final guardian, complete realm reload, return farm without duplicate relics.
+PASS donor queue actual start, primary safety, travel guards and fallback restoration after complete Realm I.
