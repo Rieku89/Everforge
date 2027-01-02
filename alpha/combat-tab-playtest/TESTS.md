@@ -1,0 +1,1 @@
+`python build.py`; `node test_combat_tab.cjs`; `sha256sum -c DEPLOYMENT_SHA256SUMS.txt`. See TEST_RESULTS.txt and BROWSER_RESULTS.txt. Parent alpha.3 suites remain in ../usability-playtest; not rerun in full. The test compares all state fields aside from save timestamps, and uses synthetic saves only.

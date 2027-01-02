@@ -1,0 +1,3 @@
+PASS dedicated Combat tab, six other tabs and Training/Synthesis omit encounter markup; same-tab selection does not scroll.
+PASS 500 paired simulation ticks (100 seconds): exact baseline state parity except save timestamp; 30 kills while Gear selected.
+PASS one synthesis action consumes exactly one SP and Ore; same-schema reload retains SP, materials and kills.

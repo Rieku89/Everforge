@@ -1,0 +1,11 @@
+/* Dedicated Combat destination: encounter rendering never occupies other tabs. */
+#app > [hidden] { display:none !important; }
+#app > nav { grid-template-columns:repeat(7,minmax(0,1fr)); }
+.tab-feedback { color:var(--muted); font-size:.85rem; padding:8px 12px; overflow-wrap:anywhere; }
+@media(min-width:1024px){
+  #app { grid-template-columns:minmax(0,1fr); grid-template-rows:auto; }
+  #app > nav { grid-column:1; grid-row:1; }
+  #app > .combat-panel, #app > .panel-section { grid-column:1; grid-row:2; }
+  #app > .combat-panel { position:static; max-height:none; overflow:visible; }
+  #app > .tab-feedback { grid-column:1; grid-row:3; }
+}

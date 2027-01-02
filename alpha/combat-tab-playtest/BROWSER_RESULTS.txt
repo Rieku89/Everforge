@@ -1,0 +1,7 @@
+Verified exact Vercel preview dpl_7daVtxu4GkQoFkGgKpoHGFWxHD7X in isolated Chrome (1363 CSS px, new synthetic account).
+PASS alpha.4 header, seven tabs, fresh starting weapon selector, begin and start controls.
+PASS Equipment/Synthesis and Training show no Combat encounter region; returned to Synthesis.
+PASS all 8 synthesis button x/y coordinates unchanged while Weapon EXP advanced from 8 to 16, with 2 total kills on returning to Combat.
+PASS Combat remained running, Pause worked; Save & reload preserved 3 total kills, 62 gold, 119 HP and paused state.
+No game-origin error logs observed; unrelated Chrome extension and Vercel login console messages.
+Actual physical iPhone/Safari, very narrow viewport and natural late-game play remain unverified. Local Chromium executable was unavailable, so browser smoke tested desktop hosted preview only. Synthetic rapid-kill VM test covered 500 paired ticks. Newly added source-only test does not rerun previous alpha's dependency-heavy integration suites; original baseline mechanics were preserved.

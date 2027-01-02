@@ -1,0 +1,1 @@
+Alpha.4 staged preview: dpl_7daVtxu4GkQoFkGgKpoHGFWxHD7X (READY). Production release requires exact file parity against the staged browser-tested artifact and advancement of the source branch. Rollback: alpha.3 dpl_Frp3Mq2RSQpnaAqjJerCsBFQ1zW6, same save schema; export save first.

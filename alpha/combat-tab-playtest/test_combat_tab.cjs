@@ -1,0 +1,41 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+function load(file, raw=null){
+ const html=fs.readFileSync(file,'utf8'),src=html.split('<script type="text/plain" id="alphaGame">')[1].split('</script>')[0];
+ let markup='',scrolls=0;
+ const KEY='everforge-alpha-accessory-a5c-v1',storage=new Map(raw?[[KEY,raw]]:[]);
+ const c=vm.createContext({console,crypto:webcrypto,TextEncoder,AlphaSession:{locked:true,verifiedRaw:raw},localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v)},Date,Blob,URL,confirm:()=>true,alert:()=>{},setInterval(){},setTimeout(){},location:{protocol:'file:',reload(){}},window:{addEventListener(){},scrollTo(){scrolls++}},document:{hidden:false,addEventListener(){},activeElement:null,createElement(t){if(t==='template')return {set innerHTML(v){markup=v},content:{childNodes:[]}};return {}},getElementById(){return {childNodes:[]}}}});
+ const ev=s=>vm.runInContext(s,c);
+ ev(src.slice(0,src.lastIndexOf('render();catchup(away);save();')));
+ return {ev,markup:()=>markup,scrolls:()=>scrolls,raw:()=>storage.get(KEY)};
+}
+let a=load('../usability-playtest/index.html'),b=load('index.html');
+for(const c of [a,b])c.ev("choose('Sword');s.items[0].sp=40;s.materials.Ore=40;s.items[0].refinement={Attack:10000};s.hp=vit();s.running=true;Math.random=()=>0.42;save();render()");
+assert.match(b.markup(),/aria-label="Combat" aria-pressed="true"/);
+assert.match(b.markup(),/id="combat" aria-label="Combat">/);
+assert.equal(b.ev('tab'),'combat');
+const snap=b.ev('JSON.stringify(s)');
+b.ev("setTab('equipment');setDetail('Synthesis')");
+assert.equal(b.ev('JSON.stringify(s)'),snap);
+assert.match(b.markup(),/id="combat" aria-label="Combat" hidden><\/section>/);
+assert.doesNotMatch(b.markup(),/Enemy HP|Floor encounters|Start farming/);
+assert.match(b.markup(),/Synthesis quantity/);
+assert.equal(b.scrolls(),1);
+b.ev("setTab('equipment')");assert.equal(b.scrolls(),1);
+b.ev("setDetail('Training')");assert.match(b.markup(),/id="combat" aria-label="Combat" hidden><\/section>/);
+for(const tab of ['merchant','relics','bestiary','journal','save']){b.ev("setTab('"+tab+"')");assert.match(b.markup(),/id="combat" aria-label="Combat" hidden><\/section>/);assert.match(b.markup(),new RegExp('id="panel-'+tab+'" class="panel-section" >'))}
+b.ev('focusCombat()');assert.equal(b.ev('tab'),'combat');assert.equal(b.ev('s.running'),true);
+b.ev("setTab('equipment');setDetail('Synthesis')");
+for(const c of [a,b])c.ev("for(let j=0;j<500;j++){tick(.2);render()}");
+assert(b.ev('s.kills')>0);assert.equal(b.ev('JSON.stringify({...s,savedAt:0})'),a.ev('JSON.stringify({...s,savedAt:0})'));
+const pre=b.ev('({sp:s.items[0].sp,ore:s.materials.Ore})');
+b.ev("synth('Ore',1)");
+const post=b.ev('({sp:s.items[0].sp,ore:s.materials.Ore})');
+assert.equal(pre.sp-post.sp,1);assert.equal(pre.ore-post.ore,1);
+b.ev("s.running=false;save()");
+const reloaded=load('index.html',b.raw());
+assert.equal(reloaded.ev('s.items[0].sp'),post.sp);assert.equal(reloaded.ev('s.materials.Ore'),post.ore);
+assert.equal(reloaded.ev('s.kills'),b.ev('s.kills'));
+console.log('PASS dedicated Combat tab, six other tabs and Training/Synthesis omit encounter markup; same-tab selection does not scroll.');
+console.log('PASS 500 paired simulation ticks (100 seconds): exact baseline state parity except save timestamp; '+b.ev('s.kills')+' kills while Gear selected.');
+console.log('PASS one synthesis action consumes exactly one SP and Ore; same-schema reload retains SP, materials and kills.');
