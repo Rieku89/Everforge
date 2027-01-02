@@ -1,0 +1,2 @@
+# Verified staged candidate
+0.5.0-alpha.5 preview dpl_9KsJdRLWt2GrccRoCs3TVg1Lsqpk READY; exact staged file UIDs match all seven local deployment files. Browser purchase/equip/save/reload passed. Production requires same file UID verification and repository checkpoint. Previous alpha.4 production dpl_27gRhvHAmTxcwj31uTxsJh8DjgnZ. New schema 30012; rollback to 30011 needs exported pre-armor alpha.4 checkpoint and would not include subsequent progress. Do not reset account.

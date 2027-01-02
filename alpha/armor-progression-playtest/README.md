@@ -1,0 +1,6 @@
+# 0.5.0-alpha.5 — Full Tier I armor progression, first pass
+All 9 approved Tier I sets (45 piece identities) now have ordinary Common-grade item acquisition and four ordinary armor evolutions through Unique (225 playable forms). The full 405 design forms are retained. Tier II/III and 180 higher Tier I grades remain design-only because their armor-specific gates, rewards and advancement policies are not approved. No new final balancing.
+
+In Merchant → Tier I armor, choose set and piece. Ordinary existing 100g armor price is a temporary convenience for functional testing, not the historical Intact/Crafted acquisition matrix. Head/hands/feet retain actual lifetime floors 15/25/35; torso/legs retain initial availability. The class of each catalog piece is fixed from the approved set classification. First evolution applies the existing Light/Medium/Heavy class effect; no new bespoke set effects. All ordinary gear development paths reuse existing armor rules. Keep existing generic torso/legs and nine bounded pilot items, separately identified; no conversion or forced replacements. Five distinct armor slots may be equipped. Set membership is informational only.
+
+Build from pinned sibling combat-tab-playtest using python build.py. Run node test_armor_progression.cjs. See BALANCE.md, SAVE_SCHEMA.md, SOURCE_AUDIT.md, TESTS.md and DEPLOYMENT.md.

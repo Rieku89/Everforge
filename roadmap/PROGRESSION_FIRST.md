@@ -1,0 +1,15 @@
+# Everforge Realm I — progression-first fast track (2027-01-01)
+Owner directive: connect every progression system before any comprehensive balancing, scaling, or recalibration. The 1,000-floor Realm I is the target; prior 100/200-floor numbers are placeholders. Keep existing production URL, saves, stable IDs and original source archives. Preserve combat tab isolation. No art/sprites/animations until gameplay and balance are stable.
+
+| Order | System batch | Exit gate |
+|---|---|---|
+| 1A | Tier I armor: 9 sets, 5 slots, approved classifications, ordinary progression | All 45 base designs mapped to actual inventory, Common–Unique evolution, XP, SP, synthesis, mastery, abilities and refinement; old pilots and saves preserved. |
+| 1B | Complete armor rules: higher rarity development, meaningful set identities and 2/3/5 membership bonuses | Recover/approve structural gates and effects; no fabricated bonus numbers. Keep compatibility with earlier sets and same-slot replacement. |
+| 2 | Tier I accessories and five remaining slots | All 18 approved identities with verified signature ingredients and original ability functions; Ring II, amulet, cloak, talisman, brooch gates and simultaneous-slot semantics confirmed; preserve Ring I. |
+| 3 | Item acquisition and guardian rewards | Realm I regional material/crafting sources, exact guardian identities and repeat/reward paths, limited gear with verified sources, horizontal farms, weapon & equipment acquisition matrix. Maintain existing Tier II forge and inheritance. |
+| 4 | Companion system and remaining progression mechanics | Verified Realm I companions with acquisition, one active slot, growth and offline participation; audit inheritance/legacy effects, rarity development, optional prestige and any other approved mechanic still dormant. No unsupported effects fabricated. |
+| 5 | Integrated Realm I playability / functionality | Fresh and migrated accounts, meaningful loot/upgrade paths throughout 1–1000, all slots and systems interact; save/export/import, offline, donor queue, travel, progression gates, mutually exclusive effects, mobile usability verified. No balancing yet. |
+| 6 | One comprehensive balancing pass (High) | Tune economy, XP/SP, equipment rarity, enemy health/damage, encounter pacing, boss gates, equipment and set/accessory/companion impact together, using actual playtest data and the 1,000-floor framework. Retest all systems. |
+| 7 | Polish/graphics and remaining realm rollout | Functional alpha stable, mobile controls verified. Sprites/equipment-avatar/animations last, future realms staged without mandatory reset. |
+
+Each implementation batch uses only verified/approved values or openly labeled reuse of existing temporary fixtures. Lock unverified functions pending explicit structural decisions; this is not a final balance. Verify functional behavior, exact source hashes, preservation of save and rollback archive per release. Do not perform new pacing or balancing simulations before Step 6. Preserve historical and later realm concepts separately.
